@@ -67,12 +67,12 @@ export function GymCard({
           onOpenDetail(dayStatus);
         }
       }}
-      className={`gym-card-cv group relative flex cursor-pointer flex-col justify-between rounded-2xl border bg-white p-4 shadow-xs transition-all hover:shadow-md active:scale-[0.985] dark:bg-slate-900/95 ${
+      className={`gym-card-cv group relative flex cursor-pointer flex-col justify-between overflow-hidden rounded-2xl border bg-white/95 p-4 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-300/90 hover:shadow-lg hover:shadow-stone-900/5 active:scale-[0.985] dark:bg-zinc-900/95 dark:hover:border-amber-500/50 ${
         status === 'hold_change_closed' || status === 'temp_closed'
-          ? 'border-rose-200 bg-rose-50/20 dark:border-rose-900/70 dark:bg-rose-950/20'
+          ? 'border-rose-200 bg-rose-50/30 dark:border-rose-900/70 dark:bg-rose-950/20'
           : dayStatus.hasPartialHoldChange
             ? 'border-orange-200 dark:border-orange-900/70'
-            : 'border-slate-200/90 dark:border-slate-800'
+            : 'border-stone-200/90 dark:border-zinc-800'
       }`}
     >
       <div>

@@ -262,22 +262,22 @@ export function TokyoClimbApp({
       : undefined;
 
   return (
-    <div className="min-h-screen bg-slate-50 pb-24 transition-colors duration-200 dark:bg-slate-950 md:pb-16">
+    <div className="climb-canvas min-h-screen pb-24 transition-colors duration-200 md:pb-16">
       {/* Sticky Top Header */}
-      <header className="pt-safe sticky top-0 z-30 border-b border-slate-200/80 bg-white/92 backdrop-blur-xl dark:border-slate-800/90 dark:bg-slate-950/90">
+      <header className="pt-safe sticky top-0 z-30 border-b border-stone-200/80 bg-white/88 backdrop-blur-xl dark:border-zinc-800/90 dark:bg-zinc-950/88">
         <div className="mx-auto max-w-7xl px-4 py-2.5 sm:px-6 md:py-3">
           <div className="flex items-center justify-between gap-2.5">
             {/* Brand */}
             <div className="flex items-center gap-2.5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-slate-900 text-white shadow-xs dark:bg-white dark:text-slate-900 md:h-9 md:w-9">
+              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-zinc-900 via-zinc-800 to-amber-600 text-white shadow-sm shadow-amber-500/20 dark:from-amber-500 dark:to-orange-600 dark:text-zinc-950 md:h-9 md:w-9">
                 <Mountain className="h-4.5 w-4.5 md:h-5 md:w-5" />
               </div>
               <div>
-                <h1 className="text-sm font-extrabold tracking-tight text-slate-900 dark:text-white md:text-lg">
+                <h1 className="text-sm font-black tracking-tight text-zinc-900 dark:text-white md:text-lg">
                   Tokyo Climb
                 </h1>
-                <p className="text-[10px] text-slate-600 dark:text-slate-400 md:text-[11px]">
-                  東京・近郊ボルダリング {gyms.length}店舗
+                <p className="text-[10px] font-bold tracking-wide text-amber-700 dark:text-amber-400 md:text-[11px]">
+                  TOKYO BOULDERING · {gyms.length} GYMS LIVE
                 </p>
               </div>
             </div>
@@ -357,7 +357,31 @@ export function TokyoClimbApp({
 
       {/* Main Content wrapped with native Pull-to-Refresh */}
       <PullToRefresh onRefresh={handlePullRefresh}>
-        <main className="mx-auto max-w-7xl px-3.5 pt-4 sm:px-6 md:pt-5">
+        <main className="mx-auto max-w-7xl space-y-4 px-3.5 pt-4 sm:px-6 md:pt-5">
+          {/* Athletic Chalk & Boulder Hero Strip */}
+          <section className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-zinc-900 via-stone-900 to-zinc-800 px-4 py-3.5 text-white shadow-md shadow-zinc-900/15 ring-1 ring-white/10 dark:from-zinc-900 dark:via-zinc-900 dark:to-amber-950/60 sm:px-5 sm:py-4">
+            <div className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-amber-500/20 blur-2xl" />
+            <div className="relative flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-amber-400">
+                  Real-time Climbing Radar
+                </p>
+                <p className="mt-0.5 text-sm font-black tracking-tight sm:text-base">
+                  今登れる東京・近郊{gyms.length}ジム＆ホールド替え速報
+                </p>
+              </div>
+              <div className="num-tabular flex flex-wrap items-center gap-2 text-xs font-bold">
+                <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 px-3 py-1.5 backdrop-blur-xs">
+                  <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
+                  JST {formatJstClock(now)}
+                </span>
+                <span className="rounded-xl bg-amber-500/20 px-3 py-1.5 text-amber-200 ring-1 ring-amber-400/30">
+                  公式同期 {okCount}/{gyms.length}
+                </span>
+              </div>
+            </div>
+          </section>
+
           {activeTab === 'calendar' ? (
             <MonthlyCalendar
               gyms={gyms}

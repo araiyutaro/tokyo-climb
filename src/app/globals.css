@@ -2,13 +2,32 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
+  --background: #f6f5f2;
+  --foreground: #18181b;
 }
 
 .dark {
-  --background: #020617;
-  --foreground: #f1f5f9;
+  --background: #09090b;
+  --foreground: #f4f4f5;
+}
+
+.climb-canvas {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(ellipse 80% 40% at 50% -10%, rgba(245, 158, 11, 0.12), transparent 70%),
+    radial-gradient(rgba(24, 24, 27, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 20px 20px;
+}
+
+.dark .climb-canvas {
+  background-image:
+    radial-gradient(ellipse 80% 40% at 50% -10%, rgba(245, 158, 11, 0.14), transparent 70%),
+    radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 20px 20px;
+}
+
+.num-tabular {
+  font-variant-numeric: tabular-nums;
 }
 
 html {
