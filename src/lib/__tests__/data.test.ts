@@ -2,13 +2,14 @@ import { describe, it, expect } from 'vitest';
 import { loadDataset } from '../data';
 
 describe('data integrity', () => {
-  it('loads and validates all 46 configured Tokyo & nearby gyms with unique IDs', () => {
+  it('loads and validates all 47 configured Tokyo & nearby gyms with unique IDs', () => {
     const dataset = loadDataset();
-    expect(dataset.gyms.length).toBeGreaterThanOrEqual(46);
+    expect(dataset.gyms.length).toBeGreaterThanOrEqual(47);
 
     const ids = new Set(dataset.gyms.map((g) => g.id));
     expect(ids.size).toBe(dataset.gyms.length);
     expect(ids.has('boulcom-shinjuku')).toBe(false);
+    expect(ids.has('dogwood-chofu')).toBe(false);
 
     // Ensure key user-requested and newly added gyms are present
     const requiredIds = [
@@ -36,7 +37,8 @@ describe('data integrity', () => {
       'boulcom-tokyo',
       'boulcom-kawasaki',
       'project-yokohama',
-      'dogwood-chofu',
+      'dogwood-takatsu',
+      'moripark-sports-wall',
       'mitaka-gym',
       'jam-session-mitaka',
       'quail-nerima',
@@ -124,5 +126,21 @@ describe('data integrity', () => {
     // BOULCOM 川崎: 平日 10:00-23:00 / 土日祝 10:00-21:00
     expect(byId.get('boulcom-kawasaki')?.regularHours.mon).toEqual({ open: '10:00', close: '23:00' });
     expect(byId.get('boulcom-kawasaki')?.regularHours.sat).toEqual({ open: '10:00', close: '21:00' });
+
+    // DOGWOOD 高津: 月〜木 13:00-23:30 / 金定休 / 土日祝 10:00-21:00
+    expect(byId.get('dogwood-takatsu')?.regularHours.mon).toEqual({ open: '13:00', close: '23:30' });
+    expect(byId.get('dogwood-takatsu')?.regularHours.fri).toBeNull();
+    expect(byId.get('dogwood-takatsu')?.regularHours.sat).toEqual({ open: '10:00', close: '21:00' });
+
+    // MORIPARK Sports Wall & Studio (昭島): 水定休 / 平日 12:00-22:00 / 土日祝 10:00-21:00
+    expect(byId.get('moripark-sports-wall')?.regularHours.mon).toEqual({
+      open: '12:00',
+      close: '22:00',
+    });
+    expect(byId.get('moripark-sports-wall')?.regularHours.wed).toBeNull();
+    expect(byId.get('moripark-sports-wall')?.regularHours.sat).toEqual({
+      open: '10:00',
+      close: '21:00',
+    });
   });
 });
