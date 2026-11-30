@@ -1,11 +1,14 @@
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
+import { GoogleAnalytics } from '@/components/GoogleAnalytics';
 import { PwaEnhancer } from '@/components/PwaEnhancer';
+import { getGaMeasurementId } from '@/lib/analytics';
 import { getAdSenseConfig, getSiteUrl } from '@/lib/site';
 import './globals.css';
 
 const siteUrl = getSiteUrl();
 const adSense = getAdSenseConfig();
+const gaId = getGaMeasurementId();
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -58,6 +61,7 @@ export default function RootLayout({
       <body className="min-h-screen bg-slate-50 text-slate-900 transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100">
         {children}
         <PwaEnhancer />
+        <GoogleAnalytics measurementId={gaId} />
         {adSense.client && (
           <Script
             id="google-adsense"

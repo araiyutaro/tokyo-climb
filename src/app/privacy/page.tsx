@@ -37,7 +37,7 @@ export default function PrivacyPolicyPage() {
             プライバシーポリシー
           </h1>
           <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
-            最終更新日：2026年11月25日
+            最終更新日：2026年11月30日
           </p>
 
           <div className="mt-6 space-y-6 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
@@ -110,10 +110,19 @@ export default function PrivacyPolicyPage() {
 
             <section>
               <h2 className="text-base font-extrabold text-slate-900 dark:text-white">
-                5. アクセス解析ツールについて
+                5. アクセス解析ツール（Google Analytics 4）について
               </h2>
               <p className="mt-2">
-                当サイトでは、サービス品質向上のためにアクセス解析ツールを利用する場合があります。収集されるデータは匿名であり、個人を特定するものではありません。ブラウザの設定により Cookie を無効にすることで収集を拒否できます。
+                当サイトでは、サービス品質向上および利用状況分析のために Google が提供するアクセス解析ツール「Google Analytics（GA4）」を利用しています。トラフィックデータ収集のために Cookie を使用しますが、収集されるデータは匿名であり、個人を特定するものではありません。ブラウザの設定により Cookie を無効にするか、
+                <a
+                  href="https://tools.google.com/dlpage/gaoptout?hl=ja"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-indigo-700 underline dark:text-indigo-400"
+                >
+                  Google アナリティクス オプトアウト アドオン
+                </a>
+                を利用することで収集を拒否できます。
               </p>
             </section>
 
