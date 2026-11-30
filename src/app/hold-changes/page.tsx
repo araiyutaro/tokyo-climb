@@ -32,7 +32,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: '東京ボルダリング ホールド替え速報・今後のセット予定まとめ | Tokyo Climb',
   description:
-    '東京・近郊の主要ボルダリングジム46店舗の「直近ホールド替えが終わった新課題ジム」と「今後60日以内のホールド替え・臨時休業予定」をリアルタイム横断で一覧表示します。',
+    '東京・近郊の主要ボルダリングジム47店舗の「直近ホールド替えが終わった新課題ジム」と「今後60日以内のホールド替え・臨時休業予定」をリアルタイム横断で一覧表示します。',
   alternates: { canonical: '/hold-changes' },
 };
 

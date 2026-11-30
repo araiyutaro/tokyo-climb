@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:10:49.869456Z",
+  "updatedAt": "2026-11-30T04:23:23.025643Z",
   "gyms": [
     {
       "id": "bpump-ogikubo",
@@ -2421,62 +2421,6 @@
       }
     },
     {
-      "id": "dogwood-chofu",
-      "name": "DOGWOOD Climbing Gym 調布",
-      "shortName": "DOGWOOD調布",
-      "chain": "DOGWOOD",
-      "area": "tama",
-      "prefecture": "東京都",
-      "address": "東京都調布市多摩川1-26-3",
-      "nearestStation": "京王多摩川駅 徒歩5分",
-      "regularHours": {
-        "mon": {
-          "open": "13:00",
-          "close": "23:30"
-        },
-        "tue": {
-          "open": "13:00",
-          "close": "23:30"
-        },
-        "wed": {
-          "open": "13:00",
-          "close": "23:30"
-        },
-        "thu": {
-          "open": "13:00",
-          "close": "23:30"
-        },
-        "fri": null,
-        "sat": {
-          "open": "10:00",
-          "close": "21:00"
-        },
-        "sun": {
-          "open": "10:00",
-          "close": "21:00"
-        },
-        "holiday": {
-          "open": "10:00",
-          "close": "21:00"
-        }
-      },
-      "notes": "金曜定休",
-      "links": {
-        "website": "https://dogwood-climbing.jp/",
-        "scheduleUrl": "https://dogwood-climbing.jp/",
-        "instagram": "https://www.instagram.com/dogwood_climbing_chofu/",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=DOGWOOD+Climbing+Gym+%E8%AA%BF%E5%B8%83"
-      },
-      "collector": {
-        "adapter": "wordpress-rss",
-        "feedUrl": "https://dogwood-climbing.jp/feed/"
-      },
-      "coordinates": {
-        "lat": 35.6438,
-        "lng": 139.5356
-      }
-    },
-    {
       "id": "mitaka-gym",
       "name": "三鷹ジム",
       "shortName": "三鷹ジム",
@@ -2715,6 +2659,118 @@
       "coordinates": {
         "lat": 35.5326,
         "lng": 139.6948
+      }
+    },
+    {
+      "id": "dogwood-takatsu",
+      "name": "DOGWOOD Climbing Gym 高津",
+      "shortName": "DOGWOOD高津",
+      "chain": "DOGWOOD",
+      "area": "kanagawa-saitama",
+      "prefecture": "神奈川県",
+      "address": "神奈川県川崎市高津区久地2-16-1（久地ゴルフガーデン内）",
+      "nearestStation": "高津駅 徒歩13分 / 二子新地駅 徒歩15分",
+      "regularHours": {
+        "mon": {
+          "open": "13:00",
+          "close": "23:30"
+        },
+        "tue": {
+          "open": "13:00",
+          "close": "23:30"
+        },
+        "wed": {
+          "open": "13:00",
+          "close": "23:30"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "23:30"
+        },
+        "fri": null,
+        "sat": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "21:00"
+        }
+      },
+      "notes": "金曜定休（駐車場あり・久地ゴルフガーデン内）",
+      "links": {
+        "website": "https://dogwood-climbing.jp/",
+        "scheduleUrl": "https://dogwood-climbing.jp/",
+        "instagram": "https://www.instagram.com/dogwood_climbing_takatsu/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=DOGWOOD+Climbing+Gym+%E9%AB%98%E6%B4%A5"
+      },
+      "collector": {
+        "adapter": "wordpress-rss",
+        "feedUrl": "https://dogwood-climbing.jp/feed/"
+      },
+      "coordinates": {
+        "lat": 35.6104,
+        "lng": 139.6097
+      }
+    },
+    {
+      "id": "moripark-sports-wall",
+      "name": "MORIPARK Sports Wall & Studio（昭島）",
+      "shortName": "MORIPARK昭島",
+      "chain": "独立系",
+      "area": "tama",
+      "prefecture": "東京都",
+      "address": "東京都昭島市代官山2-6-1 モリパーク アウトドアヴィレッジ内",
+      "nearestStation": "昭島駅 北口 徒歩5分",
+      "regularHours": {
+        "mon": {
+          "open": "12:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "12:00",
+          "close": "22:00"
+        },
+        "wed": null,
+        "thu": {
+          "open": "12:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "12:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "21:00"
+        }
+      },
+      "notes": "水曜定休（不定期で水曜営業あり） / 屋外15mリード壁＆屋内ボルダー・無料駐車場あり",
+      "links": {
+        "website": "https://moripark-sports-wallstudio.jimdosite.com/",
+        "scheduleUrl": "https://moripark-sports-wallstudio.jimdosite.com/",
+        "instagram": "https://www.instagram.com/moripark_sports_wall/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=MORIPARK+Sports+Wall+Studio+%E6%98%AD%E5%B3%B6"
+      },
+      "collector": {
+        "adapter": "html-news",
+        "feedUrl": "https://moripark-sports-wallstudio.jimdosite.com/"
+      },
+      "coordinates": {
+        "lat": 35.7166,
+        "lng": 139.3616
       }
     }
   ]
