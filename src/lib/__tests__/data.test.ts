@@ -69,4 +69,60 @@ describe('data integrity', () => {
       );
     }
   });
+
+  it('matches official regular hours for verified gyms', () => {
+    const dataset = loadDataset();
+    const byId = new Map(dataset.gyms.map((g) => [g.id, g]));
+
+    // B-PUMP 横浜: 平日 13:00-23:00 / 土祝 11:00-21:00 / 日 10:00-21:00
+    expect(byId.get('bpump-yokohama')?.regularHours.mon).toEqual({ open: '13:00', close: '23:00' });
+    expect(byId.get('bpump-yokohama')?.regularHours.sat).toEqual({ open: '11:00', close: '21:00' });
+    expect(byId.get('bpump-yokohama')?.regularHours.sun).toEqual({ open: '10:00', close: '21:00' });
+    expect(byId.get('bpump-yokohama')?.regularHours.holiday).toEqual({
+      open: '11:00',
+      close: '21:00',
+    });
+
+    // Dボルダリング立川 (スタッフ有人時間): 平日 15:00-22:00 / 土日祝 10:00-19:00
+    expect(byId.get('dbouldering-tachikawa')?.regularHours.mon).toEqual({
+      open: '15:00',
+      close: '22:00',
+    });
+    expect(byId.get('dbouldering-tachikawa')?.regularHours.sat).toEqual({
+      open: '10:00',
+      close: '19:00',
+    });
+
+    // Base Camp 東村山: 平日 14:00-22:30 / 土 10:00-21:00 / 日祝 10:00-20:00
+    expect(byId.get('basecamp-higashimurayama')?.regularHours.mon).toEqual({
+      open: '14:00',
+      close: '22:30',
+    });
+
+    // BETA 曙橋: 平日 10:00-23:00 / 土日祝 08:00-23:00
+    expect(byId.get('beta-akebonobashi')?.regularHours.sun).toEqual({
+      open: '08:00',
+      close: '23:00',
+    });
+    expect(byId.get('beta-akebonobashi')?.regularHours.holiday).toEqual({
+      open: '08:00',
+      close: '23:00',
+    });
+
+    // PROJECT 横浜: 月休 / 火金 15:00-23:00 / 水 19:00-23:00 / 木 15:00-23:30 / 土日祝 12:00-20:00
+    expect(byId.get('project-yokohama')?.regularHours.mon).toBeNull();
+    expect(byId.get('project-yokohama')?.regularHours.tue).toEqual({ open: '15:00', close: '23:00' });
+    expect(byId.get('project-yokohama')?.regularHours.wed).toEqual({ open: '19:00', close: '23:00' });
+    expect(byId.get('project-yokohama')?.regularHours.thu).toEqual({ open: '15:00', close: '23:30' });
+    expect(byId.get('project-yokohama')?.regularHours.fri).toEqual({ open: '15:00', close: '23:00' });
+    expect(byId.get('project-yokohama')?.regularHours.sat).toEqual({ open: '12:00', close: '20:00' });
+
+    // 三鷹ジム: 平日 13:00-24:00 / 土日祝 10:00-24:00
+    expect(byId.get('mitaka-gym')?.regularHours.sat).toEqual({ open: '10:00', close: '24:00' });
+    expect(byId.get('mitaka-gym')?.regularHours.sun).toEqual({ open: '10:00', close: '24:00' });
+
+    // BOULCOM 川崎: 平日 10:00-23:00 / 土日祝 10:00-21:00
+    expect(byId.get('boulcom-kawasaki')?.regularHours.mon).toEqual({ open: '10:00', close: '23:00' });
+    expect(byId.get('boulcom-kawasaki')?.regularHours.sat).toEqual({ open: '10:00', close: '21:00' });
+  });
 });

@@ -48,6 +48,15 @@ describe('extractSpecialHours', () => {
   it('returns undefined when no valid time range exists', () => {
     expect(extractSpecialHours('通常通り営業いたします')).toBeUndefined();
   });
+
+  it('does not treat a temporary closure window as special opening hours', () => {
+    expect(
+      extractSpecialHours('11/5（木）に貸切利用のため、18:30～20:30の間は閉店とさせていただきます。'),
+    ).toBeUndefined();
+    expect(
+      extractSpecialHours('マットメンテナンスのため、13:00～16:00までご利用できません。'),
+    ).toBeUndefined();
+  });
 });
 
 describe('extractScheduleEventFromArticle', () => {
@@ -127,6 +136,21 @@ describe('extractScheduleEventFromArticle', () => {
         publishedAt: '2026-11-24T00:00:00Z',
       },
       { gymId: 'bpump-ogikubo', sourceLabel: '公式サイトRSS' },
+      refDate,
+    );
+
+    expect(ev).toBeNull();
+  });
+
+  it('ignores WordPress RSS footer when matching storeKeyword', () => {
+    const ev = extractScheduleEventFromArticle(
+      {
+        title: '【東京店】11/5(木) 貸切利用に伴う営業時間変更のお知らせ',
+        body: 'BOULCOM東京店では11/5（木）に貸切利用のため、18:30～20:30の間は閉店とさせていただきます。The post 【東京店】11/5(木) 貸切利用に伴う営業時間変更のお知らせ first appeared on BOULCOM（ボルコム）公式サイト | 東京・川崎のボルダリングジム.',
+        url: 'https://boulcom.jp/post-1072/',
+        publishedAt: '2026-11-02T00:00:00Z',
+      },
+      { gymId: 'boulcom-kawasaki', sourceLabel: '公式サイトRSS', storeKeyword: '川崎' },
       refDate,
     );
 
