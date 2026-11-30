@@ -127,28 +127,40 @@ export function extractDateRanges(text: string, referenceDate: Date = new Date()
   return ranges;
 }
 
+export function stripFeedBoilerplate(text: string): string {
+  return text.replace(/The post[\s\S]*?first appeared on[\s\S]*$/i, '').trim();
+}
+
 export function extractSpecialHours(text: string): TimeRange | undefined {
-  const normalized = text
+  const normalized = stripFeedBoilerplate(text)
     .replace(/[０-９：]/g, (ch) =>
       ch === '：' ? ':' : String.fromCharCode(ch.charCodeAt(0) - 0xfee0),
     )
     .replace(/[～〜~\-－―–]/g, '〜');
 
-  const match = normalized.match(/(\d{1,2}):(\d{2})\s*〜\s*(\d{1,2}):(\d{2})/);
-  if (!match) return undefined;
+  const regex = /(\d{1,2}):(\d{2})\s*〜\s*(\d{1,2}):(\d{2})/g;
+  for (const match of normalized.matchAll(regex)) {
+    const endIdx = (match.index ?? 0) + match[0].length;
+    const trailing = normalized.slice(endIdx, endIdx + 24);
+    if (/(閉店|休業|休館|閉鎖|利用不可|ご利用できません|使用できません|クローズ|貸切)/.test(trailing)) {
+      continue;
+    }
 
-  const oh = Number(match[1]);
-  const om = Number(match[2]);
-  const ch = Number(match[3]);
-  const cm = Number(match[4]);
+    const oh = Number(match[1]);
+    const om = Number(match[2]);
+    const ch = Number(match[3]);
+    const cm = Number(match[4]);
 
-  if (oh > 23 || om > 59 || ch > 30 || cm > 59) return undefined;
-  if (ch * 60 + cm <= oh * 60 + om) return undefined;
+    if (oh > 23 || om > 59 || ch > 30 || cm > 59) continue;
+    if (ch * 60 + cm <= oh * 60 + om) continue;
 
-  return {
-    open: `${pad2(oh)}:${pad2(om)}`,
-    close: `${pad2(ch)}:${pad2(cm)}`,
-  };
+    return {
+      open: `${pad2(oh)}:${pad2(om)}`,
+      close: `${pad2(ch)}:${pad2(cm)}`,
+    };
+  }
+
+  return undefined;
 }
 
 function classifyEventType(
@@ -205,7 +217,8 @@ export function extractScheduleEventFromArticle(
   context: ExtractContext,
   referenceDate: Date = new Date(),
 ): ScheduleEvent | null {
-  const combined = `${article.title} ${article.body}`;
+  const cleanBody = stripFeedBoilerplate(article.body);
+  const combined = `${article.title} ${cleanBody}`;
 
   // For multi-store chains, require storeKeyword when configured
   if (context.storeKeyword && !combined.includes(context.storeKeyword)) {

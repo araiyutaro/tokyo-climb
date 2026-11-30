@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T06:08:29.638Z",
+  "updatedAt": "2026-11-30T04:10:49.869456Z",
   "gyms": [
     {
       "id": "bpump-ogikubo",
@@ -180,7 +180,7 @@
       "chain": "ROCKY",
       "area": "shinjuku-shibuya",
       "prefecture": "東京都",
-      "address": "東京都新宿区市谷台町7-1",
+      "address": "東京都新宿区市谷台町14-6 信川ハイツB1",
       "nearestStation": "曙橋駅 徒歩5分",
       "regularHours": {
         "mon": {
@@ -298,7 +298,7 @@
       "chain": "ROCKY",
       "area": "akiba-east",
       "prefecture": "東京都",
-      "address": "東京都墨田区石原1-12-9",
+      "address": "東京都墨田区本所1-9-7",
       "nearestStation": "蔵前駅 徒歩9分 / 両国駅 徒歩10分",
       "regularHours": {
         "mon": {
@@ -357,7 +357,7 @@
       "chain": "NOBOROCK",
       "area": "shinjuku-shibuya",
       "prefecture": "東京都",
-      "address": "東京都渋谷区桜丘町17-6 協栄ビルB1F",
+      "address": "東京都渋谷区桜丘町9-1 ビアンクォードビルB1",
       "nearestStation": "渋谷駅 南改札 徒歩5分",
       "regularHours": {
         "mon": {
@@ -416,8 +416,8 @@
       "chain": "NOBOROCK",
       "area": "shinjuku-shibuya",
       "prefecture": "東京都",
-      "address": "東京都新宿区百人町1-23-29 南和ビルB1F",
-      "nearestStation": "西武新宿駅 / 大久保駅 徒歩5分",
+      "address": "東京都新宿区西新宿7-5-20 新宿旭ビル1F",
+      "nearestStation": "西武新宿駅 徒歩4分 / JR新宿駅 西口 徒歩6分",
       "regularHours": {
         "mon": {
           "open": "10:00",
@@ -652,7 +652,7 @@
       "chain": "NOBOROCK",
       "area": "kanagawa-saitama",
       "prefecture": "神奈川県",
-      "address": "神奈川県川崎市高津区溝口1-4-1 マルイファミリー溝口",
+      "address": "神奈川県川崎市高津区溝口2-10-22",
       "nearestStation": "溝の口駅 / 武蔵溝ノ口駅 徒歩3分",
       "regularHours": {
         "mon": {
@@ -713,23 +713,23 @@
       "nearestStation": "立川駅 北口 徒歩5分",
       "regularHours": {
         "mon": {
-          "open": "10:00",
+          "open": "15:00",
           "close": "22:00"
         },
         "tue": {
-          "open": "10:00",
+          "open": "15:00",
           "close": "22:00"
         },
         "wed": {
-          "open": "10:00",
+          "open": "15:00",
           "close": "22:00"
         },
         "thu": {
-          "open": "10:00",
+          "open": "15:00",
           "close": "22:00"
         },
         "fri": {
-          "open": "10:00",
+          "open": "15:00",
           "close": "22:00"
         },
         "sat": {
@@ -745,7 +745,7 @@
           "close": "19:00"
         }
       },
-      "memberHoursNote": "月パス・既会員は24時間営業（リードエリア除く）※表示は有人・都度利用時間",
+      "memberHoursNote": "月パス・既会員は24時間営業（リードエリア除く）※表示はスタッフ有人・初回受付時間",
       "is24HoursForMembers": true,
       "links": {
         "website": "https://www.d-b-c.jp/top/tachikawa/",
@@ -946,8 +946,8 @@
       "chain": "WESTROCK",
       "area": "tama",
       "prefecture": "東京都",
-      "address": "東京都調布市上石原1-43-1",
-      "nearestStation": "西調布駅 徒歩8分",
+      "address": "東京都調布市富士見町1-20-3",
+      "nearestStation": "西調布駅 北口 徒歩5分",
       "regularHours": {
         "mon": {
           "open": "13:00",
@@ -1006,8 +1006,8 @@
       "chain": "WESTROCK",
       "area": "tama",
       "prefecture": "東京都",
-      "address": "東京都府中市若松町2-27-16",
-      "nearestStation": "東府中駅 徒歩8分",
+      "address": "東京都府中市分梅町5-9-1",
+      "nearestStation": "中河原駅 徒歩5分 / 分倍河原駅 徒歩10分",
       "regularHours": {
         "mon": {
           "open": "13:00",
@@ -1128,23 +1128,23 @@
       "nearestStation": "東村山駅 徒歩4分",
       "regularHours": {
         "mon": {
-          "open": "12:30",
+          "open": "14:00",
           "close": "22:30"
         },
         "tue": {
-          "open": "12:30",
+          "open": "14:00",
           "close": "22:30"
         },
         "wed": {
-          "open": "12:30",
+          "open": "14:00",
           "close": "22:30"
         },
         "thu": {
-          "open": "12:30",
+          "open": "14:00",
           "close": "22:30"
         },
         "fri": {
-          "open": "12:30",
+          "open": "14:00",
           "close": "22:30"
         },
         "sat": {
@@ -1581,8 +1581,8 @@
         }
       },
       "links": {
-        "website": "https://fish-bird.co.jp/",
-        "scheduleUrl": "https://fish-bird.co.jp/",
+        "website": "https://fish-bird.co.jp/fishandbird/",
+        "scheduleUrl": "https://fish-bird.co.jp/fishandbird/",
         "instagram": "https://www.instagram.com/fishandbird_toyocho/",
         "x": "https://x.com/fishandbird_jp",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fish+and+Bird+%E6%9D%B1%E9%99%BD%E7%94%BA"
@@ -1663,7 +1663,7 @@
       "chain": "独立系",
       "area": "ikebukuro-north",
       "prefecture": "東京都",
-      "address": "東京都北区東十条2-6-9 B1F",
+      "address": "東京都北区東十条3-1-14 ライフエールマンションB1F",
       "nearestStation": "東十条駅 徒歩3分 / 十条駅 徒歩10分",
       "regularHours": {
         "mon": {
@@ -1751,11 +1751,11 @@
         },
         "sun": {
           "open": "08:00",
-          "close": "20:00"
+          "close": "23:00"
         },
         "holiday": {
           "open": "08:00",
-          "close": "20:00"
+          "close": "23:00"
         }
       },
       "links": {
@@ -1843,28 +1843,28 @@
       "nearestStation": "戸部駅・高島町駅 徒歩5分 / 横浜駅 徒歩10分",
       "regularHours": {
         "mon": {
-          "open": "11:00",
+          "open": "13:00",
           "close": "23:00"
         },
         "tue": {
-          "open": "11:00",
+          "open": "13:00",
           "close": "23:00"
         },
         "wed": {
-          "open": "11:00",
+          "open": "13:00",
           "close": "23:00"
         },
         "thu": {
-          "open": "11:00",
+          "open": "13:00",
           "close": "23:00"
         },
         "fri": {
-          "open": "11:00",
+          "open": "13:00",
           "close": "23:00"
         },
         "sat": {
           "open": "11:00",
-          "close": "22:00"
+          "close": "21:00"
         },
         "sun": {
           "open": "10:00",
@@ -1872,7 +1872,7 @@
         },
         "holiday": {
           "open": "11:00",
-          "close": "22:00"
+          "close": "21:00"
         }
       },
       "links": {
@@ -1888,7 +1888,8 @@
       "coordinates": {
         "lat": 35.4596,
         "lng": 139.6213
-      }
+      },
+      "memberHoursNote": "期間会員（年/半年/月）は平日12:00〜利用可"
     },
     {
       "id": "pump1-kawaguchi",
@@ -2375,11 +2376,11 @@
         "mon": null,
         "tue": {
           "open": "15:00",
-          "close": "23:30"
+          "close": "23:00"
         },
         "wed": {
-          "open": "15:00",
-          "close": "23:30"
+          "open": "19:00",
+          "close": "23:00"
         },
         "thu": {
           "open": "15:00",
@@ -2387,22 +2388,22 @@
         },
         "fri": {
           "open": "15:00",
-          "close": "23:30"
+          "close": "23:00"
         },
         "sat": {
           "open": "12:00",
-          "close": "21:00"
+          "close": "20:00"
         },
         "sun": {
           "open": "12:00",
-          "close": "21:00"
+          "close": "20:00"
         },
         "holiday": {
           "open": "12:00",
-          "close": "21:00"
+          "close": "20:00"
         }
       },
-      "notes": "月曜定休（祝日の場合は変動あり）",
+      "notes": "月曜定休（祝日の場合は変動あり） / 水曜はジュニアスクールの為19:00開店",
       "links": {
         "website": "https://project-climbing.com/",
         "scheduleUrl": "https://project-climbing.com/",
@@ -2507,18 +2508,18 @@
         },
         "sat": {
           "open": "10:00",
-          "close": "21:00"
+          "close": "24:00"
         },
         "sun": {
           "open": "10:00",
-          "close": "21:00"
+          "close": "24:00"
         },
         "holiday": {
           "open": "10:00",
-          "close": "21:00"
+          "close": "24:00"
         }
       },
-      "memberHoursNote": "夜間無人営業あり（平日22:00〜25:00 / 土日祝19:00〜25:00）",
+      "memberHoursNote": "夜間無人営業あり（要登録：平日23:00〜24:00 / 土日祝20:00〜24:00）",
       "links": {
         "website": "http://mitakagym.com/",
         "scheduleUrl": "http://mitakagym.com/",
@@ -2666,39 +2667,39 @@
       "nearestStation": "川崎駅 徒歩5分（ラゾーナ川崎そば）",
       "regularHours": {
         "mon": {
-          "open": "07:00",
+          "open": "10:00",
           "close": "23:00"
         },
         "tue": {
-          "open": "07:00",
+          "open": "10:00",
           "close": "23:00"
         },
         "wed": {
-          "open": "07:00",
+          "open": "10:00",
           "close": "23:00"
         },
         "thu": {
-          "open": "07:00",
+          "open": "10:00",
           "close": "23:00"
         },
         "fri": {
-          "open": "07:00",
+          "open": "10:00",
           "close": "23:00"
         },
         "sat": {
-          "open": "07:00",
-          "close": "23:00"
+          "open": "10:00",
+          "close": "21:00"
         },
         "sun": {
-          "open": "07:00",
-          "close": "23:00"
+          "open": "10:00",
+          "close": "21:00"
         },
         "holiday": {
-          "open": "07:00",
-          "close": "23:00"
+          "open": "10:00",
+          "close": "21:00"
         }
       },
-      "notes": "朝7:00から営業（年中無休）",
+      "notes": "年中無休（事前決済・オンライン予約対応）",
       "links": {
         "website": "https://boulcom.jp/kawasaki/",
         "scheduleUrl": "https://boulcom.jp/kawasaki/",
