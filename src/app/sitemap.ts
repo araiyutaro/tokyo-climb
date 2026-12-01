@@ -2,6 +2,8 @@ import type { MetadataRoute } from 'next';
 import { loadDataset } from '@/lib/data';
 import { AREA_OPTIONS } from '@/lib/schema';
 import { getSiteUrl } from '@/lib/site';
+import { CLIMB_FEATURES } from '@/lib/features';
+import { getAllClimbTips } from '@/lib/tips';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = getSiteUrl();
@@ -35,6 +37,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${siteUrl}/features`,
+      lastModified: validLastMod,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
+      url: `${siteUrl}/tips`,
+      lastModified: validLastMod,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
       url: `${siteUrl}/about`,
       lastModified: validLastMod,
       changeFrequency: 'monthly',
@@ -62,5 +76,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticPages, ...areaPages, ...gymPages];
+  const featurePages: MetadataRoute.Sitemap = CLIMB_FEATURES.map((f) => ({
+    url: `${siteUrl}/features/${f.slug}`,
+    lastModified: validLastMod,
+    changeFrequency: 'weekly',
+    priority: 0.85,
+  }));
+
+  const tipPages: MetadataRoute.Sitemap = getAllClimbTips().map((t) => ({
+    url: `${siteUrl}/tips/${t.slug}`,
+    lastModified: new Date(t.updatedAt),
+    changeFrequency: 'monthly',
+    priority: 0.85,
+  }));
+
+  return [...staticPages, ...featurePages, ...tipPages, ...areaPages, ...gymPages];
 }

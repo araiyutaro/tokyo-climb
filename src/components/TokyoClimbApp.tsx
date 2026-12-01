@@ -440,6 +440,18 @@ export function TokyoClimbApp({
             <div className="flex flex-wrap items-center gap-2">
               <span className="font-bold text-slate-700 dark:text-slate-300">特集ガイド:</span>
               <Link
+                href="/features"
+                className="rounded-lg bg-teal-600 px-2.5 py-1 font-bold text-white hover:bg-teal-700"
+              >
+                チェーン・条件別ジム特集（全6選）
+              </Link>
+              <Link
+                href="/tips"
+                className="rounded-lg bg-emerald-600 px-2.5 py-1 font-bold text-white hover:bg-emerald-700"
+              >
+                ボルダリング初心者ガイド（全6記事）
+              </Link>
+              <Link
                 href="/hold-changes"
                 className="rounded-lg bg-teal-50 px-2.5 py-1 font-bold text-teal-800 hover:bg-teal-100 dark:bg-teal-950/60 dark:text-teal-300"
               >

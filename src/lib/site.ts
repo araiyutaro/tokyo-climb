@@ -45,6 +45,23 @@ export function buildAdsTxtLine(client?: string | null): string | null {
   return `google.com, ${pubId}, DIRECT, f08c47fec0942fa0`;
 }
 
+export function buildBreadcrumbJsonLd(
+  siteUrl: string,
+  items: Array<{ name: string; path: string }>,
+) {
+  const base = siteUrl.replace(/\/+$/, '');
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((it, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: it.name,
+      item: it.path === '/' ? `${base}/` : `${base}${it.path}`,
+    })),
+  };
+}
+
 export interface NearbyGymItem {
   gym: Gym;
   distanceKm: number;
