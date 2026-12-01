@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
+  CLIMB_GRADES,
   addClimbVisit,
   removeClimbVisit,
   hasVisitedOnDate,
@@ -52,5 +53,28 @@ describe('climb-log', () => {
       daysAgo: 3,
     });
     expect(stats.topGyms[0]).toEqual({ gymId: 'noborock-shibuya', count: 2 });
+  });
+
+  it('tracks maxGrade per visit, highestGrade, grade distribution, and weekly streak', () => {
+    expect(CLIMB_GRADES).toContain('3級');
+    expect(CLIMB_GRADES).toContain('初段');
+
+    let visits: ClimbVisit[] = [];
+    visits = addClimbVisit(visits, 'bpump-ogikubo', '2026-11-25', '3級落とせた', '3級');
+    visits = addClimbVisit(visits, 'noborock-shibuya', '2026-11-18', '2級初完登', '2級');
+    visits = addClimbVisit(visits, 'mitaka-gym', '2026-11-11', '3級セッション', '3級');
+    visits = addClimbVisit(visits, 'rocky-shinjuku', '2026-10-20', '4級復習', '4級');
+
+    expect(visits[0].maxGrade).toBe('3級');
+
+    const stats = computeClimbStats(visits, '2026-11-25');
+    expect(stats.highestGrade).toBe('2級');
+    expect(stats.gradeCounts).toEqual([
+      { grade: '2級', count: 1 },
+      { grade: '3級', count: 2 },
+      { grade: '4級', count: 1 },
+    ]);
+    // 2026-11-25 (Wed), 2026-11-18 (Wed), 2026-11-11 (Wed) -> 3 consecutive weeks!
+    expect(stats.streakWeeks).toBe(3);
   });
 });
