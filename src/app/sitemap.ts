@@ -3,6 +3,7 @@ import { loadDataset } from '@/lib/data';
 import { AREA_OPTIONS } from '@/lib/schema';
 import { getSiteUrl } from '@/lib/site';
 import { CLIMB_FEATURES } from '@/lib/features';
+import { RAIL_LINES } from '@/lib/lines';
 import { getAllClimbTips } from '@/lib/tips';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -35,6 +36,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: validLastMod,
       changeFrequency: 'monthly',
       priority: 0.7,
+    },
+    {
+      url: `${siteUrl}/lines`,
+      lastModified: validLastMod,
+      changeFrequency: 'weekly',
+      priority: 0.9,
     },
     {
       url: `${siteUrl}/features`,
@@ -90,5 +97,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  return [...staticPages, ...featurePages, ...tipPages, ...areaPages, ...gymPages];
+  const linePages: MetadataRoute.Sitemap = RAIL_LINES.map((line) => ({
+    url: `${siteUrl}/lines/${line.slug}`,
+    lastModified: validLastMod,
+    changeFrequency: 'weekly',
+    priority: 0.85,
+  }));
+
+  return [...staticPages, ...linePages, ...featurePages, ...tipPages, ...areaPages, ...gymPages];
 }

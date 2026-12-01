@@ -27,7 +27,7 @@ import {
 import { formatDistanceJa } from '@/lib/geo';
 import { buildGoogleCalendarUrl, downloadIcsFile } from '@/lib/calendar-export';
 import { buildGymShareText } from '@/lib/seo';
-import type { GymVisitSummary } from '@/lib/climb-log';
+import { CLIMB_GRADES, type ClimbGrade, type GymVisitSummary } from '@/lib/climb-log';
 import { ShareButton } from './ShareButton';
 import {
   AREA_LABEL_MAP,
@@ -48,7 +48,7 @@ interface GymDetailSheetProps {
   isFavorite: boolean;
   visitedToday: boolean;
   visitSummary?: GymVisitSummary;
-  onLogVisit: (gymId: string, dateStr: string, note?: string) => void;
+  onLogVisit: (gymId: string, dateStr: string, note?: string, maxGrade?: ClimbGrade) => void;
   onToggleFavorite: (gymId: string) => void;
   onClose: () => void;
 }
@@ -73,10 +73,12 @@ export function GymDetailSheet({
   const [dragY, setDragY] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
   const [visitNote, setVisitNote] = useState('');
+  const [selectedGrade, setSelectedGrade] = useState<ClimbGrade | undefined>(undefined);
 
   // Close on Escape and lock background scroll while open
   useEffect(() => {
     setVisitNote('');
+    setSelectedGrade(undefined);
     if (!dayStatus) {
       setDragY(0);
       setIsDragging(false);
@@ -342,7 +344,27 @@ export function GymDetailSheet({
               )}
             </div>
 
-            <div className="mt-2.5 flex gap-2">
+            <div className="mt-2.5 flex flex-wrap items-center gap-1">
+              <span className="mr-0.5 text-[10px] font-bold text-emerald-800 dark:text-emerald-300">
+                最高完登:
+              </span>
+              {CLIMB_GRADES.map((g) => (
+                <button
+                  key={g}
+                  type="button"
+                  onClick={() => setSelectedGrade((prev) => (prev === g ? undefined : g))}
+                  className={`rounded-lg px-2 py-0.5 text-[11px] font-bold transition-colors ${
+                    selectedGrade === g
+                      ? 'bg-emerald-700 text-white shadow-2xs'
+                      : 'bg-white/80 text-slate-700 ring-1 ring-emerald-200/80 hover:bg-emerald-100 dark:bg-slate-900/70 dark:text-slate-300 dark:ring-emerald-900'
+                  }`}
+                >
+                  {g}
+                </button>
+              ))}
+            </div>
+
+            <div className="mt-2 flex gap-2">
               <input
                 type="text"
                 value={visitNote}
@@ -353,13 +375,14 @@ export function GymDetailSheet({
               <button
                 type="button"
                 onClick={() => {
-                  onLogVisit(gym.id, todayStr, visitNote);
+                  onLogVisit(gym.id, todayStr, visitNote, selectedGrade);
                   setVisitNote('');
+                  setSelectedGrade(undefined);
                 }}
                 className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-emerald-700 px-3.5 py-2 text-xs font-bold text-white transition-all hover:bg-emerald-800 active:scale-95"
               >
                 <CheckCircle2 className="h-3.5 w-3.5" />
-                {visitedToday ? 'メモ更新' : '今日登った！'}
+                {visitedToday ? 'ログ更新' : '今日登った！'}
               </button>
             </div>
           </div>

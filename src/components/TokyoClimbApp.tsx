@@ -24,8 +24,10 @@ import {
   computeClimbStats,
   hasVisitedOnDate,
   removeClimbVisit,
+  type ClimbGrade,
   type ClimbVisit,
 } from '@/lib/climb-log';
+import { RAIL_LINES } from '@/lib/lines';
 import { TodayGymList } from './TodayGymList';
 import { MonthlyCalendar } from './MonthlyCalendar';
 import { BottomTabBar, type AppTab } from './BottomTabBar';
@@ -167,10 +169,15 @@ export function TokyoClimbApp({
     });
   };
 
-  const handleLogVisit = (gymId: string, dateStr: string, note?: string) => {
+  const handleLogVisit = (
+    gymId: string,
+    dateStr: string,
+    note?: string,
+    maxGrade?: ClimbGrade,
+  ) => {
     const gymName = gymMap.get(gymId)?.shortName ?? gymMap.get(gymId)?.name ?? 'ジム';
     setVisits((prev) => {
-      const next = addClimbVisit(prev, gymId, dateStr, note);
+      const next = addClimbVisit(prev, gymId, dateStr, note, maxGrade);
       try {
         window.localStorage.setItem(CLIMB_LOG_STORAGE_KEY, JSON.stringify(next));
       } catch {
@@ -178,7 +185,11 @@ export function TokyoClimbApp({
       }
       return next;
     });
-    showToast(`🧗 ${gymName} の登攀ログを記録しました！`);
+    showToast(
+      maxGrade
+        ? `🧗 ${gymName}（最高${maxGrade}）の登攀ログを記録しました！`
+        : `🧗 ${gymName} の登攀ログを記録しました！`,
+    );
   };
 
   const handleDeleteVisit = (visitId: string) => {
@@ -382,6 +393,12 @@ export function TokyoClimbApp({
               深夜・24時間営業
             </Link>
             <Link
+              href="/lines"
+              className="shrink-0 rounded-full bg-white px-3 py-1 text-orange-800 shadow-2xs ring-1 ring-orange-200/80 transition-colors hover:bg-orange-600 hover:text-white dark:bg-zinc-800 dark:text-orange-300 dark:ring-orange-900/70"
+            >
+              路線別（山手・中央線）
+            </Link>
+            <Link
               href="/features"
               className="shrink-0 rounded-full bg-white px-3 py-1 text-amber-900 shadow-2xs ring-1 ring-amber-200/80 transition-colors hover:bg-amber-600 hover:text-white dark:bg-zinc-800 dark:text-amber-300 dark:ring-amber-900/70"
             >
@@ -535,6 +552,24 @@ export function TokyoClimbApp({
               >
                 姉妹サイト: 東京プールナビ（公営プール検索）↗
               </a>
+            </div>
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="font-bold text-slate-700 dark:text-slate-300">路線別:</span>
+              <Link
+                href="/lines"
+                className="rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-900 hover:bg-amber-200 dark:bg-amber-950/70 dark:text-amber-300"
+              >
+                全6路線まとめ
+              </Link>
+              {RAIL_LINES.map((line) => (
+                <Link
+                  key={line.slug}
+                  href={`/lines/${line.slug}`}
+                  className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
+                >
+                  {line.shortName}
+                </Link>
+              ))}
             </div>
             <div className="flex flex-wrap items-center gap-1.5">
               <span className="font-bold text-slate-700 dark:text-slate-300">エリア別:</span>

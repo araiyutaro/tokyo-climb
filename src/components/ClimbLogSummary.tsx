@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Award, ChevronDown, ChevronUp, Flame, MapPin, Trash2 } from 'lucide-react';
+import { Award, ChevronDown, ChevronUp, Flame, MapPin, Trash2, Trophy } from 'lucide-react';
 import type { Gym } from '@/lib/schema';
 import type { ClimbStats, ClimbVisit } from '@/lib/climb-log';
 import { formatDateJa } from '@/lib/ui-helpers';
@@ -23,20 +23,28 @@ export function ClimbLogSummary({
 }: ClimbLogSummaryProps) {
   const [expanded, setExpanded] = useState(false);
   const gymMap = new Map(gyms.map((g) => [g.id, g]));
+  const maxGradeCount = Math.max(1, ...stats.gradeCounts.map((g) => g.count));
 
   return (
     <section className="rounded-2xl border border-slate-200/90 bg-white p-4 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-      <div className="flex items-center justify-between gap-2">
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
           <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300">
             <Flame className="h-4.5 w-4.5" />
           </div>
           <div>
-            <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
-              マイ登攀ログ
-            </h2>
+            <div className="flex items-center gap-1.5">
+              <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
+                マイ登攀ログ
+              </h2>
+              {stats.streakWeeks > 0 && (
+                <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-extrabold text-amber-800 dark:bg-amber-950/80 dark:text-amber-300">
+                  🔥 {stats.streakWeeks}週連続
+                </span>
+              )}
+            </div>
             <p className="text-[11px] text-slate-600 dark:text-slate-400">
-              各ジム詳細シートの「今日登った！」から記録できます
+              各ジム詳細シートから完登グレード＆メモを記録できます
             </p>
           </div>
         </div>
@@ -53,8 +61,8 @@ export function ClimbLogSummary({
         )}
       </div>
 
-      {/* KPI 3-column strip */}
-      <div className="mt-3 grid grid-cols-3 gap-2">
+      {/* KPI 4-column strip */}
+      <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
         <div className="rounded-xl bg-slate-50 p-2.5 text-center dark:bg-slate-800/70">
           <div className="text-[11px] font-semibold text-slate-600 dark:text-slate-400">今月</div>
           <div className="mt-0.5 text-lg font-extrabold text-emerald-700 dark:text-emerald-400">
@@ -69,6 +77,15 @@ export function ClimbLogSummary({
             <span className="ml-0.5 text-xs font-bold">回</span>
           </div>
         </div>
+        <div className="rounded-xl bg-amber-50/70 p-2.5 text-center dark:bg-amber-950/40">
+          <div className="inline-flex items-center gap-0.5 text-[11px] font-semibold text-amber-800 dark:text-amber-300">
+            <Trophy className="h-3 w-3" />
+            最高到達
+          </div>
+          <div className="mt-0.5 text-lg font-extrabold text-amber-700 dark:text-amber-300">
+            {stats.highestGrade ?? '—'}
+          </div>
+        </div>
         <div className="rounded-xl bg-slate-50 p-2.5 text-center dark:bg-slate-800/70">
           <div className="text-[11px] font-semibold text-slate-600 dark:text-slate-400">制覇ジム</div>
           <div className="mt-0.5 text-lg font-extrabold text-slate-900 dark:text-white">
@@ -79,6 +96,36 @@ export function ClimbLogSummary({
           </div>
         </div>
       </div>
+
+      {/* Grade distribution bars */}
+      {stats.gradeCounts.length > 0 && (
+        <div className="mt-3 rounded-xl bg-slate-50/90 p-3 dark:bg-slate-800/50">
+          <p className="text-[11px] font-extrabold text-slate-700 dark:text-slate-300">
+            完登グレード分布（セッション別最高グレード）
+          </p>
+          <div className="mt-2 space-y-1.5">
+            {stats.gradeCounts.map(({ grade, count }) => {
+              const pct = Math.max(12, Math.round((count / maxGradeCount) * 100));
+              return (
+                <div key={grade} className="flex items-center gap-2 text-[11px]">
+                  <span className="w-10 shrink-0 font-extrabold text-slate-800 dark:text-slate-200">
+                    {grade}
+                  </span>
+                  <div className="h-3 flex-1 overflow-hidden rounded-full bg-slate-200/80 dark:bg-slate-700">
+                    <div
+                      className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-500"
+                      style={{ width: `${pct}%` }}
+                    />
+                  </div>
+                  <span className="w-8 shrink-0 text-right font-bold text-slate-600 dark:text-slate-300">
+                    {count}回
+                  </span>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       {/* Top visited gyms pills */}
       {stats.topGyms.length > 0 && (
@@ -119,10 +166,15 @@ export function ClimbLogSummary({
                   onClick={() => onSelectGym(v.gymId)}
                   className="min-w-0 flex-1 text-left"
                 >
-                  <div className="flex items-center gap-2">
+                  <div className="flex flex-wrap items-center gap-1.5">
                     <span className="font-bold text-slate-600 dark:text-slate-400">
                       {formatDateJa(v.date)}
                     </span>
+                    {v.maxGrade && (
+                      <span className="rounded-md bg-amber-100 px-1.5 py-0.5 text-[10px] font-extrabold text-amber-900 dark:bg-amber-950/70 dark:text-amber-300">
+                        {v.maxGrade}
+                      </span>
+                    )}
                     <span className="inline-flex items-center gap-1 truncate font-bold text-slate-900 dark:text-white">
                       <MapPin className="h-3 w-3 shrink-0 text-slate-400" />
                       {gym?.name ?? v.gymId}
