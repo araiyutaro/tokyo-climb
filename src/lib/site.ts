@@ -23,6 +23,13 @@ export function getSiteUrl(
   return raw.replace(/\/+$/, '');
 }
 
+export function getTokyoPoolUrl(
+  env: Record<string, string | undefined> = process.env,
+): string {
+  const raw = env.NEXT_PUBLIC_TOKYO_POOL_URL?.trim() || 'https://tokyo-pool.jp';
+  return raw.replace(/\/+$/, '');
+}
+
 export function isValidAdSenseClient(client?: string | null): client is string {
   if (!client) return false;
   return ADSENSE_CLIENT_PATTERN.test(client.trim());

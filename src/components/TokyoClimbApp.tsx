@@ -16,6 +16,8 @@ import {
 import { AREA_OPTIONS, type CollectorRunMeta, type Gym, type ScheduleEvent } from '@/lib/schema';
 import { evaluateGymDayStatus, getJstDateParts, type GymDayStatus } from '@/lib/schedule';
 import { haversineDistanceKm, type Coordinates } from '@/lib/geo';
+import { trackEvent } from '@/lib/analytics';
+import { getTokyoPoolUrl } from '@/lib/site';
 import {
   addClimbVisit,
   CLIMB_LOG_STORAGE_KEY,
@@ -469,6 +471,15 @@ export function TokyoClimbApp({
               >
                 定番ギア・消耗品ガイド
               </Link>
+              <a
+                href={getTokyoPoolUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent('pool_crosslink_click', { source: 'footer' })}
+                className="rounded-lg bg-sky-50 px-2.5 py-1 font-bold text-sky-800 hover:bg-sky-100 dark:bg-sky-950/60 dark:text-sky-300"
+              >
+                姉妹サイト: 東京プールナビ（公営プール検索）↗
+              </a>
             </div>
             <div className="flex flex-wrap items-center gap-1.5">
               <span className="font-bold text-slate-700 dark:text-slate-300">エリア別:</span>
