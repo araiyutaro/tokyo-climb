@@ -4,6 +4,7 @@ import {
   buildAdsTxtLine,
   findNearbyGyms,
   getSiteUrl,
+  getTokyoPoolUrl,
   isValidAdSenseClient,
 } from '../site';
 
@@ -37,6 +38,13 @@ describe('site helpers (URL, AdSense config, nearby gyms)', () => {
       'https://tokyo-climb.vercel.app',
     );
     expect(getSiteUrl({})).toBe('http://localhost:3000');
+  });
+
+  it('resolves sister app Tokyo Pool URL with default fallback and trailing slash strip', () => {
+    expect(getTokyoPoolUrl({})).toBe('https://tokyo-pool.jp');
+    expect(
+      getTokyoPoolUrl({ NEXT_PUBLIC_TOKYO_POOL_URL: 'https://pool.example.jp///' }),
+    ).toBe('https://pool.example.jp');
   });
 
   it('validates AdSense client IDs and builds ads.txt lines safely', () => {
