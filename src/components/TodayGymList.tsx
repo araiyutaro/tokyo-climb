@@ -1,6 +1,7 @@
 'use client';
 
 import { Fragment, useMemo, useState } from 'react';
+import Link from 'next/link';
 import {
   ArrowUpDown,
   Calendar,
@@ -541,6 +542,30 @@ export function TodayGymList({
               />
               {!favoritesOnlyTab && idx === 5 && (
                 <>
+                  <div className="flex flex-col justify-between gap-3 rounded-3xl border border-teal-200/80 bg-gradient-to-r from-teal-50 via-emerald-50/70 to-white p-4 shadow-2xs dark:border-teal-900/60 dark:from-teal-950/40 dark:via-emerald-950/30 dark:to-zinc-900 sm:flex-row sm:items-center md:col-span-2 lg:col-span-3">
+                    <div>
+                      <span className="text-[10px] font-extrabold text-teal-700 dark:text-teal-300">
+                        人気特集＆初心者ガイド
+                      </span>
+                      <p className="mt-0.5 text-sm font-black text-slate-900 dark:text-white">
+                        チェーン別（B-PUMP/NOBOROCK/ロッキー）・駅徒歩3分・初心者向け攻略ガイド
+                      </p>
+                    </div>
+                    <div className="flex flex-wrap gap-1.5 text-xs">
+                      <Link
+                        href="/features"
+                        className="rounded-xl bg-teal-600 px-3 py-1.5 font-bold text-white hover:bg-teal-700"
+                      >
+                        ジム特集（全6選）
+                      </Link>
+                      <Link
+                        href="/tips"
+                        className="rounded-xl bg-white px-3 py-1.5 font-bold text-teal-800 ring-1 ring-teal-200 hover:bg-teal-50 dark:bg-zinc-800 dark:text-teal-300 dark:ring-teal-900"
+                      >
+                        初心者ガイド（6記事）
+                      </Link>
+                    </div>
+                  </div>
                   <NativePromoCard item={infeedPromo} className="md:col-span-2 lg:col-span-3" />
                   <AdSlot variant="infeed" className="md:col-span-2 lg:col-span-3" />
                 </>

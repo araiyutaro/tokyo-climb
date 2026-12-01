@@ -355,6 +355,61 @@ export function TokyoClimbApp({
             </div>
           </div>
         </div>
+
+        {/* Always-Visible Quick Feature Sub-Nav */}
+        <div className="border-t border-stone-200/70 bg-stone-50/70 dark:border-zinc-800/80 dark:bg-zinc-900/60">
+          <nav
+            aria-label="特集・ボルダリングガイドナビ"
+            className="mx-auto flex max-w-7xl items-center gap-1.5 overflow-x-auto whitespace-nowrap px-4 py-1.5 text-[11px] font-bold [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-6"
+          >
+            <span className="shrink-0 text-[10px] font-extrabold text-slate-400">特集・ガイド:</span>
+            <Link
+              href="/hold-changes"
+              className="shrink-0 rounded-full bg-white px-3 py-1 text-teal-800 shadow-2xs ring-1 ring-teal-200/80 transition-colors hover:bg-teal-600 hover:text-white dark:bg-zinc-800 dark:text-teal-300 dark:ring-teal-900/70"
+            >
+              ホールド替え速報
+            </Link>
+            <Link
+              href="/features/near-station"
+              className="shrink-0 rounded-full bg-white px-3 py-1 text-emerald-800 shadow-2xs ring-1 ring-emerald-200/80 transition-colors hover:bg-emerald-600 hover:text-white dark:bg-zinc-800 dark:text-emerald-300 dark:ring-emerald-900/70"
+            >
+              駅徒歩3分以内
+            </Link>
+            <Link
+              href="/late-night"
+              className="shrink-0 rounded-full bg-white px-3 py-1 text-indigo-800 shadow-2xs ring-1 ring-indigo-200/80 transition-colors hover:bg-indigo-600 hover:text-white dark:bg-zinc-800 dark:text-indigo-300 dark:ring-indigo-900/70"
+            >
+              深夜・24時間営業
+            </Link>
+            <Link
+              href="/features"
+              className="shrink-0 rounded-full bg-white px-3 py-1 text-amber-900 shadow-2xs ring-1 ring-amber-200/80 transition-colors hover:bg-amber-600 hover:text-white dark:bg-zinc-800 dark:text-amber-300 dark:ring-amber-900/70"
+            >
+              チェーン別特集（全6選）
+            </Link>
+            <Link
+              href="/tips"
+              className="shrink-0 rounded-full bg-teal-600 px-3 py-1 text-white transition-colors hover:bg-teal-700"
+            >
+              初心者ガイド（6記事）
+            </Link>
+            <Link
+              href="/gear"
+              className="shrink-0 rounded-full bg-white px-3 py-1 text-slate-700 shadow-2xs ring-1 ring-slate-200/90 transition-colors hover:bg-slate-900 hover:text-white dark:bg-zinc-800 dark:text-slate-200 dark:ring-zinc-700"
+            >
+              定番ギア・チョーク
+            </Link>
+            <a
+              href={getTokyoPoolUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackEvent('pool_crosslink_click', { source: 'header_subnav' })}
+              className="shrink-0 rounded-full bg-sky-50 px-3 py-1 text-sky-800 ring-1 ring-sky-200 transition-colors hover:bg-sky-600 hover:text-white dark:bg-sky-950/70 dark:text-sky-300 dark:ring-sky-900"
+            >
+              東京プールナビ ↗
+            </a>
+          </nav>
+        </div>
       </header>
 
       {/* Main Content wrapped with native Pull-to-Refresh */}
