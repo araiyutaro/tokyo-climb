@@ -8,6 +8,7 @@ import {
   CalendarDays,
   Clock,
   Compass,
+  Globe,
   Map as MapIcon,
   Mountain,
   RefreshCw,
@@ -357,10 +358,19 @@ export function TokyoClimbApp({
 
             {/* Right Utility Controls */}
             <div className="flex items-center gap-1.5 md:gap-2">
-              <div className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200 md:px-3 md:py-1.5 md:text-xs">
+              <div className="hidden items-center gap-1.5 rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200 sm:inline-flex md:px-3 md:py-1.5 md:text-xs">
                 <Clock className="h-3.5 w-3.5 text-slate-500 dark:text-slate-400" />
                 {formatJstClock(now)}
               </div>
+
+              <Link
+                href="/en"
+                aria-label="English Guide"
+                className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-extrabold text-slate-800 transition-colors hover:bg-slate-900 hover:text-white dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 md:px-3 md:py-1.5 md:text-xs"
+              >
+                <Globe className="h-3.5 w-3.5" />
+                EN
+              </Link>
 
               <ThemeToggle />
             </div>

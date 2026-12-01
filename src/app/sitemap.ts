@@ -38,6 +38,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${siteUrl}/en`,
+      lastModified: validLastMod,
+      changeFrequency: 'daily',
+      priority: 0.95,
+    },
+    {
       url: `${siteUrl}/lines`,
       lastModified: validLastMod,
       changeFrequency: 'weekly',
@@ -104,5 +110,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  return [...staticPages, ...linePages, ...featurePages, ...tipPages, ...areaPages, ...gymPages];
+  const enGymPages: MetadataRoute.Sitemap = gyms.map((gym) => ({
+    url: `${siteUrl}/en/gyms/${gym.id}`,
+    lastModified: validLastMod,
+    changeFrequency: 'daily',
+    priority: 0.8,
+  }));
+
+  return [...staticPages, ...linePages, ...featurePages, ...tipPages, ...areaPages, ...gymPages, ...enGymPages];
 }

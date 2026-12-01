@@ -8,6 +8,7 @@ import {
   CalendarPlus,
   Clock,
   ExternalLink,
+  Globe,
   History,
   MapPin,
   Mountain,
@@ -74,6 +75,11 @@ export async function generateMetadata({
     description,
     alternates: {
       canonical: `/gyms/${gym.id}`,
+      languages: {
+        ja: `/gyms/${gym.id}`,
+        en: `/en/gyms/${gym.id}`,
+        'x-default': `/gyms/${gym.id}`,
+      },
     },
     openGraph: {
       title,
@@ -165,13 +171,22 @@ export default async function GymDetailPage({
             <ArrowLeft className="h-4 w-4" />
             全{dataset.gyms.length}店舗一覧へ戻る
           </Link>
-          <Link
-            href="/"
-            className="inline-flex items-center gap-1.5 text-sm font-extrabold text-slate-900 dark:text-white"
-          >
-            <Mountain className="h-4 w-4" />
-            Tokyo Climb
-          </Link>
+          <div className="flex items-center gap-2">
+            <Link
+              href={`/en/gyms/${gym.id}`}
+              className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+            >
+              <Globe className="h-3.5 w-3.5" />
+              EN
+            </Link>
+            <Link
+              href="/"
+              className="inline-flex items-center gap-1.5 text-sm font-extrabold text-slate-900 dark:text-white"
+            >
+              <Mountain className="h-4 w-4" />
+              Tokyo Climb
+            </Link>
+          </div>
         </div>
       </header>
 
