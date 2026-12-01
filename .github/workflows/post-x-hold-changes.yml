@@ -1,0 +1,35 @@
+name: X Auto-Post Hold Changes Digest
+
+on:
+  schedule:
+    - cron: '0 23 * * 0,3' # Mon & Thu 08:00 JST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run in dry-run preview mode'
+        required: false
+        default: 'true'
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - name: Post hold-change digest to X (dry-run if secrets unset)
+        env:
+          NEXT_PUBLIC_SITE_URL: https://tokyo-climb.jp
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            npx tsx scripts/post-x-hold-changes.ts --dry-run
+          else
+            npx tsx scripts/post-x-hold-changes.ts
+          fi
