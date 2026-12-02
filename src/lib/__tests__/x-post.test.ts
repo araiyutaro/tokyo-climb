@@ -2,14 +2,16 @@ import { describe, it, expect } from 'vitest';
 import { loadDataset } from '../data';
 import {
   buildHoldChangeDigestTweet,
-  buildOAuth1Header,
+  buildOAuth2AuthorizeUrl,
+  buildOAuth2RefreshRequest,
   computeXWeightedLength,
+  containsAutoLinkedUrl,
 } from '../x-post';
 
-describe('tokyo-climb X auto-post formatter', () => {
+describe('tokyo-climb X auto-post formatter (OAuth 2.0 & PPU $0.015 mode)', () => {
   const { gyms, events } = loadDataset();
 
-  it('formats upcoming hold-change digest within X 280 weighted-char limit', () => {
+  it('formats upcoming hold-change digest with ZERO auto-linkable URLs ($0.015 tier) and <= 280 weighted chars', () => {
     const sampleEvents = [
       {
         id: 'ev1',
@@ -31,32 +33,36 @@ describe('tokyo-climb X auto-post formatter', () => {
       },
     ];
 
-    const tweet = buildHoldChangeDigestTweet(gyms, sampleEvents, '2026-12-01', 'https://tokyo-climb.jp');
+    const tweet = buildHoldChangeDigestTweet(gyms, sampleEvents, '2026-12-01');
     expect(tweet).not.toBeNull();
     expect(tweet!).toContain('B-PUMP');
-    expect(tweet!).toContain('https://tokyo-climb.jp/hold-changes');
+    expect(tweet!).toContain('プロフィール');
+    expect(containsAutoLinkedUrl(tweet!)).toBe(false);
     expect(computeXWeightedLength(tweet!)).toBeLessThanOrEqual(280);
   });
 
   it('returns null when no hold-change events fall within next 7 days', () => {
-    const tweet = buildHoldChangeDigestTweet(gyms, [], '2026-12-01', 'https://tokyo-climb.jp');
+    const tweet = buildHoldChangeDigestTweet(gyms, [], '2026-12-01');
     expect(tweet).toBeNull();
   });
 
-  it('builds a valid OAuth 1.0a Authorization header', () => {
-    const header = buildOAuth1Header({
-      method: 'POST',
-      url: 'https://api.x.com/2/tweets',
-      consumerKey: 'ck',
-      consumerSecret: 'cs',
-      token: 'tk',
-      tokenSecret: 'ts',
-      timestamp: '1700000000',
-      nonce: 'abc123',
+  it('builds valid OAuth 2.0 PKCE authorize URL and confidential-client refresh request', () => {
+    const { url, codeVerifier } = buildOAuth2AuthorizeUrl({
+      clientId: 'cid123',
+      redirectUri: 'https://tokyo-climb.jp',
+      state: 'state123',
     });
-    expect(header.startsWith('OAuth ')).toBe(true);
-    expect(header).toContain('oauth_signature_method="HMAC-SHA1"');
-    expect(header).toContain('oauth_signature="');
+    expect(url).toContain('https://x.com/i/oauth2/authorize?');
+    expect(url).toContain('offline.access');
+    expect(url).toContain('tweet.write');
+    expect(url).toContain('code_challenge_method=S256');
+    expect(codeVerifier.length).toBeGreaterThanOrEqual(43);
+
+    const req = buildOAuth2RefreshRequest('cid123', 'csec456', 'rtok789');
+    expect(req.url).toBe('https://api.x.com/2/oauth2/token');
+    expect(req.headers.Authorization).toBe(`Basic ${Buffer.from('cid123:csec456').toString('base64')}`);
+    expect(req.body).toContain('grant_type=refresh_token');
+    expect(req.body).toContain('refresh_token=rtok789');
     expect(events.length).toBeGreaterThanOrEqual(0);
   });
 });
