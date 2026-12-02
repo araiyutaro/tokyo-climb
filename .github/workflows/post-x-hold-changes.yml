@@ -20,16 +20,34 @@ jobs:
           node-version: '22'
           cache: 'npm'
       - run: npm ci
-      - name: Post hold-change digest to X (dry-run if secrets unset)
+      - name: Post hold-change digest to X (OAuth 2.0, URL-less $0.015 mode)
         env:
-          NEXT_PUBLIC_SITE_URL: https://tokyo-climb.jp
-          X_API_KEY: ${{ secrets.X_API_KEY }}
-          X_API_SECRET: ${{ secrets.X_API_SECRET }}
-          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          X_NEW_REFRESH_TOKEN_FILE: /tmp/x_new_refresh_token
         run: |
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             npx tsx scripts/post-x-hold-changes.ts --dry-run
           else
             npx tsx scripts/post-x-hold-changes.ts
+          fi
+      - name: Persist rotated X_REFRESH_TOKEN to GitHub Secrets
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          X_SYNC_REPOS: ${{ vars.X_SYNC_REPOS }}
+        run: |
+          if [ -s /tmp/x_new_refresh_token ]; then
+            if [ -z "$GH_TOKEN" ]; then
+              echo "::error::GH_PAT secret is missing! Rotated X_REFRESH_TOKEN could not be saved."
+              rm -f /tmp/x_new_refresh_token
+              exit 1
+            fi
+            REPOS="${X_SYNC_REPOS:-${GITHUB_REPOSITORY}}"
+            for repo in ${REPOS//,/ }; do
+              gh secret set X_REFRESH_TOKEN --repo "$repo" < /tmp/x_new_refresh_token
+              echo "Updated X_REFRESH_TOKEN secret in $repo"
+            done
+            rm -f /tmp/x_new_refresh_token
           fi

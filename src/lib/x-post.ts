@@ -1,59 +1,95 @@
 import crypto from 'node:crypto';
+import fs from 'node:fs';
 import type { Gym, ScheduleEvent } from './schema';
 import { diffDaysBetweenDateStr } from './schedule';
 
-export interface OAuth1Params {
-  method: 'POST' | 'GET';
-  url: string;
-  consumerKey: string;
-  consumerSecret: string;
-  token: string;
-  tokenSecret: string;
-  timestamp?: string;
-  nonce?: string;
+const X_TOKEN_URL = 'https://api.x.com/2/oauth2/token';
+const X_TWEETS_URL = 'https://api.x.com/2/tweets';
+const X_AUTHORIZE_URL = 'https://x.com/i/oauth2/authorize';
+export const X_OAUTH2_SCOPES = ['tweet.read', 'tweet.write', 'users.read', 'offline.access'] as const;
+
+export function base64UrlEncode(buf: Buffer): string {
+  return buf.toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, '');
 }
 
-function percentEncode(str: string): string {
-  return encodeURIComponent(str).replace(
-    /[!'()*]/g,
-    (c) => `%${c.charCodeAt(0).toString(16).toUpperCase()}`,
-  );
-}
+export function buildOAuth2AuthorizeUrl(params: {
+  clientId: string;
+  redirectUri: string;
+  state?: string;
+  codeVerifier?: string;
+}): { url: string; codeVerifier: string; state: string } {
+  const codeVerifier = params.codeVerifier ?? base64UrlEncode(crypto.randomBytes(32));
+  const codeChallenge = base64UrlEncode(crypto.createHash('sha256').update(codeVerifier).digest());
+  const state = params.state ?? base64UrlEncode(crypto.randomBytes(16));
 
-export function buildOAuth1Header(params: OAuth1Params): string {
-  const oauthParams: Record<string, string> = {
-    oauth_consumer_key: params.consumerKey,
-    oauth_nonce: params.nonce ?? crypto.randomBytes(16).toString('hex'),
-    oauth_signature_method: 'HMAC-SHA1',
-    oauth_timestamp: params.timestamp ?? String(Math.floor(Date.now() / 1000)),
-    oauth_token: params.token,
-    oauth_version: '1.0',
+  const query = new URLSearchParams({
+    response_type: 'code',
+    client_id: params.clientId,
+    redirect_uri: params.redirectUri,
+    scope: X_OAUTH2_SCOPES.join(' '),
+    state,
+    code_challenge: codeChallenge,
+    code_challenge_method: 'S256',
+  });
+
+  return {
+    url: `${X_AUTHORIZE_URL}?${query.toString()}`,
+    codeVerifier,
+    state,
   };
+}
 
-  const paramString = Object.keys(oauthParams)
-    .sort()
-    .map((k) => `${percentEncode(k)}=${percentEncode(oauthParams[k])}`)
-    .join('&');
+export function buildOAuth2RefreshRequest(
+  clientId: string,
+  clientSecret: string,
+  refreshToken: string,
+) {
+  const basic = Buffer.from(`${clientId}:${clientSecret}`).toString('base64');
+  const body = new URLSearchParams({
+    grant_type: 'refresh_token',
+    refresh_token: refreshToken,
+  }).toString();
 
-  const baseString = [
-    params.method.toUpperCase(),
-    percentEncode(params.url),
-    percentEncode(paramString),
-  ].join('&');
+  return {
+    url: X_TOKEN_URL,
+    headers: {
+      Authorization: `Basic ${basic}`,
+      'Content-Type': 'application/x-www-form-urlencoded',
+    },
+    body,
+  };
+}
 
-  const signingKey = `${percentEncode(params.consumerSecret)}&${percentEncode(params.tokenSecret)}`;
-  const signature = crypto
-    .createHmac('sha1', signingKey)
-    .update(baseString)
-    .digest('base64');
+export async function refreshOAuth2AccessToken(
+  clientId: string,
+  clientSecret: string,
+  refreshToken: string,
+): Promise<{ accessToken: string; refreshToken: string }> {
+  const req = buildOAuth2RefreshRequest(clientId, clientSecret, refreshToken);
+  const res = await fetch(req.url, {
+    method: 'POST',
+    headers: req.headers,
+    body: req.body,
+  });
 
-  const allParams = { ...oauthParams, oauth_signature: signature };
-  const headerVal = Object.keys(allParams)
-    .sort()
-    .map((k) => `${percentEncode(k)}="${percentEncode(allParams[k as keyof typeof allParams])}"`)
-    .join(', ');
+  if (!res.ok) {
+    const errText = await res.text();
+    throw new Error(`X OAuth 2.0 token refresh failed (HTTP ${res.status}): ${errText}`);
+  }
 
-  return `OAuth ${headerVal}`;
+  const data = (await res.json()) as { access_token?: string; refresh_token?: string };
+  if (!data.access_token || !data.refresh_token) {
+    throw new Error('X OAuth 2.0 token refresh response missing access_token or refresh_token');
+  }
+  return {
+    accessToken: data.access_token,
+    refreshToken: data.refresh_token,
+  };
+}
+
+/** Detects explicit URLs or bare domains that X auto-links (which would trigger $0.20 PPU link surcharge) */
+export function containsAutoLinkedUrl(text: string): boolean {
+  return /https?:\/\/\S+|\b[a-z0-9][a-z0-9-]*\.(jp|com|net|org|io|dev|co|app|me)\b/i.test(text);
 }
 
 /** X weighted length: URLs count as 23, CJK/wide chars count as 2, ASCII counts as 1 */
@@ -76,7 +112,6 @@ export function buildHoldChangeDigestTweet(
   gyms: readonly Gym[],
   events: readonly ScheduleEvent[],
   todayStr: string,
-  siteUrl: string,
 ): string | null {
   const gymMap = new Map(gyms.map((g) => [g.id, g]));
   const upcoming = events
@@ -89,13 +124,11 @@ export function buildHoldChangeDigestTweet(
 
   if (upcoming.length === 0) return null;
 
-  const base = siteUrl.replace(/\/+$/, '');
-  const url = `${base}/hold-changes`;
   const header = `🧗 今週の東京ホールド替え速報（${formatShortDate(todayStr)}〜）`;
-  const footer = `\n全47ジムの営業・セット予定👇\n${url}\n#ボルダリング #東京クライミング`;
+  const footer = `\n\n全47ジムの営業状況・セット予定はプロフィールのリンクから👇\n#ボルダリング #東京クライミング`;
 
   const lines: string[] = [];
-  for (const ev of upcoming.slice(0, 4)) {
+  for (const ev of upcoming.slice(0, 5)) {
     const gym = gymMap.get(ev.gymId);
     const gymLabel = gym?.shortName ?? gym?.name ?? ev.gymId;
     const tag = ev.type === 'hold_change_full' ? '全面' : '一部';
@@ -109,33 +142,38 @@ export function buildHoldChangeDigestTweet(
   return `${header}\n${lines.join('\n')}${footer}`;
 }
 
-export async function postTweetOrDryRun(text: string, forceDryRun = false): Promise<{ posted: boolean; id?: string }> {
-  const consumerKey = process.env.X_API_KEY?.trim();
-  const consumerSecret = process.env.X_API_SECRET?.trim();
-  const token = process.env.X_ACCESS_TOKEN?.trim();
-  const tokenSecret = process.env.X_ACCESS_TOKEN_SECRET?.trim();
+export async function postTweetOrDryRun(
+  text: string,
+  forceDryRun = false,
+): Promise<{ posted: boolean; id?: string }> {
+  const clientId = process.env.X_CLIENT_ID?.trim();
+  const clientSecret = process.env.X_CLIENT_SECRET?.trim();
+  const refreshToken = process.env.X_REFRESH_TOKEN?.trim();
+  const tokenOutputFile = process.env.X_NEW_REFRESH_TOKEN_FILE?.trim();
 
-  if (forceDryRun || !consumerKey || !consumerSecret || !token || !tokenSecret) {
-    console.log('[DRY-RUN] X credentials not configured or --dry-run set. Preview:\n---');
+  const hasUrl = containsAutoLinkedUrl(text);
+  const estCost = hasUrl ? '$0.20 (LINK WARNING)' : '$0.015 (URL-less)';
+
+  if (forceDryRun || !clientId || !clientSecret || !refreshToken) {
+    console.log('[DRY-RUN] X OAuth 2.0 credentials not configured or --dry-run set. Preview:\n---');
     console.log(text);
-    console.log(`---\nWeighted length: ${computeXWeightedLength(text)} / 280`);
+    console.log(`---\nWeighted length: ${computeXWeightedLength(text)} / 280 | Tier: ${estCost}`);
     return { posted: false };
   }
 
-  const endpoint = 'https://api.x.com/2/tweets';
-  const authHeader = buildOAuth1Header({
-    method: 'POST',
-    url: endpoint,
-    consumerKey,
-    consumerSecret,
-    token,
-    tokenSecret,
-  });
+  // 1. Exchange refresh_token for fresh access_token + rotated refresh_token
+  const tokens = await refreshOAuth2AccessToken(clientId, clientSecret, refreshToken);
 
-  const res = await fetch(endpoint, {
+  // 2. Persist rotated refresh_token IMMEDIATELY before posting so it is never lost
+  if (tokenOutputFile) {
+    fs.writeFileSync(tokenOutputFile, tokens.refreshToken, { mode: 0o600 });
+  }
+
+  // 3. Publish tweet with OAuth 2.0 Bearer access token
+  const res = await fetch(X_TWEETS_URL, {
     method: 'POST',
     headers: {
-      Authorization: authHeader,
+      Authorization: `Bearer ${tokens.accessToken}`,
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({ text }),
@@ -147,6 +185,6 @@ export async function postTweetOrDryRun(text: string, forceDryRun = false): Prom
   }
 
   const data = (await res.json()) as { data?: { id?: string } };
-  console.log(`[POSTED] Tweet ID: ${data.data?.id ?? 'unknown'}`);
+  console.log(`[POSTED] Tweet ID: ${data.data?.id ?? 'unknown'} | Tier: ${estCost}`);
   return { posted: true, id: data.data?.id };
 }
