@@ -1,0 +1,49 @@
+name: X Auto-Post English Tokyo Gym Spotlight
+
+on:
+  schedule:
+    - cron: '0 13 * * 2,5' # Tue & Fri 13:00 UTC (22:00 JST / US Morning / EU Afternoon)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run in dry-run preview mode'
+        required: false
+        default: 'true'
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - name: Post English Tokyo gym spotlight to X (OAuth 2.0, URL-less $0.015 mode)
+        env:
+          X_EN_CLIENT_ID: ${{ secrets.X_EN_CLIENT_ID }}
+          X_EN_CLIENT_SECRET: ${{ secrets.X_EN_CLIENT_SECRET }}
+          X_EN_REFRESH_TOKEN: ${{ secrets.X_EN_REFRESH_TOKEN }}
+          X_NEW_REFRESH_TOKEN_FILE: /tmp/x_en_new_refresh_token
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            npx tsx scripts/post-x-en-spotlight.ts --dry-run
+          else
+            npx tsx scripts/post-x-en-spotlight.ts
+          fi
+      - name: Persist rotated X_EN_REFRESH_TOKEN to GitHub Secrets
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -s /tmp/x_en_new_refresh_token ]; then
+            if [ -z "$GH_TOKEN" ]; then
+              echo "::error::GH_PAT secret is missing! Rotated X_EN_REFRESH_TOKEN could not be saved."
+              rm -f /tmp/x_en_new_refresh_token
+              exit 1
+            fi
+            gh secret set X_EN_REFRESH_TOKEN --repo "${GITHUB_REPOSITORY}" < /tmp/x_en_new_refresh_token
+            echo "Updated X_EN_REFRESH_TOKEN secret in ${GITHUB_REPOSITORY}"
+            rm -f /tmp/x_en_new_refresh_token
+          fi

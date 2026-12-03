@@ -36,6 +36,7 @@ async function main() {
       (await rl.question('Callback/Redirect URI [https://tokyo-climb.jp]: ')).trim() ||
       'https://tokyo-climb.jp';
     const reposArg = getArg('--repos') || '';
+    const secretPrefix = getArg('--secret-prefix') || 'X_';
 
     if (!clientId || !clientSecret) {
       throw new Error('Client ID and Client Secret are required.');
@@ -106,25 +107,25 @@ async function main() {
 
     if (repos.length > 0) {
       const confirm = (
-        await rl.question(`\nSet GitHub Secrets (X_CLIENT_ID, X_CLIENT_SECRET, X_REFRESH_TOKEN) on [${repos.join(', ')}] via gh CLI? (y/N): `)
+        await rl.question(`\nSet GitHub Secrets (${secretPrefix}CLIENT_ID, ${secretPrefix}CLIENT_SECRET, ${secretPrefix}REFRESH_TOKEN) on [${repos.join(', ')}] via gh CLI? (y/N): `)
       ).trim().toLowerCase();
 
       if (confirm === 'y' || confirm === 'yes') {
         for (const repo of repos) {
-          execFileSync('gh', ['secret', 'set', 'X_CLIENT_ID', '--repo', repo], { input: clientId });
-          execFileSync('gh', ['secret', 'set', 'X_CLIENT_SECRET', '--repo', repo], { input: clientSecret });
-          execFileSync('gh', ['secret', 'set', 'X_REFRESH_TOKEN', '--repo', repo], { input: data.refresh_token });
-          if (repos.length > 1) {
+          execFileSync('gh', ['secret', 'set', `${secretPrefix}CLIENT_ID`, '--repo', repo], { input: clientId });
+          execFileSync('gh', ['secret', 'set', `${secretPrefix}CLIENT_SECRET`, '--repo', repo], { input: clientSecret });
+          execFileSync('gh', ['secret', 'set', `${secretPrefix}REFRESH_TOKEN`, '--repo', repo], { input: data.refresh_token });
+          if (repos.length > 1 && secretPrefix === 'X_') {
             execFileSync('gh', ['variable', 'set', 'X_SYNC_REPOS', '--repo', repo, '--body', repos.join(',')]);
           }
-          console.log(`  ✓ Secrets saved to ${repo}`);
+          console.log(`  ✓ Secrets (${secretPrefix}*) saved to ${repo}`);
         }
-        console.log('\n🎉 Done! Next, set GH_PAT (Fine-grained PAT with Actions Secrets Read & Write) on the repo(s) so GitHub Actions can auto-rotate X_REFRESH_TOKEN on every run.');
+        console.log(`\n🎉 Done! Ensure GH_PAT (Fine-grained PAT with Actions Secrets Read & Write) is set on the repo(s) so GitHub Actions can auto-rotate ${secretPrefix}REFRESH_TOKEN on every run.`);
       } else {
-        console.log('\nX_REFRESH_TOKEN:\n', data.refresh_token);
+        console.log(`\n${secretPrefix}REFRESH_TOKEN:\n`, data.refresh_token);
       }
     } else {
-      console.log('\nSave this as GitHub Secret X_REFRESH_TOKEN (keep it private!):\n');
+      console.log(`\nSave this as GitHub Secret ${secretPrefix}REFRESH_TOKEN (keep it private!):\n`);
       console.log(data.refresh_token);
     }
   } finally {

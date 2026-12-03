@@ -2,6 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import type { Gym, ScheduleEvent } from './schema';
 import { diffDaysBetweenDateStr } from './schedule';
+import { EN_AREA_LABELS, getEnGymProfile } from './i18n-en';
 
 const X_TOKEN_URL = 'https://api.x.com/2/oauth2/token';
 const X_TWEETS_URL = 'https://api.x.com/2/tweets';
@@ -142,13 +143,65 @@ export function buildHoldChangeDigestTweet(
   return `${header}\n${lines.join('\n')}${footer}`;
 }
 
+function truncateWeighted(str: string, maxWeight: number): string {
+  if (computeXWeightedLength(str) <= maxWeight) return str;
+  let w = 0;
+  let out = '';
+  for (const ch of str) {
+    const cw = (ch.codePointAt(0) ?? 0) > 0x00ff ? 2 : 1;
+    // Reserve 2 weight units for trailing ellipsis
+    if (w + cw > maxWeight - 2) {
+      const lastSpace = out.lastIndexOf(' ');
+      const clean = lastSpace > out.length * 0.6 ? out.slice(0, lastSpace) : out;
+      return `${clean.trimEnd().replace(/[,;:-]+$/, '')}…`;
+    }
+    out += ch;
+    w += cw;
+  }
+  return out;
+}
+
+/**
+ * Rotates through all 47 Tokyo gyms (tourist picks first) to generate an engaging English
+ * spotlight post with ZERO auto-linkable URLs ($0.015 PPU tier) and <= 280 weighted chars.
+ */
+export function buildEnglishGymSpotlightTweet(
+  gyms: readonly Gym[],
+  dateStr: string,
+): string {
+  const ordered = [...gyms].sort((a, b) => {
+    const pA = getEnGymProfile(a).touristPick ? 0 : 1;
+    const pB = getEnGymProfile(b).touristPick ? 0 : 1;
+    if (pA !== pB) return pA - pB;
+    return a.id.localeCompare(b.id);
+  });
+
+  const [y, m, d] = dateStr.split('-').map(Number);
+  const epochDays = Math.floor(Date.UTC(y, m - 1, d) / 86_400_000);
+  // 3-day cadence aligns with Tue/Fri schedule so consecutive runs always pick a fresh gym
+  const slot = Math.abs(Math.floor(epochDays / 3)) % ordered.length;
+  const gym = ordered[slot];
+  const profile = getEnGymProfile(gym);
+  const area = EN_AREA_LABELS[gym.area];
+
+  const header = `🧗 Tokyo Gym Spotlight: ${profile.enName}`;
+  const meta = `📍 ${area} · ${truncateWeighted(profile.enStation, 55)}`;
+  const footer = `\n\nLive hours & 47-gym English guide via link in bio 👇\n#bouldering #climbing #Tokyo`;
+
+  const remaining = 280 - computeXWeightedLength(`${header}\n${meta}\n${footer}`);
+  const blurb = truncateWeighted(profile.enHighlight, Math.max(40, remaining));
+
+  return `${header}\n${meta}\n${blurb}${footer}`;
+}
+
 export async function postTweetOrDryRun(
   text: string,
   forceDryRun = false,
+  envPrefix = 'X_',
 ): Promise<{ posted: boolean; id?: string }> {
-  const clientId = process.env.X_CLIENT_ID?.trim();
-  const clientSecret = process.env.X_CLIENT_SECRET?.trim();
-  const refreshToken = process.env.X_REFRESH_TOKEN?.trim();
+  const clientId = process.env[`${envPrefix}CLIENT_ID`]?.trim();
+  const clientSecret = process.env[`${envPrefix}CLIENT_SECRET`]?.trim();
+  const refreshToken = process.env[`${envPrefix}REFRESH_TOKEN`]?.trim();
   const tokenOutputFile = process.env.X_NEW_REFRESH_TOKEN_FILE?.trim();
 
   const hasUrl = containsAutoLinkedUrl(text);
