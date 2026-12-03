@@ -414,6 +414,9 @@ export function EnTokyoClimbApp({ gyms, events, initialNowIso }: EnTokyoClimbApp
             <Link href="/" className="underline">
               Japanese Version (日本語)
             </Link>
+            <a href="mailto:info@tokyo-climb.jp" className="underline">
+              Contact (info@tokyo-climb.jp)
+            </a>
             <Link href="/about" className="underline">
               About
             </Link>

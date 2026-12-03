@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowLeft, CalendarClock, ExternalLink, MapPin, Mountain, RefreshCw } from 'lucide-react';
+import { ArrowLeft, CalendarClock, Mail, MapPin, Mountain, RefreshCw } from 'lucide-react';
 import { loadDataset } from '@/lib/data';
 
 export const metadata: Metadata = {
@@ -93,17 +93,15 @@ export default function AboutPage() {
               掲載ジム追加・情報修正・お問い合わせ
             </h2>
             <p>
-              新規ジムの追加リクエスト、営業時間の変更連絡、ホールド替え情報の提供、広告掲載・協賛のご相談などは以下よりお気軽にご連絡ください。
+              新規ジムの追加リクエスト、営業時間や定休日の修正連絡、ホールド替え情報の提供、広告掲載・協賛のご相談などは、以下のメールアドレス宛にお気軽にご連絡ください。
             </p>
-            <div className="flex flex-wrap gap-2.5 pt-1">
+            <div className="flex flex-wrap items-center gap-2.5 pt-1">
               <a
-                href="https://github.com/araiyutaro/tokyo-climb/issues/new"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="mailto:info@tokyo-climb.jp?subject=%5BTokyo%20Climb%5D%20%E6%8E%B2%E8%BC%89%E3%82%B8%E3%83%A0%E8%BF%BD%E5%8A%A0%E3%83%BB%E6%83%85%E5%A0%B1%E4%BF%AE%E6%AD%A3%E3%83%BB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B"
                 className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-bold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900"
               >
-                お問い合わせ / 修正リクエスト（GitHub）
-                <ExternalLink className="h-3.5 w-3.5" />
+                <Mail className="h-3.5 w-3.5" />
+                info@tokyo-climb.jp へメールする
               </a>
               <Link
                 href="/privacy"
@@ -112,6 +110,9 @@ export default function AboutPage() {
                 プライバシーポリシーを見る
               </Link>
             </div>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              ※ メールソフトが起動しない場合は <code className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-slate-800 dark:bg-slate-800 dark:text-slate-200">info@tokyo-climb.jp</code> 宛てに直接お送りください。
+            </p>
           </section>
         </article>
       </main>
