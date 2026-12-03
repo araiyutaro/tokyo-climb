@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { loadDataset } from '../data';
 import {
+  buildEnglishGymSpotlightTweet,
   buildHoldChangeDigestTweet,
   buildOAuth2AuthorizeUrl,
   buildOAuth2RefreshRequest,
@@ -64,5 +65,17 @@ describe('tokyo-climb X auto-post formatter (OAuth 2.0 & PPU $0.015 mode)', () =
     expect(req.body).toContain('grant_type=refresh_token');
     expect(req.body).toContain('refresh_token=rtok789');
     expect(events.length).toBeGreaterThanOrEqual(0);
+  });
+
+  it('builds a rotating English Tokyo gym spotlight tweet with ZERO URLs ($0.015 tier) and <= 280 chars', () => {
+    const t1 = buildEnglishGymSpotlightTweet(gyms, '2026-12-01');
+    const t2 = buildEnglishGymSpotlightTweet(gyms, '2026-12-04');
+    expect(t1).not.toBe(t2);
+    expect(t1).toContain('#bouldering');
+    expect(t1).toContain('link in bio');
+    expect(containsAutoLinkedUrl(t1)).toBe(false);
+    expect(computeXWeightedLength(t1)).toBeLessThanOrEqual(280);
+    expect(containsAutoLinkedUrl(t2)).toBe(false);
+    expect(computeXWeightedLength(t2)).toBeLessThanOrEqual(280);
   });
 });
