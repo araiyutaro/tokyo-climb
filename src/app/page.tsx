@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { loadDataset } from '@/lib/data';
 import { TokyoClimbApp } from '@/components/TokyoClimbApp';
 
@@ -16,16 +17,89 @@ export const metadata: Metadata = {
   },
 };
 
+const HOME_FAQS = [
+  {
+    q: '東京のボルダリングジムのホールド替え・臨時休業はどうやって収集していますか？',
+    a: 'B-PUMP・NOBOROCK・ROCKY・Base Camp・D.Bouldering・独立系名店など全47店舗の公式サイト・ニュースフィード・カレンダーを毎日自動巡回し、全面ホールド替えによる休業日や一部壁制限を反映しています。',
+  },
+  {
+    q: '仕事帰りや週末に「今すぐ登れるジム」だけ絞り込めますか？',
+    a: 'はい。日本の祝日カレンダーと現在時刻（JST）を自動判定し、「今営業中」「近い順（GPS）」「路線別（山手線・中央線・総武線・東横線・京王線・田園都市線）」で瞬時に探せます。',
+  },
+  {
+    q: '登った記録や完登グレードを保存する機能はありますか？',
+    a: '各ジムの詳細シートから「今日登った！」と最高完登グレード（8級〜二段+）をワンタップ記録でき、「マイジム」タブで累計回数・制覇ジム数・グレード分布・連続登攀週数を振り返れます。',
+  },
+  {
+    q: '海外から東京へ旅行に来る友人向けの英語ページはありますか？',
+    a: 'はい。ヘッダーの「EN」ボタンまたは /en から、全47ジムの英語アクセス情報・日本のジムマナー・レンタル料金目安・級/段とVグレード換算表を確認できます。',
+  },
+];
+
 export default function HomePage() {
   const dataset = loadDataset();
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: HOME_FAQS.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  };
 
   return (
-    <TokyoClimbApp
-      gyms={dataset.gyms}
-      events={dataset.events}
-      eventsUpdatedAt={dataset.eventsUpdatedAt}
-      syncStatus={dataset.syncStatus}
-      initialNowIso={new Date().toISOString()}
-    />
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+      <TokyoClimbApp
+        gyms={dataset.gyms}
+        events={dataset.events}
+        eventsUpdatedAt={dataset.eventsUpdatedAt}
+        syncStatus={dataset.syncStatus}
+        initialNowIso={new Date().toISOString()}
+      />
+      <section className="mx-auto max-w-7xl space-y-6 px-4 pb-24 pt-2 text-slate-700 dark:text-slate-300 sm:px-6 md:pb-14">
+        <div className="rounded-3xl border border-slate-200/90 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-8">
+          <h2 className="text-lg font-black text-slate-900 dark:text-white">
+            Tokyo Climb の活用ガイド｜ホールド替え回避＆東京のボルダリングジム選び
+          </h2>
+          <p className="mt-2 text-xs leading-relaxed sm:text-sm">
+            東京・首都圏のボルダリングジムは、通常定休日以外にも<strong>ホールド替え（ルートセット）に伴う1〜2日間の臨時休業や一部エリア閉鎖</strong>が頻繁に発生します。Tokyo Climb では主要{dataset.gyms.length}店舗の営業状況・ホールド替え速報・路線別アクセス・初心者向けマナー解説を一箇所にまとめ、「せっかく行ったのに休みだった」を防ぎます。
+          </p>
+          <div className="mt-4 grid grid-cols-1 gap-3 text-xs sm:grid-cols-3">
+            <Link href="/hold-changes" className="rounded-2xl bg-slate-50 p-4 hover:bg-teal-50/70 dark:bg-slate-800/60">
+              <h3 className="font-extrabold text-slate-900 dark:text-white">ホールド替え速報・予定</h3>
+              <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-300">
+                直近でセット替えされたNEW課題ジムと、今後の全面・一部ホールド替え予定を時系列で確認。
+              </p>
+            </Link>
+            <Link href="/lines" className="rounded-2xl bg-slate-50 p-4 hover:bg-amber-50/70 dark:bg-slate-800/60">
+              <h3 className="font-extrabold text-slate-900 dark:text-white">6大路線別ジム特集</h3>
+              <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-300">
+                山手線・中央線・総武線・東横線・京王線・田園都市線の通勤ルート別に駅チカジムを比較。
+              </p>
+            </Link>
+            <Link href="/tips" className="rounded-2xl bg-slate-50 p-4 hover:bg-emerald-50/70 dark:bg-slate-800/60">
+              <h3 className="font-extrabold text-slate-900 dark:text-white">初心者＆ステップアップ解説</h3>
+              <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-300">
+                服装・持ち物、級/段グレードの目安、ジムマナー、マイシューズ選びまで詳しく解説。
+              </p>
+            </Link>
+          </div>
+          <div className="mt-6 space-y-2.5 border-t border-slate-100 pt-5 dark:border-slate-800">
+            <h3 className="text-sm font-black text-slate-900 dark:text-white">よくある質問（FAQ）</h3>
+            {HOME_FAQS.map((f) => (
+              <div key={f.q} className="rounded-2xl bg-slate-50 p-3.5 text-xs leading-relaxed dark:bg-slate-800/60">
+                <p className="font-extrabold text-slate-900 dark:text-white">Q. {f.q}</p>
+                <p className="mt-1 text-slate-600 dark:text-slate-300">A. {f.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next';
-import Script from 'next/script';
 import { GoogleAnalytics } from '@/components/GoogleAnalytics';
 import { PwaEnhancer } from '@/components/PwaEnhancer';
 import { getGaMeasurementId } from '@/lib/analytics';
@@ -57,20 +56,18 @@ export default function RootLayout({
     <html lang="ja" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+        {adSense.client && (
+          <script
+            async
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adSense.client}`}
+            crossOrigin="anonymous"
+          />
+        )}
       </head>
       <body className="min-h-screen bg-slate-50 text-slate-900 transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100">
         {children}
         <PwaEnhancer />
         <GoogleAnalytics measurementId={gaId} />
-        {adSense.client && (
-          <Script
-            id="google-adsense"
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adSense.client}`}
-            strategy="lazyOnload"
-            crossOrigin="anonymous"
-          />
-        )}
       </body>
     </html>
   );
