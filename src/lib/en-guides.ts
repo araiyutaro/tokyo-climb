@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { EXTRA_EN_GUIDES } from './en-guides-extra';
 
 export const EnGuideSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/),
@@ -340,7 +341,9 @@ const RAW_EN_GUIDES: EnGuide[] = [
   },
 ];
 
-const VALIDATED_EN_GUIDES = RAW_EN_GUIDES.map((g) => EnGuideSchema.parse(g));
+const VALIDATED_EN_GUIDES = [...RAW_EN_GUIDES, ...EXTRA_EN_GUIDES].map((g) =>
+  EnGuideSchema.parse(g),
+);
 const EN_GUIDE_BY_SLUG = new Map(VALIDATED_EN_GUIDES.map((g) => [g.slug, g]));
 
 export function getAllEnGuides(): EnGuide[] {
