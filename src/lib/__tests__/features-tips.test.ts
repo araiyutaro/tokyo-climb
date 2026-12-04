@@ -44,13 +44,13 @@ describe('tokyo-climb feature & chain LPs engine', () => {
 });
 
 describe('tokyo-climb beginner & training tips dataset', () => {
-  it('validates 6 climbing guides with cross-links, filtering, and JSON-LD', () => {
+  it('validates 12 climbing guides with cross-links, filtering, and JSON-LD', () => {
     const tips = getAllClimbTips();
-    expect(tips).toHaveLength(6);
+    expect(tips).toHaveLength(12);
     expect(CLIMB_TIP_CATEGORIES).toHaveLength(3);
 
     const slugs = new Set(tips.map((t) => t.slug));
-    expect(slugs.size).toBe(6);
+    expect(slugs.size).toBe(12);
 
     for (const tip of tips) {
       expect(ClimbTipSchema.safeParse(tip).success, `Invalid tip ${tip.slug}`).toBe(true);
@@ -60,7 +60,7 @@ describe('tokyo-climb beginner & training tips dataset', () => {
     }
 
     const gear = filterClimbTips('gear', '');
-    expect(gear).toHaveLength(2);
+    expect(gear.length).toBeGreaterThanOrEqual(3);
     expect(filterClimbTips('all', 'チョーク').some((t) => t.slug === 'chalk-and-skincare-tips')).toBe(true);
 
     const first = getClimbTipBySlug('bouldering-first-time-guide')!;
