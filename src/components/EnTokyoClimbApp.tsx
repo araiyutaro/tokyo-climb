@@ -149,17 +149,23 @@ export function EnTokyoClimbApp({ gyms, events, initialNowIso }: EnTokyoClimbApp
               Visiting Japan and want to climb? Browse live JST opening hours, hold-change closure alerts, station access, rental info, and Kyu/Dan-to-V-grade conversions across {gyms.length} top Tokyo, Yokohama, Saitama & Chiba climbing gyms.
             </p>
             <div className="flex flex-wrap gap-2 pt-1 text-xs font-bold">
-              <a
-                href="#visitor-guide"
+              <Link
+                href="/en/guides"
                 className="rounded-xl bg-amber-500 px-4 py-2 text-zinc-950 hover:bg-amber-400"
               >
-                Visitor Etiquette & Rental Guide ↓
+                6 In-Depth Visitor Guides →
+              </Link>
+              <a
+                href="#visitor-guide"
+                className="rounded-xl bg-white/15 px-4 py-2 text-white backdrop-blur-xs hover:bg-white/25"
+              >
+                Etiquette & Rental Quick Tips ↓
               </a>
               <a
                 href="#grade-chart"
                 className="rounded-xl bg-white/15 px-4 py-2 text-white backdrop-blur-xs hover:bg-white/25"
               >
-                Japanese Kyu/Dan ↔ V-Grade Chart
+                Kyu/Dan ↔ V-Grade Chart
               </a>
             </div>
           </div>

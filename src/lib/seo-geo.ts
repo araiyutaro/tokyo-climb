@@ -35,6 +35,7 @@ export function buildLlmsTxt(siteUrl: string): string {
 
 ## English Inbound Guide for Travelers
 - [Tokyo Bouldering Gym Guide (English — 47 Gyms Live Hours & Etiquette)](${base}/en)
+- [Tokyo Climbing Visitor Guides (6 In-Depth Articles: B-PUMP Review, Kyu/Dan Grades, Etiquette & Itinerary)](${base}/en/guides)
 
 ## Sitemap & Policy
 - [XML Sitemap](${base}/sitemap.xml)

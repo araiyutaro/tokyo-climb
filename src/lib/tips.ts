@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { EXTRA_CLIMB_TIPS } from './tips-extra';
 
 export const ClimbTipCategorySchema = z.enum(['beginner', 'gear', 'training']);
 export type ClimbTipCategory = z.infer<typeof ClimbTipCategorySchema>;
@@ -346,7 +347,9 @@ const RAW_TIPS: ClimbTip[] = [
   },
 ];
 
-const VALIDATED_TIPS: readonly ClimbTip[] = RAW_TIPS.map((t) => ClimbTipSchema.parse(t));
+const VALIDATED_TIPS: readonly ClimbTip[] = [...RAW_TIPS, ...EXTRA_CLIMB_TIPS].map((t) =>
+  ClimbTipSchema.parse(t),
+);
 const TIP_BY_SLUG = new Map(VALIDATED_TIPS.map((t) => [t.slug, t]));
 
 export function getAllClimbTips(): ClimbTip[] {
