@@ -153,7 +153,7 @@ export function EnTokyoClimbApp({ gyms, events, initialNowIso }: EnTokyoClimbApp
                 href="/en/guides"
                 className="rounded-xl bg-amber-500 px-4 py-2 text-zinc-950 hover:bg-amber-400"
               >
-                10 In-Depth Visitor Guides →
+                12 In-Depth Visitor Guides →
               </Link>
               <Link
                 href="/en/lines"

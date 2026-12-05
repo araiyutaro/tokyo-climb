@@ -219,4 +219,147 @@ export const EXTRA_EN_GUIDES: EnGuide[] = [
     ],
     featuredGymIds: ['bpump-akiba', 'noborock-takadanobaba', 'noborock-ikebukuro', 'basecamp-shinjuku'],
   },
+  {
+    slug: 'tokyo-bouldering-3-day-itinerary',
+    title: 'Tokyo Bouldering 3-Day & 5-Day Climber Itinerary (2026): Best Gym Combos, Food & Transit',
+    shortTitle: 'Tokyo 3-Day & 5-Day Bouldering Itinerary',
+    description:
+      'Plan the ultimate Tokyo bouldering trip! Day-by-day 3-day and 5-day climber itineraries combining B-PUMP Ogikubo, B-PUMP Akihabara, NOBOROCK Shibuya, Fish & Bird, Mitake outdoor bouldering, and post-session ramen.',
+    badge: 'Trip Itinerary',
+    readingMinutes: 6,
+    updatedAt: '2026-12-05',
+    keywords: [
+      'tokyo bouldering itinerary',
+      'climbing trip tokyo 3 days',
+      'b-pump ogikubo akihabara trip plan',
+      'bouldering vacation japan',
+    ],
+    keyTakeaways: [
+      'Use one B-PUMP registration across Ogikubo, Akihabara, and Yokohama so you never pay duplicate signup fees',
+      'Alternate skin-heavy comp walls (B-PUMP Ogikubo / Akihabara) with movement-focused or rest-day sightseeing gyms to protect fingertips',
+      'Build a flexible rainy-day swap if you include Mitake Valley outdoor bouldering on Day 4 or Day 5',
+    ],
+    sections: [
+      {
+        id: 'day-1-2-3-core',
+        heading: 'The Classic 3-Day Tokyo Bouldering Itinerary',
+        body: 'Three days is enough to experience Japan’s world-famous setting style without shredding your skin on day one. Cluster each session with a nearby Tokyo neighborhood so you minimize train transfers and maximize great food.',
+        bullets: [
+          'Day 1 (West Chuo Line — Mecca Day): Morning sightseeing in Shinjuku or Kichijoji → afternoon session at B-PUMP Ogikubo (2 min from Ogikubo Station). Start 2 grades below your home warm-up, browse the pro shop, and grab Ogikubo shoyu ramen afterward.',
+          'Day 2 (East Tokyo — 4-Floor Classic): Explore Senso-ji Temple in Asakusa or Ueno Park → afternoon/early evening at B-PUMP TOKYO Akihabara (4 floors including rooftop wall; uses your Day 1 PUMP membership with zero extra signup fee). Dinner in Akihabara or Kanda.',
+          'Day 3 (Central or Boutique Style): Choose NOBOROCK Shibuya / Rocky Shinjuku for convenient hotel-adjacent climbing, OR head east to Fish & Bird Toyocho / Rhino & Bird Nishinippori for legendary technical Japanese slab & movement setting.',
+        ],
+        tip: 'Always check Tokyo Climb’s live Hold-Change Tracker the night before each session—both B-PUMP Ogikubo and Akihabara close specific floors or the entire gym on major reset days.',
+      },
+      {
+        id: 'day-4-5-extension',
+        heading: 'Extending to 5 Days: Mitake Outdoor + Mega Lead/Boulder Gyms',
+        body: 'If you have five days in Greater Tokyo, add one outdoor granite session in Mitake Valley and one mega-scale suburban gym outside the 23 wards.',
+        bullets: [
+          'Day 4 (Outdoor Crag Day — Mitake Valley): Take the JR Chuo & Ome Line (~90 min from Shinjuku) to Mitake Station, rent a crash pad locally, and climb classic river-valley granite boulders. If it rains, pivot to D.Bouldering Tachikawa or West Rock Chofu.',
+          'Day 5 (Suburban Mega-Gym & Shopping): Head to B-PUMP Yokohama (30 min from Shibuya via Tokyu Toyoko Line, paired with Chinatown/Minato Mirai) OR PUMP1 Kawaguchi / PUMP2 Kawasaki if you want towering lead climbing alongside bouldering.',
+        ],
+      },
+      {
+        id: 'skin-budget-logistics',
+        heading: 'Skin Management, Budget & IC Card Logistics',
+        body: 'Japanese holds—especially dual-tex macros and fresh comp sets—can chew through fingertips fast. Budget roughly ¥2,200–¥2,500 per day pass after your first ¥1,650–¥2,200 registration, load ¥5,000 onto a digital Suica/PASMO in Apple Wallet, and carry thin socks, nail clippers, and skin salve in your daypack.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can I climb two Tokyo gyms in the same day?',
+        a: 'Yes, though most climbers find a single 3-hour session at B-PUMP Ogikubo or Akihabara plenty demanding! If you do double up, pair a light morning warm-up gym with a relaxed evening session at a different style gym.',
+      },
+      {
+        q: 'Which Tokyo neighborhood is best to book a hotel for a climbing trip?',
+        a: 'Shinjuku is the #1 strategic base: 10 minutes direct to B-PUMP Ogikubo (Chuo Line), 20 minutes to Akihabara (Sobu Line), 7 minutes to Shibuya (Yamanote Line), and direct access to Mitake.',
+      },
+      {
+        q: 'Should I bring my own climbing shoes or rent in Tokyo?',
+        a: 'Definitely bring your own climbing shoes if you climb V3 or harder. Rental shoes at Tokyo gyms are clean and affordable (¥300–¥500), but they are flat beginner models designed for first-timers.',
+      },
+    ],
+    featuredGymIds: ['bpump-ogikubo', 'bpump-akiba', 'noborock-shibuya', 'fish-and-bird-toyocho', 'bpump-yokohama'],
+  },
+  {
+    slug: 'tokyo-top-10-bouldering-gyms-comparison',
+    title: 'Top 10 Tokyo Bouldering Gyms Compared (2026): Prices, Rentals, Chalk Rules & Crowds',
+    shortTitle: 'Top 10 Tokyo Gyms Compared (Prices & Rules)',
+    description:
+      'Side-by-side comparison of Tokyo’s 10 best bouldering gyms for visitors: B-PUMP Ogikubo, B-PUMP Akihabara, NOBOROCK Shibuya/Ikebukuro, Rocky Shinjuku/Shinagawa, Fish & Bird, Rhino & Bird, Base Camp & B-PUMP Yokohama.',
+    badge: 'Gym Comparison',
+    readingMinutes: 6,
+    updatedAt: '2026-12-05',
+    keywords: [
+      'best bouldering gym in tokyo',
+      'tokyo bouldering gym comparison prices',
+      'tokyo climbing gym chalk rules',
+      'top 10 tokyo climbing gyms',
+    ],
+    keyTakeaways: [
+      'For world-class comp setting & stiff grades: B-PUMP Ogikubo (#1) and B-PUMP TOKYO Akihabara (#2)',
+      'For first-time tourists, English ease & central hotels: NOBOROCK Shibuya, NOBOROCK Ikebukuro & Rocky Shinjuku',
+      'For technical old-school/Japanese movement connoisseurs: Fish & Bird Toyocho, Rhino & Bird Nishinippori & Base Camp Shinjuku',
+    ],
+    sections: [
+      {
+        id: 'tier-1-bucket-list',
+        heading: 'Bucket-List Flagships (B-PUMP Ogikubo, Akihabara & Yokohama)',
+        body: 'The PUMP group sets the global benchmark for Japanese bouldering. Pay one registration fee (~¥2,200) and unlock all branches across Greater Tokyo—each with its own distinct architectural personality and routesetting team.',
+        bullets: [
+          'B-PUMP Ogikubo (Chuo Line, 2 min walk): The toughest, most famous bouldering gym in Japan. Best for V4+ climbers seeking World Cup intensity; packed on weekday nights (19:00–21:30).',
+          'B-PUMP TOKYO Akihabara (Yamanote/Ginza Line, 5–6 min walk): 4 stories of diverse terrain from beginner 1F slabs to 3F comp walls and rooftop boulders. Huge pro shop on 1F.',
+          'B-PUMP Yokohama (Toyoko/JR Line): Massive suburban scale with long overhanging walls and slightly lighter crowds than central Tokyo.',
+        ],
+      },
+      {
+        id: 'tier-2-central-traveler',
+        heading: 'Best Central & Beginner-Friendly Chains (NOBOROCK & Rocky)',
+        body: 'If you want spotless facilities, straightforward sign-up, late closing times, and hotels right around the corner, NOBOROCK and Rocky are unbeatable across central Tokyo.',
+        bullets: [
+          'NOBOROCK Shibuya & NOBOROCK Ikebukuro: Modern, bright gyms with well-graded beginner-to-intermediate sets, rental gear ready to go, and shared chain membership across Shibuya/Shinjuku/Ikebukuro/Takadanobaba/Asakusa.',
+          'Rocky Shinjuku & Rocky Shinagawa: Spacious floor plans with friendly community vibes and generous hours—Rocky Shinagawa is also great near Haneda Airport and Shinkansen hubs.',
+          'Base Camp Shinjuku (Kotakibashi/Okubo area): Founded by Yuji Hirayama; strong training energy right near Shinjuku with top-notch setter craft.',
+        ],
+      },
+      {
+        id: 'tier-3-connoisseur',
+        heading: 'Local Connoisseur Favorites & Chalk/Crowd Rules',
+        body: 'Beyond the big chains, Tokyo’s independent gyms deliver unforgettable technical climbing that many returning visitors rank as their favorite sessions in Japan.',
+        bullets: [
+          'Fish & Bird (Toyocho) & Rhino & Bird (Nishinippori): Sister boutique gyms famous among strong Tokyo locals for subtle body-position problems, clean wood aesthetics, and welcoming community atmosphere.',
+          'Chalk rules across Tokyo: Liquid chalk and chalk balls are universally accepted; some central gyms restrict loose powder chalk to keep air quality clean—check the front desk sign before opening a loose chalk bucket.',
+          'Peak crowd avoidance: Almost all Tokyo gyms peak Mon–Fri 19:00–21:30 and Sat–Sun 13:00–17:00. Aim for weekday openings or post-20:30 late sessions for open mats.',
+        ],
+        tip: 'Use Tokyo Climb’s /en live dashboard before stepping onto the train to verify whether any of these 10 gyms is currently open, closing soon, or closed for a scheduled hold reset.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Which single Tokyo gym should I visit if I only have time for one?',
+        a: 'Choose B-PUMP TOKYO Akihabara for the best all-around multi-floor experience (all grades VB–V10+, huge pro shop, central location), or B-PUMP Ogikubo if you climb V5+ and want the most famous hard bouldering gym in the world.',
+      },
+      {
+        q: 'Are Tokyo bouldering gyms open late at night?',
+        a: 'Yes! Most major Tokyo gyms stay open until 22:00–23:00 on weekdays (typically closing earlier around 20:00–21:00 on weekends and national holidays).',
+      },
+      {
+        q: 'Can I share a chain registration fee across multiple gyms?',
+        a: 'Yes—B-PUMP/PUMP branches share one registration, NOBOROCK branches share one registration, and Rocky branches share one registration. Always bring your membership card or app QR code on repeat visits.',
+      },
+    ],
+    featuredGymIds: [
+      'bpump-ogikubo',
+      'bpump-akiba',
+      'bpump-yokohama',
+      'noborock-shibuya',
+      'noborock-ikebukuro',
+      'rocky-shinjuku',
+      'rocky-shinagawa',
+      'basecamp-shinjuku',
+      'fish-and-bird-toyocho',
+      'rhino-and-bird-nishinippori',
+    ],
+  },
 ];

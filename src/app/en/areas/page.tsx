@@ -119,7 +119,7 @@ export default function EnAreasIndexPage() {
               Prefer browsing by train line or visitor topic?
             </h2>
             <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
-              Explore our 6 Tokyo Rail-Line Gym Maps or 10 In-Depth Visitor Guides (Kyu/Dan chart, B-PUMP review, Mitake outdoor).
+              Explore our 6 Tokyo Rail-Line Gym Maps or 12 In-Depth Visitor Guides (Kyu/Dan chart, 3-day itinerary, Top 10 gym comparison, Mitake outdoor).
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -133,7 +133,7 @@ export default function EnAreasIndexPage() {
               href="/en/guides"
               className="rounded-xl bg-stone-100 px-3.5 py-2 text-xs font-extrabold text-slate-800 hover:bg-stone-200 dark:bg-zinc-800 dark:text-slate-100"
             >
-              10 Visitor Guides →
+              12 Visitor Guides →
             </Link>
           </div>
         </section>
