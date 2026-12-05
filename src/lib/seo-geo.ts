@@ -30,12 +30,13 @@ export function buildLlmsTxt(siteUrl: string): string {
 - [路線別ジム特集（山手線・中央線・総武線・東横線・京王線・田園都市線）](${base}/lines)
 - [チェーン・条件別ジム特集](${base}/features)
 - [深夜・24時間営業ジム一覧](${base}/late-night)
-- [ボルダリング初心者ガイド（全6記事）](${base}/tips)
+- [ボルダリング初心者＆上達ガイド（全16記事）](${base}/tips)
 - [定番ギア・チョーク紹介](${base}/gear)
 
 ## English Inbound Guide for Travelers
 - [Tokyo Bouldering Gym Guide (English — 47 Gyms Live Hours & Etiquette)](${base}/en)
-- [Tokyo Climbing Visitor Guides (6 In-Depth Articles: B-PUMP Review, Kyu/Dan Grades, Etiquette & Itinerary)](${base}/en/guides)
+- [Tokyo Climbing Visitor Guides (10 In-Depth Articles: B-PUMP Review, Kyu/Dan Grades, Mitake Outdoor & Gear Shops)](${base}/en/guides)
+- [Tokyo Bouldering Gyms by Train Line (6 Major Rail Corridors)](${base}/en/lines)
 
 ## Sitemap & Policy
 - [XML Sitemap](${base}/sitemap.xml)

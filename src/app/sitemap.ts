@@ -4,6 +4,7 @@ import { AREA_OPTIONS } from '@/lib/schema';
 import { getSiteUrl } from '@/lib/site';
 import { CLIMB_FEATURES } from '@/lib/features';
 import { getAllEnGuides } from '@/lib/en-guides';
+import { EN_RAIL_LINES } from '@/lib/en-lines';
 import { RAIL_LINES } from '@/lib/lines';
 import { getAllClimbTips } from '@/lib/tips';
 
@@ -46,6 +47,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${siteUrl}/en/guides`,
+      lastModified: validLastMod,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
+      url: `${siteUrl}/en/lines`,
       lastModified: validLastMod,
       changeFrequency: 'weekly',
       priority: 0.9,
@@ -131,6 +138,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
+  const enLinePages: MetadataRoute.Sitemap = EN_RAIL_LINES.map((l) => ({
+    url: `${siteUrl}/en/lines/${l.slug}`,
+    lastModified: validLastMod,
+    changeFrequency: 'weekly',
+    priority: 0.85,
+  }));
+
   return [
     ...staticPages,
     ...linePages,
@@ -140,5 +154,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...gymPages,
     ...enGymPages,
     ...enGuidePages,
+    ...enLinePages,
   ];
 }
