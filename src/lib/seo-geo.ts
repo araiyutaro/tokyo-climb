@@ -35,8 +35,9 @@ export function buildLlmsTxt(siteUrl: string): string {
 
 ## English Inbound Guide for Travelers
 - [Tokyo Bouldering Gym Guide (English — 47 Gyms Live Hours & Etiquette)](${base}/en)
-- [Tokyo Climbing Visitor Guides (10 In-Depth Articles: B-PUMP Review, Kyu/Dan Grades, Mitake Outdoor & Gear Shops)](${base}/en/guides)
+- [Tokyo Bouldering Gyms by Neighborhood (7 Major Areas)](${base}/en/areas)
 - [Tokyo Bouldering Gyms by Train Line (6 Major Rail Corridors)](${base}/en/lines)
+- [Tokyo Climbing Visitor Guides (10 In-Depth Articles: B-PUMP Review, Kyu/Dan Grades, Mitake Outdoor & Gear Shops)](${base}/en/guides)
 
 ## Sitemap & Policy
 - [XML Sitemap](${base}/sitemap.xml)

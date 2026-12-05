@@ -161,6 +161,12 @@ export function EnTokyoClimbApp({ gyms, events, initialNowIso }: EnTokyoClimbApp
               >
                 6 Rail-Line Gym Maps →
               </Link>
+              <Link
+                href="/en/areas"
+                className="rounded-xl bg-white/15 px-4 py-2 text-white backdrop-blur-xs hover:bg-white/25"
+              >
+                7 Neighborhood Guides →
+              </Link>
               <a
                 href="#visitor-guide"
                 className="rounded-xl bg-white/15 px-4 py-2 text-white backdrop-blur-xs hover:bg-white/25"
