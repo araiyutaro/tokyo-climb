@@ -57,7 +57,7 @@ const RAW_EN_GUIDES: EnGuide[] = [
         heading: 'Why Tokyo Is One of the Best Bouldering Cities on Earth',
         body: 'Tokyo boasts one of the densest concentrations of high-quality indoor bouldering gyms anywhere in the world. Because Japan has produced multiple Olympic medalists and World Cup champions, even modest neighborhood gyms feature extraordinarily technical, movement-rich route setting that emphasizes footwork, body tension, and precision over pure campus strength.',
         bullets: [
-          'Over 55 major bouldering gyms sit directly along JR Yamanote, Chuo, Sobu, Keio, and Tokyu rail lines.',
+          'Over 60 major bouldering gyms sit directly along JR Yamanote, Chuo, Sobu, Keio, and Tokyu rail lines.',
           'Many gyms stay open until 22:30–23:00 on weekdays, making evening sessions after sightseeing effortless.',
           'Independent gems like Rhino & Bird and Fish & Bird sit right beside legendary flagships like B-PUMP Ogikubo.',
         ],

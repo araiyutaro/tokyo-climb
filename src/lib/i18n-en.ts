@@ -381,6 +381,36 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enPrefecture: 'Chiba',
     enHighlight: 'Late-night Chiba lead and bouldering park open until 11 PM Mon-Sat with sprawling walls and parking.',
   },
+  'runout-nishikokubunji': {
+    enName: 'Climbing Gym RUNOUT Nishi-Kokubunji',
+    enStation: '3 min walk from Nishi-Kokubunji Sta. (JR Chuo / Musashino Line)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Station-close Tama independent bouldering gym with friendly local atmosphere and parking.',
+  },
+  'maboo-musashimurayama': {
+    enName: 'MABOO Climbing Gym Musashimurayama',
+    enStation: '10 min by bus/car from Musashi-Sunagawa Sta. (parking available)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Iconic home of Tokyo Powder chalk open until midnight with competition-grade full-line sets.',
+  },
+  'energy-kashiwa': {
+    enName: 'Energy Climbing Gym Kashiwa',
+    enStation: '4 min walk from Kashiwa Sta. West Exit (JR Joban / Tobu Line)',
+    enPrefecture: 'Chiba',
+    enHighlight: 'Veteran Chiba bouldering gym steps from Kashiwa Station offering classic technical sets until 11 PM.',
+  },
+  'energy-urawa': {
+    enName: 'Energy Climbing Gym Urawa',
+    enStation: '6 min walk from Naka-Urawa Sta. / 8 min from Musashi-Urawa Sta.',
+    enPrefecture: 'Saitama',
+    enHighlight: 'Saitama lead and bouldering mainstay featuring tall rope walls, boulder floors, and 17 free parking spots.',
+  },
+  'greenarrow-shinkoiwa': {
+    enName: 'Green Arrow Climbing Park Shin-Koiwa',
+    enStation: '10 min walk from Shin-Koiwa Sta. (JR Sobu Line)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Spacious warehouse-style East Tokyo bouldering park open daily with varied wall angles and beginner circuits.',
+  },
 };
 
 export function getEnGymProfile(gym: Gym): EnGymProfile {

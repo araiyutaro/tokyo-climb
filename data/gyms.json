@@ -3225,6 +3225,282 @@
         "lat": 35.8186,
         "lng": 139.9209
       }
+    },
+    {
+      "id": "runout-nishikokubunji",
+      "name": "クライミングジム ランナウト（RUNOUT 西国分寺）",
+      "shortName": "RUNOUT 西国分寺",
+      "chain": "独立系",
+      "area": "tama",
+      "prefecture": "東京都",
+      "address": "東京都国分寺市西恋ヶ窪1-43-7",
+      "nearestStation": "西国分寺駅 北口徒歩3分",
+      "regularHours": {
+        "mon": null,
+        "tue": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "wed": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "fri": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "月曜定休（祝日の場合は営業・翌火曜休） / 駐車場10台あり（有料）",
+      "links": {
+        "website": "https://runout.info/",
+        "scheduleUrl": "https://runout.info/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0+%E3%83%A9%E3%83%B3%E3%83%8A%E3%82%A6%E3%83%88+%E8%A5%BF%E5%9B%BD%E5%88%86%E5%AF%BA"
+      },
+      "collector": {
+        "adapter": "html-news",
+        "feedUrl": "https://runout.info/"
+      },
+      "coordinates": {
+        "lat": 35.7021,
+        "lng": 139.4673
+      }
+    },
+    {
+      "id": "maboo-musashimurayama",
+      "name": "MABOO（マーブー 武蔵村山）",
+      "shortName": "MABOO 武蔵村山",
+      "chain": "独立系",
+      "area": "tama",
+      "prefecture": "東京都",
+      "address": "東京都武蔵村山市伊奈平1-72-1",
+      "nearestStation": "武蔵砂川駅 バス・車10分 / 駐車場完備",
+      "regularHours": {
+        "mon": {
+          "open": "15:00",
+          "close": "24:00"
+        },
+        "tue": null,
+        "wed": {
+          "open": "15:00",
+          "close": "24:00"
+        },
+        "thu": {
+          "open": "15:00",
+          "close": "24:00"
+        },
+        "fri": {
+          "open": "15:00",
+          "close": "24:00"
+        },
+        "sat": {
+          "open": "13:00",
+          "close": "24:00"
+        },
+        "sun": {
+          "open": "13:00",
+          "close": "24:00"
+        },
+        "holiday": {
+          "open": "13:00",
+          "close": "24:00"
+        }
+      },
+      "notes": "火曜定休（祝日の場合は営業・翌平日休） / 東京粉末運営・最終受付22:30",
+      "links": {
+        "website": "http://www.maboo.jp/",
+        "scheduleUrl": "http://www.maboo.jp/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=MABOO+%E6%AD%A6%E8%94%B5%E6%9D%91%E5%B1%B1"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.7483,
+        "lng": 139.3736
+      }
+    },
+    {
+      "id": "energy-kashiwa",
+      "name": "エナジークライミングジム 柏",
+      "shortName": "エナジー 柏",
+      "chain": "エナジー",
+      "area": "kanagawa-saitama",
+      "prefecture": "千葉県",
+      "address": "千葉県柏市明原1-2-4 カプリコーンビル",
+      "nearestStation": "柏駅 西口徒歩4分",
+      "regularHours": {
+        "mon": null,
+        "tue": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "12:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "12:00",
+          "close": "21:00"
+        },
+        "holiday": {
+          "open": "12:00",
+          "close": "21:00"
+        }
+      },
+      "notes": "月曜定休（祝日の場合は営業） / 柏駅西口すぐの老舗ボルダー",
+      "links": {
+        "website": "https://www.energy-climbing.co.jp/",
+        "scheduleUrl": "https://www.energy-climbing.co.jp/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0+%E6%9F%8F"
+      },
+      "collector": {
+        "adapter": "html-news",
+        "feedUrl": "https://www.energy-climbing.co.jp/"
+      },
+      "coordinates": {
+        "lat": 35.8648,
+        "lng": 139.9675
+      }
+    },
+    {
+      "id": "energy-urawa",
+      "name": "エナジークライミングジム 浦和",
+      "shortName": "エナジー 浦和",
+      "chain": "エナジー",
+      "area": "kanagawa-saitama",
+      "prefecture": "埼玉県",
+      "address": "埼玉県さいたま市南区鹿手袋3-25-8",
+      "nearestStation": "中浦和駅 徒歩6分 / 武蔵浦和駅 徒歩8分",
+      "regularHours": {
+        "mon": null,
+        "tue": {
+          "open": "10:30",
+          "close": "22:30"
+        },
+        "wed": {
+          "open": "10:30",
+          "close": "22:30"
+        },
+        "thu": {
+          "open": "10:30",
+          "close": "22:30"
+        },
+        "fri": {
+          "open": "10:30",
+          "close": "22:30"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "20:30"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "20:30"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "20:30"
+        }
+      },
+      "notes": "月曜定休（祝日の場合は翌火曜休） / ロープ壁＆ボルダー併設・無料駐車場17台",
+      "links": {
+        "website": "https://www.energy-climbing.co.jp/",
+        "scheduleUrl": "https://www.energy-climbing.co.jp/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0+%E6%B5%A6%E5%92%8C"
+      },
+      "collector": {
+        "adapter": "html-news",
+        "feedUrl": "https://www.energy-climbing.co.jp/"
+      },
+      "coordinates": {
+        "lat": 35.8506,
+        "lng": 139.6348
+      }
+    },
+    {
+      "id": "greenarrow-shinkoiwa",
+      "name": "グリーンアロー クライミングパーク 新小岩",
+      "shortName": "グリーンアロー 新小岩",
+      "chain": "グリーンアロー",
+      "area": "akiba-east",
+      "prefecture": "東京都",
+      "address": "東京都江戸川区中央4-15-13",
+      "nearestStation": "新小岩駅 徒歩10分",
+      "regularHours": {
+        "mon": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "11:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "年中無休（ホールド替え・年末年始除く） / 大型倉庫型の広大なボルダー空間",
+      "links": {
+        "website": "http://www.green-arrow.jp/",
+        "scheduleUrl": "http://www.green-arrow.jp/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%AD%E3%83%BC+%E6%96%B0%E5%B0%8F%E5%B2%A9"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.7103,
+        "lng": 139.8657
+      }
     }
   ]
 }

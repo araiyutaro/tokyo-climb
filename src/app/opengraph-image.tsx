@@ -47,7 +47,7 @@ export default function OpenGraphImage() {
             Tokyo Bouldering Schedule Hub
           </div>
           <div style={{ fontSize: 28, color: '#cbd5e1' }}>
-            55 Tokyo & Nearby Gyms · Live Open Status · Last Hold Change · Native PWA
+            60 Tokyo & Nearby Gyms · Live Open Status · Last Hold Change · Native PWA
           </div>
         </div>
 
