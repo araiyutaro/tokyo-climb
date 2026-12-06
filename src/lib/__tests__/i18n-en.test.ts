@@ -14,8 +14,8 @@ import sitemap from '@/app/sitemap';
 describe('tokyo-climb English inbound localization (i18n-en)', () => {
   const { gyms } = loadDataset();
 
-  it('provides verified English profiles (name, station, highlight) for all 47 gyms', () => {
-    expect(gyms.length).toBeGreaterThanOrEqual(47);
+  it('provides verified English profiles (name, station, highlight) for all 55 gyms', () => {
+    expect(gyms.length).toBeGreaterThanOrEqual(55);
     let touristCount = 0;
 
     for (const gym of gyms) {
