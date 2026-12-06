@@ -2,9 +2,9 @@ import { describe, it, expect } from 'vitest';
 import { loadDataset } from '../data';
 
 describe('data integrity', () => {
-  it('loads and validates all 55 configured Tokyo & nearby gyms with unique IDs', () => {
+  it('loads and validates all 60 configured Tokyo & nearby gyms with unique IDs', () => {
     const dataset = loadDataset();
-    expect(dataset.gyms.length).toBeGreaterThanOrEqual(55);
+    expect(dataset.gyms.length).toBeGreaterThanOrEqual(60);
 
     const ids = new Set(dataset.gyms.map((g) => g.id));
     expect(ids.size).toBe(dataset.gyms.length);
@@ -54,6 +54,11 @@ describe('data integrity', () => {
       'rockcraft-kawagoe',
       'stonemagic-sagamihara',
       'qroche-matsudo',
+      'runout-nishikokubunji',
+      'maboo-musashimurayama',
+      'energy-kashiwa',
+      'energy-urawa',
+      'greenarrow-shinkoiwa',
     ];
     for (const id of requiredIds) {
       expect(ids.has(id), `Expected gym ${id} to be present`).toBe(true);

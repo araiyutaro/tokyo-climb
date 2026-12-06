@@ -18,7 +18,7 @@ describe('tokyo-climb English dynamic OGP image generators', () => {
   it('builds accurate English OGP card metadata for home, gym, and guide pages', () => {
     const home = buildEnOgpCardData('home');
     expect(home.headline).toContain('Tokyo');
-    expect(home.sub).toContain('55');
+    expect(home.sub).toContain('60');
     expect(home.pills).toHaveLength(2);
 
     const gym = buildEnOgpCardData('gym', 'b-pump-ogikubo');
