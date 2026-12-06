@@ -333,6 +333,54 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enPrefecture: 'Tokyo',
     enHighlight: 'Famous outdoor competition-size speed & lead climbing tower plus indoor bouldering.',
   },
+  'everfree-higashinakano': {
+    enName: 'Everfree Climbing Gym Higashi-Nakano',
+    enStation: '3 min walk from Higashi-Nakano Sta. (JR Sobu / Oedo Line)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Welcoming independent bouldering gym just two stops from Shinjuku, open until 11 PM on weekdays.',
+  },
+  'camelopardalis-nishitachikawa': {
+    enName: 'Camelopardalis Climbing Gym Nishi-Tachikawa',
+    enStation: '10 min walk from Nishi-Tachikawa Sta. (JR Ome Line)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Acclaimed western-Tokyo gym near Showa Kinen Park with creative technical boulders and 9 AM weekend openings.',
+  },
+  'boulders-adachi': {
+    enName: 'BOULDERS Climbing Gym Adachi',
+    enStation: '8 min bus / 18 min walk from Takenotsuka Sta.',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Spacious warehouse-style bouldering gym in northern Tokyo with varied wall angles and free parking.',
+  },
+  'dbouldering-honatsugi': {
+    enName: 'D.Bouldering Hon-Atsugi',
+    enStation: '2 min walk from Hon-Atsugi Sta. (Odakyu Line, Mylord 2 7F)',
+    enPrefecture: 'Kanagawa',
+    enHighlight: 'Bright station-connected Kanagawa bouldering hall inside Mylord 2 with beginner and family-friendly circuits.',
+  },
+  'dbouldering-funabashi': {
+    enName: 'D.Bouldering Plus Funabashi',
+    enStation: '2 min walk from Funabashi Sta. / 1 min from Keisei-Funabashi Sta.',
+    enPrefecture: 'Chiba',
+    enHighlight: 'Direct station-deck access in Funabashi offering clean modern boulder walls and extended weekend hours.',
+  },
+  'rockcraft-kawagoe': {
+    enName: 'Rock Craft Kawagoe',
+    enStation: '6 min walk from Kawagoe Sta. / 8 min from Hon-Kawagoe Sta.',
+    enPrefecture: 'Saitama',
+    enHighlight: 'Long-standing Saitama landmark combining full-height lead walls and classic bouldering near historic Little Edo.',
+  },
+  'stonemagic-sagamihara': {
+    enName: 'Climbing Park Stone Magic Sagamihara',
+    enStation: '12 min walk from Fuchinobe Sta. (JR Yokohama Line)',
+    enPrefecture: 'Kanagawa',
+    enHighlight: 'Large-scale Kanagawa lead and bouldering facility with towering rope walls and ample training terrain.',
+  },
+  'qroche-matsudo': {
+    enName: 'Climbing Park Quartier Roche Matsudo',
+    enStation: '12 min walk from Mabashi Sta. / 14 min from Shin-Matsudo Sta.',
+    enPrefecture: 'Chiba',
+    enHighlight: 'Late-night Chiba lead and bouldering park open until 11 PM Mon-Sat with sprawling walls and parking.',
+  },
 };
 
 export function getEnGymProfile(gym: Gym): EnGymProfile {

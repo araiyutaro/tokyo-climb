@@ -21,7 +21,7 @@ export function buildEnOgpCardData(kind: EnOgpCardKind, param?: string): EnOgpCa
         badge: 'English Guide · Live JST Hours',
         headline: 'Tokyo Climb — Bouldering in Tokyo',
         sub: `Live open status, hold-reset alerts & transit guides across ${gyms.length} gyms`,
-        pills: ['47 Gyms · 7 Areas · 6 Rail Lines', '12 Tourist Climbing Guides'],
+        pills: [`${gyms.length} Gyms · 7 Areas · 6 Rail Lines`, '12 Tourist Climbing Guides'],
         gradient: 'linear-gradient(135deg, #0f172a 0%, #064e3b 55%, #0f766e 100%)',
       };
     }

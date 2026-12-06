@@ -48,7 +48,7 @@ export default function EnglishGuidesIndexPage() {
             className="inline-flex items-center gap-1.5 text-sm font-bold text-slate-700 hover:text-slate-900 dark:text-slate-300"
           >
             <ArrowLeft className="h-4 w-4" />
-            All 47 Tokyo Gyms
+            All 55 Tokyo Gyms
           </Link>
           <div className="flex items-center gap-2">
             <Link

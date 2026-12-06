@@ -5,9 +5,9 @@ import { EnTokyoClimbApp } from '@/components/EnTokyoClimbApp';
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: 'Tokyo Bouldering Gym Guide (47 Gyms Live Hours & Resets) | Tokyo Climb',
+  title: 'Tokyo Bouldering Gym Guide (55 Gyms Live Hours & Resets) | Tokyo Climb',
   description:
-    'Find the best bouldering & climbing gyms in Tokyo (B-PUMP Ogikubo, Akihabara, NOBOROCK Shibuya, Base Camp Shinjuku & 43 more). Live JST opening hours, hold-change reset alerts, rental guide & Kyu-to-V grade chart.',
+    'Find the best bouldering & climbing gyms in Tokyo (B-PUMP Ogikubo, Akihabara, NOBOROCK Shibuya, Base Camp Shinjuku & 51 more). Live JST opening hours, hold-change reset alerts, rental guide & Kyu-to-V grade chart.',
   alternates: {
     canonical: '/en',
     languages: {
@@ -17,9 +17,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Tokyo Bouldering Gym Guide (47 Gyms Live Hours) | Tokyo Climb',
+    title: 'Tokyo Bouldering Gym Guide (55 Gyms Live Hours) | Tokyo Climb',
     description:
-      'Live opening hours, reset closure alerts, etiquette & Kyu-to-V grade conversion for 47 Tokyo bouldering gyms.',
+      'Live opening hours, reset closure alerts, etiquette & Kyu-to-V grade conversion for 55 Tokyo & Greater Tokyo bouldering gyms.',
     type: 'website',
     locale: 'en_US',
   },

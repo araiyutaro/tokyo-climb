@@ -22,10 +22,10 @@ export function buildLlmsTxt(siteUrl: string): string {
   const base = siteUrl.replace(/\/+$/, '');
   return `# Tokyo Climb — 東京・首都圏ボルダリングジム営業＆ホールド替え速報
 
-> 東京・神奈川・埼玉・千葉の主要47ボルダリング・クライミングジムの「今営業中か」「ホールド替え・臨時休業予定」「駅近・路線別一覧」「登攀グレードログ」をリアルタイム確認できる無料PWA。訪日クライマー向け英語版ガイドも完備。
+> 東京・神奈川・埼玉・千葉の主要55ボルダリング・クライミングジムの「今営業中か」「ホールド替え・臨時休業予定」「駅近・路線別一覧」「登攀グレードログ」をリアルタイム確認できる無料PWA。訪日クライマー向け英語版ガイドも完備。
 
 ## Core Pages (Japanese)
-- [全47ジム リアルタイム営業状況・マップ・カレンダー](${base}/)
+- [全55ジム リアルタイム営業状況・マップ・カレンダー](${base}/)
 - [ホールド替え・臨時休業速報](${base}/hold-changes)
 - [路線別ジム特集（山手線・中央線・総武線・東横線・京王線・田園都市線）](${base}/lines)
 - [チェーン・条件別ジム特集](${base}/features)
@@ -34,7 +34,7 @@ export function buildLlmsTxt(siteUrl: string): string {
 - [定番ギア・チョーク紹介](${base}/gear)
 
 ## English Inbound Guide for Travelers
-- [Tokyo Bouldering Gym Guide (English — 47 Gyms Live Hours & Etiquette)](${base}/en)
+- [Tokyo Bouldering Gym Guide (English — 55 Gyms Live Hours & Etiquette)](${base}/en)
 - [Tokyo Bouldering Gyms by Neighborhood (7 Major Areas)](${base}/en/areas)
 - [Tokyo Bouldering Gyms by Train Line (6 Major Rail Corridors)](${base}/en/lines)
 - [Tokyo Climbing Visitor Guides (12 In-Depth Articles: 3-Day Itinerary, Top 10 Gyms, B-PUMP Review, Kyu/Dan Grades, Mitake Outdoor & Gear Shops)](${base}/en/guides)
@@ -45,7 +45,7 @@ export function buildLlmsTxt(siteUrl: string): string {
 - [Privacy Policy](${base}/privacy)
 
 ## Sister Apps
-- [Tokyo Pool（首都圏公営プール40施設）](https://tokyo-pool.jp/)
+- [Tokyo Pool（首都圏公営プール50施設）](https://tokyo-pool.jp/)
 - [手取り計算シミュレーター](https://tedori-calc.jp/)
 - [子育て支援ナビ](https://kosodate-navi.jp/)
 - [資格試験カレンダー](https://shikaku-calendar.jp/)

@@ -2772,6 +2772,459 @@
         "lat": 35.7166,
         "lng": 139.3616
       }
+    },
+    {
+      "id": "everfree-higashinakano",
+      "name": "Everfree Climbing Gym（エバーフリー 東中野）",
+      "shortName": "Everfree東中野",
+      "chain": "独立系",
+      "area": "chuo-west",
+      "prefecture": "東京都",
+      "address": "東京都中野区東中野4-4-5 東中野アパートメンツB1F",
+      "nearestStation": "東中野駅 徒歩3分",
+      "regularHours": {
+        "mon": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "JR総武線・大江戸線 東中野駅から徒歩3分。平日23:00まで営業。",
+      "links": {
+        "website": "https://everfree-climbing.com/",
+        "scheduleUrl": "https://everfree-climbing.com/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=Everfree+Climbing+Gym+%E6%9D%B1%E4%B8%AD%E9%87%8E"
+      },
+      "collector": {
+        "adapter": "html-news",
+        "feedUrl": "https://everfree-climbing.com/"
+      },
+      "coordinates": {
+        "lat": 35.7064,
+        "lng": 139.6837
+      }
+    },
+    {
+      "id": "camelopardalis-nishitachikawa",
+      "name": "カメロパルダリス（西立川）",
+      "shortName": "カメロパルダリス",
+      "chain": "独立系",
+      "area": "tama",
+      "prefecture": "東京都",
+      "address": "東京都昭島市東町5-11-11",
+      "nearestStation": "西立川駅 徒歩10分",
+      "regularHours": {
+        "mon": null,
+        "tue": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "wed": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "fri": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "sat": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "09:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "09:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "月曜定休（祝日の場合は営業・翌火曜振替休あり） / 土日祝は朝9:00オープン",
+      "links": {
+        "website": "https://camelopardalis-tokyo.com/",
+        "scheduleUrl": "https://camelopardalis-tokyo.com/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%A1%E3%83%AD%E3%83%91%E3%83%AB%E3%83%80%E3%83%AA%E3%82%B9+%E8%A5%BF%E7%AB%8B%E5%B7%9D"
+      },
+      "collector": {
+        "adapter": "html-news",
+        "feedUrl": "https://camelopardalis-tokyo.com/"
+      },
+      "coordinates": {
+        "lat": 35.7042,
+        "lng": 139.3895
+      }
+    },
+    {
+      "id": "boulders-adachi",
+      "name": "ボルダーズ（BOULDERS 足立）",
+      "shortName": "BOULDERS足立",
+      "chain": "独立系",
+      "area": "akiba-east",
+      "prefecture": "東京都",
+      "address": "東京都足立区東保木間2-25-16",
+      "nearestStation": "竹ノ塚駅 バス8分 / 徒歩18分",
+      "regularHours": {
+        "mon": null,
+        "tue": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "11:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "月曜定休 / 広大な倉庫型ボルダー＆無料駐車場完備",
+      "links": {
+        "website": "https://hokimaboulders.com/",
+        "scheduleUrl": "https://hokimaboulders.com/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=BOULDERS+%E8%B6%B3%E7%AB%8B%E5%8C%BA"
+      },
+      "collector": {
+        "adapter": "html-news",
+        "feedUrl": "https://hokimaboulders.com/"
+      },
+      "coordinates": {
+        "lat": 35.7924,
+        "lng": 139.8112
+      }
+    },
+    {
+      "id": "dbouldering-honatsugi",
+      "name": "Dボルダリング 本厚木",
+      "shortName": "Dボル本厚木",
+      "chain": "D.Bouldering",
+      "area": "kanagawa-saitama",
+      "prefecture": "神奈川県",
+      "address": "神奈川県厚木市中町2-2-1 本厚木ミロード2 7F",
+      "nearestStation": "本厚木駅 徒歩2分",
+      "regularHours": {
+        "mon": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "小田急線 本厚木駅直結ミロード2内。キッズエリア充実。",
+      "links": {
+        "website": "https://www.d-b-c.jp/honatsugi/",
+        "scheduleUrl": "https://www.d-b-c.jp/honatsugi/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0+%E6%9C%AC%E5%8E%9A%E6%9C%A8"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.4394,
+        "lng": 139.3646
+      }
+    },
+    {
+      "id": "dbouldering-funabashi",
+      "name": "Dボルダリングプラス 船橋",
+      "shortName": "Dボル船橋",
+      "chain": "D.Bouldering",
+      "area": "kanagawa-saitama",
+      "prefecture": "千葉県",
+      "address": "千葉県船橋市本町1-3-1 Faceビル",
+      "nearestStation": "船橋駅 徒歩2分 / 京成船橋駅 徒歩1分",
+      "regularHours": {
+        "mon": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "21:00"
+        }
+      },
+      "notes": "JR総武線 船橋駅・京成船橋駅からペデストリアンデッキ直結。",
+      "links": {
+        "website": "https://www.d-b-c.jp/funabashi/",
+        "scheduleUrl": "https://www.d-b-c.jp/funabashi/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%97%E3%83%A9%E3%82%B9+%E8%88%B9%E6%A9%8B"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.7014,
+        "lng": 139.9854
+      }
+    },
+    {
+      "id": "rockcraft-kawagoe",
+      "name": "ロッククラフト川越",
+      "shortName": "ロッククラフト川越",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "埼玉県",
+      "address": "埼玉県川越市脇田町32-3 三豊ゴム川越ビル1F",
+      "nearestStation": "川越駅 徒歩6分 / 本川越駅 徒歩8分",
+      "regularHours": {
+        "mon": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "tue": null,
+        "wed": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "fri": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "sat": {
+          "open": "09:30",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "09:30",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "09:30",
+          "close": "20:00"
+        }
+      },
+      "notes": "火曜定休 / リード壁＆ボルダー併設の埼玉屈指の老舗ジム",
+      "links": {
+        "website": "https://rockcraft.jp/",
+        "scheduleUrl": "https://rockcraft.jp/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%83%E3%82%AF%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E5%B7%9D%E8%B6%8A"
+      },
+      "collector": {
+        "adapter": "html-news",
+        "feedUrl": "https://rockcraft.jp/"
+      },
+      "coordinates": {
+        "lat": 35.9089,
+        "lng": 139.4851
+      }
+    },
+    {
+      "id": "stonemagic-sagamihara",
+      "name": "クライミングパーク ストーンマジック（相模原）",
+      "shortName": "ストーンマジック",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "神奈川県",
+      "address": "神奈川県相模原市中央区共和3-10-20",
+      "nearestStation": "淵野辺駅 徒歩12分",
+      "regularHours": {
+        "mon": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "神奈川・相模原エリアの本格リード＆ボルダリング大型施設（駐車場あり）",
+      "links": {
+        "website": "https://stonemagic.jp/",
+        "scheduleUrl": "https://stonemagic.jp/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF+%E7%9B%B8%E6%A8%A1%E5%8E%9F"
+      },
+      "collector": {
+        "adapter": "html-news",
+        "feedUrl": "https://stonemagic.jp/"
+      },
+      "coordinates": {
+        "lat": 35.5632,
+        "lng": 139.3932
+      }
+    },
+    {
+      "id": "qroche-matsudo",
+      "name": "クライミングパーク カルチェロッシュ（松戸）",
+      "shortName": "カルチェロッシュ",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "千葉県",
+      "address": "千葉県松戸市二ツ木1782-4",
+      "nearestStation": "新松戸駅 徒歩14分 / 馬橋駅 徒歩12分",
+      "regularHours": {
+        "mon": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "22:00"
+        }
+      },
+      "notes": "平日・土曜23:00まで営業 / 駐車場完備・本格リード＆ボルダー施設",
+      "links": {
+        "website": "https://q-roche.com/",
+        "scheduleUrl": "https://q-roche.com/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%AB%E3%83%81%E3%82%A7%E3%83%AD%E3%83%83%E3%82%B7%E3%83%A5+%E6%9D%BE%E6%88%B8"
+      },
+      "collector": {
+        "adapter": "html-news",
+        "feedUrl": "https://q-roche.com/"
+      },
+      "coordinates": {
+        "lat": 35.8186,
+        "lng": 139.9209
+      }
     }
   ]
 }
