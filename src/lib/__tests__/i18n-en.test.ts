@@ -14,8 +14,8 @@ import sitemap from '@/app/sitemap';
 describe('tokyo-climb English inbound localization (i18n-en)', () => {
   const { gyms } = loadDataset();
 
-  it('provides verified English profiles (name, station, highlight) for all 65 gyms', () => {
-    expect(gyms.length).toBeGreaterThanOrEqual(65);
+  it('provides verified English profiles (name, station, highlight) for all 70 gyms', () => {
+    expect(gyms.length).toBeGreaterThanOrEqual(70);
     let touristCount = 0;
 
     for (const gym of gyms) {
@@ -49,7 +49,7 @@ describe('tokyo-climb English inbound localization (i18n-en)', () => {
     expect(jsonLd.url).toBe(`https://tokyo-climb.jp/en/gyms/${gyms[0].id}`);
   });
 
-  it('exposes /en and all 65 /en/gyms/[id] routes in sitemap.xml', () => {
+  it('exposes /en and all 70 /en/gyms/[id] routes in sitemap.xml', () => {
     const urls = new Set(sitemap().map((e) => e.url));
     const hasEnRoot = Array.from(urls).some((u) => u.endsWith('/en'));
     const enGymCount = Array.from(urls).filter((u) => u.includes('/en/gyms/')).length;

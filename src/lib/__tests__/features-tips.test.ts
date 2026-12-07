@@ -34,8 +34,8 @@ describe('tokyo-climb feature & chain LPs engine', () => {
     expect(filterGymsByFeature(getClimbFeatureBySlug('bpump')!, gyms)).toHaveLength(5);
     expect(filterGymsByFeature(getClimbFeatureBySlug('noborock')!, gyms)).toHaveLength(8);
     expect(filterGymsByFeature(getClimbFeatureBySlug('rocky')!, gyms)).toHaveLength(5);
-    expect(filterGymsByFeature(getClimbFeatureBySlug('basecamp-dbouldering')!, gyms)).toHaveLength(15);
-    expect(filterGymsByFeature(getClimbFeatureBySlug('independent')!, gyms)).toHaveLength(19);
+    expect(filterGymsByFeature(getClimbFeatureBySlug('basecamp-dbouldering')!, gyms)).toHaveLength(17);
+    expect(filterGymsByFeature(getClimbFeatureBySlug('independent')!, gyms)).toHaveLength(21);
 
     const faq = buildClimbFeatureFaqJsonLd(getClimbFeatureBySlug('near-station')!);
     expect(faq['@type']).toBe('FAQPage');

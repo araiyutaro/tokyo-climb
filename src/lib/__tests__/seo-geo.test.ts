@@ -18,7 +18,7 @@ describe('tokyo-climb llms.txt & IndexNow SEO integrity', () => {
     expect(txt).toContain('https://tokyo-climb.jp/lines');
     expect(txt).toContain('https://tokyo-climb.jp/hold-changes');
     expect(txt).toContain('https://tokyo-climb.jp/en');
-    expect(txt).toContain('65ジム');
+    expect(txt).toContain('70ジム');
     expect(txt).toContain('https://tokyo-climb.jp/sitemap.xml');
   });
 
@@ -26,7 +26,7 @@ describe('tokyo-climb llms.txt & IndexNow SEO integrity', () => {
     const entries = sitemap();
     const urls = entries.map((e) => e.url);
     expect(new Set(urls).size).toBe(urls.length);
-    expect(urls.length).toBeGreaterThanOrEqual(195);
+    expect(urls.length).toBeGreaterThanOrEqual(205);
 
     const payload = buildIndexNowPayload('https://tokyo-climb.jp', ['https://tokyo-climb.jp/', 'https://tokyo-climb.jp/lines']);
     expect(payload.host).toBe('tokyo-climb.jp');
