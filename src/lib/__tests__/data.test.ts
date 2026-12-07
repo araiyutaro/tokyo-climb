@@ -155,5 +155,34 @@ describe('data integrity', () => {
       open: '10:00',
       close: '21:00',
     });
+
+    // カルチェロッシュ（松戸）: 月曜定休（祝日・振替休日は営業）
+    expect(byId.get('qroche-matsudo')?.regularHours.mon).toBeNull();
+    expect(byId.get('qroche-matsudo')?.regularHours.holiday).toEqual({
+      open: '10:00',
+      close: '22:00',
+    });
+
+    // Everfree Climbing Gym: 四谷2-1 四谷ビル1F（四ツ谷駅徒歩4分）
+    const everfree = byId.get('everfree-higashinakano');
+    expect(everfree?.address).toContain('四谷2-1');
+    expect(everfree?.nearestStation).toContain('四ツ谷');
+    expect(everfree?.coordinates?.lng).toBeGreaterThan(139.71);
+
+    // D.Bouldering 本厚木: 中町2-12-15 アミューあつぎ2F
+    const honatsugi = byId.get('dbouldering-honatsugi');
+    expect(honatsugi?.address).toContain('中町2-12-15');
+    expect(honatsugi?.address).toContain('アミューあつぎ');
+    expect(honatsugi?.links.website).toBe('https://www.d-b-c.jp/top/honatsugi/');
+
+    // D.Bouldering プラス 船橋: 山手1-1-8 イオンモール船橋2F（新船橋駅）
+    const funabashi = byId.get('dbouldering-funabashi');
+    expect(funabashi?.address).toContain('山手1-1-8');
+    expect(funabashi?.address).toContain('イオンモール船橋');
+    expect(funabashi?.nearestStation).toContain('新船橋');
+    expect(funabashi?.links.website).toBe('https://www.d-b-c.jp/top/funabashi/');
+
+    // カメロパルダリス: 昭島市東町3-4-11
+    expect(byId.get('camelopardalis-nishitachikawa')?.address).toContain('昭島市東町3-4-11');
   });
 });

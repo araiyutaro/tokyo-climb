@@ -42,4 +42,14 @@ describe('tokyo-climb English inbound deep guides (/en/guides)', () => {
     const guideUrls = urls.filter((u) => u.includes('/en/guides/'));
     expect(guideUrls).toHaveLength(12);
   });
+
+  it('reflects Japan Nov 1, 2026 refund-at-departure tax-free rules in gear shopping guide', () => {
+    const gearGuide = getEnGuideBySlug('buying-climbing-shoes-chalk-tokyo-gear-shops')!;
+    const fullText = JSON.stringify(gearGuide);
+    expect(fullText).toContain('tax-inclusive');
+    expect(fullText).toContain('90 days');
+    expect(fullText).toContain('customs confirmation');
+    expect(fullText).not.toContain('instant passport tax-free');
+    expect(fullText).not.toContain('sealed consumables cannot be opened');
+  });
 });
