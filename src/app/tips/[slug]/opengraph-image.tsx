@@ -36,7 +36,7 @@ export default async function ClimbTipOgImage({
   const tip = getClimbTipBySlug(slug);
   const title = tip?.shortTitle ?? 'ボルダリング初心者＆ジム活用ガイド';
   const categoryLabel = tip ? CLIMB_TIP_CATEGORY_MAP[tip.category].label : 'クライミングガイド';
-  const tag = tip?.tag ?? '東京65ジム掲載';
+  const tag = tip?.tag ?? '東京70ジム掲載';
   const point = tip?.summaryPoints[0] ?? '服装・持ち物・グレード・ホールド替え活用まで解説';
 
   const allText = `${title}${categoryLabel}${tag}${point}Tokyo Climbガイド`;

@@ -126,7 +126,7 @@ export function buildHoldChangeDigestTweet(
   if (upcoming.length === 0) return null;
 
   const header = `🧗 今週の東京ホールド替え速報（${formatShortDate(todayStr)}〜）`;
-  const footer = `\n\n全65ジムの営業状況・セット予定はプロフィールのリンクから👇\n#ボルダリング #東京クライミング`;
+  const footer = `\n\n全70ジムの営業状況・セット予定はプロフィールのリンクから👇\n#ボルダリング #東京クライミング`;
 
   const lines: string[] = [];
   for (const ev of upcoming.slice(0, 5)) {
@@ -162,7 +162,7 @@ function truncateWeighted(str: string, maxWeight: number): string {
 }
 
 /**
- * Rotates through all 65 Tokyo & Greater Tokyo gyms (tourist picks first) to generate an engaging English
+ * Rotates through all 70 Tokyo & Greater Tokyo gyms (tourist picks first) to generate an engaging English
  * spotlight post with ZERO auto-linkable URLs ($0.015 PPU tier) and <= 280 weighted chars.
  */
 export function buildEnglishGymSpotlightTweet(

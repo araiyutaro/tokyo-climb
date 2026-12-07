@@ -441,6 +441,36 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enPrefecture: 'Chiba',
     enHighlight: 'Station-front Chiba bouldering park directly on the Tozai Line, open year-round with friendly circuits.',
   },
+  'apex-yotsuya': {
+    enName: 'APEX Climbing Gym Yotsuya-Sanchome',
+    enStation: '1 min walk from Yotsuya-Sanchome Sta. (Tokyo Metro Marunouchi Line)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Two-floor central Shinjuku bouldering gym 1 minute from the subway, open until 10 PM even on weekends.',
+  },
+  'bum-yokohama': {
+    enName: 'Climbing Bum Yokohama',
+    enStation: '3 min walk from Center-Kita Sta. Exit 2 (Northport Mall B1F)',
+    enPrefecture: 'Kanagawa',
+    enHighlight: 'Bright Yokohama Kohoku New Town bouldering gym inside Northport Mall with 11 PM weekday hours and parking.',
+  },
+  'nose-machida': {
+    enName: 'Climbing Gym NOSE Machida',
+    enStation: '3 min walk from Suzukakedai Sta. (Tokyu Den-en-toshi Line)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Western Tokyo lead and bouldering gym steps from Suzukakedai Station, open until 11 PM Tue-Fri (closed non-holiday Mondays).',
+  },
+  'dbouldering-kasukabe': {
+    enName: 'D.Bouldering Plus Lead Kasukabe',
+    enStation: '12 min walk from Kita-Kasukabe Sta. (Tobu Skytree Line / 35 free parking spots)',
+    enPrefecture: 'Saitama',
+    enHighlight: 'Large Saitama lead and bouldering hall with 35 free parking spaces and 24-hour member boulder access.',
+  },
+  'dbouldering-kawasaki': {
+    enName: 'D.Bouldering Kawasaki',
+    enStation: '1 min walk from JR Kawasaki / Keikyu Kawasaki Sta. (Kawasaki DICE 7F)',
+    enPrefecture: 'Kanagawa',
+    enHighlight: 'Station-connected Kawasaki DICE 7F bouldering hall open 10 AM-11 PM on weekdays with beginner-friendly sets.',
+  },
 };
 
 export function getEnGymProfile(gym: Gym): EnGymProfile {

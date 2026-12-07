@@ -3664,6 +3664,171 @@
         "lat": 35.6945,
         "lng": 139.9231
       }
+    },
+    {
+      "id": "apex-yotsuya",
+      "name": "APEX Climbing Gym（エイペックス 四谷三丁目）",
+      "shortName": "APEX四谷三丁目",
+      "chain": "APEX",
+      "area": "shinjuku-shibuya",
+      "prefecture": "東京都",
+      "address": "東京都新宿区四谷3-13-24 ミズキビル6F・7F",
+      "nearestStation": "東京メトロ丸ノ内線 四谷三丁目駅 徒歩1分",
+      "regularHours": {
+        "mon": { "open": "13:00", "close": "23:00" },
+        "tue": { "open": "13:00", "close": "23:00" },
+        "wed": { "open": "13:00", "close": "23:00" },
+        "thu": { "open": "13:00", "close": "23:00" },
+        "fri": { "open": "13:00", "close": "23:00" },
+        "sat": { "open": "10:00", "close": "22:00" },
+        "sun": { "open": "10:00", "close": "22:00" },
+        "holiday": { "open": "10:00", "close": "22:00" }
+      },
+      "notes": "四谷三丁目駅徒歩1分・2フロア展開の大型ボルダー空間。土日祝も22:00まで営業（不定休・公式カレンダー確認推奨）。",
+      "links": {
+        "website": "https://www.apex-climbing.com/",
+        "scheduleUrl": "https://www.apex-climbing.com/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=APEX+Climbing+Gym+%E5%9B%9B%E8%B0%B7%E4%B8%89%E4%B8%81%E7%9B%AE"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.6879,
+        "lng": 139.7204
+      }
+    },
+    {
+      "id": "bum-yokohama",
+      "name": "クライミングバム 横浜（Climbing Bum）",
+      "shortName": "クライミングバム横浜",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "神奈川県",
+      "address": "神奈川県横浜市都筑区中川中央1-25-1 ノースポート・モールB1F",
+      "nearestStation": "横浜市営地下鉄 センター北駅 2番出口徒歩3分",
+      "regularHours": {
+        "mon": { "open": "12:00", "close": "23:00" },
+        "tue": { "open": "12:00", "close": "23:00" },
+        "wed": { "open": "12:00", "close": "23:00" },
+        "thu": { "open": "12:00", "close": "23:00" },
+        "fri": { "open": "12:00", "close": "23:00" },
+        "sat": { "open": "10:00", "close": "21:00" },
+        "sun": { "open": "10:00", "close": "21:00" },
+        "holiday": { "open": "10:00", "close": "21:00" }
+      },
+      "notes": "センター北駅徒歩3分・ノースポート・モールB1F（駐車場サービスあり）。平日23:00まで営業・無休（施設休館日除く）。",
+      "links": {
+        "website": "https://www.climbingbum.jp/",
+        "scheduleUrl": "https://www.climbingbum.jp/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%90%E3%83%A0+%E6%A8%AA%E6%B5%9C"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.5535,
+        "lng": 139.5784
+      }
+    },
+    {
+      "id": "nose-machida",
+      "name": "クライミングジム NOSE（ノーズ）町田",
+      "shortName": "NOSE町田",
+      "chain": "独立系",
+      "area": "tama",
+      "prefecture": "東京都",
+      "address": "東京都町田市南つくし野3-1-3 CKすずかけ台1-2F",
+      "nearestStation": "東急田園都市線 すずかけ台駅 徒歩3分",
+      "regularHours": {
+        "mon": null,
+        "tue": { "open": "13:00", "close": "23:00" },
+        "wed": { "open": "13:00", "close": "23:00" },
+        "thu": { "open": "13:00", "close": "23:00" },
+        "fri": { "open": "13:00", "close": "23:00" },
+        "sat": { "open": "10:00", "close": "21:00" },
+        "sun": { "open": "10:00", "close": "21:00" },
+        "holiday": { "open": "10:00", "close": "21:00" }
+      },
+      "notes": "東急田園都市線 すずかけ台駅徒歩3分・ボルダー＆ロープ壁併設。月曜定休（祝日営業・振替休あり／公式サイト要確認）。",
+      "links": {
+        "website": "https://www.noseclimbinggym.com/",
+        "scheduleUrl": "https://www.noseclimbinggym.com/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0+NOSE+%E7%94%BA%E7%94%B0"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.5171,
+        "lng": 139.4816
+      }
+    },
+    {
+      "id": "dbouldering-kasukabe",
+      "name": "Dボルダリングプラスリード 春日部",
+      "shortName": "Dボル春日部",
+      "chain": "D.Bouldering",
+      "area": "kanagawa-saitama",
+      "prefecture": "埼玉県",
+      "address": "埼玉県春日部市栄町1-451",
+      "nearestStation": "東武スカイツリーライン 北春日部駅 徒歩12分（無料駐車場35台）",
+      "regularHours": {
+        "mon": { "open": "14:00", "close": "23:00" },
+        "tue": { "open": "14:00", "close": "23:00" },
+        "wed": { "open": "14:00", "close": "23:00" },
+        "thu": { "open": "14:00", "close": "23:00" },
+        "fri": { "open": "14:00", "close": "23:00" },
+        "sat": { "open": "09:00", "close": "22:00" },
+        "sun": { "open": "09:00", "close": "18:00" },
+        "holiday": { "open": "09:00", "close": "18:00" }
+      },
+      "notes": "年中無休・リード壁併設＆無料駐車場35台。表示はビジター受付時間目安（月パス会員はボルダー24時間利用可）。",
+      "links": {
+        "website": "https://www.d-b-c.jp/top/kasukabe/",
+        "scheduleUrl": "https://www.d-b-c.jp/top/kasukabe/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%97%E3%83%A9%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%89+%E6%98%A5%E6%97%A5%E9%83%A8"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.9951,
+        "lng": 139.7493
+      }
+    },
+    {
+      "id": "dbouldering-kawasaki",
+      "name": "Dボルダリング 川崎",
+      "shortName": "Dボル川崎",
+      "chain": "D.Bouldering",
+      "area": "kanagawa-saitama",
+      "prefecture": "神奈川県",
+      "address": "神奈川県川崎市川崎区駅前本町8 川崎DICE 7F",
+      "nearestStation": "JR川崎駅 東口・京急川崎駅 徒歩1分（アゼリア直結）",
+      "regularHours": {
+        "mon": { "open": "10:00", "close": "23:00" },
+        "tue": { "open": "10:00", "close": "23:00" },
+        "wed": { "open": "10:00", "close": "23:00" },
+        "thu": { "open": "10:00", "close": "23:00" },
+        "fri": { "open": "10:00", "close": "23:00" },
+        "sat": { "open": "11:00", "close": "21:00" },
+        "sun": { "open": "11:00", "close": "21:00" },
+        "holiday": { "open": "10:00", "close": "21:00" }
+      },
+      "notes": "JR川崎駅・京急川崎駅徒歩1分の川崎DICE 7Fで雨天でも快適アクセス。平日10:00-23:00（最終受付は閉店1時間前）。",
+      "links": {
+        "website": "https://www.d-b-c.jp/top/kawasaki/",
+        "scheduleUrl": "https://www.d-b-c.jp/top/kawasaki/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0+%E5%B7%9D%E5%B4%8E"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.5318,
+        "lng": 139.6991
+      }
     }
   ]
 }
