@@ -2775,13 +2775,13 @@
     },
     {
       "id": "everfree-higashinakano",
-      "name": "Everfree Climbing Gym（エバーフリー 東中野）",
-      "shortName": "Everfree東中野",
+      "name": "Everfree Climbing Gym（エバーフリー 四谷）",
+      "shortName": "Everfree四谷",
       "chain": "独立系",
       "area": "chuo-west",
       "prefecture": "東京都",
-      "address": "東京都中野区東中野4-4-5 東中野アパートメンツB1F",
-      "nearestStation": "東中野駅 徒歩3分",
+      "address": "東京都新宿区四谷2-1 四谷ビル1F",
+      "nearestStation": "四ツ谷駅 徒歩4分 / 四谷三丁目駅 徒歩6分",
       "regularHours": {
         "mon": {
           "open": "13:00",
@@ -2816,19 +2816,19 @@
           "close": "20:00"
         }
       },
-      "notes": "JR総武線・大江戸線 東中野駅から徒歩3分。平日23:00まで営業。",
+      "notes": "JR中央線・総武線・東京メトロ丸ノ内線/南北線 四ツ谷駅から徒歩4分。平日23:00まで営業。",
       "links": {
         "website": "https://everfree-climbing.com/",
         "scheduleUrl": "https://everfree-climbing.com/",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=Everfree+Climbing+Gym+%E6%9D%B1%E4%B8%AD%E9%87%8E"
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=Everfree+Climbing+Gym+%E5%9B%9B%E8%B0%B7"
       },
       "collector": {
         "adapter": "html-news",
         "feedUrl": "https://everfree-climbing.com/"
       },
       "coordinates": {
-        "lat": 35.7064,
-        "lng": 139.6837
+        "lat": 35.6865,
+        "lng": 139.7267
       }
     },
     {
@@ -2838,7 +2838,7 @@
       "chain": "独立系",
       "area": "tama",
       "prefecture": "東京都",
-      "address": "東京都昭島市東町5-11-11",
+      "address": "東京都昭島市東町3-4-11",
       "nearestStation": "西立川駅 徒歩10分",
       "regularHours": {
         "mon": null,
@@ -2882,8 +2882,8 @@
         "feedUrl": "https://camelopardalis-tokyo.com/"
       },
       "coordinates": {
-        "lat": 35.7042,
-        "lng": 139.3895
+        "lat": 35.7004,
+        "lng": 139.393
       }
     },
     {
@@ -2948,8 +2948,8 @@
       "chain": "D.Bouldering",
       "area": "kanagawa-saitama",
       "prefecture": "神奈川県",
-      "address": "神奈川県厚木市中町2-2-1 本厚木ミロード2 7F",
-      "nearestStation": "本厚木駅 徒歩2分",
+      "address": "神奈川県厚木市中町2-12-15 アミューあつぎ2F",
+      "nearestStation": "本厚木駅 東口徒歩5分",
       "regularHours": {
         "mon": {
           "open": "10:00",
@@ -2984,18 +2984,18 @@
           "close": "20:00"
         }
       },
-      "notes": "小田急線 本厚木駅直結ミロード2内。キッズエリア充実。",
+      "notes": "小田急線 本厚木駅東口徒歩5分・アミューあつぎ2F。キッズエリア充実。",
       "links": {
-        "website": "https://www.d-b-c.jp/honatsugi/",
-        "scheduleUrl": "https://www.d-b-c.jp/honatsugi/",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0+%E6%9C%AC%E5%8E%9A%E6%9C%A8"
+        "website": "https://www.d-b-c.jp/top/honatsugi/",
+        "scheduleUrl": "https://www.d-b-c.jp/top/honatsugi/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0+%E6%9C%AC%E5%8E%9A%E6%9C%A8+%E3%82%A2%E3%83%9F%E3%83%A5%E3%83%BC%E3%81%82%E3%81%A4%E3%81%8E"
       },
       "collector": {
         "adapter": "manual-only"
       },
       "coordinates": {
-        "lat": 35.4394,
-        "lng": 139.3646
+        "lat": 35.4425,
+        "lng": 139.3657
       }
     },
     {
@@ -3005,8 +3005,8 @@
       "chain": "D.Bouldering",
       "area": "kanagawa-saitama",
       "prefecture": "千葉県",
-      "address": "千葉県船橋市本町1-3-1 Faceビル",
-      "nearestStation": "船橋駅 徒歩2分 / 京成船橋駅 徒歩1分",
+      "address": "千葉県船橋市山手1-1-8 イオンモール船橋2F",
+      "nearestStation": "新船橋駅 徒歩1分（東武アーバンパークライン）",
       "regularHours": {
         "mon": {
           "open": "10:00",
@@ -3041,18 +3041,18 @@
           "close": "21:00"
         }
       },
-      "notes": "JR総武線 船橋駅・京成船橋駅からペデストリアンデッキ直結。",
+      "notes": "東武アーバンパークライン 新船橋駅すぐ・イオンモール船橋2F。",
       "links": {
-        "website": "https://www.d-b-c.jp/funabashi/",
-        "scheduleUrl": "https://www.d-b-c.jp/funabashi/",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%97%E3%83%A9%E3%82%B9+%E8%88%B9%E6%A9%8B"
+        "website": "https://www.d-b-c.jp/top/funabashi/",
+        "scheduleUrl": "https://www.d-b-c.jp/top/funabashi/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%97%E3%83%A9%E3%82%B9+%E8%88%B9%E6%A9%8B+%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E8%88%B9%E6%A9%8B"
       },
       "collector": {
         "adapter": "manual-only"
       },
       "coordinates": {
-        "lat": 35.7014,
-        "lng": 139.9854
+        "lat": 35.7118,
+        "lng": 139.9789
       }
     },
     {
@@ -3178,10 +3178,7 @@
       "address": "千葉県松戸市二ツ木1782-4",
       "nearestStation": "新松戸駅 徒歩14分 / 馬橋駅 徒歩12分",
       "regularHours": {
-        "mon": {
-          "open": "13:00",
-          "close": "23:00"
-        },
+        "mon": null,
         "tue": {
           "open": "13:00",
           "close": "23:00"
@@ -3211,7 +3208,7 @@
           "close": "22:00"
         }
       },
-      "notes": "平日・土曜23:00まで営業 / 駐車場完備・本格リード＆ボルダー施設",
+      "notes": "月曜定休（月曜が祝日・振替休日の場合は営業） / 火〜土23:00まで営業 / 駐車場完備・本格リード＆ボルダー施設",
       "links": {
         "website": "https://q-roche.com/",
         "scheduleUrl": "https://q-roche.com/",

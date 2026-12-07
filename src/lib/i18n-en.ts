@@ -334,10 +334,10 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enHighlight: 'Famous outdoor competition-size speed & lead climbing tower plus indoor bouldering.',
   },
   'everfree-higashinakano': {
-    enName: 'Everfree Climbing Gym Higashi-Nakano',
-    enStation: '3 min walk from Higashi-Nakano Sta. (JR Sobu / Oedo Line)',
+    enName: 'Everfree Climbing Gym Yotsuya',
+    enStation: '4 min walk from Yotsuya Sta. (JR Chuo / Sobu / Marunouchi / Namboku Line)',
     enPrefecture: 'Tokyo',
-    enHighlight: 'Welcoming independent bouldering gym just two stops from Shinjuku, open until 11 PM on weekdays.',
+    enHighlight: 'Welcoming independent bouldering gym in Yotsuya (Shinjuku-ku), open until 11 PM on weekdays.',
   },
   'camelopardalis-nishitachikawa': {
     enName: 'Camelopardalis Climbing Gym Nishi-Tachikawa',
@@ -353,15 +353,15 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'dbouldering-honatsugi': {
     enName: 'D.Bouldering Hon-Atsugi',
-    enStation: '2 min walk from Hon-Atsugi Sta. (Odakyu Line, Mylord 2 7F)',
+    enStation: '5 min walk from Hon-Atsugi Sta. East Exit (Odakyu Line, Amyu Atsugi 2F)',
     enPrefecture: 'Kanagawa',
-    enHighlight: 'Bright station-connected Kanagawa bouldering hall inside Mylord 2 with beginner and family-friendly circuits.',
+    enHighlight: 'Bright Kanagawa bouldering hall inside Amyu Atsugi 2F with beginner and family-friendly circuits.',
   },
   'dbouldering-funabashi': {
     enName: 'D.Bouldering Plus Funabashi',
-    enStation: '2 min walk from Funabashi Sta. / 1 min from Keisei-Funabashi Sta.',
+    enStation: '1 min walk from Shin-Funabashi Sta. (Tobu Urban Park Line, AEON Mall Funabashi 2F)',
     enPrefecture: 'Chiba',
-    enHighlight: 'Direct station-deck access in Funabashi offering clean modern boulder walls and extended weekend hours.',
+    enHighlight: 'Modern bouldering gym inside AEON Mall Funabashi 2F right next to Shin-Funabashi Station with parking and family-friendly walls.',
   },
   'rockcraft-kawagoe': {
     enName: 'Rock Craft Kawagoe',
@@ -379,7 +379,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enName: 'Climbing Park Quartier Roche Matsudo',
     enStation: '12 min walk from Mabashi Sta. / 14 min from Shin-Matsudo Sta.',
     enPrefecture: 'Chiba',
-    enHighlight: 'Late-night Chiba lead and bouldering park open until 11 PM Mon-Sat with sprawling walls and parking.',
+    enHighlight: 'Late-night Chiba lead and bouldering park open until 11 PM Tue-Sat (closed non-holiday Mondays) with sprawling walls and parking.',
   },
   'runout-nishikokubunji': {
     enName: 'Climbing Gym RUNOUT Nishi-Kokubunji',

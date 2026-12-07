@@ -171,12 +171,12 @@ export const EXTRA_EN_GUIDES: EnGuide[] = [
       'Shopping for La Sportiva, Scarpa, Unparallel, Evolv, or Japanese climbing brands (Heavy, Tokio, organic chalk) in Tokyo? Discover the top climbing gear shops—Calafate, B-PUMP Pro Shop, Kamoshika, and Ishii Sports—plus tax-free shopping tips.',
     badge: 'Gear & Shopping',
     readingMinutes: 5,
-    updatedAt: '2026-12-04',
+    updatedAt: '2026-12-07',
     keywords: ['buy climbing shoes Tokyo', 'Tokyo climbing gear shop', 'Calafate Tokyo climbing'],
     keyTakeaways: [
-      'Japan’s favorable exchange rate plus 10% tax-free shopping (for foreign passport holders spending ¥5,000+) often makes Tokyo a great place to buy climbing shoes and Japanese apparel.',
+      'Japan’s favorable exchange rate plus tax-free refunds (under the Nov 2026 refund-at-departure system for eligible visitors spending ¥5,000+ before tax) often makes Tokyo a great place to buy climbing shoes and Japanese apparel.',
       'Calafate (Mejiro) and the B-PUMP TOKYO Akihabara Pro Shop carry the deepest specialty bouldering shoe selections in Tokyo.',
-      'Bring your passport when gear shopping, and expect stock for EU 44+ (28.5 cm+) to sell out faster than smaller sizes.',
+      'Bring your physical passport when gear shopping, and expect stock for EU 44+ (28.5 cm+) to sell out faster than smaller sizes.',
     ],
     sections: [
       {
@@ -187,7 +187,7 @@ export const EXTRA_EN_GUIDES: EnGuide[] = [
           'Calafate (Mejiro Station, 1 stop from Ikebukuro): Legendary specialty climbing store with an encyclopedic wall of shoes, ropes, crash pads, and expert fitting staff.',
           'B-PUMP TOKYO Akihabara Pro Shop (1F): Massive inventory of performance bouldering shoes (La Sportiva, Scarpa, Unparallel, Tenaya), brushes, Japanese chalk, and exclusive Tokyo climbing tees.',
           'Kamoshika Sports (Takadanobaba): Classic Japanese alpine & rock climbing shop right near NOBOROCK Takadanobaba—great for trad/multipitch gear and outdoor essentials.',
-          'Ishii Sports / L-Breath (Shinjuku & Ochanomizu): Huge multi-floor outdoor department stores with instant passport tax-free counters.',
+          'Ishii Sports / L-Breath (Shinjuku & Ochanomizu): Huge multi-floor outdoor department stores with participating tax-free shopping counters.',
         ],
       },
       {
@@ -203,14 +203,14 @@ export const EXTRA_EN_GUIDES: EnGuide[] = [
       },
       {
         id: 'tax-free-sizing',
-        heading: 'Sizing & Tax-Free Shopping Checklist',
-        body: 'Japanese shoe sizing uses centimeters (cm) alongside EU sizes, and staff always ask you to wear thin try-on socks. If you plan to use duty-free (免税) checkout at eligible stores, present your physical passport (not a photo) at the register before paying.',
+        heading: 'Sizing & Tax-Free Shopping Checklist (Nov 2026 Refund System)',
+        body: 'Japanese shoe sizing uses centimeters (cm) alongside EU sizes, and staff always ask you to wear thin try-on socks. Eligible visitors pay the tax-inclusive price at participating shops. To receive a refund, get customs confirmation when leaving Japan within 90 days of purchase. The usual minimum is ¥5,000 before tax at the same shop on the same day. Present your physical passport (not a photo) at checkout; special sealed packaging for consumables has been abolished under the November 1, 2026 rules.',
       },
     ],
     faqs: [
       {
         q: 'Can I climb right after buying shoes at B-PUMP Akihabara?',
-        a: 'Yes! Because the B-PUMP TOKYO Pro Shop is inside the gym building, you can try on shoes, buy them, and immediately break them in upstairs (note: tax-free sealed consumables cannot be opened in Japan, whereas shoes/non-consumables follow current Japan tax-free rules—ask at checkout).',
+        a: 'Yes! Because the B-PUMP TOKYO Pro Shop is inside the gym building, you can try on shoes, buy them, and climb upstairs. If you plan to claim a tax-free refund at departure, remember that tax-free items are intended to be taken out of Japan and verified by customs within 90 days of purchase—check eligibility at the register.',
       },
       {
         q: 'Do Tokyo climbing shops carry large shoe sizes (EU 45 / US 11.5+)?',
