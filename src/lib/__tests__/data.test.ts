@@ -2,9 +2,9 @@ import { describe, it, expect } from 'vitest';
 import { loadDataset } from '../data';
 
 describe('data integrity', () => {
-  it('loads and validates all 60 configured Tokyo & nearby gyms with unique IDs', () => {
+  it('loads and validates all 65 configured Tokyo & nearby gyms with unique IDs', () => {
     const dataset = loadDataset();
-    expect(dataset.gyms.length).toBeGreaterThanOrEqual(60);
+    expect(dataset.gyms.length).toBeGreaterThanOrEqual(65);
 
     const ids = new Set(dataset.gyms.map((g) => g.id));
     expect(ids.size).toBe(dataset.gyms.length);
@@ -59,6 +59,11 @@ describe('data integrity', () => {
       'energy-kashiwa',
       'energy-urawa',
       'greenarrow-shinkoiwa',
+      'spider-azabujuban',
+      'js-ebisu',
+      'dbouldering-nishihachioji',
+      'zero-saitama',
+      'greenarrow-myoden',
     ];
     for (const id of requiredIds) {
       expect(ids.has(id), `Expected gym ${id} to be present`).toBe(true);
@@ -184,5 +189,12 @@ describe('data integrity', () => {
 
     // カメロパルダリス: 昭島市東町3-4-11
     expect(byId.get('camelopardalis-nishitachikawa')?.address).toContain('昭島市東町3-4-11');
+
+    // ZEROさいたま: 月曜定休（祝日営業）
+    expect(byId.get('zero-saitama')?.regularHours.mon).toBeNull();
+    expect(byId.get('zero-saitama')?.regularHours.holiday).toEqual({
+      open: '10:00',
+      close: '21:00',
+    });
   });
 });
