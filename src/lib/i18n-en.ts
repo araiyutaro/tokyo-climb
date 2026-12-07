@@ -411,6 +411,36 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enPrefecture: 'Tokyo',
     enHighlight: 'Spacious warehouse-style East Tokyo bouldering park open daily with varied wall angles and beginner circuits.',
   },
+  'spider-azabujuban': {
+    enName: 'Climbing Gym SPIDER Azabu-Juban',
+    enStation: '5 min walk from Azabu-Juban Sta. Exit 1 (Namboku / Oedo Line)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Central Minato-ku boutique bouldering gym near Roppongi with early 6 AM Saturday sessions and technical walls.',
+  },
+  'js-ebisu': {
+    enName: 'J&S Bouldering Gym Ebisu',
+    enStation: '3 min walk from Ebisu Sta. East Exit (JR Yamanote / Hibiya Line)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Convenient central Tokyo bouldering gym steps from Ebisu Station, open late until 11:30 PM on weekdays.',
+  },
+  'dbouldering-nishihachioji': {
+    enName: 'D.Bouldering Plus Nishi-Hachioji',
+    enStation: '3 min walk from Nishi-Hachioji Sta. South Exit (JR Chuo Line)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'Western Tokyo D.Bouldering hall right off JR Chuo Line with bright beginner circuits and daily 10 AM-11 PM access.',
+  },
+  'zero-saitama': {
+    enName: 'Climbing Gym ZERO Saitama',
+    enStation: '10 min walk from Shiku Sta. (New Shuttle) / Free parking available',
+    enPrefecture: 'Saitama',
+    enHighlight: 'Large Saitama bouldering mainstay open until 11 PM Tue-Fri (closed non-holiday Mondays) with creative wall angles.',
+  },
+  'greenarrow-myoden': {
+    enName: 'Green Arrow Bouldering Park Ichikawa Myoden',
+    enStation: '2 min walk from Myoden Sta. (Tokyo Metro Tozai Line)',
+    enPrefecture: 'Chiba',
+    enHighlight: 'Station-front Chiba bouldering park directly on the Tozai Line, open year-round with friendly circuits.',
+  },
 };
 
 export function getEnGymProfile(gym: Gym): EnGymProfile {

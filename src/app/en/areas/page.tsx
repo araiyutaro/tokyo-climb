@@ -11,7 +11,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = {
   title: 'Tokyo Bouldering Gyms by Neighborhood (7 Areas) | Tokyo Climb EN',
   description:
-    'Browse 60 Tokyo, Yokohama, Saitama & Chiba bouldering gyms by neighborhood—Shinjuku/Shibuya, Ogikubo/Kichijoji, Akihabara/East Tokyo, Ikebukuro, Minato/Shinagawa, Tama, and Suburbs.',
+    'Browse 65 Tokyo, Yokohama, Saitama & Chiba bouldering gyms by neighborhood—Shinjuku/Shibuya, Ogikubo/Kichijoji, Akihabara/East Tokyo, Ikebukuro, Minato/Shinagawa, Tama, and Suburbs.',
   alternates: {
     canonical: '/en/areas',
     languages: {
