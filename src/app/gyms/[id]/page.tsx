@@ -4,12 +4,17 @@ import { notFound } from 'next/navigation';
 import {
   AlertTriangle,
   ArrowLeft,
+  BookOpen,
   CalendarClock,
   CalendarPlus,
+  CheckCircle2,
   Clock,
+  Compass,
   ExternalLink,
   Globe,
+  HelpCircle,
   History,
+  Info,
   MapPin,
   Mountain,
   Navigation,
@@ -28,6 +33,7 @@ import { buildGoogleCalendarUrl } from '@/lib/calendar-export';
 import { getActivePromotions, loadPromotions } from '@/lib/promotions';
 import { buildBreadcrumbJsonLd, buildGymShareText } from '@/lib/seo';
 import { findNearbyGyms, getSiteUrl } from '@/lib/site';
+import { buildGymFaqs, getGymEditorialProfile } from '@/lib/gym-profiles';
 import {
   AREA_LABEL_MAP,
   DAY_LABEL_JA,
@@ -41,6 +47,7 @@ import {
 import { AdSlot } from '@/components/AdSlot';
 import { NativePromoCard } from '@/components/NativePromoCard';
 import { ShareButton } from '@/components/ShareButton';
+import { SiteFooter } from '@/components/SiteFooter';
 
 export const revalidate = 300;
 
@@ -67,8 +74,9 @@ export async function generateMetadata({
   }
 
   const areaLabel = AREA_LABEL_MAP[gym.area];
-  const title = `${gym.name}の営業時間・ホールド替え・アクセス | Tokyo Climb`;
-  const description = `${gym.name}（${gym.nearestStation}・${areaLabel}）の今日の営業時間、通常営業時間、最終ホールド替え日、今後のホールド替え・臨時休業スケジュール、周辺ボルダリングジム情報をまとめて確認できます。`;
+  const profile = getGymEditorialProfile(gym);
+  const title = `${gym.name}の営業時間・特徴・ホールド替え・アクセス | Tokyo Climb`;
+  const description = `${gym.name}（${gym.nearestStation}・${areaLabel}）の特徴や壁の傾向、今日の営業時間、今後のホールド替え・臨時休業予定、訪問時のポイントを解説。${profile.wallHighlights.join('／')}。`;
 
   return {
     title,
@@ -117,6 +125,9 @@ export default async function GymDetailPage({
       ? dataset.gyms.filter((g) => g.chain === gym.chain && g.id !== gym.id)
       : [];
 
+  const profile = getGymEditorialProfile(gym);
+  const gymFaqs = buildGymFaqs(gym, profile);
+
   const siteUrl = getSiteUrl();
   const detailPromos = getActivePromotions(loadPromotions(), 'detail', jst.dateStr);
   const detailPromo = detailPromos.length > 0 ? detailPromos[0] : null;
@@ -132,6 +143,7 @@ export default async function GymDetailPage({
     '@context': 'https://schema.org',
     '@type': 'SportsActivityLocation',
     name: gym.name,
+    description: profile.summary,
     url: `${siteUrl}/gyms/${gym.id}`,
     sameAs: [gym.links.website, gym.links.instagram, gym.links.x].filter(Boolean),
     address: {
@@ -151,6 +163,16 @@ export default async function GymDetailPage({
       : {}),
   };
 
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: gymFaqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  };
+
   return (
     <div className="min-h-screen bg-slate-50 pb-16 dark:bg-slate-950">
       <script
@@ -160,6 +182,10 @@ export default async function GymDetailPage({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
       <header className="sticky top-0 z-20 border-b border-slate-200/80 bg-white/92 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/90">
@@ -183,7 +209,7 @@ export default async function GymDetailPage({
               href="/"
               className="inline-flex items-center gap-1.5 text-sm font-extrabold text-slate-900 dark:text-white"
             >
-              <Mountain className="h-4 w-4" />
+              <Mountain className="h-4 w-4 text-teal-600" />
               Tokyo Climb
             </Link>
           </div>
@@ -227,6 +253,38 @@ export default async function GymDetailPage({
             <MapPin className="h-4 w-4 shrink-0 text-slate-400" />
             {gym.nearestStation}（{gym.address}）
           </p>
+
+          {/* Editorial Overview */}
+          <section className="mt-4 rounded-2xl border border-teal-100 bg-teal-50/40 p-4 dark:border-teal-900/50 dark:bg-teal-950/20">
+            <h2 className="flex items-center gap-1.5 text-xs font-extrabold text-teal-900 dark:text-teal-300 sm:text-sm">
+              <Compass className="h-4 w-4 text-teal-600 dark:text-teal-400" />
+              {gym.name}の特徴・クライマー目線のガイド
+            </h2>
+            <p className="mt-2 text-xs leading-relaxed text-slate-700 dark:text-slate-200 sm:text-sm">
+              {profile.summary}
+            </p>
+            <div className="mt-3 flex flex-wrap gap-1.5">
+              {profile.wallHighlights.map((hl) => (
+                <span
+                  key={hl}
+                  className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-1 text-[11px] font-bold text-slate-800 ring-1 ring-teal-200/80 dark:bg-slate-900 dark:text-slate-200 dark:ring-teal-800/70"
+                >
+                  <CheckCircle2 className="h-3 w-3 text-teal-600 dark:text-teal-400" />
+                  {hl}
+                </span>
+              ))}
+            </div>
+            <div className="mt-3 grid grid-cols-1 gap-2.5 border-t border-teal-100/90 pt-3 text-xs dark:border-teal-900/50 sm:grid-cols-2">
+              <div>
+                <p className="font-extrabold text-slate-900 dark:text-white">こんなクライマーにおすすめ</p>
+                <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-300">{profile.bestFor}</p>
+              </div>
+              <div>
+                <p className="font-extrabold text-slate-900 dark:text-white">行く前のチェック＆攻略ポイント</p>
+                <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-300">{profile.visitTips}</p>
+              </div>
+            </div>
+          </section>
 
           {/* Today Status */}
           <div className="mt-5 rounded-2xl bg-slate-50 p-4 ring-1 ring-slate-200/70 dark:bg-slate-800/70 dark:ring-slate-700/70">
@@ -287,10 +345,10 @@ export default async function GymDetailPage({
           <section className="mt-5">
             <h2 className="flex items-center gap-1.5 text-sm font-extrabold text-slate-900 dark:text-white">
               <History className="h-4 w-4 text-teal-600 dark:text-teal-400" />
-              最終ホールド替え情報
+              最終ホールド替え情報・セット傾向
             </h2>
             <div
-              className={`mt-2 rounded-2xl p-4 text-xs ${
+              className={`mt-2 rounded-2xl p-4 text-xs leading-relaxed ${
                 dayStatus.lastHoldChange && dayStatus.lastHoldChange.daysAgo <= 7
                   ? 'bg-teal-50 text-teal-950 ring-1 ring-teal-200 dark:bg-teal-950/60 dark:text-teal-100 dark:ring-teal-800'
                   : 'bg-slate-50 text-slate-700 ring-1 ring-slate-200/70 dark:bg-slate-800/60 dark:text-slate-300 dark:ring-slate-700/70'
@@ -322,9 +380,12 @@ export default async function GymDetailPage({
                   )}
                 </div>
               ) : (
-                <p className="text-slate-600 dark:text-slate-400">
-                  直近のホールド替え履歴は未登録です。最新のセット情報は下記の公式サイトや Instagram をご確認ください。
-                </p>
+                <div className="space-y-1.5">
+                  <p className="font-bold text-slate-800 dark:text-slate-200">
+                    ホールド替え・スケジュール確認のポイント
+                  </p>
+                  <p className="text-slate-600 dark:text-slate-300">{profile.resetPattern}</p>
+                </div>
               )}
             </div>
           </section>
@@ -336,9 +397,12 @@ export default async function GymDetailPage({
               今後のホールド替え・休業・イベント予定（60日先まで · {upcoming60.length}件）
             </h2>
             {upcoming60.length === 0 ? (
-              <p className="mt-2 rounded-2xl bg-slate-50 p-4 text-xs text-slate-600 dark:bg-slate-800/60 dark:text-slate-400">
-                現在、60日先までに登録されているホールド替え・臨時休業予定はありません。
-              </p>
+              <div className="mt-2 flex items-start gap-2 rounded-2xl bg-slate-50 p-4 text-xs leading-relaxed text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">
+                <Info className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
+                <p>
+                  現在、自動取得されている60日先までの全面休業・ホールド替え予定は検出されていません。Instagramストーリー限定の当日貸切や突発的な時間変更に備え、出発前に下記「公式サイト／Instagram」もあわせてご確認ください。
+                </p>
+              </div>
             ) : (
               <div className="mt-2.5 space-y-2.5">
                 {upcoming60.map((ev) => {
@@ -468,13 +532,63 @@ export default async function GymDetailPage({
           </section>
         </article>
 
+        {/* Gym-specific FAQ */}
+        <section className="rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6">
+          <h2 className="flex items-center gap-2 text-base font-extrabold text-slate-900 dark:text-white">
+            <HelpCircle className="h-5 w-5 text-teal-600" />
+            {gym.name}に関するよくある質問（FAQ）
+          </h2>
+          <div className="mt-3.5 space-y-2.5">
+            {gymFaqs.map((faq) => (
+              <div
+                key={faq.question}
+                className="rounded-2xl bg-slate-50 p-4 text-xs leading-relaxed dark:bg-slate-800/60"
+              >
+                <h3 className="font-extrabold text-slate-900 dark:text-white">Q. {faq.question}</h3>
+                <p className="mt-1.5 text-slate-600 dark:text-slate-300">A. {faq.answer}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Helpful Climbing Guides */}
+        <section className="rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6">
+          <h2 className="flex items-center gap-2 text-base font-extrabold text-slate-900 dark:text-white">
+            <BookOpen className="h-4.5 w-4.5 text-teal-600" />
+            初めて行く前に役立つボルダリング解説ガイド
+          </h2>
+          <div className="mt-3 grid grid-cols-1 gap-2.5 text-xs sm:grid-cols-3">
+            <Link
+              href="/tips/bouldering-first-time-guide"
+              className="rounded-2xl border border-slate-200/80 bg-slate-50/70 p-3.5 hover:border-teal-400 hover:bg-white dark:border-slate-800 dark:bg-slate-800/40"
+            >
+              <span className="text-[10px] font-bold text-teal-700 dark:text-teal-400">初回入門</span>
+              <p className="mt-1 font-extrabold text-slate-900 dark:text-white">持ち物・服装・初回料金相場</p>
+            </Link>
+            <Link
+              href="/tips/climbing-gym-etiquette"
+              className="rounded-2xl border border-slate-200/80 bg-slate-50/70 p-3.5 hover:border-teal-400 hover:bg-white dark:border-slate-800 dark:bg-slate-800/40"
+            >
+              <span className="text-[10px] font-bold text-teal-700 dark:text-teal-400">安全・マナー</span>
+              <p className="mt-1 font-extrabold text-slate-900 dark:text-white">落下範囲・順番・チョークのマナー</p>
+            </Link>
+            <Link
+              href="/tips/hold-change-strategy"
+              className="rounded-2xl border border-slate-200/80 bg-slate-50/70 p-3.5 hover:border-teal-400 hover:bg-white dark:border-slate-800 dark:bg-slate-800/40"
+            >
+              <span className="text-[10px] font-bold text-teal-700 dark:text-teal-400">ジム活用術</span>
+              <p className="mt-1 font-extrabold text-slate-900 dark:text-white">ホールド替え前後の楽しみ方</p>
+            </Link>
+          </div>
+        </section>
+
         {/* Native PR / Gear Card (hidden until affiliate/sponsor URL is set in data/promotions.json) */}
         <NativePromoCard item={detailPromo} />
 
         {/* Manual CLS-safe AdSense Slot (hidden until NEXT_PUBLIC_ADSENSE_* env vars are set) */}
         <AdSlot variant="detail" />
 
-        {/* Nearby Gyms (great fallback when closed for hold-change + SEO internal links) */}
+        {/* Nearby Gyms */}
         {nearbyGyms.length > 0 && (
           <section className="rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6">
             <h2 className="text-base font-extrabold text-slate-900 dark:text-white">
@@ -527,20 +641,7 @@ export default async function GymDetailPage({
           </section>
         )}
 
-        {/* Footer nav */}
-        <footer className="flex flex-wrap items-center justify-between gap-3 pt-2 text-xs text-slate-500 dark:text-slate-400">
-          <Link href="/" className="font-bold text-slate-700 hover:underline dark:text-slate-300">
-            ← Tokyo Climb トップ（リアルタイム営業一覧・マップ）
-          </Link>
-          <div className="flex items-center gap-4">
-            <Link href="/about" className="hover:underline">
-              このサイトについて
-            </Link>
-            <Link href="/privacy" className="hover:underline">
-              プライバシーポリシー
-            </Link>
-          </div>
-        </footer>
+        <SiteFooter maxWidthClass="max-w-4xl" />
       </main>
     </div>
   );

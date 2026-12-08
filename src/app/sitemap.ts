@@ -89,6 +89,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.5,
     },
     {
+      url: `${siteUrl}/contact`,
+      lastModified: validLastMod,
+      changeFrequency: 'monthly',
+      priority: 0.5,
+    },
+    {
       url: `${siteUrl}/privacy`,
       lastModified: validLastMod,
       changeFrequency: 'monthly',

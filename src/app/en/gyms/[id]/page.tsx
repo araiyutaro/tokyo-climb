@@ -4,7 +4,9 @@ import { notFound } from 'next/navigation';
 import {
   AlertTriangle,
   ArrowLeft,
+  BookOpen,
   CalendarClock,
+  CheckCircle2,
   Clock,
   ExternalLink,
   Globe,
@@ -31,6 +33,7 @@ import {
 } from '@/lib/i18n-en';
 import { formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
+import { SiteFooter } from '@/components/SiteFooter';
 
 export const revalidate = 300;
 
@@ -96,6 +99,10 @@ export default async function EnglishGymDetailPage({
   const upcoming = getUpcomingEventsForGym(gym.id, jst.dateStr, dataset.events, 60);
   const nearbyGyms = findNearbyGyms(gym, dataset.gyms, 4);
 
+  const closedEnDays = (['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'] as const)
+    .filter((d) => gym.regularHours[d] === null)
+    .map((d) => EN_DAY_LABELS[d]);
+
   const siteUrl = getSiteUrl();
   const structuredData = buildEnGymJsonLd(gym, siteUrl);
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(siteUrl, [
@@ -149,9 +156,12 @@ export default async function EnglishGymDetailPage({
               <span className={`h-2 w-2 rounded-full ${statusMeta.dotClass}`} />
               {statusMeta.label}
             </span>
-            <span className="rounded-full bg-slate-100 px-3 py-1 text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+            <Link
+              href={`/en/areas/${gym.area}`}
+              className="rounded-full bg-slate-100 px-3 py-1 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300"
+            >
               {EN_AREA_LABELS[gym.area]}
-            </span>
+            </Link>
             {profile.touristPick && (
               <span className="rounded-full bg-amber-100 px-3 py-1 text-amber-900 dark:bg-amber-950/70 dark:text-amber-300">
                 ★ Top Visitor Pick
@@ -164,7 +174,7 @@ export default async function EnglishGymDetailPage({
               {profile.enName}
             </h1>
             <p className="mt-1 text-xs font-semibold text-slate-500 dark:text-slate-400">
-              Japanese Name: {gym.name}
+              Japanese Name: {gym.name} · {profile.enPrefecture}
             </p>
           </div>
 
@@ -180,6 +190,11 @@ export default async function EnglishGymDetailPage({
               <p className="mt-1 flex items-center gap-1.5 text-lg font-black text-slate-900 dark:text-white">
                 <Clock className="h-4.5 w-4.5 text-amber-600" />
                 {dayStatus.effectiveHours ? formatTimeRange(dayStatus.effectiveHours) : statusMeta.label}
+              </p>
+              <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
+                {closedEnDays.length > 0
+                  ? `Regular closed day: ${closedEnDays.join(', ')} (often open on national holidays).`
+                  : 'Generally open daily (check official feed for occasional reset closures).'}
               </p>
             </div>
             <div className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/70">
@@ -229,6 +244,57 @@ export default async function EnglishGymDetailPage({
           </div>
         </article>
 
+        {/* Visitor Practical Checklist */}
+        <section className="space-y-3 rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6">
+          <h2 className="flex items-center gap-2 text-sm font-black text-slate-900 dark:text-white">
+            <BookOpen className="h-4.5 w-4.5 text-amber-600" />
+            Practical Visitor Guide for {profile.enName}
+          </h2>
+          <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+            Planning a drop-in session at {profile.enName} in {EN_AREA_LABELS[gym.area]}? Japanese climbing gyms operate smoothly for solo travelers and visiting climbers once you know a few local norms:
+          </p>
+          <ul className="space-y-2 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+              <span>
+                <strong>Registration &amp; Fees:</strong> Expect a one-time registration fee (typically ¥1,000–¥2,200) plus a day pass (¥2,000–¥2,700). Bring a photo ID or passport, and carry some yen cash or an IC card (Suica/PASMO) as backup.
+              </span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+              <span>
+                <strong>Rental Gear &amp; Socks:</strong> Climbing shoes and chalk are widely available to rent at reception. Thin socks are required when wearing rental shoes.
+              </span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+              <span>
+                <strong>Local Etiquette &amp; Grades:</strong> Take off street shoes at the entrance, wear slippers (never climbing shoes) in restrooms, and note that Japanese Kyu/Dan grades (especially 4-Kyu / V2–V3 and up) often feel stiffer than North American or European gym grades.
+              </span>
+            </li>
+          </ul>
+          <div className="flex flex-wrap gap-2 pt-1 text-xs font-bold">
+            <Link
+              href="/en/guides/complete-guide-bouldering-tokyo"
+              className="rounded-xl bg-amber-50 px-3 py-2 text-amber-900 hover:bg-amber-100 dark:bg-amber-950/50 dark:text-amber-200"
+            >
+              Read: Complete Tokyo Bouldering Guide →
+            </Link>
+            <Link
+              href="/en/guides/tokyo-gym-etiquette-and-rental"
+              className="rounded-xl bg-slate-100 px-3 py-2 text-slate-800 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200"
+            >
+              Read: Etiquette &amp; Rental Gear Guide →
+            </Link>
+            <Link
+              href="/en/guides/japanese-climbing-grades-explained"
+              className="rounded-xl bg-slate-100 px-3 py-2 text-slate-800 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200"
+            >
+              Read: Kyu-to-V Grade Chart →
+            </Link>
+          </div>
+        </section>
+
         {/* Upcoming Resets / Closures */}
         <section className="rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
           <h2 className="flex items-center gap-1.5 text-sm font-black text-slate-900 dark:text-white">
@@ -236,8 +302,8 @@ export default async function EnglishGymDetailPage({
             Upcoming Hold Changes & Closures (Next 60 Days · {upcoming.length})
           </h2>
           {upcoming.length === 0 ? (
-            <p className="mt-2 rounded-xl bg-slate-50 p-3 text-xs text-slate-600 dark:bg-slate-800/60 dark:text-slate-400">
-              No scheduled full resets or special closures currently detected. Always double-check the gym&apos;s official Instagram or website before visiting.
+            <p className="mt-2 rounded-xl bg-slate-50 p-3 text-xs leading-relaxed text-slate-600 dark:bg-slate-800/60 dark:text-slate-400">
+              No scheduled full resets or special closures are currently detected in our automated feed. Because some Tokyo gyms announce partial wall closures or private bookings via Instagram Stories, we recommend checking {profile.enName}&apos;s official links above right before heading out.
             </p>
           ) : (
             <div className="mt-3 space-y-2">
@@ -293,9 +359,6 @@ export default async function EnglishGymDetailPage({
               );
             })}
           </div>
-          <p className="mt-3 text-[11px] text-slate-500 dark:text-slate-400">
-            First-time visitors typically pay a registration fee (¥1,000–¥2,200) + day pass (¥2,000–¥2,700). Rental climbing shoes & chalk are available at reception.
-          </p>
         </section>
 
         <AdSlot variant="detail" />
@@ -306,6 +369,9 @@ export default async function EnglishGymDetailPage({
             <h2 className="text-sm font-black text-slate-900 dark:text-white">
               Nearby Bouldering Gyms
             </h2>
+            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+              Handy backup options near {profile.enName} in case of a reset closure or busy evening session.
+            </p>
             <div className="mt-3 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               {nearbyGyms.map((near) => {
                 const nearProfile = getEnGymProfile(near.gym);
@@ -330,6 +396,8 @@ export default async function EnglishGymDetailPage({
             </div>
           </section>
         )}
+
+        <SiteFooter locale="en" maxWidthClass="max-w-4xl" />
       </main>
     </div>
   );

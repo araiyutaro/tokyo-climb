@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { loadDataset } from '@/lib/data';
 import { EnTokyoClimbApp } from '@/components/EnTokyoClimbApp';
+import { SiteFooter } from '@/components/SiteFooter';
 
 export const revalidate = 300;
 
@@ -28,10 +29,15 @@ export const metadata: Metadata = {
 export default function EnglishHomePage() {
   const dataset = loadDataset();
   return (
-    <EnTokyoClimbApp
-      gyms={dataset.gyms}
-      events={dataset.events}
-      initialNowIso={new Date().toISOString()}
-    />
+    <>
+      <EnTokyoClimbApp
+        gyms={dataset.gyms}
+        events={dataset.events}
+        initialNowIso={new Date().toISOString()}
+      />
+      <div className="bg-slate-50 px-4 pb-12 dark:bg-slate-950 sm:px-6">
+        <SiteFooter locale="en" maxWidthClass="max-w-6xl" />
+      </div>
+    </>
   );
 }

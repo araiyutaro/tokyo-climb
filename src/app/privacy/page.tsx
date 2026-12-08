@@ -1,11 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, Mountain, ShieldCheck } from 'lucide-react';
+import { SiteFooter } from '@/components/SiteFooter';
 
 export const metadata: Metadata = {
   title: 'プライバシーポリシー | Tokyo Climb',
   description:
     'Tokyo Climb における個人情報の取り扱い、Cookie・広告配信（Google AdSense）、位置情報（GPS）、ローカルストレージ、免責事項についてご案内します。',
+  alternates: { canonical: '/privacy' },
 };
 
 export default function PrivacyPolicyPage() {
@@ -21,7 +23,7 @@ export default function PrivacyPolicyPage() {
             トップへ戻る
           </Link>
           <Link href="/" className="inline-flex items-center gap-1.5 text-sm font-extrabold text-slate-900 dark:text-white">
-            <Mountain className="h-4 w-4" />
+            <Mountain className="h-4 w-4 text-teal-600" />
             Tokyo Climb
           </Link>
         </div>
@@ -37,7 +39,7 @@ export default function PrivacyPolicyPage() {
             プライバシーポリシー
           </h1>
           <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
-            最終更新日：2026年11月30日
+            最終更新日：2026年12月9日
           </p>
 
           <div className="mt-6 space-y-6 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
@@ -46,7 +48,7 @@ export default function PrivacyPolicyPage() {
                 1. 基本方針
               </h2>
               <p className="mt-2">
-                Tokyo Climb（以下「当サイト」）は、東京都内および近郊のボルダリングジムの営業時間・ホールド替え情報を提供するウェブサービスです。当サイトは利用者のプライバシーを尊重し、個人情報の保護に努めます。
+                Tokyo Climb（以下「当サイト」）は、東京都内および首都圏のボルダリングジムの営業時間・ホールド替え情報およびクライミングガイドを提供するウェブサービスです。当サイトは利用者のプライバシーを尊重し、個人情報の保護に努めます。
               </p>
             </section>
 
@@ -88,6 +90,15 @@ export default function PrivacyPolicyPage() {
                 </a>
                 からパーソナライズ広告を無効にできます。また、
                 <a
+                  href="https://www.aboutads.info/choices/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-indigo-700 underline dark:text-indigo-400"
+                >
+                  aboutads.info
+                </a>
+                から第三者配信事業者のパーソナライズ広告用 Cookie を無効にすることも可能です。詳細は
+                <a
                   href="https://policies.google.com/technologies/ads?hl=ja"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -95,7 +106,7 @@ export default function PrivacyPolicyPage() {
                 >
                   Google ポリシーと規約
                 </a>
-                もあわせてご確認ください。
+                をご確認ください。
               </p>
             </section>
 
@@ -141,19 +152,26 @@ export default function PrivacyPolicyPage() {
               </h2>
               <p className="mt-2">
                 当サイトのプライバシーポリシー、掲載情報の修正・削除依頼、または広告掲載に関するお問い合わせは、
-                <a
-                  href="https://github.com/araiyutaro/tokyo-climb/issues/new"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href="/contact"
                   className="font-semibold text-indigo-700 underline dark:text-indigo-400"
                 >
-                  GitHub Issues（お問い合わせ窓口）
+                  お問い合わせページ
+                </Link>
+                または専用窓口（
+                <a
+                  href="mailto:info@tokyo-climb.jp"
+                  className="font-semibold text-indigo-700 underline dark:text-indigo-400"
+                >
+                  info@tokyo-climb.jp
                 </a>
-                よりご連絡ください。
+                ）よりご連絡ください。
               </p>
             </section>
           </div>
         </article>
+
+        <SiteFooter maxWidthClass="max-w-3xl" />
       </main>
     </div>
   );

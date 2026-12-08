@@ -21,6 +21,7 @@ import {
 import { getClimbFeatureBySlug } from '@/lib/features';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
+import { SiteFooter } from '@/components/SiteFooter';
 
 export const revalidate = 3600;
 
@@ -205,6 +206,8 @@ export default async function ClimbTipDetailPage({
             </div>
           </section>
         )}
+
+        <SiteFooter maxWidthClass="max-w-3xl" />
       </main>
     </div>
   );

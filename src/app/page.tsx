@@ -89,6 +89,42 @@ export default function HomePage() {
               </p>
             </Link>
           </div>
+          <div className="mt-5 border-t border-slate-100 pt-5 dark:border-slate-800">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-sm font-black text-slate-900 dark:text-white">
+                人気のボルダリング完全ガイド（編集部書き下ろし）
+              </h3>
+              <Link href="/tips" className="text-xs font-bold text-teal-700 hover:underline dark:text-teal-400">
+                全16記事を見る →
+              </Link>
+            </div>
+            <div className="mt-3 grid grid-cols-1 gap-2.5 text-xs sm:grid-cols-2 lg:grid-cols-3">
+              <Link href="/tips/bouldering-first-time-guide" className="rounded-xl border border-slate-200/80 bg-slate-50/60 p-3 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-800/40">
+                <p className="font-extrabold text-slate-900 dark:text-white">初心者の持ち物・服装・初回料金相場</p>
+                <p className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">予約要否・空いている時間帯・当日の流れ</p>
+              </Link>
+              <Link href="/tips/bouldering-grades-explained" className="rounded-xl border border-slate-200/80 bg-slate-50/60 p-3 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-800/40">
+                <p className="font-extrabold text-slate-900 dark:text-white">グレード（8級〜初段）目安＆5級攻略</p>
+                <p className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">傾斜別コツとケガしない練習頻度</p>
+              </Link>
+              <Link href="/tips/climbing-gym-etiquette" className="rounded-xl border border-slate-200/80 bg-slate-50/60 p-3 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-800/40">
+                <p className="font-extrabold text-slate-900 dark:text-white">安全ルール＆ジムマナー完全版</p>
+                <p className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">落下範囲・トイレ・ブラッシング配慮</p>
+              </Link>
+              <Link href="/tips/hold-change-strategy" className="rounded-xl border border-slate-200/80 bg-slate-50/60 p-3 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-800/40">
+                <p className="font-extrabold text-slate-900 dark:text-white">ホールド替え前後の楽しみ方＆巡回術</p>
+                <p className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">新品フリクション狙いと休業回避</p>
+              </Link>
+              <Link href="/tips/first-climbing-shoes-guide" className="rounded-xl border border-slate-200/80 bg-slate-50/60 p-3 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-800/40">
+                <p className="font-extrabold text-slate-900 dark:text-white">初めてのマイシューズ選びガイド</p>
+                <p className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">試し履き4ポイント・予算・リソール目安</p>
+              </Link>
+              <Link href="/tips/chalk-and-skincare-tips" className="rounded-xl border border-slate-200/80 bg-slate-50/60 p-3 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-800/40">
+                <p className="font-extrabold text-slate-900 dark:text-white">液体vs粉チョーク＆指皮ケア・テーピング</p>
+                <p className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">都心ジム規制・マメ予防・保湿ルーティン</p>
+              </Link>
+            </div>
+          </div>
           <div className="mt-6 space-y-2.5 border-t border-slate-100 pt-5 dark:border-slate-800">
             <h3 className="text-sm font-black text-slate-900 dark:text-white">よくある質問（FAQ）</h3>
             {HOME_FAQS.map((f) => (

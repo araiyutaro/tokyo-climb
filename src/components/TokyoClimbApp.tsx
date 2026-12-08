@@ -616,7 +616,7 @@ export function TokyoClimbApp({
                   href="/about"
                   className="font-semibold text-slate-700 underline hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
                 >
-                  このサイトについて
+                  運営者・編集方針
                 </Link>
                 <Link
                   href="/privacy"
@@ -624,12 +624,12 @@ export function TokyoClimbApp({
                 >
                   プライバシーポリシー
                 </Link>
-                <a
-                  href="mailto:info@tokyo-climb.jp?subject=%5BTokyo%20Climb%5D%20%E6%8E%B2%E8%BC%89%E3%82%B8%E3%83%A0%E8%BF%BD%E5%8A%A0%E3%83%BB%E6%83%85%E5%A0%B1%E4%BF%AE%E6%AD%A3"
+                <Link
+                  href="/contact"
                   className="font-semibold text-slate-700 underline hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
                 >
-                  掲載ジム追加・情報修正 (info@tokyo-climb.jp)
-                </a>
+                  お問い合わせ・情報修正
+                </Link>
               </div>
             </div>
           </div>
