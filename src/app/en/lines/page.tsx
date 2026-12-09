@@ -7,8 +7,6 @@ import { filterGymsByRailLine, getRailLineBySlug } from '@/lib/lines';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 3600;
-
 export const metadata: Metadata = {
   title: 'Tokyo Bouldering Gyms by Train Line (JR Yamanote, Chuo, Sobu, Toyoko, Keio) | Tokyo Climb EN',
   description:

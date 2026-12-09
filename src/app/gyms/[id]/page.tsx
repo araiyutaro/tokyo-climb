@@ -49,7 +49,7 @@ import { NativePromoCard } from '@/components/NativePromoCard';
 import { ShareButton } from '@/components/ShareButton';
 import { SiteFooter } from '@/components/SiteFooter';
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 const WEEK_ORDER: DayKey[] = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun', 'holiday'];
 

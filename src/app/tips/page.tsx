@@ -6,8 +6,6 @@ import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { ClimbTipsExplorer } from '@/components/ClimbTipsExplorer';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 3600;
-
 export const metadata: Metadata = {
   title: 'ボルダリング初心者ガイド・Tips集 | Tokyo Climb',
   description:

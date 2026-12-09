@@ -27,7 +27,7 @@ import {
 } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: '東京ボルダリング ホールド替え速報・今後のセット予定まとめ | Tokyo Climb',

@@ -6,8 +6,6 @@ import { CLIMB_FEATURES, filterGymsByFeature } from '@/lib/features';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 3600;
-
 export const metadata: Metadata = {
   title: 'チェーン・条件別 東京ボルダリングジム特集まとめ | Tokyo Climb',
   description:

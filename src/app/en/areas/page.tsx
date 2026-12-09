@@ -6,8 +6,6 @@ import { EN_AREA_GUIDES } from '@/lib/en-areas';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 3600;
-
 export const metadata: Metadata = {
   title: 'Tokyo Bouldering Gyms by Neighborhood (7 Areas) | Tokyo Climb EN',
   description:

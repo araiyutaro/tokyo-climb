@@ -7,8 +7,6 @@ import { buildBreadcrumbJsonLd } from '@/lib/seo';
 import { getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 3600;
-
 export const metadata: Metadata = {
   title: '東京ボルダリング 定番ギア・消耗品ガイド（チョーク・ブラシ・ケア） | Tokyo Climb',
   description:

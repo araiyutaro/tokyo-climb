@@ -24,7 +24,7 @@ import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return EN_RAIL_LINES.map((l) => ({ line: l.slug }));

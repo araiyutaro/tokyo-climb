@@ -6,8 +6,6 @@ import { RAIL_LINES, filterGymsByRailLine } from '@/lib/lines';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 3600;
-
 export const metadata: Metadata = {
   title: '路線別 東京ボルダリングジム特集｜山手線・中央線・総武線・東横線・京王線・田園都市線 | Tokyo Climb',
   description:

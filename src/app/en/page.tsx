@@ -3,8 +3,6 @@ import { loadDataset } from '@/lib/data';
 import { EnTokyoClimbApp } from '@/components/EnTokyoClimbApp';
 import { SiteFooter } from '@/components/SiteFooter';
 
-export const revalidate = 300;
-
 export const metadata: Metadata = {
   title: 'Tokyo Bouldering Gym Guide (70 Gyms Live Hours & Resets) | Tokyo Climb',
   description:

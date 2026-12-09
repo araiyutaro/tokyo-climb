@@ -10,7 +10,7 @@ import { getSiteUrl } from '@/lib/site';
 import { formatDateJa, formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 export function generateStaticParams() {
   return AREA_OPTIONS.map((a) => ({ area: a.id }));

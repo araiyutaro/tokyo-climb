@@ -6,8 +6,6 @@ import { buildBreadcrumbJsonLd } from '@/lib/seo';
 import { getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 3600;
-
 export const metadata: Metadata = {
   title: 'Tokyo Bouldering Visitor Guides (Etiquette, Grades, Reviews & Itineraries) | Tokyo Climb EN',
   description:

@@ -8,7 +8,7 @@ import { getSiteUrl } from '@/lib/site';
 import { AREA_LABEL_MAP, formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: '東京の24時間営業・深夜営業ボルダリングジムまとめ | Tokyo Climb',

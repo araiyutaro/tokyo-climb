@@ -20,8 +20,6 @@ import {
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
 
-export const revalidate = 3600;
-
 export function generateStaticParams() {
   return CLIMB_FEATURES.map((f) => ({ slug: f.slug }));
 }

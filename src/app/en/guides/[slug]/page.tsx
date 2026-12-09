@@ -24,8 +24,6 @@ import { getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
 import { SiteFooter } from '@/components/SiteFooter';
 
-export const revalidate = 3600;
-
 export function generateStaticParams() {
   return getAllEnGuides().map((g) => ({ slug: g.slug }));
 }
