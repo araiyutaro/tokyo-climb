@@ -18,6 +18,7 @@ export function BottomTabBar({
   return (
     <nav
       aria-label="モバイルナビゲーション"
+      data-bottom-tab-bar
       className="pb-safe fixed inset-x-0 bottom-0 z-40 border-t border-slate-200/80 bg-white/92 backdrop-blur-xl dark:border-slate-800/90 dark:bg-slate-950/92 md:hidden"
     >
       <div className="mx-auto grid h-16 max-w-lg grid-cols-4 items-center px-2">

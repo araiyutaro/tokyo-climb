@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { GoogleAnalytics } from '@/components/GoogleAnalytics';
+import { LocaleSiteFooter } from '@/components/LocaleSiteFooter';
 import { PwaEnhancer } from '@/components/PwaEnhancer';
 import { getGaMeasurementId } from '@/lib/analytics';
 import { getAdSenseConfig, getSiteUrl } from '@/lib/site';
@@ -66,6 +67,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-slate-50 text-slate-900 transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100">
         {children}
+        <LocaleSiteFooter />
         <PwaEnhancer />
         <GoogleAnalytics measurementId={gaId} />
       </body>

@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, CalendarClock, CheckCircle2, Mail, MapPin, Mountain, RefreshCw, ShieldCheck, UserCheck } from 'lucide-react';
 import { loadDataset } from '@/lib/data';
-import { SiteFooter } from '@/components/SiteFooter';
 
 export const metadata: Metadata = {
   title: 'このサイトについて・運営者情報と編集方針 | Tokyo Climb',
@@ -170,8 +169,6 @@ export default function AboutPage() {
             </div>
           </section>
         </article>
-
-        <SiteFooter maxWidthClass="max-w-3xl" />
       </main>
     </div>
   );

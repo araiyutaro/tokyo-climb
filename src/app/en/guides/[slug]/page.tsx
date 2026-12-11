@@ -22,7 +22,6 @@ import { EN_AREA_LABELS, getEnGymProfile } from '@/lib/i18n-en';
 import { buildBreadcrumbJsonLd } from '@/lib/seo';
 import { getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
-import { SiteFooter } from '@/components/SiteFooter';
 
 export function generateStaticParams() {
   return getAllEnGuides().map((g) => ({ slug: g.slug }));
@@ -220,8 +219,6 @@ export default async function EnglishGuideDetailPage({
             ))}
           </div>
         </section>
-
-        <SiteFooter locale="en" maxWidthClass="max-w-4xl" />
       </main>
     </div>
   );

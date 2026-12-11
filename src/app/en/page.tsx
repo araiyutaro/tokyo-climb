@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { loadDataset } from '@/lib/data';
 import { EnTokyoClimbApp } from '@/components/EnTokyoClimbApp';
-import { SiteFooter } from '@/components/SiteFooter';
 
 export const metadata: Metadata = {
   title: 'Tokyo Bouldering Gym Guide (66 Gyms Live Hours & Resets) | Tokyo Climb',
@@ -34,7 +33,6 @@ export default function EnglishHomePage() {
         initialNowIso={new Date().toISOString()}
       />
       <div className="bg-slate-50 px-4 pb-12 dark:bg-slate-950 sm:px-6">
-        <SiteFooter locale="en" maxWidthClass="max-w-6xl" />
       </div>
     </>
   );

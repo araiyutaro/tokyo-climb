@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, Mountain, ShieldCheck } from 'lucide-react';
-import { SiteFooter } from '@/components/SiteFooter';
 
 export const metadata: Metadata = {
   title: 'プライバシーポリシー | Tokyo Climb',
@@ -170,8 +169,6 @@ export default function PrivacyPolicyPage() {
             </section>
           </div>
         </article>
-
-        <SiteFooter maxWidthClass="max-w-3xl" />
       </main>
     </div>
   );

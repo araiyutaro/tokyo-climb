@@ -276,7 +276,7 @@ export function TokyoClimbApp({
       : undefined;
 
   return (
-    <div className="climb-canvas min-h-screen pb-24 transition-colors duration-200 md:pb-16">
+    <div className="climb-canvas min-h-screen pb-8 transition-colors duration-200 md:pb-16">
       {/* Sticky Top Header */}
       <header className="pt-safe sticky top-0 z-30 border-b border-stone-200/80 bg-white/88 backdrop-blur-xl dark:border-zinc-800/90 dark:bg-zinc-950/88">
         <div className="mx-auto max-w-7xl px-4 py-2.5 sm:px-6 md:py-3">

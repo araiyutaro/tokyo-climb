@@ -47,7 +47,6 @@ import {
 import { AdSlot } from '@/components/AdSlot';
 import { NativePromoCard } from '@/components/NativePromoCard';
 import { ShareButton } from '@/components/ShareButton';
-import { SiteFooter } from '@/components/SiteFooter';
 
 export const revalidate = 86400;
 
@@ -640,8 +639,6 @@ export default async function GymDetailPage({
             </div>
           </section>
         )}
-
-        <SiteFooter maxWidthClass="max-w-4xl" />
       </main>
     </div>
   );

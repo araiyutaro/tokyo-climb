@@ -33,7 +33,6 @@ import {
 } from '@/lib/i18n-en';
 import { formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
-import { SiteFooter } from '@/components/SiteFooter';
 
 export const revalidate = 86400;
 
@@ -396,8 +395,6 @@ export default async function EnglishGymDetailPage({
             </div>
           </section>
         )}
-
-        <SiteFooter locale="en" maxWidthClass="max-w-4xl" />
       </main>
     </div>
   );

@@ -91,3 +91,10 @@ body {
     opacity: 1;
   }
 }
+
+/* 画面下に固定されたタブバーがあるページでは、共通フッターが隠れないよう余白を足す */
+@media (max-width: 767px) {
+  body:has([data-bottom-tab-bar]) [data-site-footer] {
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom));
+  }
+}

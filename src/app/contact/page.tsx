@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle2, Clock, Mail, Mountain, ShieldCheck } from 'lucide-react';
-import { SiteFooter } from '@/components/SiteFooter';
 
 export const metadata: Metadata = {
   title: 'お問い合わせ・情報修正リクエスト | Tokyo Climb',
@@ -137,8 +136,6 @@ export default function ContactPage() {
             </p>
           </section>
         </article>
-
-        <SiteFooter maxWidthClass="max-w-3xl" />
       </main>
     </div>
   );

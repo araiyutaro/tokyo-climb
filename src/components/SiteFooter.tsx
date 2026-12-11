@@ -6,10 +6,10 @@ interface SiteFooterProps {
   maxWidthClass?: string;
 }
 
-export function SiteFooter({ locale = 'ja', maxWidthClass = 'max-w-4xl' }: SiteFooterProps) {
+export function SiteFooter({ locale = 'ja', maxWidthClass = 'max-w-5xl' }: SiteFooterProps) {
   if (locale === 'en') {
     return (
-      <footer className="mt-10 border-t border-slate-200/80 pt-6 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+      <footer data-site-footer className="border-t border-slate-200/80 px-4 pb-10 pt-6 text-xs sm:px-6 text-slate-500 dark:border-slate-800 dark:text-slate-400">
         <div className={`mx-auto flex ${maxWidthClass} flex-col gap-3 sm:flex-row sm:items-center sm:justify-between`}>
           <div className="space-y-1">
             <Link
@@ -46,7 +46,7 @@ export function SiteFooter({ locale = 'ja', maxWidthClass = 'max-w-4xl' }: SiteF
   }
 
   return (
-    <footer className="mt-10 border-t border-slate-200/80 pt-6 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
+    <footer data-site-footer className="border-t border-slate-200/80 px-4 pb-10 pt-6 text-xs sm:px-6 text-slate-500 dark:border-slate-800 dark:text-slate-400">
       <div className={`mx-auto flex ${maxWidthClass} flex-col gap-3 sm:flex-row sm:items-center sm:justify-between`}>
         <div className="space-y-1">
           <Link
