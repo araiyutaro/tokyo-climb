@@ -78,4 +78,22 @@ describe('tokyo-climb X auto-post formatter (OAuth 2.0 & PPU $0.015 mode)', () =
     expect(containsAutoLinkedUrl(t2)).toBe(false);
     expect(computeXWeightedLength(t2)).toBeLessThanOrEqual(280);
   });
+
+  it('writes the gym count from the dataset instead of a fixed number', () => {
+    const holdChange = {
+      id: 'ev-count',
+      gymId: 'bpump-ogikubo',
+      type: 'hold_change_full' as const,
+      title: '全面ホールド替え',
+      startDate: '2026-12-03',
+      endDate: '2026-12-04',
+      source: { url: 'https://pump-climbing.com/', label: '公式', confidence: 'verified' as const, fetchedAt: '2026-12-01T00:00:00Z' },
+    };
+    const subset = gyms.slice(0, 12);
+
+    expect(buildHoldChangeDigestTweet(gyms, [holdChange], '2026-12-01')).toContain(`全${gyms.length}ジム`);
+    expect(buildHoldChangeDigestTweet(subset, [holdChange], '2026-12-01')).toContain('全12ジム');
+    expect(buildEnglishGymSpotlightTweet(gyms, '2026-12-01')).toContain(`${gyms.length}-gym English guide`);
+    expect(buildEnglishGymSpotlightTweet(subset, '2026-12-01')).toContain('12-gym English guide');
+  });
 });
