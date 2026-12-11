@@ -54,7 +54,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'pump2-kawasaki': {
     enName: 'PUMP2 Kawasaki',
-    enStation: '8 min walk from Nakanoshima Sta. (JR Nambu Line)',
+    enStation: '10 min walk from Nakanoshima Sta. (JR Nambu Line)',
     enPrefecture: 'Kanagawa',
     enHighlight: 'Massive lead climbing and bouldering complex with tall rope walls and serious training boards.',
   },
@@ -124,7 +124,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'dbouldering-hachioji': {
     enName: 'D.Bouldering Hachioji OPA',
-    enStation: 'Direct access from Hachioji Sta. South Exit (OPA 5F)',
+    enStation: 'Direct access from Hachioji Sta. South Exit (OPA 6F)',
     enPrefecture: 'Tokyo',
     enHighlight: 'Connected directly to Hachioji station inside OPA mall — ideal on rainy days.',
   },
@@ -138,7 +138,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enName: 'D.Bouldering Yokohama',
     enStation: '5 min walk from Yokohama Sta. West Exit',
     enPrefecture: 'Kanagawa',
-    enHighlight: 'Modern climbing gym inside Hamabowl EAS shopping complex near Yokohama station.',
+    enHighlight: 'Modern climbing gym in the Hamabowl Building near Yokohama station.',
   },
   'westrock-chofu': {
     enName: 'WEST ROCK Chofu',
