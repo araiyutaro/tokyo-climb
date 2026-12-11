@@ -2,14 +2,19 @@ import { describe, it, expect } from 'vitest';
 import { loadDataset } from '../data';
 
 describe('data integrity', () => {
-  it('loads and validates all 70 configured Tokyo & nearby gyms with unique IDs', () => {
+  it('loads and validates all 66 configured Tokyo & nearby gyms with unique IDs', () => {
     const dataset = loadDataset();
-    expect(dataset.gyms.length).toBeGreaterThanOrEqual(70);
+    expect(dataset.gyms.length).toBe(66);
 
     const ids = new Set(dataset.gyms.map((g) => g.id));
     expect(ids.size).toBe(dataset.gyms.length);
+    // Permanently closed gyms must stay excluded
     expect(ids.has('boulcom-shinjuku')).toBe(false);
     expect(ids.has('dogwood-chofu')).toBe(false);
+    expect(ids.has('apex-yotsuya')).toBe(false);
+    expect(ids.has('js-ebisu')).toBe(false);
+    expect(ids.has('greenarrow-shinkoiwa')).toBe(false);
+    expect(ids.has('greenarrow-myoden')).toBe(false);
 
     // Ensure key user-requested and newly added gyms are present
     const requiredIds = [
@@ -58,13 +63,9 @@ describe('data integrity', () => {
       'maboo-musashimurayama',
       'energy-kashiwa',
       'energy-urawa',
-      'greenarrow-shinkoiwa',
       'spider-azabujuban',
-      'js-ebisu',
       'dbouldering-nishihachioji',
       'zero-saitama',
-      'greenarrow-myoden',
-      'apex-yotsuya',
       'bum-yokohama',
       'nose-machida',
       'dbouldering-kasukabe',
@@ -202,11 +203,32 @@ describe('data integrity', () => {
       close: '21:00',
     });
 
-    // NOSE町田: 月曜定休（祝日営業）
+    // NOSE町田: 火〜金 16:00-23:00 / 土日祝 10:00-22:00 / 月曜定休（祝日営業）
     expect(byId.get('nose-machida')?.regularHours.mon).toBeNull();
+    expect(byId.get('nose-machida')?.regularHours.tue).toEqual({ open: '16:00', close: '23:00' });
     expect(byId.get('nose-machida')?.regularHours.holiday).toEqual({
       open: '10:00',
-      close: '21:00',
+      close: '22:00',
     });
+
+    // エナジー柏: 新公式URL & 月〜金 10:30-23:00 / 土日祝 10:00-21:00（第2金曜定休）
+    expect(byId.get('energy-kashiwa')?.regularHours.mon).toEqual({ open: '10:30', close: '23:00' });
+    expect(byId.get('energy-kashiwa')?.links.website).toBe('https://nrg-climbing.jp/kashiwa/');
+
+    // 公式サイト照合済みの住所修正リグレッション防止
+    expect(byId.get('noborock-takadanobaba')?.address).toContain('高田馬場4-9-9');
+    expect(byId.get('noborock-ikebukuro')?.address).toContain('西池袋5-13-12');
+    expect(byId.get('noborock-machida')?.address).toContain('原町田6-13-21');
+    expect(byId.get('dbouldering-tachikawa')?.address).toContain('柴崎町2-12-24');
+    expect(byId.get('dbouldering-tamachi')?.address).toContain('芝5-33-11');
+    expect(byId.get('basecamp-shinjuku')?.address).toContain('西新宿7-3-1');
+    expect(byId.get('basecamp-higashimurayama')?.address).toContain('本町2-7-1');
+    expect(byId.get('basecamp-shinbashi')?.address).toContain('西新橋2-39-3');
+    expect(byId.get('basecamp-kinshicho')?.address).toContain('江東区毛利2-10-12');
+    expect(byId.get('quail-nerima')?.address).toContain('早宮2-26-19');
+    expect(byId.get('quail-nerima')?.nearestStation).toContain('平和台');
+    expect(byId.get('girigiri-nishitokyo')?.address).toContain('西原町5-2-1');
+    expect(byId.get('nextgen-niiza')?.address).toContain('野火止3-13-26');
+    expect(byId.get('boulcom-kawasaki')?.address).toContain('南幸町2-19');
   });
 });

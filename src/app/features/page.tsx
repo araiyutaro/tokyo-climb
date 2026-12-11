@@ -9,7 +9,7 @@ import { AdSlot } from '@/components/AdSlot';
 export const metadata: Metadata = {
   title: 'チェーン・条件別 東京ボルダリングジム特集まとめ | Tokyo Climb',
   description:
-    '駅チカ（徒歩5分以内）・B-PUMP・NOBOROCK・ロッキー・Base Camp・D.Bouldering・独立系名店まで、全70店舗から目的別・チェーン別に東京のボルダリングジムを比較できます。',
+    '駅チカ（徒歩5分以内）・B-PUMP・NOBOROCK・ロッキー・Base Camp・D.Bouldering・独立系名店まで、全66店舗から目的別・チェーン別に東京のボルダリングジムを比較できます。',
   alternates: { canonical: '/features' },
 };
 

@@ -8,7 +8,7 @@ const takadanobabaGym: Gym = {
   chain: 'NOBOROCK',
   area: 'shinjuku-shibuya',
   prefecture: '東京都',
-  address: '東京都新宿区高田馬場1-26-12',
+  address: '東京都新宿区高田馬場4-9-9 早稲田予備校13時ホール1F',
   nearestStation: '高田馬場駅 徒歩4分',
   regularHours: {
     mon: { open: '10:00', close: '22:45' },

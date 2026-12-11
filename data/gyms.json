@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:23:23.025643Z",
+  "updatedAt": "2026-12-11",
   "gyms": [
     {
       "id": "bpump-ogikubo",
@@ -475,7 +475,7 @@
       "chain": "NOBOROCK",
       "area": "ikebukuro-north",
       "prefecture": "東京都",
-      "address": "東京都豊島区西池袋3-29-14 池袋E・AビルB1F",
+      "address": "東京都豊島区西池袋5-13-12 MKビルB1F",
       "nearestStation": "池袋駅 西口C2出口 徒歩3分",
       "regularHours": {
         "mon": {
@@ -523,8 +523,8 @@
         "storeKeyword": "池袋"
       },
       "coordinates": {
-        "lat": 35.7305,
-        "lng": 139.7082
+        "lat": 35.7327,
+        "lng": 139.7042
       }
     },
     {
@@ -534,8 +534,8 @@
       "chain": "NOBOROCK",
       "area": "shinjuku-shibuya",
       "prefecture": "東京都",
-      "address": "東京都新宿区高田馬場1-26-12",
-      "nearestStation": "高田馬場駅 徒歩4分",
+      "address": "東京都新宿区高田馬場4-9-9 早稲田予備校13時ホール1F",
+      "nearestStation": "高田馬場駅 戸山口徒歩2分 / 早稲田口徒歩3分",
       "regularHours": {
         "mon": {
           "open": "10:00",
@@ -583,7 +583,7 @@
       },
       "coordinates": {
         "lat": 35.7124,
-        "lng": 139.7048
+        "lng": 139.7019
       }
     },
     {
@@ -593,7 +593,7 @@
       "chain": "NOBOROCK",
       "area": "tama",
       "prefecture": "東京都",
-      "address": "東京都町田市原町田6-15-16 コマヤビルB1F",
+      "address": "東京都町田市原町田6-13-21 町田アミックスビル3F",
       "nearestStation": "小田急町田駅 徒歩1分 / JR町田駅 徒歩5分",
       "regularHours": {
         "mon": {
@@ -641,8 +641,8 @@
         "storeKeyword": "町田"
       },
       "coordinates": {
-        "lat": 35.5435,
-        "lng": 139.4465
+        "lat": 35.5432,
+        "lng": 139.4455
       }
     },
     {
@@ -709,8 +709,8 @@
       "chain": "D.Bouldering",
       "area": "tama",
       "prefecture": "東京都",
-      "address": "東京都立川市曙町2-42-1 パークアベニュー4F",
-      "nearestStation": "立川駅 北口 徒歩5分",
+      "address": "東京都立川市柴崎町2-12-24 エム・ケー立川南ビル5F",
+      "nearestStation": "立川駅 南口 徒歩5分",
       "regularHours": {
         "mon": {
           "open": "15:00",
@@ -758,8 +758,8 @@
         "feedUrl": "https://www.d-b-c.jp/top/tachikawa/"
       },
       "coordinates": {
-        "lat": 35.7007,
-        "lng": 139.4139
+        "lat": 35.6952,
+        "lng": 139.4106
       }
     },
     {
@@ -828,8 +828,8 @@
       "chain": "D.Bouldering",
       "area": "minato-shinagawa",
       "prefecture": "東京都",
-      "address": "東京都港区芝浦3-12-2 やまとビルB1F",
-      "nearestStation": "田町駅 芝浦口 徒歩4分",
+      "address": "東京都港区芝5-33-11 田町タワー3F",
+      "nearestStation": "三田駅 直結 / 田町駅 三田口（西口）徒歩2分",
       "regularHours": {
         "mon": {
           "open": "07:00",
@@ -876,8 +876,8 @@
         "feedUrl": "https://www.d-b-c.jp/top/tamachi/"
       },
       "coordinates": {
-        "lat": 35.6443,
-        "lng": 139.7495
+        "lat": 35.6476,
+        "lng": 139.7478
       }
     },
     {
@@ -1066,7 +1066,7 @@
       "chain": "Base Camp",
       "area": "shinjuku-shibuya",
       "prefecture": "東京都",
-      "address": "東京都新宿区西新宿7-4-7 イマス浜田ビルB1F",
+      "address": "東京都新宿区西新宿7-3-1 三光パークビルB1F",
       "nearestStation": "西武新宿駅 徒歩3分 / JR新宿駅 徒歩5分",
       "regularHours": {
         "mon": {
@@ -1113,8 +1113,8 @@
         "feedUrl": "https://b-camp.jp/shinjuku/feed/"
       },
       "coordinates": {
-        "lat": 35.6943,
-        "lng": 139.6984
+        "lat": 35.6946,
+        "lng": 139.6987
       }
     },
     {
@@ -1124,7 +1124,7 @@
       "chain": "Base Camp",
       "area": "tama",
       "prefecture": "東京都",
-      "address": "東京都東村山市本町2-3-77",
+      "address": "東京都東村山市本町2-7-1",
       "nearestStation": "東村山駅 徒歩4分",
       "regularHours": {
         "mon": {
@@ -1171,8 +1171,8 @@
         "feedUrl": "https://b-camp.jp/higashimurayama/feed/"
       },
       "coordinates": {
-        "lat": 35.7623,
-        "lng": 139.4682
+        "lat": 35.7598,
+        "lng": 139.4673
       }
     },
     {
@@ -1246,8 +1246,8 @@
       "chain": "Base Camp",
       "area": "minato-shinagawa",
       "prefecture": "東京都",
-      "address": "東京都港区新橋4-31-3 第3名和ビルB1F",
-      "nearestStation": "新橋駅 徒歩8分 / 内幸町駅・御成門駅 徒歩5分",
+      "address": "東京都港区西新橋2-39-3 SVAX西新橋ビルディングB1F",
+      "nearestStation": "内幸町駅・御成門駅 徒歩5分 / 新橋駅 徒歩7〜8分",
       "regularHours": {
         "mon": {
           "open": "10:00",
@@ -1282,7 +1282,7 @@
           "close": "21:00"
         }
       },
-      "notes": "2027年7月25日（土）をもって閉店予定（それまでは通常営業）",
+      "notes": "新橋・内幸町・御成門から徒歩圏の都心ボルダー施設。※ビル建替えのため2027年7月25日（土）をもって閉店予定（それまで通常営業）。",
       "links": {
         "website": "https://b-camp.jp/shinbashi/",
         "scheduleUrl": "https://b-camp.jp/shinbashi/",
@@ -1294,8 +1294,8 @@
         "feedUrl": "https://b-camp.jp/shinbashi/feed/"
       },
       "coordinates": {
-        "lat": 35.6634,
-        "lng": 139.7538
+        "lat": 35.6647,
+        "lng": 139.7518
       }
     },
     {
@@ -1305,8 +1305,8 @@
       "chain": "Base Camp",
       "area": "akiba-east",
       "prefecture": "東京都",
-      "address": "東京都墨田区江東橋5-3-13",
-      "nearestStation": "住吉駅 徒歩5分 / 錦糸町駅 徒歩6分",
+      "address": "東京都江東区毛利2-10-12",
+      "nearestStation": "住吉駅 徒歩5分 / 錦糸町駅 徒歩6〜7分",
       "regularHours": {
         "mon": {
           "open": "12:00",
@@ -1358,7 +1358,7 @@
         "sourceUrl": "https://b-camp.jp/kinshicho/"
       },
       "coordinates": {
-        "lat": 35.6929,
+        "lat": 35.6915,
         "lng": 139.8147
       }
     },
@@ -1369,8 +1369,8 @@
       "chain": "独立系",
       "area": "ikebukuro-north",
       "prefecture": "東京都",
-      "address": "東京都練馬区高松5-8-20 J.CITY 1F",
-      "nearestStation": "光が丘駅 / 練馬高野台駅",
+      "address": "東京都練馬区早宮2-26-19",
+      "nearestStation": "東京メトロ有楽町線・副都心線 平和台駅 徒歩6分",
       "regularHours": {
         "mon": {
           "open": "13:00",
@@ -1416,8 +1416,8 @@
         "feedUrl": "http://quail-climbing.com/"
       },
       "coordinates": {
-        "lat": 35.7568,
-        "lng": 139.6291
+        "lat": 35.7546,
+        "lng": 139.654
       }
     },
     {
@@ -1427,8 +1427,8 @@
       "chain": "独立系",
       "area": "chuo-west",
       "prefecture": "東京都",
-      "address": "東京都西東京市芝久保町4-4-4",
-      "nearestStation": "田無駅 / 花小金井駅",
+      "address": "東京都西東京市西原町5-2-1",
+      "nearestStation": "西武新宿線 田無駅 徒歩15分",
       "regularHours": {
         "mon": {
           "open": "14:00",
@@ -1474,8 +1474,8 @@
         "feedUrl": "https://climbing-girigiri.com/feed/"
       },
       "coordinates": {
-        "lat": 35.7304,
-        "lng": 139.5276
+        "lat": 35.7385,
+        "lng": 139.5341
       }
     },
     {
@@ -1485,8 +1485,8 @@
       "chain": "独立系",
       "area": "kanagawa-saitama",
       "prefecture": "埼玉県",
-      "address": "埼玉県新座市野火止8-15-6",
-      "nearestStation": "新座駅 / 志木駅",
+      "address": "埼玉県新座市野火止3-13-26",
+      "nearestStation": "JR武蔵野線 新座駅 徒歩14〜18分",
       "regularHours": {
         "mon": {
           "open": "13:00",
@@ -1533,8 +1533,8 @@
         "feedUrl": "https://www.nextgen-bouldering.com/"
       },
       "coordinates": {
-        "lat": 35.8058,
-        "lng": 139.5582
+        "lat": 35.7966,
+        "lng": 139.5637
       }
     },
     {
@@ -2607,7 +2607,7 @@
       "chain": "BOULCOM",
       "area": "kanagawa-saitama",
       "prefecture": "神奈川県",
-      "address": "神奈川県川崎市幸区南幸町2-19-1 1F",
+      "address": "神奈川県川崎市幸区南幸町2-19 八洲ビル1F",
       "nearestStation": "川崎駅 徒歩5分（ラゾーナ川崎そば）",
       "regularHours": {
         "mon": {
@@ -3320,8 +3320,8 @@
       },
       "notes": "火曜定休（祝日の場合は営業・翌平日休） / 東京粉末運営・最終受付22:30",
       "links": {
-        "website": "http://www.maboo.jp/",
-        "scheduleUrl": "http://www.maboo.jp/",
+        "website": "https://www.instagram.com/maboo.insta/",
+        "scheduleUrl": "https://www.instagram.com/maboo.insta/",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=MABOO+%E6%AD%A6%E8%94%B5%E6%9D%91%E5%B1%B1"
       },
       "collector": {
@@ -3342,40 +3342,43 @@
       "address": "千葉県柏市明原1-2-4 カプリコーンビル",
       "nearestStation": "柏駅 西口徒歩4分",
       "regularHours": {
-        "mon": null,
+        "mon": {
+          "open": "10:30",
+          "close": "23:00"
+        },
         "tue": {
-          "open": "14:00",
+          "open": "10:30",
           "close": "23:00"
         },
         "wed": {
-          "open": "14:00",
+          "open": "10:30",
           "close": "23:00"
         },
         "thu": {
-          "open": "14:00",
+          "open": "10:30",
           "close": "23:00"
         },
         "fri": {
-          "open": "14:00",
+          "open": "10:30",
           "close": "23:00"
         },
         "sat": {
-          "open": "12:00",
+          "open": "10:00",
           "close": "21:00"
         },
         "sun": {
-          "open": "12:00",
+          "open": "10:00",
           "close": "21:00"
         },
         "holiday": {
-          "open": "12:00",
+          "open": "10:00",
           "close": "21:00"
         }
       },
-      "notes": "月曜定休（祝日の場合は営業） / 柏駅西口すぐの老舗ボルダー",
+      "notes": "柏駅西口徒歩4分の老舗ボルダリングジム。平日10:30〜23:00・土日祝10:00〜21:00営業（毎月第2金曜日がマンスリーセット定休）。",
       "links": {
-        "website": "https://www.energy-climbing.co.jp/",
-        "scheduleUrl": "https://www.energy-climbing.co.jp/",
+        "website": "https://nrg-climbing.jp/kashiwa/",
+        "scheduleUrl": "https://nrg-climbing.jp/kashiwa/",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0+%E6%9F%8F"
       },
       "collector": {
@@ -3443,63 +3446,6 @@
       }
     },
     {
-      "id": "greenarrow-shinkoiwa",
-      "name": "グリーンアロー クライミングパーク 新小岩",
-      "shortName": "グリーンアロー 新小岩",
-      "chain": "グリーンアロー",
-      "area": "akiba-east",
-      "prefecture": "東京都",
-      "address": "東京都江戸川区中央4-15-13",
-      "nearestStation": "新小岩駅 徒歩10分",
-      "regularHours": {
-        "mon": {
-          "open": "13:00",
-          "close": "22:00"
-        },
-        "tue": {
-          "open": "13:00",
-          "close": "22:00"
-        },
-        "wed": {
-          "open": "13:00",
-          "close": "22:00"
-        },
-        "thu": {
-          "open": "13:00",
-          "close": "22:00"
-        },
-        "fri": {
-          "open": "13:00",
-          "close": "22:00"
-        },
-        "sat": {
-          "open": "11:00",
-          "close": "20:00"
-        },
-        "sun": {
-          "open": "11:00",
-          "close": "20:00"
-        },
-        "holiday": {
-          "open": "11:00",
-          "close": "20:00"
-        }
-      },
-      "notes": "年中無休（ホールド替え・年末年始除く） / 大型倉庫型の広大なボルダー空間",
-      "links": {
-        "website": "http://www.green-arrow.jp/",
-        "scheduleUrl": "http://www.green-arrow.jp/",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%AD%E3%83%BC+%E6%96%B0%E5%B0%8F%E5%B2%A9"
-      },
-      "collector": {
-        "adapter": "manual-only"
-      },
-      "coordinates": {
-        "lat": 35.7103,
-        "lng": 139.8657
-      }
-    },
-    {
       "id": "spider-azabujuban",
       "name": "クライミングジム SPIDER（スパイダー 麻布十番）",
       "shortName": "SPIDER麻布十番",
@@ -3509,14 +3455,38 @@
       "address": "東京都港区南麻布1-3-16 岩崎ビル1F",
       "nearestStation": "麻布十番駅 1番出口徒歩5分",
       "regularHours": {
-        "mon": { "open": "14:00", "close": "22:00" },
-        "tue": { "open": "14:00", "close": "22:00" },
-        "wed": { "open": "18:00", "close": "23:00" },
-        "thu": { "open": "14:00", "close": "22:00" },
-        "fri": { "open": "14:00", "close": "22:00" },
-        "sat": { "open": "06:00", "close": "19:00" },
-        "sun": { "open": "10:00", "close": "19:00" },
-        "holiday": { "open": "10:00", "close": "19:00" }
+        "mon": {
+          "open": "14:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "14:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "18:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "14:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "14:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "19:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "19:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "19:00"
+        }
       },
       "notes": "麻布十番駅徒歩5分。曜日により営業時間が異なるため訪問前に公式カレンダー確認推奨（不定休）。",
       "links": {
@@ -3533,39 +3503,6 @@
       }
     },
     {
-      "id": "js-ebisu",
-      "name": "J&S ボルダリングジム 恵比寿",
-      "shortName": "J&S恵比寿",
-      "chain": "J&S",
-      "area": "shinjuku-shibuya",
-      "prefecture": "東京都",
-      "address": "東京都渋谷区東3-20-2 KIビルB1F",
-      "nearestStation": "恵比寿駅 東口徒歩3分",
-      "regularHours": {
-        "mon": { "open": "15:00", "close": "23:30" },
-        "tue": { "open": "15:00", "close": "23:30" },
-        "wed": { "open": "15:00", "close": "23:30" },
-        "thu": { "open": "15:00", "close": "23:30" },
-        "fri": { "open": "15:00", "close": "23:30" },
-        "sat": { "open": "10:00", "close": "21:00" },
-        "sun": { "open": "10:00", "close": "21:00" },
-        "holiday": { "open": "10:00", "close": "21:00" }
-      },
-      "notes": "JR・日比谷線 恵比寿駅徒歩3分。平日23:30まで営業で仕事帰りに便利（不定休・公式SNS確認推奨）。",
-      "links": {
-        "website": "https://www.js-bouldering.com/",
-        "scheduleUrl": "https://www.js-bouldering.com/",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=J%26S+%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0+%E6%81%B5%E6%AF%94%E5%AF%BF"
-      },
-      "collector": {
-        "adapter": "manual-only"
-      },
-      "coordinates": {
-        "lat": 35.6476,
-        "lng": 139.7116
-      }
-    },
-    {
       "id": "dbouldering-nishihachioji",
       "name": "Dボルダリングプラス 西八王子",
       "shortName": "Dボル西八王子",
@@ -3575,14 +3512,38 @@
       "address": "東京都八王子市散田町3-17-11 NSビルB1F",
       "nearestStation": "JR中央線 西八王子駅 南口徒歩3分",
       "regularHours": {
-        "mon": { "open": "10:00", "close": "23:00" },
-        "tue": { "open": "10:00", "close": "23:00" },
-        "wed": { "open": "10:00", "close": "23:00" },
-        "thu": { "open": "10:00", "close": "23:00" },
-        "fri": { "open": "10:00", "close": "23:00" },
-        "sat": { "open": "10:00", "close": "23:00" },
-        "sun": { "open": "10:00", "close": "23:00" },
-        "holiday": { "open": "10:00", "close": "23:00" }
+        "mon": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "23:00"
+        }
       },
       "notes": "JR中央線 西八王子駅徒歩3分・年中無休。会員は10:00-23:00利用可（ビジター受付時間は公式サイト要確認）。",
       "links": {
@@ -3609,13 +3570,34 @@
       "nearestStation": "ニューシャトル 志久駅 徒歩10分（駐車場完備）",
       "regularHours": {
         "mon": null,
-        "tue": { "open": "12:00", "close": "23:00" },
-        "wed": { "open": "12:00", "close": "23:00" },
-        "thu": { "open": "12:00", "close": "23:00" },
-        "fri": { "open": "12:00", "close": "23:00" },
-        "sat": { "open": "10:00", "close": "21:00" },
-        "sun": { "open": "10:00", "close": "21:00" },
-        "holiday": { "open": "10:00", "close": "21:00" }
+        "tue": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "21:00"
+        }
       },
       "notes": "月曜定休（祝日の場合は営業・臨時休は公式要確認） / 平日23:00まで営業・駐車場完備の埼玉大型ジム",
       "links": {
@@ -3633,72 +3615,6 @@
       }
     },
     {
-      "id": "greenarrow-myoden",
-      "name": "グリーンアロー ボルダリングパーク 市川妙典",
-      "shortName": "グリーンアロー妙典",
-      "chain": "グリーンアロー",
-      "area": "kanagawa-saitama",
-      "prefecture": "千葉県",
-      "address": "千葉県市川市妙典3-4-6",
-      "nearestStation": "東京メトロ東西線 妙典駅 徒歩2分",
-      "regularHours": {
-        "mon": { "open": "13:00", "close": "22:00" },
-        "tue": { "open": "13:00", "close": "22:00" },
-        "wed": { "open": "13:00", "close": "22:00" },
-        "thu": { "open": "13:00", "close": "22:00" },
-        "fri": { "open": "13:00", "close": "22:00" },
-        "sat": { "open": "11:00", "close": "20:00" },
-        "sun": { "open": "11:00", "close": "20:00" },
-        "holiday": { "open": "11:00", "close": "20:00" }
-      },
-      "notes": "東京メトロ東西線 妙典駅徒歩2分・年中無休（年末年始・ホールド替え除く）。",
-      "links": {
-        "website": "https://www.green-arrow.jp/",
-        "scheduleUrl": "https://www.green-arrow.jp/",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%AD%E3%83%BC+%E5%B8%82%E5%B7%9D%E5%A6%99%E5%85%B8"
-      },
-      "collector": {
-        "adapter": "manual-only"
-      },
-      "coordinates": {
-        "lat": 35.6945,
-        "lng": 139.9231
-      }
-    },
-    {
-      "id": "apex-yotsuya",
-      "name": "APEX Climbing Gym（エイペックス 四谷三丁目）",
-      "shortName": "APEX四谷三丁目",
-      "chain": "APEX",
-      "area": "shinjuku-shibuya",
-      "prefecture": "東京都",
-      "address": "東京都新宿区四谷3-13-24 ミズキビル6F・7F",
-      "nearestStation": "東京メトロ丸ノ内線 四谷三丁目駅 徒歩1分",
-      "regularHours": {
-        "mon": { "open": "13:00", "close": "23:00" },
-        "tue": { "open": "13:00", "close": "23:00" },
-        "wed": { "open": "13:00", "close": "23:00" },
-        "thu": { "open": "13:00", "close": "23:00" },
-        "fri": { "open": "13:00", "close": "23:00" },
-        "sat": { "open": "10:00", "close": "22:00" },
-        "sun": { "open": "10:00", "close": "22:00" },
-        "holiday": { "open": "10:00", "close": "22:00" }
-      },
-      "notes": "四谷三丁目駅徒歩1分・2フロア展開の大型ボルダー空間。土日祝も22:00まで営業（不定休・公式カレンダー確認推奨）。",
-      "links": {
-        "website": "https://www.apex-climbing.com/",
-        "scheduleUrl": "https://www.apex-climbing.com/",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=APEX+Climbing+Gym+%E5%9B%9B%E8%B0%B7%E4%B8%89%E4%B8%81%E7%9B%AE"
-      },
-      "collector": {
-        "adapter": "manual-only"
-      },
-      "coordinates": {
-        "lat": 35.6879,
-        "lng": 139.7204
-      }
-    },
-    {
       "id": "bum-yokohama",
       "name": "クライミングバム 横浜（Climbing Bum）",
       "shortName": "クライミングバム横浜",
@@ -3708,14 +3624,38 @@
       "address": "神奈川県横浜市都筑区中川中央1-25-1 ノースポート・モールB1F",
       "nearestStation": "横浜市営地下鉄 センター北駅 2番出口徒歩3分",
       "regularHours": {
-        "mon": { "open": "12:00", "close": "23:00" },
-        "tue": { "open": "12:00", "close": "23:00" },
-        "wed": { "open": "12:00", "close": "23:00" },
-        "thu": { "open": "12:00", "close": "23:00" },
-        "fri": { "open": "12:00", "close": "23:00" },
-        "sat": { "open": "10:00", "close": "21:00" },
-        "sun": { "open": "10:00", "close": "21:00" },
-        "holiday": { "open": "10:00", "close": "21:00" }
+        "mon": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "21:00"
+        }
       },
       "notes": "センター北駅徒歩3分・ノースポート・モールB1F（駐車場サービスあり）。平日23:00まで営業・無休（施設休館日除く）。",
       "links": {
@@ -3742,15 +3682,36 @@
       "nearestStation": "東急田園都市線 すずかけ台駅 徒歩3分",
       "regularHours": {
         "mon": null,
-        "tue": { "open": "13:00", "close": "23:00" },
-        "wed": { "open": "13:00", "close": "23:00" },
-        "thu": { "open": "13:00", "close": "23:00" },
-        "fri": { "open": "13:00", "close": "23:00" },
-        "sat": { "open": "10:00", "close": "21:00" },
-        "sun": { "open": "10:00", "close": "21:00" },
-        "holiday": { "open": "10:00", "close": "21:00" }
+        "tue": {
+          "open": "16:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "16:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "16:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "16:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "22:00"
+        }
       },
-      "notes": "東急田園都市線 すずかけ台駅徒歩3分・ボルダー＆ロープ壁併設。月曜定休（祝日営業・振替休あり／公式サイト要確認）。",
+      "notes": "すずかけ台駅徒歩3分のリード＆ボルダー対応ジム。火〜金16:00〜23:00・土日祝10:00〜22:00（最終受付は閉店1時間前・月曜定休、祝日営業）。",
       "links": {
         "website": "https://www.noseclimbinggym.com/",
         "scheduleUrl": "https://www.noseclimbinggym.com/",
@@ -3774,14 +3735,38 @@
       "address": "埼玉県春日部市栄町1-451",
       "nearestStation": "東武スカイツリーライン 北春日部駅 徒歩12分（無料駐車場35台）",
       "regularHours": {
-        "mon": { "open": "14:00", "close": "23:00" },
-        "tue": { "open": "14:00", "close": "23:00" },
-        "wed": { "open": "14:00", "close": "23:00" },
-        "thu": { "open": "14:00", "close": "23:00" },
-        "fri": { "open": "14:00", "close": "23:00" },
-        "sat": { "open": "09:00", "close": "22:00" },
-        "sun": { "open": "09:00", "close": "18:00" },
-        "holiday": { "open": "09:00", "close": "18:00" }
+        "mon": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "14:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "09:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "09:00",
+          "close": "18:00"
+        },
+        "holiday": {
+          "open": "09:00",
+          "close": "18:00"
+        }
       },
       "notes": "年中無休・リード壁併設＆無料駐車場35台。表示はビジター受付時間目安（月パス会員はボルダー24時間利用可）。",
       "links": {
@@ -3807,14 +3792,38 @@
       "address": "神奈川県川崎市川崎区駅前本町8 川崎DICE 7F",
       "nearestStation": "JR川崎駅 東口・京急川崎駅 徒歩1分（アゼリア直結）",
       "regularHours": {
-        "mon": { "open": "10:00", "close": "23:00" },
-        "tue": { "open": "10:00", "close": "23:00" },
-        "wed": { "open": "10:00", "close": "23:00" },
-        "thu": { "open": "10:00", "close": "23:00" },
-        "fri": { "open": "10:00", "close": "23:00" },
-        "sat": { "open": "11:00", "close": "21:00" },
-        "sun": { "open": "11:00", "close": "21:00" },
-        "holiday": { "open": "10:00", "close": "21:00" }
+        "mon": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "21:00"
+        }
       },
       "notes": "JR川崎駅・京急川崎駅徒歩1分の川崎DICE 7Fで雨天でも快適アクセス。平日10:00-23:00（最終受付は閉店1時間前）。",
       "links": {
