@@ -2,7 +2,8 @@ name: X Auto-Post English Tokyo Gym Spotlight
 
 on:
   schedule:
-    - cron: '0 13 * * 2,5' # Tue & Fri 13:00 UTC (22:00 JST / US Morning / EU Afternoon)
+    # Off the hour: GitHub delays scheduled runs most at minute 0.
+    - cron: '23 13 * * 2,5' # Tue & Fri 13:23 UTC (22:23 JST / US Morning / EU Afternoon)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -10,9 +11,14 @@ on:
         required: false
         default: 'true'
 
+concurrency:
+  group: x-post-en
+  cancel-in-progress: false
+
 jobs:
   post:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

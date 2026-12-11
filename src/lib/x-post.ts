@@ -126,7 +126,7 @@ export function buildHoldChangeDigestTweet(
   if (upcoming.length === 0) return null;
 
   const header = `🧗 今週の東京ホールド替え速報（${formatShortDate(todayStr)}〜）`;
-  const footer = `\n\n全66ジムの営業状況・セット予定はプロフィールのリンクから👇\n#ボルダリング #東京クライミング`;
+  const footer = `\n\n全${gyms.length}ジムの営業状況・セット予定はプロフィールのリンクから👇\n#ボルダリング #東京クライミング`;
 
   const lines: string[] = [];
   for (const ev of upcoming.slice(0, 5)) {
@@ -162,7 +162,7 @@ function truncateWeighted(str: string, maxWeight: number): string {
 }
 
 /**
- * Rotates through all 66 Tokyo & Greater Tokyo gyms (tourist picks first) to generate an engaging English
+ * Rotates through every listed Tokyo & Greater Tokyo gym (tourist picks first) to generate an engaging English
  * spotlight post with ZERO auto-linkable URLs ($0.015 PPU tier) and <= 280 weighted chars.
  */
 export function buildEnglishGymSpotlightTweet(
@@ -186,7 +186,7 @@ export function buildEnglishGymSpotlightTweet(
 
   const header = `🧗 Tokyo Gym Spotlight: ${profile.enName}`;
   const meta = `📍 ${area} · ${truncateWeighted(profile.enStation, 55)}`;
-  const footer = `\n\nLive hours & 60-gym English guide via link in bio 👇\n#bouldering #climbing #Tokyo`;
+  const footer = `\n\nLive hours & ${gyms.length}-gym English guide via link in bio 👇\n#bouldering #climbing #Tokyo`;
 
   const remaining = 280 - computeXWeightedLength(`${header}\n${meta}\n${footer}`);
   const blurb = truncateWeighted(profile.enHighlight, Math.max(40, remaining));

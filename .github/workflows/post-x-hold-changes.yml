@@ -2,7 +2,8 @@ name: X Auto-Post Hold Changes Digest
 
 on:
   schedule:
-    - cron: '0 23 * * 0,3' # Mon & Thu 08:00 JST
+    # Off the hour: GitHub delays scheduled runs most at minute 0.
+    - cron: '17 23 * * 0,3' # Mon & Thu 08:17 JST
   workflow_dispatch:
     inputs:
       dry_run:
@@ -10,9 +11,14 @@ on:
         required: false
         default: 'true'
 
+concurrency:
+  group: x-post-ja
+  cancel-in-progress: false
+
 jobs:
   post:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
