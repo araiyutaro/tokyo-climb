@@ -1486,7 +1486,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "埼玉県",
       "address": "埼玉県新座市野火止3-13-26",
-      "nearestStation": "JR武蔵野線 新座駅 徒歩14〜18分",
+      "nearestStation": "JR武蔵野線 新座駅からバス5分・下車徒歩5分",
       "regularHours": {
         "mon": {
           "open": "13:00",
@@ -1726,36 +1726,36 @@
       "nearestStation": "曙橋駅 A1出口 徒歩20秒",
       "regularHours": {
         "mon": {
-          "open": "10:00",
-          "close": "23:00"
+          "open": "00:00",
+          "close": "24:00"
         },
         "tue": {
-          "open": "10:00",
-          "close": "23:00"
+          "open": "00:00",
+          "close": "24:00"
         },
         "wed": {
-          "open": "10:00",
-          "close": "23:00"
+          "open": "00:00",
+          "close": "24:00"
         },
         "thu": {
-          "open": "10:00",
-          "close": "23:00"
+          "open": "00:00",
+          "close": "24:00"
         },
         "fri": {
-          "open": "10:00",
-          "close": "23:00"
+          "open": "00:00",
+          "close": "24:00"
         },
         "sat": {
-          "open": "08:00",
-          "close": "23:00"
+          "open": "00:00",
+          "close": "24:00"
         },
         "sun": {
-          "open": "08:00",
-          "close": "23:00"
+          "open": "00:00",
+          "close": "24:00"
         },
         "holiday": {
-          "open": "08:00",
-          "close": "23:00"
+          "open": "00:00",
+          "close": "24:00"
         }
       },
       "links": {
@@ -1772,7 +1772,8 @@
       "coordinates": {
         "lat": 35.6925,
         "lng": 139.7224
-      }
+      },
+      "notes": "年中無休・24時間営業（公式サイトの営業時間案内による）。初めての利用はスタッフ対応時間に来店が必要で、対応時間は公式サイト・カレンダーで確認。"
     },
     {
       "id": "rocklands-kasai",
@@ -1899,7 +1900,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "埼玉県",
       "address": "埼玉県川口市元郷2-3-12",
-      "nearestStation": "川口元郷駅 徒歩12分 / 赤羽駅からバス",
+      "nearestStation": "赤羽駅からバス10分・下車徒歩3分",
       "regularHours": {
         "mon": null,
         "tue": {
@@ -1955,7 +1956,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "埼玉県",
       "address": "埼玉県入間市東町7-1-7",
-      "nearestStation": "武蔵藤沢駅 徒歩15分",
+      "nearestStation": "武蔵藤沢駅 徒歩13分",
       "regularHours": {
         "mon": {
           "open": "12:30",
@@ -2079,7 +2080,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "埼玉県",
       "address": "埼玉県さいたま市大宮区仲町1-54-3 ビジョナリーIII B1F",
-      "nearestStation": "大宮駅 東口 徒歩4分",
+      "nearestStation": "大宮駅 東口 徒歩3分",
       "regularHours": {
         "mon": {
           "open": "10:00",
@@ -2191,12 +2192,12 @@
     },
     {
       "id": "rocky-inzai",
-      "name": "MEGA ROCKY 印西",
+      "name": "ROCKY 印西",
       "shortName": "ROCKY印西",
       "chain": "ROCKY",
       "area": "kanagawa-saitama",
       "prefecture": "千葉県",
-      "address": "千葉県印西市原1-2 BIGHOPガーデンモール印西2F",
+      "address": "千葉県印西市原1-2 BIGHOPモール棟2F",
       "nearestStation": "印西牧の原駅 徒歩3分",
       "regularHours": {
         "mon": {
@@ -2256,7 +2257,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "神奈川県",
       "address": "神奈川県横浜市港北区綱島西2-2-22 パークノヴァ綱島202",
-      "nearestStation": "綱島駅 徒歩2分 / 新綱島駅 徒歩4分",
+      "nearestStation": "綱島駅 徒歩2分",
       "regularHours": {
         "mon": {
           "open": "10:00",
@@ -2839,7 +2840,7 @@
       "area": "tama",
       "prefecture": "東京都",
       "address": "東京都昭島市東町3-4-11",
-      "nearestStation": "西立川駅 徒歩10分",
+      "nearestStation": "西立川駅 徒歩5分",
       "regularHours": {
         "mon": null,
         "tue": {
@@ -2949,7 +2950,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "神奈川県",
       "address": "神奈川県厚木市中町2-12-15 アミューあつぎ2F",
-      "nearestStation": "本厚木駅 東口徒歩5分",
+      "nearestStation": "本厚木駅 徒歩3分",
       "regularHours": {
         "mon": {
           "open": "10:00",
@@ -2984,7 +2985,7 @@
           "close": "20:00"
         }
       },
-      "notes": "小田急線 本厚木駅東口徒歩5分・アミューあつぎ2F。キッズエリア充実。",
+      "notes": "小田急線 本厚木駅徒歩3分・アミューあつぎ2F。キッズエリア充実。",
       "links": {
         "website": "https://www.d-b-c.jp/top/honatsugi/",
         "scheduleUrl": "https://www.d-b-c.jp/top/honatsugi/",
@@ -3118,7 +3119,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "神奈川県",
       "address": "神奈川県相模原市中央区共和3-10-20",
-      "nearestStation": "淵野辺駅 徒歩12分",
+      "nearestStation": "淵野辺駅 南口 徒歩15分",
       "regularHours": {
         "mon": {
           "open": "13:00",
@@ -3176,7 +3177,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "千葉県",
       "address": "千葉県松戸市二ツ木1782-4",
-      "nearestStation": "新松戸駅 徒歩14分 / 馬橋駅 徒歩12分",
+      "nearestStation": "新松戸駅 徒歩15分 / 馬橋駅 徒歩12分",
       "regularHours": {
         "mon": null,
         "tue": {
@@ -3452,29 +3453,23 @@
       "chain": "独立系",
       "area": "minato-shinagawa",
       "prefecture": "東京都",
-      "address": "東京都港区南麻布1-3-16 岩崎ビル1F",
+      "address": "東京都港区南麻布1-3-16 1F",
       "nearestStation": "麻布十番駅 1番出口徒歩5分",
       "regularHours": {
-        "mon": {
-          "open": "14:00",
-          "close": "22:00"
-        },
+        "mon": null,
         "tue": {
           "open": "14:00",
           "close": "22:00"
         },
         "wed": {
           "open": "18:00",
-          "close": "23:00"
+          "close": "22:00"
         },
         "thu": {
           "open": "14:00",
           "close": "22:00"
         },
-        "fri": {
-          "open": "14:00",
-          "close": "22:00"
-        },
+        "fri": null,
         "sat": {
           "open": "06:00",
           "close": "19:00"
@@ -3488,7 +3483,7 @@
           "close": "19:00"
         }
       },
-      "notes": "麻布十番駅徒歩5分。曜日により営業時間が異なるため訪問前に公式カレンダー確認推奨（不定休）。",
+      "notes": "麻布十番駅徒歩5分。2026年11月・12月の公式カレンダーでは月曜・金曜が休業、水曜は18時オープン。月ごとに変わるため訪問前に公式カレンダーを確認。",
       "links": {
         "website": "https://climbing-spider.com/",
         "scheduleUrl": "https://climbing-spider.com/",
@@ -3510,7 +3505,7 @@
       "area": "tama",
       "prefecture": "東京都",
       "address": "東京都八王子市散田町3-17-11 NSビルB1F",
-      "nearestStation": "JR中央線 西八王子駅 南口徒歩3分",
+      "nearestStation": "JR中央線 西八王子駅 徒歩5分",
       "regularHours": {
         "mon": {
           "open": "10:00",
@@ -3545,7 +3540,7 @@
           "close": "23:00"
         }
       },
-      "notes": "JR中央線 西八王子駅徒歩3分・年中無休。会員は10:00-23:00利用可（ビジター受付時間は公式サイト要確認）。",
+      "notes": "JR中央線 西八王子駅徒歩5分・年中無休。会員は10:00-23:00利用可（ビジター受付時間は公式サイト要確認）。",
       "links": {
         "website": "https://www.d-b-c.jp/top/nishihachioji/",
         "scheduleUrl": "https://www.d-b-c.jp/top/nishihachioji/",
@@ -3678,7 +3673,7 @@
       "chain": "独立系",
       "area": "tama",
       "prefecture": "東京都",
-      "address": "東京都町田市南つくし野3-1-3 CKすずかけ台1-2F",
+      "address": "東京都町田市南つくし野3-1-3 CKすずかけ台2F",
       "nearestStation": "東急田園都市線 すずかけ台駅 徒歩3分",
       "regularHours": {
         "mon": null,
@@ -3737,27 +3732,27 @@
       "regularHours": {
         "mon": {
           "open": "14:00",
-          "close": "23:00"
+          "close": "22:00"
         },
         "tue": {
           "open": "14:00",
-          "close": "23:00"
+          "close": "22:00"
         },
         "wed": {
           "open": "14:00",
-          "close": "23:00"
+          "close": "22:00"
         },
         "thu": {
           "open": "14:00",
-          "close": "23:00"
+          "close": "22:00"
         },
         "fri": {
           "open": "14:00",
-          "close": "23:00"
+          "close": "22:00"
         },
         "sat": {
           "open": "09:00",
-          "close": "22:00"
+          "close": "18:00"
         },
         "sun": {
           "open": "09:00",

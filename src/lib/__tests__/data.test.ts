@@ -125,14 +125,14 @@ describe('data integrity', () => {
       close: '22:30',
     });
 
-    // BETA 曙橋: 平日 10:00-23:00 / 土日祝 08:00-23:00
+    // BETA 曙橋: https://beta-climbing.com/hours 「新宿店 年中無休 ２４時間」（2026-12-11 確認）
     expect(byId.get('beta-akebonobashi')?.regularHours.sun).toEqual({
-      open: '08:00',
-      close: '23:00',
+      open: '00:00',
+      close: '24:00',
     });
     expect(byId.get('beta-akebonobashi')?.regularHours.holiday).toEqual({
-      open: '08:00',
-      close: '23:00',
+      open: '00:00',
+      close: '24:00',
     });
 
     // PROJECT 横浜: 月休 / 火金 15:00-23:00 / 水 19:00-23:00 / 木 15:00-23:30 / 土日祝 12:00-20:00

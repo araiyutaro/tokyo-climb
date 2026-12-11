@@ -198,7 +198,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'nextgen-niiza': {
     enName: 'NEXTGEN Climbing Gym Niiza',
-    enStation: 'Near Niiza / Shiki Sta.',
+    enStation: '5 min by bus from Niiza Sta. (JR Musashino Line), then 5 min walk',
     enPrefecture: 'Saitama',
     enHighlight: 'Modern Saitama gym with roomy walls and competition-inspired bouldering circuits.',
   },
@@ -243,13 +243,13 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'pump1-kawaguchi': {
     enName: 'PUMP1 Kawaguchi',
-    enStation: '12 min walk from Kawaguchi-Motogo Sta. / Bus from Akabane',
+    enStation: '10 min by bus from Akabane Sta., then 3 min walk',
     enPrefecture: 'Saitama',
     enHighlight: 'Historic PUMP flagship gym offering extensive lead climbing walls and classic bouldering caves.',
   },
   'basecamp-iruma': {
     enName: 'Base Camp Iruma',
-    enStation: '15 min walk from Musashi-Fujisawa Sta.',
+    enStation: '13 min walk from Musashi-Fujisawa Sta.',
     enPrefecture: 'Saitama',
     enHighlight: 'Yuji Hirayama’s original mega-gym with massive Olympic-style lead walls and boulders.',
   },
@@ -262,7 +262,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'noborock-omiya': {
     enName: 'NOBOROCK Omiya',
-    enStation: '4 min walk from Omiya Sta. East Exit',
+    enStation: '3 min walk from Omiya Sta. East Exit',
     enPrefecture: 'Saitama',
     enHighlight: 'Accessible Saitama hub right next to Omiya Shinkansen station.',
   },
@@ -341,7 +341,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'camelopardalis-nishitachikawa': {
     enName: 'Camelopardalis Climbing Gym Nishi-Tachikawa',
-    enStation: '10 min walk from Nishi-Tachikawa Sta. (JR Ome Line)',
+    enStation: '5 min walk from Nishi-Tachikawa Sta. (JR Ome Line)',
     enPrefecture: 'Tokyo',
     enHighlight: 'Acclaimed western-Tokyo gym near Showa Kinen Park with creative technical boulders and 9 AM weekend openings.',
   },
@@ -353,7 +353,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'dbouldering-honatsugi': {
     enName: 'D.Bouldering Hon-Atsugi',
-    enStation: '5 min walk from Hon-Atsugi Sta. East Exit (Odakyu Line, Amyu Atsugi 2F)',
+    enStation: '3 min walk from Hon-Atsugi Sta. (Odakyu Line, Amyu Atsugi 2F)',
     enPrefecture: 'Kanagawa',
     enHighlight: 'Bright Kanagawa bouldering hall inside Amyu Atsugi 2F with beginner and family-friendly circuits.',
   },
@@ -371,13 +371,13 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'stonemagic-sagamihara': {
     enName: 'Climbing Park Stone Magic Sagamihara',
-    enStation: '12 min walk from Fuchinobe Sta. (JR Yokohama Line)',
+    enStation: '15 min walk from Fuchinobe Sta. South Exit (JR Yokohama Line)',
     enPrefecture: 'Kanagawa',
     enHighlight: 'Large-scale Kanagawa lead and bouldering facility with towering rope walls and ample training terrain.',
   },
   'qroche-matsudo': {
     enName: 'Climbing Park Quartier Roche Matsudo',
-    enStation: '12 min walk from Mabashi Sta. / 14 min from Shin-Matsudo Sta.',
+    enStation: '12 min walk from Mabashi Sta. / 15 min from Shin-Matsudo Sta.',
     enPrefecture: 'Chiba',
     enHighlight: 'Late-night Chiba lead and bouldering park open until 11 PM Tue-Sat (closed non-holiday Mondays) with sprawling walls and parking.',
   },
@@ -413,7 +413,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'dbouldering-nishihachioji': {
     enName: 'D.Bouldering Plus Nishi-Hachioji',
-    enStation: '3 min walk from Nishi-Hachioji Sta. South Exit (JR Chuo Line)',
+    enStation: '5 min walk from Nishi-Hachioji Sta. (JR Chuo Line)',
     enPrefecture: 'Tokyo',
     enHighlight: 'Western Tokyo D.Bouldering hall right off JR Chuo Line with bright beginner circuits and daily 10 AM-11 PM access.',
   },
