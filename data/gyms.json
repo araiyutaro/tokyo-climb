@@ -1282,7 +1282,7 @@
           "close": "21:00"
         }
       },
-      "notes": "新橋・内幸町・御成門から徒歩圏の都心ボルダー施設。※ビル建替えのため2027年7月25日（土）をもって閉店予定（それまで通常営業）。",
+      "notes": "新橋・内幸町・御成門から徒歩圏の都心ボルダー施設。※ビル建替えのため2027年7月25日（日）をもって閉店予定（それまで通常営業）。",
       "links": {
         "website": "https://b-camp.jp/shinbashi/",
         "scheduleUrl": "https://b-camp.jp/shinbashi/",
@@ -3601,8 +3601,8 @@
       },
       "notes": "月曜定休（祝日の場合は営業・臨時休は公式要確認） / 平日23:00まで営業・駐車場完備の埼玉大型ジム",
       "links": {
-        "website": "https://climbing-zero.com/",
-        "scheduleUrl": "https://climbing-zero.com/",
+        "website": "http://climbing-zero.com/gym/saitama/",
+        "scheduleUrl": "http://climbing-zero.com/gym/saitama/",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0+%E3%82%BC%E3%83%AD+%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE"
       },
       "collector": {
