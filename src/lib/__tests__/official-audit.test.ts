@@ -57,3 +57,97 @@ describe('公式サイトの URL', () => {
     expect(gym('westrock-fuchu').links.website).toBe('https://www.westrock-climbing.com/intro_fuchu/');
   });
 });
+
+describe('最寄駅: 2・3 組目', () => {
+  it.each([
+    // https://b-camp.jp/iruma/access/ 「西武池袋線 武蔵藤沢駅より徒歩１３分」
+    ['basecamp-iruma', '武蔵藤沢駅 徒歩13分'],
+    // https://noborock-climbing.com/program/omiya/ 「大宮駅徒歩 3 分。東口を出て高島屋方面に。」
+    ['noborock-omiya', '大宮駅 東口 徒歩3分'],
+    // https://pump-climbing.com/gym/pump1/ 「赤羽駅よりバス10分～徒歩3分。」（川口元郷駅の記載は無い）
+    ['pump1-kawaguchi', '赤羽駅からバス10分・下車徒歩3分'],
+    // https://www.nextgen-bouldering.com/アクセス 「＋ 徒歩5分 新座駅からバスで5分 清瀬駅からバスで15分 志木駅からバスで15分」
+    ['nextgen-niiza', 'JR武蔵野線 新座駅からバス5分・下車徒歩5分'],
+    // https://www.d-b-c.jp/top/tsunashima/ 「綱島駅から徒歩2分」（新綱島駅の記載は無い）
+    ['dbouldering-tsunashima', '綱島駅 徒歩2分'],
+    // 公式トップ「アクセス 西立川駅から徒歩５分」
+    ['camelopardalis-nishitachikawa', '西立川駅 徒歩5分'],
+    // https://www.d-b-c.jp/top/honatsugi/ 「アミューあつぎ2F 本厚木駅徒歩3分」
+    ['dbouldering-honatsugi', '本厚木駅 徒歩3分'],
+    // https://www.d-b-c.jp/top/nishihachioji/ 「NSビルB1F 西八王子駅から徒歩5分」
+    ['dbouldering-nishihachioji', 'JR中央線 西八王子駅 徒歩5分'],
+    // https://stonemagic.jp/access/ 「JR横浜線「淵野辺駅」南口より徒歩15分」
+    ['stonemagic-sagamihara', '淵野辺駅 南口 徒歩15分'],
+    // https://q-roche.com/about/ 「「馬橋駅」より徒歩12分」「「新松戸駅」より徒歩15分」
+    ['qroche-matsudo', '新松戸駅 徒歩15分 / 馬橋駅 徒歩12分'],
+  ])('%s: %s', (id, station) => {
+    expect(gym(id).nearestStation).toBe(station);
+  });
+
+  it('英語版・紹介文にも修正前の徒歩分数を残さない', () => {
+    expect(EN_GYM_PROFILES['basecamp-iruma'].enStation).toContain('13 min');
+    expect(EN_GYM_PROFILES['noborock-omiya'].enStation).toContain('3 min');
+    expect(EN_GYM_PROFILES['pump1-kawaguchi'].enStation).not.toContain('Kawaguchi-Motogo');
+    expect(EN_GYM_PROFILES['camelopardalis-nishitachikawa'].enStation).toContain('5 min');
+    expect(EN_GYM_PROFILES['dbouldering-honatsugi'].enStation).toContain('3 min');
+    expect(EN_GYM_PROFILES['dbouldering-nishihachioji'].enStation).toContain('5 min');
+    expect(EN_GYM_PROFILES['stonemagic-sagamihara'].enStation).toContain('15 min');
+    expect(EN_GYM_PROFILES['qroche-matsudo'].enStation).toContain('15 min from Shin-Matsudo');
+    const profiles = JSON.stringify(GYM_EDITORIAL_PROFILES);
+    for (const stale of ['川口元郷駅から徒歩約12分', '淵野辺駅から徒歩12分', '新松戸駅徒歩14分', '西立川駅から徒歩10分', '新綱島駅徒歩4分', '本厚木駅東口徒歩5分', '西八王子駅南口徒歩3分', '大宮駅東口から徒歩4分', '大宮駅東口徒歩4分']) {
+      expect(profiles).not.toContain(stale);
+    }
+  });
+});
+
+describe('名称・住所: 2・3 組目', () => {
+  // https://www.rockyclimbing.com/inzai/ 「印西店 - ROCKY Climbing & Fitness Gym」「千葉県印西市原1-2 BIGHOPモール棟2F」
+  it('ROCKY 印西: 公式に無い「MEGA」を付けない', () => {
+    const g = gym('rocky-inzai');
+    expect(g.name).toBe('ROCKY 印西');
+    expect(g.address).toBe('千葉県印西市原1-2 BIGHOPモール棟2F');
+  });
+
+  // https://www.noseclimbinggym.com/blank-4 「東京都町田市南つくし野3-1-3 CKすずかけ台 2F」
+  it('NOSE 町田: CKすずかけ台 2F', () => {
+    expect(gym('nose-machida').address).toBe('東京都町田市南つくし野3-1-3 CKすずかけ台2F');
+  });
+
+  // https://climbing-spider.com/kuraimingu/ 「〒106-0047 東京都港区南麻布1-3-16‐1階」（ビル名の記載は無い）
+  it('SPIDER: 公式に無いビル名を書かない', () => {
+    expect(gym('spider-azabujuban').address).toBe('東京都港区南麻布1-3-16 1F');
+  });
+});
+
+describe('営業時間: 2・3 組目', () => {
+  const range = (id: string, day: keyof Gym['regularHours']) => {
+    const r = gym(id).regularHours[day];
+    return r ? `${r.open}-${r.close}` : null;
+  };
+
+  // https://beta-climbing.com/hours 「新宿店 年中無休 ２４時間」
+  it('BETA 曙橋: 年中無休・24時間', () => {
+    for (const day of ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun', 'holiday'] as const) {
+      expect(range('beta-akebonobashi', day)).toBe('00:00-24:00');
+    }
+    expect(gym('beta-akebonobashi').notes).toContain('24時間');
+  });
+
+  // 公式カレンダー画像（2026年12月）「月 - 金 (Weekdays) : 2pm - 10pm」、水曜は「18時OPEN / Open at 6pm」、
+  // 月曜（12/7・14・21）と金曜（12/4・11・18・25）は「休業 Closed」
+  it('SPIDER: 水曜は18時〜22時、月曜・金曜は休業', () => {
+    expect(range('spider-azabujuban', 'wed')).toBe('18:00-22:00');
+    expect(range('spider-azabujuban', 'mon')).toBeNull();
+    expect(range('spider-azabujuban', 'fri')).toBeNull();
+    expect(range('spider-azabujuban', 'tue')).toBe('14:00-22:00');
+    expect(range('spider-azabujuban', 'sat')).toBe('06:00-19:00');
+  });
+
+  // https://www.d-b-c.jp/top/kasukabe/ 「＜都度利用受付時間＞ 平日 14時～22時 （LO 21:00） 土日祝 9時～18時 （LO 17:00）」
+  it('Dボルダリング春日部: 都度利用は平日14〜22時、土日祝9〜18時', () => {
+    expect(range('dbouldering-kasukabe', 'mon')).toBe('14:00-22:00');
+    expect(range('dbouldering-kasukabe', 'fri')).toBe('14:00-22:00');
+    expect(range('dbouldering-kasukabe', 'sat')).toBe('09:00-18:00');
+    expect(range('dbouldering-kasukabe', 'sun')).toBe('09:00-18:00');
+  });
+});
