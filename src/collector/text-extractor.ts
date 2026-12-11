@@ -35,12 +35,27 @@ function formatYmd(year: number, month: number, day: number): string {
   return `${year}-${pad2(month)}-${pad2(day)}`;
 }
 
-export function extractDateRanges(text: string, referenceDate: Date = new Date()): DateRange[] {
-  const normalized = text
+interface DateRangeSpan extends DateRange {
+  /** 正規化後の文字列での位置 */
+  index: number;
+  endIndex: number;
+}
+
+function normalizeDateText(text: string): string {
+  return text
     .replace(/[０-９]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xfee0))
     .replace(/[～〜~\-－―–]/g, '〜');
+}
 
-  const ranges: DateRange[] = [];
+export function extractDateRanges(text: string, referenceDate: Date = new Date()): DateRange[] {
+  return collectDateRangeSpans(normalizeDateText(text), referenceDate).map(({ startDate, endDate }) => ({
+    startDate,
+    endDate,
+  }));
+}
+
+function collectDateRangeSpans(normalized: string, referenceDate: Date): DateRangeSpan[] {
+  const ranges: DateRangeSpan[] = [];
   const consumedSpans: Array<[number, number]> = [];
 
   const overlaps = (start: number, end: number) =>
@@ -70,7 +85,7 @@ export function extractDateRanges(text: string, referenceDate: Date = new Date()
       const startDate = formatYmd(startYear, startMonth, startDay);
       const endDate = formatYmd(endYear, endMonth, endDay);
       if (endDate >= startDate) {
-        ranges.push({ startDate, endDate });
+        ranges.push({ startDate, endDate, index: idx, endIndex: endIdx });
         consumedSpans.push([idx, endIdx]);
       }
     }
@@ -94,6 +109,8 @@ export function extractDateRanges(text: string, referenceDate: Date = new Date()
       ranges.push({
         startDate: formatYmd(year, month, d1),
         endDate: formatYmd(year, month, d2),
+        index: idx,
+        endIndex: endIdx,
       });
       consumedSpans.push([idx, endIdx]);
     }
@@ -119,12 +136,35 @@ export function extractDateRanges(text: string, referenceDate: Date = new Date()
 
     if (isValidYmd(year, month, day)) {
       const dateStr = formatYmd(year, month, day);
-      ranges.push({ startDate: dateStr, endDate: dateStr });
+      ranges.push({ startDate: dateStr, endDate: dateStr, index: idx, endIndex: endIdx });
       consumedSpans.push([idx, endIdx]);
     }
   }
 
   return ranges;
+}
+
+const CLOSURE_AFTER_DATE = /^[\s　はも:：]*(臨時休業|全館休業|終日休業|休業|休館|お休み)/;
+const TIME_RANGE = /\d{1,2}:\d{2}\s*〜\s*\d{1,2}:\d{2}/;
+const CLOSURE_LOOKAHEAD_CHARS = 16;
+
+/** 日付ごとに営業時間と休業を並べた告知かどうか（例: 「12/28 12:00〜23:00 … 12/31 臨時休業」）。 */
+function isPerDaySchedule(normalized: string, spans: readonly DateRangeSpan[]): boolean {
+  return spans.length > 1 && TIME_RANGE.test(normalized.replace(/：/g, ':'));
+}
+
+/** 日付の直後に休業の語が続く最初の日付範囲を返す。 */
+function findClosureRange(normalized: string, spans: readonly DateRangeSpan[]): DateRange | null {
+  const ordered = [...spans].sort((a, b) => a.index - b.index);
+  for (let i = 0; i < ordered.length; i += 1) {
+    const span = ordered[i];
+    const nextStart = ordered[i + 1]?.index ?? normalized.length;
+    const trailing = normalized.slice(span.endIndex, Math.min(nextStart, span.endIndex + CLOSURE_LOOKAHEAD_CHARS));
+    if (CLOSURE_AFTER_DATE.test(trailing)) {
+      return { startDate: span.startDate, endDate: span.endDate };
+    }
+  }
+  return null;
 }
 
 export function stripFeedBoilerplate(text: string): string {
@@ -225,14 +265,22 @@ export function extractScheduleEventFromArticle(
     return null;
   }
 
-  const ranges = extractDateRanges(combined, referenceDate);
+  const normalized = normalizeDateText(combined);
+  const ranges = collectDateRangeSpans(normalized, referenceDate);
   if (ranges.length === 0) return null;
 
   const specialHours = extractSpecialHours(combined);
   const type = classifyEventType(combined, specialHours);
   if (!type) return null;
 
-  const primaryRange = ranges[0];
+  // 日ごとの営業時間と休業が混ざった告知では、先頭の日付が休業日とは限らない。
+  // 休業の語が付いた日付だけを採用し、特定できなければイベントにしない。
+  const primaryRange: DateRange | null =
+    type === 'closed' && isPerDaySchedule(normalized, ranges)
+      ? findClosureRange(normalized, ranges)
+      : ranges[0];
+  if (!primaryRange) return null;
+
   const hash = crypto
     .createHash('sha1')
     .update(`${context.gymId}|${article.url}|${primaryRange.startDate}|${article.title}`)
