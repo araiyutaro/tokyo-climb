@@ -132,7 +132,7 @@ export function getUpcomingEventsForGym(
     });
 }
 
-interface DayHoursResolution {
+export interface DayHoursResolution {
   effectiveHours: TimeRange | null;
   closedReason: 'hold_change_closed' | 'temp_closed' | 'regular_closed' | null;
   isSpecialHours: boolean;
@@ -141,7 +141,7 @@ interface DayHoursResolution {
   eventsOnDate: ScheduleEvent[];
 }
 
-function resolveDayHours(
+export function resolveDayHours(
   gym: Gym,
   dateStr: string,
   events: ScheduleEvent[],

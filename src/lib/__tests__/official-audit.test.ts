@@ -3,12 +3,14 @@ import { loadDataset } from '../data';
 import type { Gym } from '../schema';
 import { EN_GYM_PROFILES } from '../i18n-en';
 import { GYM_EDITORIAL_PROFILES } from '../gym-profiles';
+import { resolveDayHours } from '../schedule';
 
 /**
  * 各ジムの公式サイトで確認した値を固定する回帰テスト（確認日 2026-12-11）。
  * 値を変えるときは、出典ページを取得し直してからテストとデータを一緒に更新する。
  */
-const gyms = new Map(loadDataset().gyms.map((g) => [g.id, g]));
+const dataset = loadDataset();
+const gyms = new Map(dataset.gyms.map((g) => [g.id, g]));
 
 function gym(id: string): Gym {
   const g = gyms.get(id);
@@ -149,5 +151,73 @@ describe('営業時間: 2・3 組目', () => {
     expect(range('dbouldering-kasukabe', 'fri')).toBe('14:00-22:00');
     expect(range('dbouldering-kasukabe', 'sat')).toBe('09:00-18:00');
     expect(range('dbouldering-kasukabe', 'sun')).toBe('09:00-18:00');
+  });
+});
+
+/**
+ * 年末年始（2026-12-28〜2027-01-04）の営業。各ジムの公式告知の本文で確認した分だけ（確認日 2026-12-11）。
+ * 画像だけで告知しているジムは対象外。
+ */
+describe('年末年始の営業（公式告知）', () => {
+  const day = (id: string, date: string) => {
+    const r = resolveDayHours(gym(id), date, dataset.events);
+    return r.effectiveHours ? `${r.effectiveHours.open}-${r.effectiveHours.close}` : 'closed';
+  };
+
+  it.each([
+    // B-PUMP 荻窪「📌12月29日 10:00-21:00」「📌12月30日～1月2日 休業」「📌1月3日 10:00-21:00」「📌1月4日 13:00-23:00」
+    ['bpump-ogikubo', '2026-12-29', '10:00-21:00'],
+    ['bpump-ogikubo', '2026-12-30', 'closed'],
+    ['bpump-ogikubo', '2027-01-02', 'closed'],
+    ['bpump-ogikubo', '2027-01-03', '10:00-21:00'],
+    ['bpump-ogikubo', '2027-01-04', '13:00-23:00'],
+    // B-PUMP 横浜「30日(水)は短縮営業11:00 – 19:00 31日(木)は終日休業」
+    ['bpump-yokohama', '2026-12-30', '11:00-19:00'],
+    ['bpump-yokohama', '2026-12-31', 'closed'],
+    // NOBOROCK 渋谷「【年末年始営業】 12/30(水) 10:00 – 22:00 12/31(木) 10:00 – 22:00 1/1(金) 10:00 – 22:00 1/2(土) 10:00 – 22:00」
+    ['noborock-shibuya', '2026-12-30', '10:00-22:00'],
+    ['noborock-shibuya', '2027-01-01', '10:00-22:00'],
+    // NOBOROCK 新宿・池袋・町田・浅草・大宮「12/30(水) 13:00 – 19:00 12/31(木) 13:00 – 19:00 1/1(金) 13:00 – 19:00 1/2(土) 13:00 – 19:00」
+    ['noborock-shinjuku', '2026-12-31', '13:00-19:00'],
+    ['noborock-ikebukuro', '2027-01-01', '13:00-19:00'],
+    ['noborock-machida', '2026-12-30', '13:00-19:00'],
+    ['noborock-asakusa', '2027-01-02', '13:00-19:00'],
+    ['noborock-omiya', '2026-12-30', '13:00-19:00'],
+    // NOBOROCK 高田馬場「12/30(水) 13:00 open – 19:00 close 12/31(木) 13:00 open – 19:00 close 1/1(金) close 1/2(土) 13:00 open – 19:00 close」
+    ['noborock-takadanobaba', '2026-12-31', '13:00-19:00'],
+    ['noborock-takadanobaba', '2027-01-01', 'closed'],
+    ['noborock-takadanobaba', '2027-01-02', '13:00-19:00'],
+    // NOBOROCK 溝ノ口「【年末年始営業】 12/30(水) – 1/3(日) close」
+    ['noborock-mizonokuchi', '2026-12-30', 'closed'],
+    ['noborock-mizonokuchi', '2027-01-03', 'closed'],
+    // WESTROCK 調布・府中「12月29日 （火） 10:00～18:00 … 1月3日 （日） 10:00～18:00」「12月28日 （月） 通常営業 (13:00～23:00）」
+    ['westrock-chofu', '2026-12-28', '13:00-23:00'],
+    ['westrock-chofu', '2026-12-29', '10:00-18:00'],
+    ['westrock-fuchu', '2027-01-01', '10:00-18:00'],
+    ['westrock-fuchu', '2027-01-03', '10:00-18:00'],
+    // Base Camp 江戸川橋「12月28日(月)12:00〜23:00 12月29日(火)10:00〜21:00 12月30日(水)10:00〜21:00 12/31(木)臨時休業 1/1(金)臨時休業 1/2(土)10:00〜21:00」
+    ['basecamp-edogawabashi', '2026-12-28', '12:00-23:00'],
+    ['basecamp-edogawabashi', '2026-12-29', '10:00-21:00'],
+    ['basecamp-edogawabashi', '2026-12-31', 'closed'],
+    ['basecamp-edogawabashi', '2027-01-01', 'closed'],
+    ['basecamp-edogawabashi', '2027-01-02', '10:00-21:00'],
+    // Rocklands 葛西「12/28（月）〜30（水）：12:00〜21:00」「12/31（木）〜1/3（日）：全館休業」「1/4（月）より通常営業」
+    ['rocklands-kasai', '2026-12-29', '12:00-21:00'],
+    ['rocklands-kasai', '2027-01-03', 'closed'],
+    ['rocklands-kasai', '2027-01-04', '12:00-23:00'],
+    // 三鷹ジム「28日（月）|13:00〜25:00」「29日（火）|13:00〜25:00」「30日（水）|10:00〜25:00」「31日（木）|10:00〜25:00」
+    ['mitaka-gym', '2026-12-28', '13:00-25:00'],
+    ['mitaka-gym', '2026-12-31', '10:00-25:00'],
+    // ランナウト「●冬季休業 2026年12月31日～2027年1月4日まで。」
+    ['runout-nishikokubunji', '2026-12-31', 'closed'],
+    ['runout-nishikokubunji', '2027-01-04', 'closed'],
+    // Dボルダリング津田沼「28日〜31日は 休日営業10:00〜20:00 となります」（28日は定休日の月曜）
+    ['dbouldering-tsudanuma', '2026-12-28', '10:00-20:00'],
+    ['dbouldering-tsudanuma', '2026-12-31', '10:00-20:00'],
+    // SPIDER 12月カレンダー画像「1/4(月)までお休み。1/5(火)から営業」（12/28〜1/4 の帯）
+    ['spider-azabujuban', '2026-12-29', 'closed'],
+    ['spider-azabujuban', '2027-01-03', 'closed'],
+  ])('%s %s は %s', (id, date, expected) => {
+    expect(day(id, date)).toBe(expected);
   });
 });
