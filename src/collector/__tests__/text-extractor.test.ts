@@ -157,3 +157,45 @@ describe('extractScheduleEventFromArticle', () => {
     expect(ev).toBeNull();
   });
 });
+
+describe('日ごとの営業時間と休業が混ざった告知', () => {
+  // Base Camp 江戸川橋の公式告知（https://b-camp.jp/edogawabashi/pickup/1368/、2026-12-11 確認）。
+  // 先頭の日付（12/28 は通常営業）を休業にしてはいけない。
+  const article = {
+    title: '2026-2027 年末年始営業時間',
+    url: 'https://b-camp.jp/edogawabashi/pickup/1368/',
+    body: '【年末年始営業時間のお知らせ】 いつもご利用いただき誠にありがとうございます。 年末年始の営業時間についてご案内します。 12月28日(月)12:00〜23:00 12月29日(火)10:00〜21:00 12月30日(水)10:00〜21:00 12/31(木)臨時休業 1/1(金)臨時休業 1/2(土)10:00〜21:00 1/3(日)10:00〜21:00 1/4(月)12:00〜23:00',
+  };
+  const context = { gymId: 'basecamp-edogawabashi', sourceLabel: '公式サイト' };
+  const ref = new Date('2026-12-11T00:00:00Z');
+
+  it('休業の語が付いた日付を休業日にする', () => {
+    const ev = extractScheduleEventFromArticle(article, context, ref);
+    expect(ev?.type).toBe('closed');
+    expect(ev?.startDate).toBe('2026-12-31');
+    expect(ev?.endDate).toBe('2026-12-31');
+  });
+
+  it('休業の語がどの日付にも付いていなければ、休業イベントを作らない', () => {
+    const ev = extractScheduleEventFromArticle(
+      {
+        ...article,
+        body: '年末年始の営業時間です。臨時休業はありません。 12月28日(月)12:00〜23:00 12月29日(火)10:00〜21:00 1/2(土)10:00〜21:00',
+      },
+      context,
+      ref,
+    );
+    expect(ev).toBeNull();
+  });
+
+  it('休業期間だけを書いた告知は従来どおり期間全体を休業にする', () => {
+    const ev = extractScheduleEventFromArticle(
+      { title: '年末年始休業のお知らせ', url: 'https://example.com/a', body: '12/30(水)〜1/2(土)は年末年始休業です。' },
+      context,
+      ref,
+    );
+    expect(ev?.type).toBe('closed');
+    expect(ev?.startDate).toBe('2026-12-30');
+    expect(ev?.endDate).toBe('2027-01-02');
+  });
+});
