@@ -26,6 +26,13 @@ jobs:
           node-version: '22'
           cache: 'npm'
       - run: npm ci
+      # 投稿するとリフレッシュトークンが入れ替わる。保存できない状態では投稿しない
+      - name: Check that the rotated token can be saved
+        if: github.event.inputs.dry_run != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          X_SYNC_REPOS: ${{ vars.X_SYNC_REPOS }}
+        run: bash scripts/x-token-sync.sh preflight
       - name: Post hold-change digest to X (OAuth 2.0, URL-less $0.015 mode)
         env:
           X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
@@ -43,17 +50,4 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
           X_SYNC_REPOS: ${{ vars.X_SYNC_REPOS }}
-        run: |
-          if [ -s /tmp/x_new_refresh_token ]; then
-            if [ -z "$GH_TOKEN" ]; then
-              echo "::error::GH_PAT secret is missing! Rotated X_REFRESH_TOKEN could not be saved."
-              rm -f /tmp/x_new_refresh_token
-              exit 1
-            fi
-            REPOS="${X_SYNC_REPOS:-${GITHUB_REPOSITORY}}"
-            for repo in ${REPOS//,/ }; do
-              gh secret set X_REFRESH_TOKEN --repo "$repo" < /tmp/x_new_refresh_token
-              echo "Updated X_REFRESH_TOKEN secret in $repo"
-            done
-            rm -f /tmp/x_new_refresh_token
-          fi
+        run: bash scripts/x-token-sync.sh save /tmp/x_new_refresh_token X_REFRESH_TOKEN

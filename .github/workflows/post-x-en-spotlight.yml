@@ -26,6 +26,12 @@ jobs:
           node-version: '22'
           cache: 'npm'
       - run: npm ci
+      # 投稿するとリフレッシュトークンが入れ替わる。保存できない状態では投稿しない
+      - name: Check that the rotated token can be saved
+        if: github.event.inputs.dry_run != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: bash scripts/x-token-sync.sh preflight
       - name: Post English Tokyo gym spotlight to X (OAuth 2.0, URL-less $0.015 mode)
         env:
           X_EN_CLIENT_ID: ${{ secrets.X_EN_CLIENT_ID }}
@@ -42,14 +48,4 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
-        run: |
-          if [ -s /tmp/x_en_new_refresh_token ]; then
-            if [ -z "$GH_TOKEN" ]; then
-              echo "::error::GH_PAT secret is missing! Rotated X_EN_REFRESH_TOKEN could not be saved."
-              rm -f /tmp/x_en_new_refresh_token
-              exit 1
-            fi
-            gh secret set X_EN_REFRESH_TOKEN --repo "${GITHUB_REPOSITORY}" < /tmp/x_en_new_refresh_token
-            echo "Updated X_EN_REFRESH_TOKEN secret in ${GITHUB_REPOSITORY}"
-            rm -f /tmp/x_en_new_refresh_token
-          fi
+        run: bash scripts/x-token-sync.sh save /tmp/x_en_new_refresh_token X_EN_REFRESH_TOKEN

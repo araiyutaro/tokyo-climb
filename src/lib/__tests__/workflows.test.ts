@@ -35,7 +35,9 @@ describe('scheduled GitHub Actions workflows', () => {
   });
 
   it('still saves the rotated refresh tokens after posting', () => {
-    expect(read('post-x-hold-changes.yml')).toContain('gh secret set X_REFRESH_TOKEN');
-    expect(read('post-x-en-spotlight.yml')).toContain('gh secret set X_EN_REFRESH_TOKEN');
+    expect(read('post-x-hold-changes.yml')).toContain('x-token-sync.sh save /tmp/x_new_refresh_token X_REFRESH_TOKEN');
+    expect(read('post-x-en-spotlight.yml')).toContain('x-token-sync.sh save /tmp/x_en_new_refresh_token X_EN_REFRESH_TOKEN');
+    const script = fs.readFileSync(path.join(process.cwd(), 'scripts', 'x-token-sync.sh'), 'utf8');
+    expect(script).toContain('gh secret set "$name" --repo "$repo"');
   });
 });
