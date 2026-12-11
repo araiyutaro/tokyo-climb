@@ -3,9 +3,11 @@ import type { Gym } from '../schema';
 import {
   buildAdsTxtLine,
   findNearbyGyms,
+  getAdSenseConfig,
   getSiteUrl,
   getTokyoPoolUrl,
   isValidAdSenseClient,
+  isValidAdSenseSlot,
 } from '../site';
 
 const makeGym = (id: string, name: string, lat?: number, lng?: number): Gym => ({
@@ -76,5 +78,32 @@ describe('site helpers (URL, AdSense config, nearby gyms)', () => {
     expect(nearby[0].gym.id).toBe('shibuya');
     expect(nearby[1].gym.id).toBe('ogikubo');
     expect(nearby[0].distanceKm).toBeLessThan(nearby[1].distanceKm);
+  });
+});
+
+describe('AdSense のスロット ID とレイアウトキー', () => {
+  it('数字だけのスロット ID を受け付け、例示用の値・数字以外を弾く', () => {
+    expect(isValidAdSenseSlot('4829175360')).toBe(true);
+    expect(isValidAdSenseSlot(' 4829175360 ')).toBe(true);
+    // 1234567890 は AdSense ヘルプの例示値、0987654321 は .env.example の例示値
+    expect(isValidAdSenseSlot('1234567890')).toBe(false);
+    expect(isValidAdSenseSlot('0987654321')).toBe(false);
+    expect(isValidAdSenseSlot('slot-1')).toBe(false);
+    expect(isValidAdSenseSlot('')).toBe(false);
+    expect(isValidAdSenseSlot(null)).toBe(false);
+    expect(isValidAdSenseSlot(undefined)).toBe(false);
+  });
+
+  it('getAdSenseConfig は不正なスロット ID を null にし、レイアウトキーを返す', () => {
+    const config = getAdSenseConfig({
+      NEXT_PUBLIC_ADSENSE_CLIENT: 'ca-pub-6854244012194574',
+      NEXT_PUBLIC_ADSENSE_SLOT_INFEED: '1234567890',
+      NEXT_PUBLIC_ADSENSE_SLOT_DETAIL: '4829175360',
+      NEXT_PUBLIC_ADSENSE_INFEED_LAYOUT_KEY: ' -fb+5w+4e-db+86 ',
+    });
+    expect(config.slotInfeed).toBeNull();
+    expect(config.slotDetail).toBe('4829175360');
+    expect(config.infeedLayoutKey).toBe('-fb+5w+4e-db+86');
+    expect(getAdSenseConfig({}).infeedLayoutKey).toBeNull();
   });
 });

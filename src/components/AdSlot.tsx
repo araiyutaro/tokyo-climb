@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import { isValidAdSenseClient } from '@/lib/site';
+import { isValidAdSenseClient, isValidAdSenseSlot } from '@/lib/site';
 
 declare global {
   interface Window {
@@ -15,6 +15,8 @@ interface AdSlotProps {
   variant: AdSlotVariant;
   client?: string | null;
   slot?: string | null;
+  /** インフィード広告ユニットの data-ad-layout-key。無ければレスポンシブのディスプレイ広告として出す */
+  layoutKey?: string | null;
   className?: string;
 }
 
@@ -23,6 +25,7 @@ const DEFAULT_SLOTS: Record<AdSlotVariant, string | null> = {
   infeed: process.env.NEXT_PUBLIC_ADSENSE_SLOT_INFEED ?? null,
   detail: process.env.NEXT_PUBLIC_ADSENSE_SLOT_DETAIL ?? null,
 };
+const DEFAULT_INFEED_LAYOUT_KEY = process.env.NEXT_PUBLIC_ADSENSE_INFEED_LAYOUT_KEY?.trim() || null;
 
 /**
  * CLS-safe, manual-only Google AdSense slot designed to blend cleanly with the PWA UI.
@@ -30,13 +33,17 @@ const DEFAULT_SLOTS: Record<AdSlotVariant, string | null> = {
  * - Reserves fixed vertical height so layout never shifts when an ad loads.
  * - Defers `adsbygoogle.push` until the slot approaches the viewport via IntersectionObserver.
  */
-export function AdSlot({ variant, client, slot, className = '' }: AdSlotProps) {
+export function AdSlot({ variant, client, slot, layoutKey, className = '' }: AdSlotProps) {
   const resolvedClient = client !== undefined ? client : DEFAULT_CLIENT;
   const resolvedSlot = slot !== undefined ? slot : DEFAULT_SLOTS[variant];
   const containerRef = useRef<HTMLDivElement | null>(null);
   const pushedRef = useRef(false);
 
-  const isEnabled = isValidAdSenseClient(resolvedClient) && Boolean(resolvedSlot?.trim());
+  const resolvedLayoutKey = (layoutKey !== undefined ? layoutKey : DEFAULT_INFEED_LAYOUT_KEY)?.trim() || null;
+  // fluid は AdSense が発行したレイアウトキーとの組でだけ使う
+  const fluidLayoutKey = variant === 'infeed' ? resolvedLayoutKey : null;
+
+  const isEnabled = isValidAdSenseClient(resolvedClient) && isValidAdSenseSlot(resolvedSlot);
 
   useEffect(() => {
     if (!isEnabled || pushedRef.current) return;
@@ -82,7 +89,7 @@ export function AdSlot({ variant, client, slot, className = '' }: AdSlotProps) {
     <aside
       ref={containerRef}
       aria-label="広告"
-      className={`overflow-hidden rounded-2xl border border-slate-200/85 bg-white/90 p-3 shadow-xs dark:border-slate-800 dark:bg-slate-900/90 ${className}`}
+      className={`mt-10 overflow-hidden rounded-2xl border border-slate-200/85 bg-white/90 p-3 shadow-xs dark:border-slate-800 dark:bg-slate-900/90 ${className}`}
     >
       <div className="mb-1.5 flex items-center justify-between text-[10px] font-bold tracking-wide text-slate-500 dark:text-slate-400">
         <span className="rounded bg-slate-100 px-1.5 py-0.5 dark:bg-slate-800">PR / 広告</span>
@@ -94,8 +101,9 @@ export function AdSlot({ variant, client, slot, className = '' }: AdSlotProps) {
           style={{ display: 'block' }}
           data-ad-client={resolvedClient.trim()}
           data-ad-slot={resolvedSlot.trim()}
-          data-ad-format={variant === 'infeed' ? 'fluid' : 'auto'}
-          data-full-width-responsive="true"
+          {...(fluidLayoutKey
+            ? { 'data-ad-format': 'fluid', 'data-ad-layout-key': fluidLayoutKey }
+            : { 'data-ad-format': 'auto', 'data-full-width-responsive': 'true' })}
         />
       </div>
     </aside>

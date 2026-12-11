@@ -2,11 +2,16 @@ import { haversineDistanceKm } from './geo';
 import type { Gym } from './schema';
 
 const ADSENSE_CLIENT_PATTERN = /^ca-pub-\d{10,20}$/;
+const ADSENSE_SLOT_PATTERN = /^\d+$/;
+/** AdSense ヘルプと .env.example に載っている例示用のスロット ID。本物として扱わない */
+const ADSENSE_PLACEHOLDER_SLOTS = new Set(['1234567890', '0987654321']);
 
 export interface AdSenseConfig {
   client: string | null;
   slotInfeed: string | null;
   slotDetail: string | null;
+  /** インフィード広告ユニットのコードに含まれる data-ad-layout-key。AdSense の管理画面が発行する */
+  infeedLayoutKey: string | null;
 }
 
 export function getSiteUrl(
@@ -35,15 +40,26 @@ export function isValidAdSenseClient(client?: string | null): client is string {
   return ADSENSE_CLIENT_PATTERN.test(client.trim());
 }
 
+export function isValidAdSenseSlot(slot?: string | null): slot is string {
+  if (!slot) return false;
+  const value = slot.trim();
+  return ADSENSE_SLOT_PATTERN.test(value) && !ADSENSE_PLACEHOLDER_SLOTS.has(value);
+}
+
+function resolveSlot(raw?: string): string | null {
+  return isValidAdSenseSlot(raw) ? raw.trim() : null;
+}
+
 export function getAdSenseConfig(
   env: Record<string, string | undefined> = process.env,
 ): AdSenseConfig {
   const rawClient = env.NEXT_PUBLIC_ADSENSE_CLIENT?.trim();
   const client = isValidAdSenseClient(rawClient) ? rawClient : null;
-  const slotInfeed = env.NEXT_PUBLIC_ADSENSE_SLOT_INFEED?.trim() || null;
-  const slotDetail = env.NEXT_PUBLIC_ADSENSE_SLOT_DETAIL?.trim() || null;
+  const slotInfeed = resolveSlot(env.NEXT_PUBLIC_ADSENSE_SLOT_INFEED);
+  const slotDetail = resolveSlot(env.NEXT_PUBLIC_ADSENSE_SLOT_DETAIL);
 
-  return { client, slotInfeed, slotDetail };
+  const infeedLayoutKey = env.NEXT_PUBLIC_ADSENSE_INFEED_LAYOUT_KEY?.trim() || null;
+  return { client, slotInfeed, slotDetail, infeedLayoutKey };
 }
 
 export function buildAdsTxtLine(client?: string | null): string | null {
