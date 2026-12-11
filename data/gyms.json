@@ -2888,29 +2888,29 @@
     },
     {
       "id": "boulders-adachi",
-      "name": "ボルダーズ（BOULDERS 足立）",
-      "shortName": "BOULDERS足立",
-      "chain": "独立系",
+      "name": "D.Bouldering＋ 足立保木間（旧 BOULDERS 足立）",
+      "shortName": "Dボル足立保木間",
+      "chain": "D.Bouldering",
       "area": "akiba-east",
       "prefecture": "東京都",
       "address": "東京都足立区東保木間2-25-16",
-      "nearestStation": "竹ノ塚駅 バス8分 / 徒歩18分",
+      "nearestStation": "六町駅 徒歩15分 / 竹ノ塚駅 バス8分",
       "regularHours": {
         "mon": null,
         "tue": {
-          "open": "11:00",
+          "open": "13:00",
           "close": "22:00"
         },
         "wed": {
-          "open": "11:00",
+          "open": "13:00",
           "close": "22:00"
         },
         "thu": {
-          "open": "11:00",
+          "open": "13:00",
           "close": "22:00"
         },
         "fri": {
-          "open": "11:00",
+          "open": "13:00",
           "close": "22:00"
         },
         "sat": {
@@ -2926,15 +2926,15 @@
           "close": "20:00"
         }
       },
-      "notes": "月曜定休 / 広大な倉庫型ボルダー＆無料駐車場完備",
+      "notes": "月曜定休 / 旧BOULDERS足立から2026年秋にD.Bouldering＋へリニューアル。3歳から使えるキッズエリア＆駐車場完備",
       "links": {
-        "website": "https://hokimaboulders.com/",
-        "scheduleUrl": "https://hokimaboulders.com/",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=BOULDERS+%E8%B6%B3%E7%AB%8B%E5%8C%BA"
+        "website": "https://www.d-b-c.jp/top/adachi-hokima/",
+        "scheduleUrl": "https://www.d-b-c.jp/top/adachi-hokima/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=D.Bouldering+%E8%B6%B3%E7%AB%8B%E4%BF%9D%E6%9C%A8%E9%96%93"
       },
       "collector": {
         "adapter": "html-news",
-        "feedUrl": "https://hokimaboulders.com/"
+        "feedUrl": "https://www.d-b-c.jp/top/adachi-hokima/"
       },
       "coordinates": {
         "lat": 35.7924,

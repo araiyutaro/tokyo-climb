@@ -230,5 +230,15 @@ describe('data integrity', () => {
     expect(byId.get('girigiri-nishitokyo')?.address).toContain('西原町5-2-1');
     expect(byId.get('nextgen-niiza')?.address).toContain('野火止3-13-26');
     expect(byId.get('boulcom-kawasaki')?.address).toContain('南幸町2-19');
+
+    // D.Bouldering＋ 足立保木間（旧 BOULDERS 足立・2026年11月リニューアル）
+    const adachi = byId.get('boulders-adachi');
+    expect(adachi?.name).toContain('D.Bouldering');
+    expect(adachi?.chain).toBe('D.Bouldering');
+    expect(adachi?.links.website).toBe('https://www.d-b-c.jp/top/adachi-hokima/');
+    expect(adachi?.nearestStation).toContain('六町');
+    expect(adachi?.regularHours.mon).toBeNull();
+    expect(adachi?.regularHours.tue).toEqual({ open: '13:00', close: '22:00' });
+    expect(adachi?.regularHours.sat).toEqual({ open: '11:00', close: '20:00' });
   });
 });

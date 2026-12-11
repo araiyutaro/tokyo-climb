@@ -346,10 +346,10 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enHighlight: 'Acclaimed western-Tokyo gym near Showa Kinen Park with creative technical boulders and 9 AM weekend openings.',
   },
   'boulders-adachi': {
-    enName: 'BOULDERS Climbing Gym Adachi',
-    enStation: '8 min bus / 18 min walk from Takenotsuka Sta.',
+    enName: 'D.Bouldering Plus Adachi-Hokima (formerly BOULDERS)',
+    enStation: '15 min walk from Rokucho Sta. (Tsukuba Express) / 8 min bus from Takenotsuka Sta.',
     enPrefecture: 'Tokyo',
-    enHighlight: 'Spacious warehouse-style bouldering gym in northern Tokyo with varied wall angles and free parking.',
+    enHighlight: 'Spacious warehouse-style bouldering gym in northern Tokyo reopened under D.Bouldering Plus with a kids area and parking.',
   },
   'dbouldering-honatsugi': {
     enName: 'D.Bouldering Hon-Atsugi',
