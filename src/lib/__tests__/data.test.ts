@@ -241,4 +241,15 @@ describe('data integrity', () => {
     expect(adachi?.regularHours.tue).toEqual({ open: '13:00', close: '22:00' });
     expect(adachi?.regularHours.sat).toEqual({ open: '11:00', close: '20:00' });
   });
+
+  it('2026-12-11 の事実検証で見つかった誤記を再混入させない', () => {
+    const byId = new Map(loadDataset().gyms.map((gym) => [gym.id, gym]));
+    // 公式告知（2026-11-20）の閉店日は 2027年7月25日。この日は日曜で、「（土）」は誤記
+    const shinbashi = byId.get('basecamp-shinbashi');
+    expect(shinbashi?.notes).toContain('2027年7月25日');
+    expect(shinbashi?.notes).not.toContain('7月25日（土）');
+    // https://climbing-zero.com/ は TLS エラーで接続できず、公式サイトは http のみで配信されている
+    expect(byId.get('zero-saitama')?.links.website).toBe('http://climbing-zero.com/gym/saitama/');
+    expect(byId.get('zero-saitama')?.links.scheduleUrl).toBe('http://climbing-zero.com/gym/saitama/');
+  });
 });
