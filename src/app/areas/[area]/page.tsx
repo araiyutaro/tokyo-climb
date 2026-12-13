@@ -9,6 +9,8 @@ import { AREA_SEO_META, buildBreadcrumbJsonLd, getAreaOptionById, isLateNightOr2
 import { getSiteUrl } from '@/lib/site';
 import { formatDateJa, formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
+import { buildLanguageAlternates } from '@/lib/hreflang';
+import { getEnAreaById } from '@/lib/en-areas';
 
 export const revalidate = 86400;
 
@@ -30,7 +32,12 @@ export async function generateMetadata({
   return {
     title: `${seo.title} | Tokyo Climb`,
     description: seo.description,
-    alternates: { canonical: `/areas/${opt.id}` },
+    alternates: {
+      canonical: `/areas/${opt.id}`,
+      ...(getEnAreaById(opt.id)
+        ? { languages: buildLanguageAlternates(`/areas/${opt.id}`, `/en/areas/${opt.id}`) }
+        : {}),
+    },
     openGraph: {
       title: `${seo.title} | Tokyo Climb`,
       description: seo.description,

@@ -6,6 +6,7 @@ import { EN_RAIL_LINES } from '@/lib/en-lines';
 import { filterGymsByRailLine, getRailLineBySlug } from '@/lib/lines';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
+import { buildLanguageAlternates } from '@/lib/hreflang';
 
 export const metadata: Metadata = {
   title: 'Tokyo Bouldering Gyms by Train Line (JR Yamanote, Chuo, Sobu, Toyoko, Keio) | Tokyo Climb EN',
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
     'Find the best Tokyo bouldering gyms directly along your train line—JR Yamanote Loop, JR Chuo Rapid (B-PUMP Ogikubo), JR Sobu, Tokyu Toyoko (Yokohama), Keio, and Den-en-toshi Lines.',
   alternates: {
     canonical: '/en/lines',
-    languages: { ja: '/lines', en: '/en/lines' },
+    languages: buildLanguageAlternates('/lines', '/en/lines'),
   },
 };
 

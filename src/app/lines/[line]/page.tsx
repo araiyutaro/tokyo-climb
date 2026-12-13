@@ -20,6 +20,7 @@ import {
 } from '@/lib/lines';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
+import { buildLanguageAlternates } from '@/lib/hreflang';
 
 export function generateStaticParams() {
   return RAIL_LINES.map((l) => ({ line: l.slug }));
@@ -37,7 +38,10 @@ export async function generateMetadata({
     title: `${line.title} | Tokyo Climb`,
     description: line.description,
     keywords: line.keywords,
-    alternates: { canonical: `/lines/${line.slug}` },
+    alternates: {
+      canonical: `/lines/${line.slug}`,
+      languages: buildLanguageAlternates(`/lines/${line.slug}`, `/en/lines/${line.slug}`),
+    },
   };
 }
 

@@ -18,6 +18,7 @@ import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
+import { buildLanguageAlternates } from '@/lib/hreflang';
 
 export const revalidate = 86400;
 
@@ -38,10 +39,7 @@ export async function generateMetadata({
     description: guide.description,
     alternates: {
       canonical: `/en/areas/${guide.id}`,
-      languages: {
-        ja: `/areas/${guide.id}`,
-        en: `/en/areas/${guide.id}`,
-      },
+      languages: buildLanguageAlternates(`/areas/${guide.id}`, `/en/areas/${guide.id}`),
     },
     openGraph: {
       title: `${guide.title} | Tokyo Climb EN`,

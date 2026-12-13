@@ -12,11 +12,6 @@ export const metadata: Metadata = {
     'In-depth English guides for climbers visiting Tokyo: B-PUMP Ogikubo vs Akihabara comparison, Japanese Kyu/Dan to V-grade chart, gym etiquette, rental costs, and 1-week itineraries.',
   alternates: {
     canonical: '/en/guides',
-    languages: {
-      ja: '/tips',
-      en: '/en/guides',
-      'x-default': '/en/guides',
-    },
   },
   openGraph: {
     title: 'Tokyo Bouldering Visitor Guides (English) | Tokyo Climb',

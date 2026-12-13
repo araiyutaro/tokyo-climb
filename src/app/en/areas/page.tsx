@@ -12,10 +12,6 @@ export const metadata: Metadata = {
     'Browse 66 Tokyo, Yokohama, Saitama & Chiba bouldering gyms by neighborhood—Shinjuku/Shibuya, Ogikubo/Kichijoji, Akihabara/East Tokyo, Ikebukuro, Minato/Shinagawa, Tama, and Suburbs.',
   alternates: {
     canonical: '/en/areas',
-    languages: {
-      ja: '/',
-      en: '/en/areas',
-    },
   },
 };
 

@@ -5,12 +5,13 @@ import { loadDataset } from '@/lib/data';
 import { RAIL_LINES, filterGymsByRailLine } from '@/lib/lines';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
+import { buildLanguageAlternates } from '@/lib/hreflang';
 
 export const metadata: Metadata = {
   title: '路線別 東京ボルダリングジム特集｜山手線・中央線・総武線・東横線・京王線・田園都市線 | Tokyo Climb',
   description:
     '通勤・通学で使う路線から東京・首都圏のボルダリングジムを検索！JR山手線・中央線・総武線・東急東横線・京王線・東急田園都市線の6大路線ごとに駅近ジムを比較できます。',
-  alternates: { canonical: '/lines' },
+  alternates: { canonical: '/lines', languages: buildLanguageAlternates('/lines', '/en/lines') },
 };
 
 export default function RailLinesIndexPage() {

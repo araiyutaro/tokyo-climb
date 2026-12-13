@@ -23,6 +23,7 @@ import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
+import { buildLanguageAlternates } from '@/lib/hreflang';
 
 export const revalidate = 86400;
 
@@ -44,10 +45,7 @@ export async function generateMetadata({
     keywords: enLine.keywords,
     alternates: {
       canonical: `/en/lines/${enLine.slug}`,
-      languages: {
-        ja: `/lines/${enLine.slug}`,
-        en: `/en/lines/${enLine.slug}`,
-      },
+      languages: buildLanguageAlternates(`/lines/${enLine.slug}`, `/en/lines/${enLine.slug}`),
     },
   };
 }
