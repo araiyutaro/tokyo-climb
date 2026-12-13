@@ -45,7 +45,7 @@ export function buildLlmsTxt(siteUrl: string): string {
 - [Privacy Policy](${base}/privacy)
 
 ## Sister Apps
-- [Tokyo Pool（首都圏公営プール60施設）](https://tokyo-pool.jp/)
+- [Tokyo Pool（首都圏公営プール55施設）](https://tokyo-pool.jp/)
 - [手取り計算シミュレーター](https://tedori-calc.jp/)
 - [子育て支援ナビ](https://kosodate-navi.jp/)
 - [資格試験カレンダー](https://shikaku-calendar.jp/)
