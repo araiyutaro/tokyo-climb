@@ -156,7 +156,7 @@ describe('営業時間: 2・3 組目', () => {
 
 /**
  * 年末年始（2026-12-28〜2027-01-04）の営業。各ジムの公式告知の本文で確認した分だけ（確認日 2026-12-11）。
- * 画像だけで告知しているジムは対象外。
+ * 2026-12-13 の追加分は、画像だけの告知も画像を取得して目視で確認した。
  */
 describe('年末年始の営業（公式告知）', () => {
   const day = (id: string, date: string) => {
@@ -217,6 +217,156 @@ describe('年末年始の営業（公式告知）', () => {
     // SPIDER 12月カレンダー画像「1/4(月)までお休み。1/5(火)から営業」（12/28〜1/4 の帯）
     ['spider-azabujuban', '2026-12-29', 'closed'],
     ['spider-azabujuban', '2027-01-03', 'closed'],
+    // ---- 以下は 2026-12-13 に各ジムの公式告知（画像は目視）で確認した分 ----
+    // Dボルダリング綱島 年末年始の告知画像「12/29〜31 10:00〜21:00、1/1 11:00〜20:00、1/2 休業、1/3 11:30〜20:00」
+    ['dbouldering-tsunashima', '2026-12-28', '10:00-23:00'],
+    ['dbouldering-tsunashima', '2026-12-29', '10:00-21:00'],
+    ['dbouldering-tsunashima', '2026-12-30', '10:00-21:00'],
+    ['dbouldering-tsunashima', '2026-12-31', '10:00-21:00'],
+    ['dbouldering-tsunashima', '2027-01-01', '11:00-20:00'],
+    ['dbouldering-tsunashima', '2027-01-02', 'closed'],
+    ['dbouldering-tsunashima', '2027-01-03', '11:30-20:00'],
+    // プロジェクト横浜 年末年始の告知画像「12/29・30 13:00〜21:00、12/31 13:00〜19:00、1/1・1/2 休業、1/3 13:00〜19:00、1/4 定休、1/5 通常」
+    ['project-yokohama', '2026-12-28', 'closed'],
+    ['project-yokohama', '2026-12-29', '13:00-21:00'],
+    ['project-yokohama', '2026-12-30', '13:00-21:00'],
+    ['project-yokohama', '2026-12-31', '13:00-19:00'],
+    ['project-yokohama', '2027-01-01', 'closed'],
+    ['project-yokohama', '2027-01-02', 'closed'],
+    ['project-yokohama', '2027-01-03', '13:00-19:00'],
+    ['project-yokohama', '2027-01-04', 'closed'],
+    // Dボルダリング船橋「12月カレンダー」画像「12/31 20:00 閉店、1/1 9:00 開店・21:00 閉店」
+    ['dbouldering-funabashi', '2026-12-31', '10:00-20:00'],
+    ['dbouldering-funabashi', '2027-01-01', '09:00-21:00'],
+    // Dボルダリング本厚木 告知画像「12/31 10:00〜18:00、1/1 元日休業、1/2・1/3 10:00〜18:00、1/4 10:00〜22:00」
+    ['dbouldering-honatsugi', '2026-12-31', '10:00-18:00'],
+    ['dbouldering-honatsugi', '2027-01-01', 'closed'],
+    ['dbouldering-honatsugi', '2027-01-02', '10:00-18:00'],
+    ['dbouldering-honatsugi', '2027-01-03', '10:00-18:00'],
+    ['dbouldering-honatsugi', '2027-01-04', '10:00-22:00'],
+    // カメロパルダリス 営業カレンダー画像「12/30・31・1/1・1/2 お休み」（12/28 は定休の月曜、1/3 は 9:00〜20:00）
+    ['camelopardalis-nishitachikawa', '2026-12-28', 'closed'],
+    ['camelopardalis-nishitachikawa', '2026-12-30', 'closed'],
+    ['camelopardalis-nishitachikawa', '2026-12-31', 'closed'],
+    ['camelopardalis-nishitachikawa', '2027-01-01', 'closed'],
+    ['camelopardalis-nishitachikawa', '2027-01-02', 'closed'],
+    ['camelopardalis-nishitachikawa', '2027-01-03', '09:00-20:00'],
+    // Base Camp 年末年始の営業時間表（新宿）「12/28 10〜23、12/29・30 10〜22、12/31・1/1 臨時休業、1/2 10〜20、1/3 10〜22」
+    ['basecamp-shinjuku', '2026-12-28', '10:00-23:00'],
+    ['basecamp-shinjuku', '2026-12-29', '10:00-22:00'],
+    ['basecamp-shinjuku', '2026-12-30', '10:00-22:00'],
+    ['basecamp-shinjuku', '2026-12-31', 'closed'],
+    ['basecamp-shinjuku', '2027-01-01', 'closed'],
+    ['basecamp-shinjuku', '2027-01-02', '10:00-20:00'],
+    ['basecamp-shinjuku', '2027-01-03', '10:00-22:00'],
+    // Base Camp 新橋 年末年始の営業時間表「12/28 10〜23、12/29・30 10〜21、12/31 10〜19、1/1・1/2 12:00〜18:30、1/3 10〜21」
+    ['basecamp-shinbashi', '2026-12-28', '10:00-23:00'],
+    ['basecamp-shinbashi', '2026-12-29', '10:00-21:00'],
+    ['basecamp-shinbashi', '2026-12-30', '10:00-21:00'],
+    ['basecamp-shinbashi', '2026-12-31', '10:00-19:00'],
+    ['basecamp-shinbashi', '2027-01-01', '12:00-18:30'],
+    ['basecamp-shinbashi', '2027-01-02', '12:00-18:30'],
+    ['basecamp-shinbashi', '2027-01-03', '10:00-21:00'],
+    // Base Camp 年末年始の営業時間表（錦糸町）「12/28 12〜23、12/29・30 10〜21、12/31・1/1 臨時休業、1/2・1/3 10〜21」
+    ['basecamp-kinshicho', '2026-12-28', '12:00-23:00'],
+    ['basecamp-kinshicho', '2026-12-29', '10:00-21:00'],
+    ['basecamp-kinshicho', '2026-12-30', '10:00-21:00'],
+    ['basecamp-kinshicho', '2026-12-31', 'closed'],
+    ['basecamp-kinshicho', '2027-01-01', 'closed'],
+    ['basecamp-kinshicho', '2027-01-02', '10:00-21:00'],
+    // Base Camp 年末年始の営業時間表（入間）「12/28 12:30〜22:30、12/29・30 10〜20、12/31・1/1 臨時休業、1/2・1/3 10〜20」
+    ['basecamp-iruma', '2026-12-28', '12:30-22:30'],
+    ['basecamp-iruma', '2026-12-29', '10:00-20:00'],
+    ['basecamp-iruma', '2026-12-30', '10:00-20:00'],
+    ['basecamp-iruma', '2026-12-31', 'closed'],
+    ['basecamp-iruma', '2027-01-01', 'closed'],
+    ['basecamp-iruma', '2027-01-02', '10:00-20:00'],
+    ['basecamp-iruma', '2027-01-03', '10:00-20:00'],
+    // Base Camp 東村山 年末年始の営業時間表「12/28 14:00〜22:30、12/29・30 10〜20、12/31〜1/2 臨時休業、1/3 10〜20」
+    ['basecamp-higashimurayama', '2026-12-28', '14:00-22:30'],
+    ['basecamp-higashimurayama', '2026-12-29', '10:00-20:00'],
+    ['basecamp-higashimurayama', '2026-12-30', '10:00-20:00'],
+    ['basecamp-higashimurayama', '2026-12-31', 'closed'],
+    ['basecamp-higashimurayama', '2027-01-01', 'closed'],
+    ['basecamp-higashimurayama', '2027-01-02', 'closed'],
+    ['basecamp-higashimurayama', '2027-01-03', '10:00-20:00'],
+    // PUMP1 川口「12/30 12:00〜20:00、12/31・1/1 休業、1/2 12:00〜20:00」
+    ['pump1-kawaguchi', '2026-12-30', '12:00-20:00'],
+    ['pump1-kawaguchi', '2026-12-31', 'closed'],
+    ['pump1-kawaguchi', '2027-01-01', 'closed'],
+    ['pump1-kawaguchi', '2027-01-02', '12:00-20:00'],
+    // PUMP2 川崎「年末年始の営業日程」12/28 休業、12/29 通常、12/30 12:00〜20:00、12/31・1/1 休業、1/2 12:00〜20:00、1/3 10:00〜21:00、1/4 休業
+    ['pump2-kawasaki', '2026-12-28', 'closed'],
+    ['pump2-kawasaki', '2026-12-29', '12:00-23:00'],
+    ['pump2-kawasaki', '2026-12-30', '12:00-20:00'],
+    ['pump2-kawasaki', '2026-12-31', 'closed'],
+    ['pump2-kawasaki', '2027-01-01', 'closed'],
+    ['pump2-kawasaki', '2027-01-02', '12:00-20:00'],
+    ['pump2-kawasaki', '2027-01-03', '10:00-21:00'],
+    ['pump2-kawasaki', '2027-01-04', 'closed'],
+    // B-PUMP 秋葉原「12月カレンダー」画像 12/31 休館日（1 月分は未掲載）
+    ['bpump-akiba', '2026-12-31', 'closed'],
+    // ROCKY 新宿曙橋 12月スケジュール画像「12/30 10:00〜21:00、12/31 終日休業」（1 月分は未掲載）
+    ['rocky-shinjuku', '2026-12-30', '10:00-21:00'],
+    ['rocky-shinjuku', '2026-12-31', 'closed'],
+    // ROCKY 品川 12月スケジュール画像「12/27 10:00〜17:00、12/30 10:00〜21:00、12/31 終日休業」
+    ['rocky-shinagawa', '2026-12-27', '10:00-17:00'],
+    ['rocky-shinagawa', '2026-12-30', '10:00-21:00'],
+    ['rocky-shinagawa', '2026-12-31', 'closed'],
+    // ROCKY 両国 12月スケジュール画像「12/23 終日休業（セット）、12/30 10:00〜21:00、12/31 終日休業」
+    ['rocky-ryogoku', '2026-12-23', 'closed'],
+    ['rocky-ryogoku', '2026-12-30', '10:00-21:00'],
+    ['rocky-ryogoku', '2026-12-31', 'closed'],
+    // ROCKY 船橋 12月スケジュール画像「12/23〜26 臨時休業、12/28 17:00〜23:00、12/30 10:00〜21:00、12/31 終日休業」
+    ['rocky-funabashi', '2026-12-23', 'closed'],
+    ['rocky-funabashi', '2026-12-24', 'closed'],
+    ['rocky-funabashi', '2026-12-25', 'closed'],
+    ['rocky-funabashi', '2026-12-26', 'closed'],
+    ['rocky-funabashi', '2026-12-28', '17:00-23:00'],
+    ['rocky-funabashi', '2026-12-30', '10:00-21:00'],
+    ['rocky-funabashi', '2026-12-31', 'closed'],
+    // ROCKY 印西 12月スケジュール画像「12/30 10:00〜21:00、12/31 終日休業」
+    ['rocky-inzai', '2026-12-30', '10:00-21:00'],
+    ['rocky-inzai', '2026-12-31', 'closed'],
+    // Dボルダリング立川「12月カレンダー」画像「12/29〜1/3 変則営業 10:00〜18:00、1/4〜通常営業」
+    ['dbouldering-tachikawa', '2026-12-29', '10:00-18:00'],
+    ['dbouldering-tachikawa', '2026-12-30', '10:00-18:00'],
+    ['dbouldering-tachikawa', '2026-12-31', '10:00-18:00'],
+    ['dbouldering-tachikawa', '2027-01-01', '10:00-18:00'],
+    ['dbouldering-tachikawa', '2027-01-02', '10:00-18:00'],
+    ['dbouldering-tachikawa', '2027-01-03', '10:00-18:00'],
+    ['dbouldering-tachikawa', '2027-01-04', '15:00-22:00'],
+    // Dボルダリング田町「12月のカレンダー」画像「1/1 終日 CLOSE」（12/29〜31 の時短は時刻の記載が無く未登録）
+    ['dbouldering-tamachi', '2027-01-01', 'closed'],
+    // Dボルダリング横浜「年末年始の営業時間について」12/30〜1/3 10:00〜19:00
+    ['dbouldering-yokohama', '2026-12-30', '10:00-19:00'],
+    ['dbouldering-yokohama', '2026-12-31', '10:00-19:00'],
+    ['dbouldering-yokohama', '2027-01-01', '10:00-19:00'],
+    ['dbouldering-yokohama', '2027-01-02', '10:00-19:00'],
+    ['dbouldering-yokohama', '2027-01-03', '10:00-19:00'],
+    // カルチェロッシュ 12月カレンダー画像 12/31・1/1 に「休」
+    ['qroche-matsudo', '2026-12-31', 'closed'],
+    ['qroche-matsudo', '2027-01-01', 'closed'],
+    // NOSE 町田 12月カレンダー画像「12/28〜1/4 休業、1/5 営業開始」
+    ['nose-machida', '2026-12-28', 'closed'],
+    ['nose-machida', '2026-12-29', 'closed'],
+    ['nose-machida', '2026-12-30', 'closed'],
+    ['nose-machida', '2026-12-31', 'closed'],
+    ['nose-machida', '2027-01-01', 'closed'],
+    ['nose-machida', '2027-01-02', 'closed'],
+    ['nose-machida', '2027-01-03', 'closed'],
+    ['nose-machida', '2027-01-04', 'closed'],
+    ['nose-machida', '2027-01-05', '16:00-23:00'],
+    // ロッククラフト川越 公式サイト埋め込みの Google カレンダー「12/26 一般営業はいたしません」「12/28・29・1/3・1/4 10:00〜19:00 特別時間営業」「12/30〜1/2 12:00〜18:00 年末年始時間営業」
+    ['rockcraft-kawagoe', '2026-12-26', 'closed'],
+    ['rockcraft-kawagoe', '2026-12-28', '10:00-19:00'],
+    ['rockcraft-kawagoe', '2026-12-29', '10:00-19:00'],
+    ['rockcraft-kawagoe', '2026-12-30', '12:00-18:00'],
+    ['rockcraft-kawagoe', '2026-12-31', '12:00-18:00'],
+    ['rockcraft-kawagoe', '2027-01-01', '12:00-18:00'],
+    ['rockcraft-kawagoe', '2027-01-02', '12:00-18:00'],
+    ['rockcraft-kawagoe', '2027-01-03', '10:00-19:00'],
+    ['rockcraft-kawagoe', '2027-01-04', '10:00-19:00'],
   ])('%s %s は %s', (id, date, expected) => {
     expect(day(id, date)).toBe(expected);
   });
