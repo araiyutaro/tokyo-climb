@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:30:00Z",
+  "updatedAt": "2026-12-13T12:00:00Z",
   "events": [
     {
       "id": "manual-bpump-ogikubo-2026-12-29-hours-change",
@@ -432,6 +432,944 @@
         "label": "公式カレンダー",
         "confidence": "verified",
         "fetchedAt": "2026-12-11T13:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tsunashima-2026-12-29-hours-change",
+      "gymId": "dbouldering-tsunashima",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜21:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-31",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tsunashima/2026/12/10266/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tsunashima-2027-01-01-hours-change",
+      "gymId": "dbouldering-tsunashima",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（11:00〜20:00）",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "specialHours": {
+        "open": "11:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tsunashima/2026/12/10266/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tsunashima-2027-01-02-closed",
+      "gymId": "dbouldering-tsunashima",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "source": {
+        "url": "https://www.d-b-c.jp/tsunashima/2026/12/10266/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tsunashima-2027-01-03-hours-change",
+      "gymId": "dbouldering-tsunashima",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（11:30〜20:00）",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "11:30",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tsunashima/2026/12/10266/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-project-yokohama-2026-12-29-hours-change",
+      "gymId": "project-yokohama",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（13:00〜21:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "13:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://project-climbing.com/events/event/newyearsseason2027/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-project-yokohama-2026-12-31-hours-change",
+      "gymId": "project-yokohama",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（13:00〜19:00）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "specialHours": {
+        "open": "13:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://project-climbing.com/events/event/newyearsseason2027/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-project-yokohama-2027-01-01-closed",
+      "gymId": "project-yokohama",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-02",
+      "source": {
+        "url": "https://project-climbing.com/events/event/newyearsseason2027/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-project-yokohama-2027-01-03-hours-change",
+      "gymId": "project-yokohama",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（13:00〜19:00）",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "13:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://project-climbing.com/events/event/newyearsseason2027/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-funabashi-2026-12-31-hours-change",
+      "gymId": "dbouldering-funabashi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜20:00）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "specialHours": {
+        "open": "10:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/funabashi-news/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-funabashi-2027-01-01-hours-change",
+      "gymId": "dbouldering-funabashi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（09:00〜21:00）",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "specialHours": {
+        "open": "09:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/funabashi-news/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-honatsugi-2026-12-31-hours-change",
+      "gymId": "dbouldering-honatsugi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜18:00）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "specialHours": {
+        "open": "10:00",
+        "close": "18:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/honatsugi-news/2026/11/10230/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-honatsugi-2027-01-01-closed",
+      "gymId": "dbouldering-honatsugi",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://www.d-b-c.jp/honatsugi-news/2026/11/10230/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-honatsugi-2027-01-02-hours-change",
+      "gymId": "dbouldering-honatsugi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜18:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "10:00",
+        "close": "18:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/honatsugi-news/2026/11/10230/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-camelopardalis-nishitachikawa-2026-12-30-closed",
+      "gymId": "camelopardalis-nishitachikawa",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-02",
+      "source": {
+        "url": "https://camelopardalis-tokyo.com/about-us/calendar.html",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-shinjuku-2026-12-29-hours-change",
+      "gymId": "basecamp-shinjuku",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜22:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "22:00"
+      },
+      "source": {
+        "url": "https://b-camp.jp/kinshicho/pickup/1046/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-shinjuku-2026-12-31-closed",
+      "gymId": "basecamp-shinjuku",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://b-camp.jp/kinshicho/pickup/1046/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-shinjuku-2027-01-02-hours-change",
+      "gymId": "basecamp-shinjuku",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜20:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "specialHours": {
+        "open": "10:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://b-camp.jp/kinshicho/pickup/1046/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-shinbashi-2026-12-29-hours-change",
+      "gymId": "basecamp-shinbashi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜21:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://b-camp.jp/shinbashi/pickup/875/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-shinbashi-2026-12-31-hours-change",
+      "gymId": "basecamp-shinbashi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜19:00）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "specialHours": {
+        "open": "10:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://b-camp.jp/shinbashi/pickup/875/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-shinbashi-2027-01-01-hours-change",
+      "gymId": "basecamp-shinbashi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（12:00〜18:30）",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-02",
+      "specialHours": {
+        "open": "12:00",
+        "close": "18:30"
+      },
+      "source": {
+        "url": "https://b-camp.jp/shinbashi/pickup/875/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-kinshicho-2026-12-29-hours-change",
+      "gymId": "basecamp-kinshicho",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜21:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://b-camp.jp/kinshicho/pickup/1046/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-kinshicho-2026-12-31-closed",
+      "gymId": "basecamp-kinshicho",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://b-camp.jp/kinshicho/pickup/1046/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-iruma-2026-12-29-hours-change",
+      "gymId": "basecamp-iruma",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜20:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://b-camp.jp/kinshicho/pickup/1046/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-iruma-2026-12-31-closed",
+      "gymId": "basecamp-iruma",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://b-camp.jp/kinshicho/pickup/1046/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-iruma-2027-01-02-hours-change",
+      "gymId": "basecamp-iruma",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜20:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "specialHours": {
+        "open": "10:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://b-camp.jp/kinshicho/pickup/1046/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-higashimurayama-2026-12-29-hours-change",
+      "gymId": "basecamp-higashimurayama",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜20:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://b-camp.jp/higashimurayama/pickup/1149/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-basecamp-higashimurayama-2026-12-31-closed",
+      "gymId": "basecamp-higashimurayama",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-02",
+      "source": {
+        "url": "https://b-camp.jp/higashimurayama/pickup/1149/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-pump1-kawaguchi-2026-12-30-hours-change",
+      "gymId": "pump1-kawaguchi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（12:00〜20:00）",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "12:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://pump-climbing.com/gym/pump1/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-pump1-kawaguchi-2026-12-31-closed",
+      "gymId": "pump1-kawaguchi",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://pump-climbing.com/gym/pump1/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-pump1-kawaguchi-2027-01-02-hours-change",
+      "gymId": "pump1-kawaguchi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（12:00〜20:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "specialHours": {
+        "open": "12:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://pump-climbing.com/gym/pump1/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-pump2-kawasaki-2026-12-30-hours-change",
+      "gymId": "pump2-kawasaki",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（12:00〜20:00）",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "12:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://pump-climbing.com/gym/pump2/pump2-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%97%a5%e7%a8%8b/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-pump2-kawasaki-2026-12-31-closed",
+      "gymId": "pump2-kawasaki",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://pump-climbing.com/gym/pump2/pump2-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%97%a5%e7%a8%8b/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-pump2-kawasaki-2027-01-02-hours-change",
+      "gymId": "pump2-kawasaki",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（12:00〜20:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "specialHours": {
+        "open": "12:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://pump-climbing.com/gym/pump2/pump2-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%97%a5%e7%a8%8b/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-bpump-akiba-2026-12-31-closed",
+      "gymId": "bpump-akiba",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "source": {
+        "url": "https://pump-climbing.com/gym/akiba/12%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc-5/blog-news/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-shinjuku-2026-12-30-hours-change",
+      "gymId": "rocky-shinjuku",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜21:00）",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-shinjuku-2026-12-31-closed",
+      "gymId": "rocky-shinjuku",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-shinagawa-2026-12-27-hours-change",
+      "gymId": "rocky-shinagawa",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜17:00）",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-shinagawa-2026-12-30-hours-change",
+      "gymId": "rocky-shinagawa",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜21:00）",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-shinagawa-2026-12-31-closed",
+      "gymId": "rocky-shinagawa",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-ryogoku-2026-12-23-closed",
+      "gymId": "rocky-ryogoku",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-ryogoku-2026-12-30-hours-change",
+      "gymId": "rocky-ryogoku",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜21:00）",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-ryogoku-2026-12-31-closed",
+      "gymId": "rocky-ryogoku",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-funabashi-2026-12-23-closed",
+      "gymId": "rocky-funabashi",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-26",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-funabashi-2026-12-28-hours-change",
+      "gymId": "rocky-funabashi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（17:00〜23:00）",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
+      "specialHours": {
+        "open": "17:00",
+        "close": "23:00"
+      },
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-funabashi-2026-12-30-hours-change",
+      "gymId": "rocky-funabashi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜21:00）",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-funabashi-2026-12-31-closed",
+      "gymId": "rocky-funabashi",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-inzai-2026-12-30-hours-change",
+      "gymId": "rocky-inzai",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜21:00）",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-inzai-2026-12-31-closed",
+      "gymId": "rocky-inzai",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tachikawa-2026-12-29-hours-change",
+      "gymId": "dbouldering-tachikawa",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜18:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "10:00",
+        "close": "18:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tachikawa-news/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2027-01-01-closed",
+      "gymId": "dbouldering-tamachi",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-yokohama-2026-12-30-hours-change",
+      "gymId": "dbouldering-yokohama",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜19:00）",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "10:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/yokohama-news/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-qroche-matsudo-2026-12-31-closed",
+      "gymId": "qroche-matsudo",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://q-roche.com/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-nose-machida-2026-12-28-closed",
+      "gymId": "nose-machida",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-04",
+      "source": {
+        "url": "https://www.noseclimbinggym.com/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rockcraft-kawagoe-2026-12-26-closed",
+      "gymId": "rockcraft-kawagoe",
+      "type": "closed",
+      "title": "休業（年末年始・臨時）",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "source": {
+        "url": "https://rockcraft.jp/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rockcraft-kawagoe-2026-12-28-hours-change",
+      "gymId": "rockcraft-kawagoe",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜19:00）",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-29",
+      "specialHours": {
+        "open": "10:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://rockcraft.jp/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rockcraft-kawagoe-2026-12-30-hours-change",
+      "gymId": "rockcraft-kawagoe",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（12:00〜18:00）",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-02",
+      "specialHours": {
+        "open": "12:00",
+        "close": "18:00"
+      },
+      "source": {
+        "url": "https://rockcraft.jp/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rockcraft-kawagoe-2027-01-03-hours-change",
+      "gymId": "rockcraft-kawagoe",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜19:00）",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-04",
+      "specialHours": {
+        "open": "10:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://rockcraft.jp/",
+        "label": "公式カレンダー",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-13T12:00:00.000Z"
       }
     }
   ]
