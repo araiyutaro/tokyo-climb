@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   title: 'プライバシーポリシー | Tokyo Climb',
   description:
     'Tokyo Climb における個人情報の取り扱い、Cookie・広告配信（Google AdSense）、位置情報（GPS）、ローカルストレージ、免責事項についてご案内します。',
-  alternates: { canonical: '/privacy' },
+  alternates: {
+    canonical: '/privacy',
+    languages: { ja: '/privacy', en: '/en/privacy', 'x-default': '/privacy' },
+  },
 };
 
 export default function PrivacyPolicyPage() {

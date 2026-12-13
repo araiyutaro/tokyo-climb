@@ -100,6 +100,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.3,
     },
+    {
+      url: `${siteUrl}/en/privacy`,
+      lastModified: validLastMod,
+      changeFrequency: 'monthly',
+      priority: 0.3,
+    },
   ];
 
   const areaPages: MetadataRoute.Sitemap = AREA_OPTIONS.map((area) => ({

@@ -438,7 +438,7 @@ export function EnTokyoClimbApp({ gyms, events, initialNowIso }: EnTokyoClimbApp
             <Link href="/about" className="underline">
               About
             </Link>
-            <Link href="/privacy" className="underline">
+            <Link href="/en/privacy" className="underline">
               Privacy
             </Link>
           </div>
