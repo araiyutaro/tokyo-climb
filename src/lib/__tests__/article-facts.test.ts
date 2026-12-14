@@ -1,0 +1,59 @@
+import { describe, expect, it } from 'vitest';
+import { loadDataset } from '../data';
+import { CLIMB_FEATURES } from '../features';
+import { getAllClimbTips } from '../tips';
+
+const featuresText = JSON.stringify(CLIMB_FEATURES);
+const tipsText = JSON.stringify(getAllClimbTips());
+const gyms = loadDataset().gyms;
+const countByChain = (chain: string) => gyms.filter((g) => g.chain === chain).length;
+
+describe('記事本文は公式サイトと掲載データに合わせる', () => {
+  it('ROCKY は系列の全店舗数ではなく掲載店舗数として書く', () => {
+    expect(featuresText).not.toContain('全5店舗');
+    expect(featuresText).toContain(`掲載${countByChain('ROCKY')}店舗`);
+  });
+
+  it('ROCKY 品川の最寄駅は天王洲アイル駅', () => {
+    expect(featuresText).not.toContain('北品川駅');
+    expect(featuresText).toContain('天王洲アイル駅');
+  });
+
+  it('Base Camp・D.Bouldering の店舗数は掲載データの件数と一致する', () => {
+    const total = countByChain('Base Camp') + countByChain('D.Bouldering');
+    expect(featuresText).not.toContain('首都圏18店舗');
+    expect(featuresText).toContain(`掲載${total}店舗`);
+  });
+
+  it('独立系ジムの件数表記は掲載データと一致する', () => {
+    const total = countByChain('独立系');
+    expect(featuresText).not.toContain('21選');
+    expect(featuresText).toContain(`独立系おすすめジム${total}選`);
+  });
+
+  it('D ボルダリング立川は立川駅徒歩4分', () => {
+    expect(tipsText).not.toContain('立川駅徒歩5分');
+    expect(tipsText).toContain('立川駅徒歩4分');
+  });
+
+  it('BOULCOM を 24 時間対応と書かない', () => {
+    expect(tipsText).not.toContain('会員24時間対応');
+  });
+
+  it('D.Bouldering を追加料金なしの全店共通パスとして紹介しない', () => {
+    expect(tipsText).not.toContain('NOBOROCK・ROCKY・D.Bouldering等');
+    expect(tipsText).toContain('1回1,100円');
+  });
+
+  it('B-PUMP は 2 店舗目以降も登録料がかかる店舗があると書く', () => {
+    expect(tipsText).not.toContain('B-PUMP各店、NOBOROCK各店');
+    expect(tipsText).toContain('荻窪店');
+  });
+
+  it('月パスとシューズレンタルの相場は確認できた範囲で書く', () => {
+    expect(tipsText).not.toContain('13,000〜15,500円');
+    expect(tipsText).not.toContain('13,000〜15,000円');
+    expect(tipsText).not.toContain('350〜500円');
+    expect(tipsText).toContain('220〜330円');
+  });
+});
