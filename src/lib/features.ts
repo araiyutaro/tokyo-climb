@@ -126,7 +126,7 @@ const RAW_CLIMB_FEATURES: readonly ClimbFeature[] = [
     title: 'ロッキー（ROCKY）クライミングジム店舗一覧・営業時間＆アクセス比較',
     shortTitle: 'ロッキー（ROCKY）店舗一覧',
     description:
-      '品川・新宿曙橋・両国・船橋・印西の広々としたフロアと豊富な傾斜壁で人気のロッキー（ROCKY）全5店舗の営業時間・最寄り駅・ホールド替え情報を比較。',
+      '品川・新宿曙橋・両国・船橋・印西の広々としたフロアと豊富な傾斜壁で人気のロッキー（ROCKY）のうち、Tokyo Climb 掲載5店舗の営業時間・最寄り駅・ホールド替え情報を比較。',
     lead: '開放感のある広いフロアと、スラブから強傾斜・ルーフまで多彩な壁形状が魅力の「ロッキー（ROCKY）」。初心者から上級者まで1日中たっぷり登り込める大型ジムが揃っています。',
     keywords: ['ロッキー ボルダリング 店舗', '品川ロッキー 新宿曙橋ロッキー', 'ROCKY クライミング'],
     points: [
@@ -141,7 +141,7 @@ const RAW_CLIMB_FEATURES: readonly ClimbFeature[] = [
       },
       {
         q: '品川ロッキーの最寄り駅はどこですか？',
-        a: '京急線「北品川駅」やJR「品川駅」からアクセス可能です。詳細な徒歩ルートは店舗詳細ページのGoogleマップリンクから確認できます。',
+        a: 'りんかい線・東京モノレール「天王洲アイル駅」から徒歩12分です。JR「品川駅」からはバスも利用できます。詳細な徒歩ルートは店舗詳細ページのGoogleマップリンクから確認できます。',
       },
       {
         q: '系列店舗は共通会員ですか？',
@@ -152,11 +152,11 @@ const RAW_CLIMB_FEATURES: readonly ClimbFeature[] = [
   {
     slug: 'basecamp-dbouldering',
     badge: 'リード併設・最新大型店舗',
-    title: 'Base Camp・D.Bouldering 店舗一覧＆特徴比較（首都圏18店舗）',
+    title: 'Base Camp・D.Bouldering 店舗一覧＆特徴比較（掲載18店舗）',
     shortTitle: 'Base Camp・D.Bouldering一覧',
     description:
-      '平山ユージ氏プロデュースの「Base Camp」系列と、おしゃれで快適な大型ジム「D.Bouldering」系列の計18店舗の営業時間・最寄り駅・スケジュールを一覧比較。',
-    lead: 'リードクライミング壁も備える本格派の「Base Camp」と、明るく清潔感あふれる空間で初心者・ファミリーにも大人気の「D.Bouldering」の計18店舗をまとめました。',
+      '平山ユージ氏プロデュースの「Base Camp」系列と、おしゃれで快適な大型ジム「D.Bouldering」系列のうち、Tokyo Climb 掲載18店舗の営業時間・最寄り駅・スケジュールを一覧比較。',
+    lead: 'リードクライミング壁も備える本格派の「Base Camp」と、明るく清潔感あふれる空間で初心者・ファミリーにも大人気の「D.Bouldering」から、Tokyo Climb に掲載している計18店舗をまとめました。',
     keywords: ['Base Camp ボルダリング', 'D.Bouldering 店舗', '東京 リードクライミング ジム'],
     points: [
       'Base Camp 入間・東京（江戸川橋）などはリード壁や本格的なトレーニングボード（ムーンボード等）も充実しています。',
@@ -182,7 +182,7 @@ const RAW_CLIMB_FEATURES: readonly ClimbFeature[] = [
     slug: 'independent',
     badge: '個性派・玄人好みの名店',
     title: '東京・首都圏の独立系ボルダリングジム厳選20店舗｜独自の課題とアットホームな魅力',
-    shortTitle: '東京・首都圏の独立系おすすめジム21選',
+    shortTitle: '東京・首都圏の独立系おすすめジム20選',
     description:
       '大手チェーンにはない個性的なホールド・こだわりの課題設定・温かいコミュニティが魅力の東京・首都圏の独立系ボルダリングジム20店舗を一覧比較。',
     lead: 'オーナーや専属セッターの哲学が色濃く反映された「独立系ボルダリングジム」。チェーン店とはひと味違うムーブや常連さんとの距離の近さなど、クライミングの奥深さを味わえる名店をまとめました。',
