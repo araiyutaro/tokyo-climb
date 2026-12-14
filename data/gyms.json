@@ -57,7 +57,16 @@
       "coordinates": {
         "lat": 35.7049,
         "lng": 139.6194
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/bpump/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2/"
+          ]
+        }
+      ]
     },
     {
       "id": "bpump-akiba",
@@ -115,7 +124,16 @@
       "coordinates": {
         "lat": 35.701,
         "lng": 139.7694
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/akiba/12%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc-5/blog-news/"
+          ]
+        }
+      ]
     },
     {
       "id": "pump2-kawasaki",
@@ -171,7 +189,23 @@
       "coordinates": {
         "lat": 35.6295,
         "lng": 139.5553
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/pump2/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/pump2/pump2-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%97%a5%e7%a8%8b/"
+          ]
+        }
+      ]
     },
     {
       "id": "rocky-shinjuku",
@@ -230,7 +264,16 @@
       "coordinates": {
         "lat": 35.6939,
         "lng": 139.7243
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/set/"
+          ]
+        }
+      ]
     },
     {
       "id": "rocky-shinagawa",
@@ -289,7 +332,16 @@
       "coordinates": {
         "lat": 35.6263,
         "lng": 139.7544
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/set/"
+          ]
+        }
+      ]
     },
     {
       "id": "rocky-ryogoku",
@@ -348,7 +400,16 @@
       "coordinates": {
         "lat": 35.6998,
         "lng": 139.7966
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/set/"
+          ]
+        }
+      ]
     },
     {
       "id": "noborock-shibuya",
@@ -407,7 +468,16 @@
       "coordinates": {
         "lat": 35.6557,
         "lng": 139.7017
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/shibuya/"
+          ]
+        }
+      ]
     },
     {
       "id": "noborock-shinjuku",
@@ -466,7 +536,16 @@
       "coordinates": {
         "lat": 35.6994,
         "lng": 139.6989
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/%e6%96%b0%e5%ae%bf%e5%ba%97/"
+          ]
+        }
+      ]
     },
     {
       "id": "noborock-ikebukuro",
@@ -525,7 +604,16 @@
       "coordinates": {
         "lat": 35.7327,
         "lng": 139.7042
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/ikebukuro/"
+          ]
+        }
+      ]
     },
     {
       "id": "noborock-takadanobaba",
@@ -584,7 +672,23 @@
       "coordinates": {
         "lat": 35.7124,
         "lng": 139.7019
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/takadanobaba/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/takadanobaba/"
+          ]
+        }
+      ]
     },
     {
       "id": "noborock-machida",
@@ -643,7 +747,16 @@
       "coordinates": {
         "lat": 35.5432,
         "lng": 139.4455
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/machida/"
+          ]
+        }
+      ]
     },
     {
       "id": "noborock-mizonokuchi",
@@ -700,7 +813,16 @@
       "coordinates": {
         "lat": 35.6001,
         "lng": 139.6113
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/mizonokuchi/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-tachikawa",
@@ -760,7 +882,23 @@
       "coordinates": {
         "lat": 35.6952,
         "lng": 139.4106
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tachikawa/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/tachikawa-news/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-hachioji",
@@ -819,7 +957,16 @@
       "coordinates": {
         "lat": 35.6553,
         "lng": 139.3388
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/hachioji/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-tamachi",
@@ -878,7 +1025,16 @@
       "coordinates": {
         "lat": 35.6476,
         "lng": 139.7478
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/tamachi-news/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-yokohama",
@@ -937,7 +1093,23 @@
       "coordinates": {
         "lat": 35.4658,
         "lng": 139.6177
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/yokohama/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/yokohama-news/"
+          ]
+        }
+      ]
     },
     {
       "id": "westrock-chofu",
@@ -997,7 +1169,16 @@
       "coordinates": {
         "lat": 35.6579,
         "lng": 139.5284
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.westrock-climbing.com/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e5%96%b6%e6%a5%ad%e5%8f%8a%e3%81%b3%e3%80%81%e3%82%ad%e3%83%83%e3%82%ba%e3%82%b9%e3%82%af%e3%83%bc%e3%83%ab%e9%96%8b%e5%82%ac%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5-6/"
+          ]
+        }
+      ]
     },
     {
       "id": "westrock-fuchu",
@@ -1057,7 +1238,16 @@
       "coordinates": {
         "lat": 35.6708,
         "lng": 139.4937
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.westrock-climbing.com/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e5%96%b6%e6%a5%ad%e5%8f%8a%e3%81%b3%e3%80%81%e3%82%ad%e3%83%83%e3%82%ba%e3%82%b9%e3%82%af%e3%83%bc%e3%83%ab%e9%96%8b%e5%82%ac%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5-6/"
+          ]
+        }
+      ]
     },
     {
       "id": "basecamp-shinjuku",
@@ -1115,7 +1305,16 @@
       "coordinates": {
         "lat": 35.6946,
         "lng": 139.6987
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://b-camp.jp/kinshicho/pickup/1046/"
+          ]
+        }
+      ]
     },
     {
       "id": "basecamp-higashimurayama",
@@ -1173,7 +1372,16 @@
       "coordinates": {
         "lat": 35.7598,
         "lng": 139.4673
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://b-camp.jp/higashimurayama/pickup/1149/"
+          ]
+        }
+      ]
     },
     {
       "id": "basecamp-edogawabashi",
@@ -1237,7 +1445,16 @@
       "coordinates": {
         "lat": 35.7099,
         "lng": 139.7351
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://b-camp.jp/edogawabashi/pickup/1368/"
+          ]
+        }
+      ]
     },
     {
       "id": "basecamp-shinbashi",
@@ -1296,7 +1513,23 @@
       "coordinates": {
         "lat": 35.6647,
         "lng": 139.7518
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://b-camp.jp/shinbashi/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://b-camp.jp/shinbashi/pickup/875/"
+          ]
+        }
+      ]
     },
     {
       "id": "basecamp-kinshicho",
@@ -1360,7 +1593,16 @@
       "coordinates": {
         "lat": 35.6915,
         "lng": 139.8147
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://b-camp.jp/kinshicho/pickup/1046/"
+          ]
+        }
+      ]
     },
     {
       "id": "quail-nerima",
@@ -1535,7 +1777,16 @@
       "coordinates": {
         "lat": 35.7966,
         "lng": 139.5637
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.nextgen-bouldering.com/アクセス"
+          ]
+        }
+      ]
     },
     {
       "id": "fish-and-bird-toyocho",
@@ -1831,7 +2082,16 @@
       "coordinates": {
         "lat": 35.6606,
         "lng": 139.8732
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.rocklands.tokyo/news/december-info-2026"
+          ]
+        }
+      ]
     },
     {
       "id": "bpump-yokohama",
@@ -1890,7 +2150,16 @@
         "lat": 35.4596,
         "lng": 139.6213
       },
-      "memberHoursNote": "期間会員（年/半年/月）は平日12:00〜利用可"
+      "memberHoursNote": "期間会員（年/半年/月）は平日12:00〜利用可",
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/bpump2/12%e6%9c%88%e3%81%ae%e9%81%93%e5%a0%b4%e3%82%bb%e3%83%83%e3%83%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/"
+          ]
+        }
+      ]
     },
     {
       "id": "pump1-kawaguchi",
@@ -1946,7 +2215,23 @@
       "coordinates": {
         "lat": 35.8027,
         "lng": 139.7347
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/pump1/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/pump1/"
+          ]
+        }
+      ]
     },
     {
       "id": "basecamp-iruma",
@@ -2011,7 +2296,23 @@
       "coordinates": {
         "lat": 35.8294,
         "lng": 139.4048
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://b-camp.jp/iruma/access/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://b-camp.jp/kinshicho/pickup/1046/"
+          ]
+        }
+      ]
     },
     {
       "id": "noborock-asakusa",
@@ -2070,7 +2371,16 @@
       "coordinates": {
         "lat": 35.7097,
         "lng": 139.8007
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/%e6%b5%85%e8%8d%89%e5%ba%97/"
+          ]
+        }
+      ]
     },
     {
       "id": "noborock-omiya",
@@ -2129,7 +2439,23 @@
       "coordinates": {
         "lat": 35.9056,
         "lng": 139.6267
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/omiya/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/omiya/"
+          ]
+        }
+      ]
     },
     {
       "id": "rocky-funabashi",
@@ -2188,7 +2514,16 @@
       "coordinates": {
         "lat": 35.7019,
         "lng": 139.9749
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/set/"
+          ]
+        }
+      ]
     },
     {
       "id": "rocky-inzai",
@@ -2247,7 +2582,23 @@
       "coordinates": {
         "lat": 35.8012,
         "lng": 140.1558
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/inzai/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/set/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-tsunashima",
@@ -2306,7 +2657,23 @@
       "coordinates": {
         "lat": 35.5372,
         "lng": 139.6334
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tsunashima/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/tsunashima/2026/12/10266/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-tsudanuma",
@@ -2362,7 +2729,16 @@
       "coordinates": {
         "lat": 35.6942,
         "lng": 140.0229
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/tsudanuma-news/12%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/"
+          ]
+        }
+      ]
     },
     {
       "id": "project-yokohama",
@@ -2419,7 +2795,16 @@
       "coordinates": {
         "lat": 35.5141,
         "lng": 139.5681
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://project-climbing.com/events/event/newyearsseason2027/"
+          ]
+        }
+      ]
     },
     {
       "id": "mitaka-gym",
@@ -2479,7 +2864,16 @@
       "coordinates": {
         "lat": 35.7035,
         "lng": 139.5612
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "http://mitakagym.com/eigyo-2612/2026/11/29/"
+          ]
+        }
+      ]
     },
     {
       "id": "jam-session-mitaka",
@@ -2885,7 +3279,16 @@
       "coordinates": {
         "lat": 35.7004,
         "lng": 139.393
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://camelopardalis-tokyo.com/about-us/calendar.html"
+          ]
+        }
+      ]
     },
     {
       "id": "boulders-adachi",
@@ -2997,7 +3400,23 @@
       "coordinates": {
         "lat": 35.4425,
         "lng": 139.3657
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/honatsugi/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/honatsugi-news/2026/11/10230/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-funabashi",
@@ -3054,7 +3473,16 @@
       "coordinates": {
         "lat": 35.7118,
         "lng": 139.9789
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/funabashi-news/"
+          ]
+        }
+      ]
     },
     {
       "id": "rockcraft-kawagoe",
@@ -3109,7 +3537,16 @@
       "coordinates": {
         "lat": 35.9089,
         "lng": 139.4851
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://rockcraft.jp/"
+          ]
+        }
+      ]
     },
     {
       "id": "stonemagic-sagamihara",
@@ -3167,7 +3604,16 @@
       "coordinates": {
         "lat": 35.5632,
         "lng": 139.3932
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://stonemagic.jp/access/"
+          ]
+        }
+      ]
     },
     {
       "id": "qroche-matsudo",
@@ -3222,7 +3668,23 @@
       "coordinates": {
         "lat": 35.8186,
         "lng": 139.9209
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://q-roche.com/about/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://q-roche.com/"
+          ]
+        }
+      ]
     },
     {
       "id": "runout-nishikokubunji",
@@ -3277,7 +3739,16 @@
       "coordinates": {
         "lat": 35.7021,
         "lng": 139.4673
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://runout.info/"
+          ]
+        }
+      ]
     },
     {
       "id": "maboo-musashimurayama",
@@ -3495,7 +3966,23 @@
       "coordinates": {
         "lat": 35.6518,
         "lng": 139.7356
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://climbing-spider.com/kuraimingu/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://climbing-spider.com/wp-content/uploads/2026/12/image_2026_12_1.png"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-nishihachioji",
@@ -3552,7 +4039,16 @@
       "coordinates": {
         "lat": 35.6546,
         "lng": 139.3124
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "access",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/nishihachioji/"
+          ]
+        }
+      ]
     },
     {
       "id": "zero-saitama",
@@ -3718,7 +4214,23 @@
       "coordinates": {
         "lat": 35.5171,
         "lng": 139.4816
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.noseclimbinggym.com/blank-4"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-13",
+          "sourceUrls": [
+            "https://www.noseclimbinggym.com/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-kasukabe",
@@ -3775,7 +4287,16 @@
       "coordinates": {
         "lat": 35.9951,
         "lng": 139.7493
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/kasukabe/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-kawasaki",

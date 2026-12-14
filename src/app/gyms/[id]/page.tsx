@@ -1,3 +1,4 @@
+import { buildOfficialCheckLabel } from '@/lib/official-check';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -109,6 +110,7 @@ export default async function GymDetailPage({
   if (!gym) {
     notFound();
   }
+  const officialCheckLabel = buildOfficialCheckLabel(gym.officialChecks);
 
   const now = new Date();
   const jst = getJstDateParts(now);
@@ -531,6 +533,11 @@ export default async function GymDetailPage({
                 </a>
               )}
             </div>
+            <p className="mt-3 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
+              {officialCheckLabel
+                ? `${officialCheckLabel}。それ以外の項目は未確認です。`
+                : 'このジムの掲載内容は、項目ごとの公式サイトとの照合がまだ済んでいません。'}
+            </p>
           </section>
         </article>
 

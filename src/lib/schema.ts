@@ -102,6 +102,17 @@ export const CoordinatesSchema = z.object({
   lng: z.number().min(-180).max(180),
 });
 
+export const OFFICIAL_CHECK_ITEMS = ['address', 'access', 'hours', 'url', 'yearEnd'] as const;
+
+/** 公式サイトと照合した記録。確認していない項目を確認済みに見せないため、項目単位で持つ。 */
+export const OfficialCheckSchema = z.object({
+  item: z.enum(OFFICIAL_CHECK_ITEMS),
+  checkedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  sourceUrls: z.array(z.string().url()).min(1),
+});
+
+export type OfficialCheck = z.infer<typeof OfficialCheckSchema>;
+
 export const GymSchema = z.object({
   id: z.string().min(1),
   name: z.string().min(1),
@@ -119,6 +130,7 @@ export const GymSchema = z.object({
   lastHoldChange: LastHoldChangeBaselineSchema.optional(),
   links: GymLinksSchema,
   collector: CollectorConfigSchema.optional(),
+  officialChecks: z.array(OfficialCheckSchema).optional(),
 });
 
 export type Gym = z.infer<typeof GymSchema>;
