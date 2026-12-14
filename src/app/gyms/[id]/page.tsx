@@ -1,3 +1,4 @@
+import { buildGymSeoDescription, buildGymSeoTitle } from '@/lib/gym-seo';
 import { buildOfficialCheckLabel } from '@/lib/official-check';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -64,7 +65,7 @@ export async function generateMetadata({
   params: Promise<{ id: string }>;
 }): Promise<Metadata> {
   const { id } = await params;
-  const { gyms } = loadDataset();
+  const { gyms, events } = loadDataset();
   const gym = gyms.find((g) => g.id === id);
 
   if (!gym) {
@@ -75,8 +76,11 @@ export async function generateMetadata({
 
   const areaLabel = AREA_LABEL_MAP[gym.area];
   const profile = getGymEditorialProfile(gym);
-  const title = `${gym.name}の営業時間・特徴・ホールド替え・アクセス | Tokyo Climb`;
-  const description = `${gym.name}（${gym.nearestStation}・${areaLabel}）の特徴や壁の傾向、今日の営業時間、今後のホールド替え・臨時休業予定、訪問時のポイントを解説。${profile.wallHighlights.join('／')}。`;
+  const todayStr = getJstDateParts(new Date()).dateStr;
+  const gymEvents = events.filter((ev) => ev.gymId === gym.id);
+  const title = buildGymSeoTitle(gym.name, gymEvents, todayStr);
+  const baseDescription = `${gym.name}（${gym.nearestStation}・${areaLabel}）の特徴や壁の傾向、今日の営業時間、今後のホールド替え・臨時休業予定、訪問時のポイントを解説。${profile.wallHighlights.join('／')}。`;
+  const description = buildGymSeoDescription(baseDescription, gymEvents, todayStr);
 
   return {
     title,
