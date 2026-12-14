@@ -155,6 +155,7 @@ export function TokyoClimbApp({
 
   const toggleFavorite = (gymId: string) => {
     const gymName = gymMap.get(gymId)?.shortName ?? gymMap.get(gymId)?.name ?? 'ジム';
+    trackEvent(favorites.has(gymId) ? 'favorite_remove' : 'favorite_add', { item_id: gymId });
     setFavorites((prev) => {
       const next = new Set(prev);
       const willAdd = !next.has(gymId);

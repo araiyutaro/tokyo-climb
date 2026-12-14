@@ -1,5 +1,6 @@
 'use client';
 
+import { trackEvent } from '@/lib/analytics';
 import {
   AlertTriangle,
   CalendarClock,
@@ -315,6 +316,7 @@ export function GymCard({
         >
           <a
             href={gym.links.scheduleUrl ?? gym.links.website}
+            onClick={() => trackEvent('official_link_click', { item_id: gym.id, source: 'card' })}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 rounded-lg bg-slate-100 px-2.5 py-1.5 text-[11px] font-semibold text-slate-700 transition-colors hover:bg-slate-200 active:scale-95 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"

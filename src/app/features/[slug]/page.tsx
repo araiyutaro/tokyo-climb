@@ -86,7 +86,7 @@ export default async function ClimbFeatureDetailPage({
       </header>
 
       <main className="mx-auto max-w-5xl space-y-6 px-4 pt-6 sm:px-6">
-        <article className="space-y-4 rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-7">
+        <article data-track-read="feature" className="space-y-4 rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-7">
           <div className="flex flex-wrap items-center gap-2 text-xs font-extrabold">
             <span className="rounded-full bg-teal-50 px-3 py-1 text-teal-800 dark:bg-teal-950/70 dark:text-teal-300">
               {feature.badge}

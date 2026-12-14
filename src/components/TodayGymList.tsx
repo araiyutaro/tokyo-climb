@@ -1,6 +1,8 @@
 'use client';
 
-import { Fragment, useMemo, useState } from 'react';
+import { trackEvent } from '@/lib/analytics';
+import { buildNoResultsParams } from '@/lib/filter-tracking';
+import { Fragment, useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
   ArrowUpDown,
@@ -45,6 +47,8 @@ interface TodayGymListProps {
 }
 
 type SortMode = 'status' | 'fresh_set' | 'nearest';
+
+const NO_RESULTS_DELAY_MS = 1500;
 
 export function TodayGymList({
   gyms,
@@ -207,6 +211,36 @@ export function TodayGymList({
     excludeClosed,
     searchQuery,
     sortMode,
+  ]);
+
+  // 絞り込みの結果が 0 件になった条件を記録する（入力途中の連続送信を避けるため少し待つ）
+  const resultCount = filteredAndSorted.length;
+  useEffect(() => {
+    if (resultCount > 0 || favoritesOnlyTab) return;
+    const params = buildNoResultsParams({
+      query: searchQuery,
+      tab: isViewingToday ? 'all' : 'other_day',
+      area: selectedArea,
+      flags: {
+        chain: selectedChain !== 'all',
+        open: onlyOpenNow,
+        exclude_closed: excludeClosed,
+        favorites: onlyFavoritesFilter,
+      },
+    });
+    if (!params) return;
+    const timer = window.setTimeout(() => trackEvent('filter_no_results', params), NO_RESULTS_DELAY_MS);
+    return () => window.clearTimeout(timer);
+  }, [
+    resultCount,
+    favoritesOnlyTab,
+    searchQuery,
+    isViewingToday,
+    selectedArea,
+    selectedChain,
+    onlyOpenNow,
+    excludeClosed,
+    onlyFavoritesFilter,
   ]);
 
   const handleNearestClick = () => {

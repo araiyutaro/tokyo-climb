@@ -1,5 +1,6 @@
 'use client';
 
+import { trackEvent } from '@/lib/analytics';
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
@@ -343,6 +344,7 @@ export function EnTokyoClimbApp({ gyms, events, initialNowIso }: EnTokyoClimbApp
                       )}
                       <a
                         href={gym.links.website}
+                        onClick={() => trackEvent('official_link_click', { item_id: gym.id, source: 'list_en' })}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1 rounded-lg bg-slate-100 px-2.5 py-1 text-[11px] text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200"

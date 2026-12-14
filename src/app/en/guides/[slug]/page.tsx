@@ -94,7 +94,7 @@ export default async function EnglishGuideDetailPage({
       </header>
 
       <main className="mx-auto max-w-4xl space-y-6 px-4 pt-6 sm:px-6">
-        <article className="space-y-6 rounded-3xl border border-slate-200/90 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-8">
+        <article data-track-read="guide_en" className="space-y-6 rounded-3xl border border-slate-200/90 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-8">
           <div className="space-y-3">
             <div className="flex flex-wrap items-center gap-2 text-xs font-extrabold">
               <span className="rounded-full bg-amber-50 px-3 py-1 text-amber-900 dark:bg-amber-950/70 dark:text-amber-300">

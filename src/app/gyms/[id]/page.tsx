@@ -490,6 +490,9 @@ export default async function GymDetailPage({
             <div className="mt-3 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
               <a
                 href={gym.links.scheduleUrl ?? gym.links.website}
+                data-track-event="official_link_click"
+                data-track-item-id={gym.id}
+                data-track-source="detail"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-1.5 rounded-xl bg-slate-900 px-3 py-3 text-xs font-bold text-white transition-transform active:scale-95 dark:bg-white dark:text-slate-900"

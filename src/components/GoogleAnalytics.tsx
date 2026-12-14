@@ -4,6 +4,7 @@ import { Suspense, useEffect, useRef } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
 import Script from 'next/script';
 import { buildPagePath, isValidGaMeasurementId, trackPageView } from '@/lib/analytics';
+import { EngagementTracker } from './EngagementTracker';
 
 interface GoogleAnalyticsProps {
   measurementId: string | null;
@@ -49,6 +50,7 @@ gtag('config', '${trimmedId}');`}
       <Suspense fallback={null}>
         <PageViewTracker measurementId={trimmedId} />
       </Suspense>
+      <EngagementTracker />
     </>
   );
 }

@@ -224,6 +224,9 @@ export default async function EnglishGymDetailPage({
             )}
             <a
               href={gym.links.website}
+              data-track-event="official_link_click"
+              data-track-item-id={gym.id}
+              data-track-source="detail_en"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-xl bg-zinc-900 px-4 py-2.5 text-xs font-extrabold text-white hover:bg-zinc-800 dark:bg-white dark:text-zinc-900"

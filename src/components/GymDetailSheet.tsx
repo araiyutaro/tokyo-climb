@@ -1,5 +1,6 @@
 'use client';
 
+import { trackEvent } from '@/lib/analytics';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
@@ -541,6 +542,7 @@ export function GymDetailSheet({
             <div className="mt-2.5 grid grid-cols-2 gap-2">
               <a
                 href={gym.links.scheduleUrl ?? gym.links.website}
+                onClick={() => trackEvent('official_link_click', { item_id: gym.id, source: 'sheet' })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-1.5 rounded-xl bg-slate-900 px-3 py-3 text-xs font-bold text-white transition-transform active:scale-95 dark:bg-white dark:text-slate-900"
