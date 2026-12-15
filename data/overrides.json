@@ -992,14 +992,14 @@
       "id": "manual-bpump-akiba-2026-12-31-closed",
       "gymId": "bpump-akiba",
       "type": "closed",
-      "title": "休業（年末年始・臨時）",
+      "title": "年末年始休業",
       "startDate": "2026-12-31",
-      "endDate": "2026-12-31",
+      "endDate": "2027-01-02",
       "source": {
-        "url": "https://pump-climbing.com/gym/akiba/12%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc-5/blog-news/",
-        "label": "公式カレンダー",
+        "url": "https://pump-climbing.com/gym/akiba/41235-2/blog-news/",
+        "label": "公式サイトのお知らせ",
         "confidence": "verified",
-        "fetchedAt": "2026-12-13T12:00:00.000Z"
+        "fetchedAt": "2026-12-15T12:00:00.000Z"
       }
     },
     {
@@ -1381,6 +1381,24 @@
       "endDate": "2027-01-03",
       "source": {
         "url": "https://climbing-girigiri.com/2026/11/07/11-12%e6%9c%88%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88%e3%83%bb%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+        "label": "公式サイトのお知らせ",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-15T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-bpump-akiba-2026-12-29-hours-change",
+      "gymId": "bpump-akiba",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（11:00〜21:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "11:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://pump-climbing.com/gym/akiba/41235-2/blog-news/",
         "label": "公式サイトのお知らせ",
         "confidence": "verified",
         "fetchedAt": "2026-12-15T12:00:00.000Z"
