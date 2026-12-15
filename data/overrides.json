@@ -1371,6 +1371,20 @@
         "confidence": "verified",
         "fetchedAt": "2026-12-13T12:00:00.000Z"
       }
+    },
+    {
+      "id": "manual-girigiri-nishitokyo-2026-12-30-closed",
+      "gymId": "girigiri-nishitokyo",
+      "type": "closed",
+      "title": "年末年始休業",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-03",
+      "source": {
+        "url": "https://climbing-girigiri.com/2026/11/07/11-12%e6%9c%88%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88%e3%83%bb%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+        "label": "公式サイトのお知らせ",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-15T12:00:00.000Z"
+      }
     }
   ]
 }

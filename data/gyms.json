@@ -1718,7 +1718,16 @@
       "coordinates": {
         "lat": 35.7385,
         "lng": 139.5341
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-15",
+          "sourceUrls": [
+            "https://climbing-girigiri.com/2026/11/07/11-12%e6%9c%88%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88%e3%83%bb%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/"
+          ]
+        }
+      ]
     },
     {
       "id": "nextgen-niiza",
