@@ -2,9 +2,9 @@ import { describe, it, expect } from 'vitest';
 import { loadDataset } from '../data';
 
 describe('data integrity', () => {
-  it('loads and validates all 66 configured Tokyo & nearby gyms with unique IDs', () => {
+  it('loads and validates all 67 configured Tokyo & nearby gyms with unique IDs', () => {
     const dataset = loadDataset();
-    expect(dataset.gyms.length).toBe(66);
+    expect(dataset.gyms.length).toBe(67);
 
     const ids = new Set(dataset.gyms.map((g) => g.id));
     expect(ids.size).toBe(dataset.gyms.length);

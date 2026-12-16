@@ -40,7 +40,7 @@ const RAW_CLIMB_FEATURES: readonly ClimbFeature[] = [
     shortTitle: '駅チカ（徒歩5分以内）ジム一覧',
     description:
       '最寄駅から徒歩1〜5分以内でアクセス抜群の東京都内・首都圏ボルダリングジムを厳選一覧化。仕事帰りの平日夜や雨の日でも通いやすい駅近店舗を比較できます。',
-    lead: 'クライミングシューズやチョークバッグを持ち歩く仕事帰りや雨の日は、駅からの近さが継続の決め手になります。Tokyo Climb掲載の全66店舗から徒歩5分以内の駅チカジムを抽出しました。',
+    lead: 'クライミングシューズやチョークバッグを持ち歩く仕事帰りや雨の日は、駅からの近さが継続の決め手になります。Tokyo Climb掲載の全67店舗から徒歩5分以内の駅チカジムを抽出しました。',
     keywords: ['東京 ボルダリング 駅近', '仕事帰り ボルダリング 東京', 'クライミングジム 徒歩5分以内'],
     points: [
       '荻窪・秋葉原・渋谷・新宿・池袋・高田馬場など主要ターミナル駅すぐの店舗が充実しています。',
@@ -152,11 +152,11 @@ const RAW_CLIMB_FEATURES: readonly ClimbFeature[] = [
   {
     slug: 'basecamp-dbouldering',
     badge: 'リード併設・最新大型店舗',
-    title: 'Base Camp・D.Bouldering 店舗一覧＆特徴比較（掲載18店舗）',
+    title: 'Base Camp・D.Bouldering 店舗一覧＆特徴比較（掲載19店舗）',
     shortTitle: 'Base Camp・D.Bouldering一覧',
     description:
-      '平山ユージ氏プロデュースの「Base Camp」系列と、おしゃれで快適な大型ジム「D.Bouldering」系列のうち、Tokyo Climb 掲載18店舗の営業時間・最寄り駅・スケジュールを一覧比較。',
-    lead: 'リードクライミング壁も備える本格派の「Base Camp」と、明るく清潔感あふれる空間で初心者・ファミリーにも大人気の「D.Bouldering」から、Tokyo Climb に掲載している計18店舗をまとめました。',
+      '平山ユージ氏プロデュースの「Base Camp」系列と、おしゃれで快適な大型ジム「D.Bouldering」系列のうち、Tokyo Climb 掲載19店舗の営業時間・最寄り駅・スケジュールを一覧比較。',
+    lead: 'リードクライミング壁も備える本格派の「Base Camp」と、明るく清潔感あふれる空間で初心者・ファミリーにも大人気の「D.Bouldering」から、Tokyo Climb に掲載している計19店舗をまとめました。',
     keywords: ['Base Camp ボルダリング', 'D.Bouldering 店舗', '東京 リードクライミング ジム'],
     points: [
       'Base Camp 入間・東京（江戸川橋）などはリード壁や本格的なトレーニングボード（ムーンボード等）も充実しています。',

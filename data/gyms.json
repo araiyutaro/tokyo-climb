@@ -4363,6 +4363,99 @@
         "lat": 35.5318,
         "lng": 139.6991
       }
+    },
+    {
+      "id": "dbouldering-shinkoiwa",
+      "name": "Dボルダリングプラス 新小岩",
+      "shortName": "Dボル新小岩",
+      "chain": "D.Bouldering",
+      "area": "akiba-east",
+      "prefecture": "東京都",
+      "address": "東京都江戸川区中央4-15-13",
+      "nearestStation": "JR総武線 新小岩駅 南口 徒歩12分",
+      "regularHours": {
+        "mon": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "13:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "11:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "年中無休。表示は都度利用の受付時間で、土日祝は最終受付18:00。24時間利用は月パス会員のみ。専用駐車場なし。",
+      "lastHoldChange": {
+        "date": "2026-11-14",
+        "summary": "11月全面セット（11/15 11:00 再オープン）",
+        "type": "hold_change_full",
+        "sourceUrl": "https://www.d-b-c.jp/shinkoiwa-news/11%e6%9c%88%e5%85%a8%e9%9d%a2%e3%82%bb%e3%83%83%e3%83%88%e6%b1%ba%e5%ae%9a%ef%bc%81%ef%bc%81/"
+      },
+      "links": {
+        "website": "https://www.d-b-c.jp/top/shin-koiwa/",
+        "scheduleUrl": "https://www.d-b-c.jp/top/shin-koiwa/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%87%E3%82%A3%E3%83%BC%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%97%E3%83%A9%E3%82%B9%E6%96%B0%E5%B0%8F%E5%B2%A9%20%E6%B1%9F%E6%88%B8%E5%B7%9D%E5%8C%BA%E4%B8%AD%E5%A4%AE4-15-13"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.7131,
+        "lng": 139.8688
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/shin-koiwa/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/shin-koiwa/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/shin-koiwa/"
+          ]
+        },
+        {
+          "item": "url",
+          "checkedAt": "2026-12-16",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/shin-koiwa/"
+          ]
+        }
+      ]
     }
   ]
 }

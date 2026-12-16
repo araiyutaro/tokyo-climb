@@ -447,6 +447,12 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enPrefecture: 'Kanagawa',
     enHighlight: 'Station-connected Kawasaki DICE 7F bouldering hall open 10 AM-11 PM on weekdays with beginner-friendly sets.',
   },
+  'dbouldering-shinkoiwa': {
+    enName: 'D.Bouldering Plus Shin-Koiwa',
+    enStation: '12 min walk from Shin-Koiwa Sta. South Exit (JR Sobu Line)',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'East Tokyo bouldering gym with a dedicated kids area. Drop-in hours are 1 PM-10 PM on weekdays and 11 AM-8 PM on weekends and holidays (last entry 6 PM); 24-hour access is for monthly members only.',
+  },
 };
 
 export function getEnGymProfile(gym: Gym): EnGymProfile {
