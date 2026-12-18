@@ -128,3 +128,19 @@ describe('月パスの記事（bouldering-pass-and-budget-guide）は料金を�
     expect(text).toContain(`${visits.length}店で月${visits[0]}〜${visits.at(-1)}回（中央値${median(visits)}回）`);
   });
 });
+
+describe('残っていた「多い」の言い切り', () => {
+  const all = JSON.stringify(getAllClimbTips());
+
+  it('出典の無い頻度の言い切りを書かない', () => {
+    for (const phrase of ['最も多い失敗', '誰でも楽しめる', 'OKのジムが多い', '休業になることが多い', '通常営業するケースが多い', '載せているジムも多い']) {
+      expect(all, phrase).not.toContain(phrase);
+    }
+  });
+
+  it('子ども料金を載せているジムの件数がデータと一致する', () => {
+    const facts = loadGymFacts();
+    const n = facts.filter((f) => f.prices.some((p) => p.audience === 'kids' || p.audience === 'junior')).length;
+    expect(all).toContain(`${facts.length}店のうち${n}店は、公式サイトに子ども（小学生など）の料金を載せている`);
+  });
+});
