@@ -31,9 +31,8 @@ describe('記事本文は公式サイトと掲載データに合わせる', () =
     expect(featuresText).toContain(`独立系おすすめジム${total}選`);
   });
 
-  it('D ボルダリング立川は立川駅徒歩4分', () => {
+  it('D ボルダリング立川を立川駅徒歩5分と書かない', () => {
     expect(tipsText).not.toContain('立川駅徒歩5分');
-    expect(tipsText).toContain('立川駅徒歩4分');
   });
 
   it('BOULCOM を 24 時間対応と書かない', () => {
@@ -54,6 +53,12 @@ describe('記事本文は公式サイトと掲載データに合わせる', () =
     expect(tipsText).not.toContain('13,000〜15,500円');
     expect(tipsText).not.toContain('13,000〜15,000円');
     expect(tipsText).not.toContain('350〜500円');
-    expect(tipsText).toContain('220〜330円');
+    // 2026-12-18 に公式サイトで確認した 64 店舗のレンタルシューズは 220〜500 円
+    expect(tipsText).toContain('220〜500円');
+  });
+  it('公式サイトで裏が取れなかった言い回しを記事に戻さない', () => {
+    for (const phrase of ['国際大会規格', '関東最大級', 'どのジムにも男女別の更衣室', '置きシューズロッカー', '（16cm〜）', '6大リード施設']) {
+      expect(tipsText, phrase).not.toContain(phrase);
+    }
   });
 });

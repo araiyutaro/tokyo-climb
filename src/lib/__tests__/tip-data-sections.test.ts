@@ -1,0 +1,184 @@
+import { describe, expect, it } from 'vitest';
+import { loadDataset } from '@/lib/data';
+import { loadGymFacts } from '@/lib/gym-facts';
+import type { Gym, GymFacts } from '@/lib/schema';
+import {
+  TIP_DATA_SECTION_SLUGS,
+  buildTipDataSections,
+  formatCloseTime,
+  getTipDataSections,
+} from '@/lib/tip-data-sections';
+
+const baseHours = {
+  mon: { open: '12:00', close: '23:00' },
+  tue: { open: '12:00', close: '23:00' },
+  wed: { open: '12:00', close: '23:00' },
+  thu: { open: '12:00', close: '23:00' },
+  fri: { open: '12:00', close: '23:00' },
+  sat: { open: '10:00', close: '21:00' },
+  sun: { open: '10:00', close: '21:00' },
+  holiday: { open: '10:00', close: '21:00' },
+};
+
+function gym(id: string, name: string, overrides: Partial<Gym> = {}): Gym {
+  const { gyms } = loadDataset();
+  return { ...gyms[0], id, name, area: 'テスト', regularHours: baseHours, ...overrides } as Gym;
+}
+
+function facts(gymId: string, overrides: Partial<GymFacts> = {}): GymFacts {
+  return {
+    gymId,
+    checkedAt: '2026-12-18',
+    sourceUrls: ['https://example.com/price/'],
+    prices: [],
+    ...overrides,
+  } as GymFacts;
+}
+
+const price = (
+  audience: GymFacts['prices'][number]['audience'],
+  plan: GymFacts['prices'][number]['plan'],
+  amountYen: number,
+  labelJa: string,
+) => ({ audience, plan, amountYen, labelJa });
+
+describe('formatCloseTime', () => {
+  it('24 時以降は「翌」をつけて表す', () => {
+    expect(formatCloseTime('23:00')).toBe('23:00');
+    expect(formatCloseTime('24:00')).toBe('翌0:00');
+    expect(formatCloseTime('26:00')).toBe('翌2:00');
+  });
+});
+
+describe('buildTipDataSections: 月パスの損益分岐', () => {
+  const gyms = [gym('a', 'Aジム'), gym('b', 'Bジム'), gym('c', 'Cジム')];
+  const list = [
+    facts('a', {
+      prices: [
+        price('adult', 'day', 2000, '一般 1日'),
+        price('adult', 'month', 13000, '月パス 一般'),
+      ],
+    }),
+    facts('b', {
+      prices: [
+        price('adult', 'weekdayDay', 1500, '男性 平日'),
+        price('adult', 'day', 1200, '女性 1日'),
+        price('adult', 'month', 7000, 'サブスク 男性'),
+      ],
+    }),
+    // 回数分のパスは通い放題ではないので計算に入れない
+    facts('c', {
+      prices: [
+        price('adult', 'weekdayDay', 2400, '一般 平日'),
+        price('adult', 'month', 16000, '月パス（月7回分）'),
+      ],
+    }),
+  ];
+
+  const sections = buildTipDataSections('bouldering-pass-and-budget-guide', gyms, list);
+
+  it('通い放題の月パスがあるジムだけで、平日1日料金で割った回数を出す', () => {
+    expect(sections).toHaveLength(1);
+    const [sec] = sections;
+    expect(sec.heading).toContain('2店舗');
+    // a: 13000/2000 = 6.5 → 7 回、b: 7000/1500 = 4.67 → 5 回
+    expect(sec.bullets).toEqual(['月5回で元が取れる: Bジム（月パス7,000円・平日1日1,500円）', '月7回で元が取れる: Aジム（月パス13,000円・1日2,000円）']);
+    expect(sec.body).toContain('2026年12月18日');
+    expect(sec.body).not.toContain('Cジム');
+  });
+
+  it('料金が足りないジムしか無ければ節を出さない', () => {
+    expect(buildTipDataSections('bouldering-pass-and-budget-guide', gyms, [facts('a')])).toEqual([]);
+  });
+});
+
+describe('buildTipDataSections: ロープの壁', () => {
+  it('リード・トップロープ・オートビレイのあるジムを種類つきで並べる', () => {
+    const gyms = [gym('a', 'Aジム'), gym('b', 'Bジム'), gym('c', 'Cジム')];
+    const list = [
+      facts('a', { disciplines: ['boulder', 'lead', 'autobelay'] }),
+      facts('b', { disciplines: ['boulder', 'toprope'] }),
+      facts('c', { disciplines: ['boulder'] }),
+    ];
+    const [sec] = buildTipDataSections('tokyo-lead-climbing-gyms-guide', gyms, list);
+    expect(sec.heading).toContain('2店舗');
+    expect(sec.bullets).toEqual(['Aジム: リード・オートビレイ', 'Bジム: トップロープ']);
+    expect(sec.body).toContain('リードができるのは1店舗');
+    expect(sec.body).toContain('オートビレイがあるのは1店舗');
+  });
+});
+
+describe('buildTipDataSections: 子どもの利用', () => {
+  it('利用できないジムの数と、子ども料金の最安を並べる', () => {
+    const gyms = [gym('a', 'Aジム'), gym('b', 'Bジム'), gym('c', 'Cジム')];
+    const list = [
+      facts('a', {
+        kids: { allowed: true, conditionJa: '小学生以上・保護者同伴' },
+        prices: [price('junior', 'weekdayDay', 1300, '小学生 平日'), price('junior', 'weekendDay', 1500, '小学生 休日')],
+      }),
+      facts('b', { kids: { allowed: false } }),
+      facts('c', { kids: { allowed: true } }),
+    ];
+    const [sec] = buildTipDataSections('kids-and-family-bouldering-tokyo', gyms, list);
+    expect(sec.body).toContain('3店舗');
+    expect(sec.body).toContain('利用できないと案内しているのは1店舗（Bジム）');
+    expect(sec.body).toContain('条件つきで利用できるのは1店舗');
+    expect(sec.bullets).toEqual(['Aジム: 小学生 平日 1,300円']);
+  });
+});
+
+describe('buildTipDataSections: 仕事帰り', () => {
+  it('平日の閉店が23時以降のジムを閉店時刻ごとにまとめる', () => {
+    const late = { ...baseHours, fri: { open: '12:00', close: '26:00' } };
+    const early = { ...baseHours, mon: { open: '12:00', close: '22:00' } };
+    const closedMon = { ...baseHours, mon: null, tue: { open: '12:00', close: '23:30' }, wed: { open: '12:00', close: '23:30' }, thu: { open: '12:00', close: '23:30' }, fri: { open: '12:00', close: '23:30' } };
+    const gyms = [
+      gym('a', 'Aジム'),
+      gym('b', 'Bジム', { regularHours: late }),
+      gym('c', 'Cジム', { regularHours: early }),
+      gym('d', 'Dジム', { regularHours: closedMon }),
+    ];
+    const list = [
+      facts('a', { prices: [price('adult', 'evening', 1600, 'ナイト 一般')] }),
+      facts('b', { prices: [price('adult', 'evening', 1800, 'ナイト 一般')] }),
+    ];
+    const [sec] = buildTipDataSections('bouldering-after-work-checklist', gyms, list);
+    expect(sec.heading).toContain('3店舗');
+    // 平日で一番早い閉店時刻でまとめる（b は月〜木が 23:00）
+    expect(sec.bullets).toEqual(['23:30まで: Dジム', '23:00まで: Aジム、Bジム']);
+    expect(sec.body).toContain('夜間料金を公式サイトに載せているのは2店舗');
+    expect(sec.body).toContain('中央値は1,700円');
+  });
+});
+
+describe('実データ', () => {
+  it('対象の 4 記事はどれも節を 1 つ以上持つ', () => {
+    for (const slug of TIP_DATA_SECTION_SLUGS) {
+      expect(getTipDataSections(slug).length, slug).toBeGreaterThan(0);
+    }
+  });
+
+  it('対象外の記事には節を足さない', () => {
+    expect(getTipDataSections('bouldering-first-time-guide')).toEqual([]);
+  });
+
+  it('月パスの計算は男性料金・通い放題パスで行う', () => {
+    const facts = loadGymFacts();
+    const [sec] = getTipDataSections('bouldering-pass-and-budget-guide');
+    expect(sec.bullets?.join('')).not.toMatch(/回分/);
+    for (const f of facts) {
+      const day = f.prices.find((p) => p.audience === 'adult' && (p.plan === 'weekdayDay' || p.plan === 'day'));
+      if (day) expect(day.labelJa, f.gymId).not.toContain('女性');
+    }
+  });
+
+  it('PUMP2 川崎はロープの壁があるジムに入る', () => {
+    const [sec] = getTipDataSections('tokyo-lead-climbing-gyms-guide');
+    expect(sec.bullets?.some((b) => b.startsWith('PUMP2'))).toBe(true);
+  });
+
+  it('Dボルダリング横浜の深夜営業は「翌2:00」と書く', () => {
+    const [sec] = getTipDataSections('bouldering-after-work-checklist');
+    expect(sec.bullets?.[0]).toMatch(/^翌2:00まで: .*横浜/);
+  });
+});

@@ -131,6 +131,7 @@
         "https://pump-climbing.com/gym/pump2/kids/"
       ],
       "registrationFeeYen": 2200,
+      "disciplines": ["boulder", "lead", "toprope"],
       "prices": [
         {
           "audience": "adult",

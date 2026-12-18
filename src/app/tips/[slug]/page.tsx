@@ -19,6 +19,7 @@ import {
   getRelatedClimbTips,
 } from '@/lib/tips';
 import { getClimbFeatureBySlug } from '@/lib/features';
+import { getTipDataSections } from '@/lib/tip-data-sections';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
 
@@ -54,6 +55,7 @@ export default async function ClimbTipDetailPage({
   const siteUrl = getSiteUrl();
   const relatedTips = getRelatedClimbTips(tip);
   const relatedFeature = getClimbFeatureBySlug(tip.relatedFeatureSlug);
+  const sections = [...tip.sections, ...getTipDataSections(tip.slug)];
 
   const breadcrumb = buildBreadcrumbJsonLd(siteUrl, [
     { name: 'ホーム', path: '/' },
@@ -121,7 +123,7 @@ export default async function ClimbTipDetailPage({
           </div>
 
           <div className="space-y-6">
-            {tip.sections.map((sec) => (
+            {sections.map((sec) => (
               <section key={sec.id} className="space-y-2.5">
                 <h2 className="border-l-4 border-teal-600 pl-3 text-lg font-black text-slate-900 dark:text-white">
                   {sec.heading}

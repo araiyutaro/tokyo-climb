@@ -1,0 +1,211 @@
+import { loadDataset } from './data';
+import { formatYen, loadGymFacts } from './gym-facts';
+import type { Gym, GymFacts } from './schema';
+import type { ClimbTip } from './tips';
+
+type TipSection = ClimbTip['sections'][number];
+type Price = GymFacts['prices'][number];
+
+const WEEKDAYS = ['mon', 'tue', 'wed', 'thu', 'fri'] as const;
+
+const ROPE_LABEL = { lead: 'リード', toprope: 'トップロープ', autobelay: 'オートビレイ' } as const;
+const ROPE_KINDS = Object.keys(ROPE_LABEL) as (keyof typeof ROPE_LABEL)[];
+
+/** 通い放題ではない回数制のパス（「月7回分」など）は損益分岐の計算に入れない */
+const COUNT_LIMITED_PASS = /回分/;
+
+const yen = (amount: number) => formatYen(amount, 'ja');
+
+function median(values: readonly number[]): number {
+  const sorted = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+  return sorted.length % 2 === 1 ? sorted[mid] : Math.round((sorted[mid - 1] + sorted[mid]) / 2);
+}
+
+function formatJaDate(iso: string): string {
+  const [y, m, d] = iso.split('-').map(Number);
+  return `${y}年${m}月${d}日`;
+}
+
+function latestCheckedAt(list: readonly GymFacts[]): string {
+  return list.reduce((latest, f) => (f.checkedAt > latest ? f.checkedAt : latest), list[0].checkedAt);
+}
+
+/** "26:00" → "翌2:00"。24 時以降の深夜跨ぎ表記を読みやすくする */
+export function formatCloseTime(close: string): string {
+  const [h, m] = close.split(':');
+  const hour = Number(h);
+  return hour >= 24 ? `翌${hour - 24}:${m}` : close;
+}
+
+function withGym(gyms: readonly Gym[], list: readonly GymFacts[]) {
+  const byId = new Map(gyms.map((g) => [g.id, g]));
+  return list.flatMap((facts) => {
+    const gym = byId.get(facts.gymId);
+    return gym ? [{ gym, facts }] : [];
+  });
+}
+
+function findAdult(prices: readonly Price[], plans: readonly Price['plan'][]): Price | undefined {
+  for (const plan of plans) {
+    const hit = prices.find((p) => p.audience === 'adult' && p.plan === plan);
+    if (hit) return hit;
+  }
+  return undefined;
+}
+
+function buildPassSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipSection[] {
+  const rows = withGym(gyms, list).flatMap(({ gym, facts }) => {
+    const month = facts.prices.find(
+      (p) => p.audience === 'adult' && p.plan === 'month' && !COUNT_LIMITED_PASS.test(p.labelJa),
+    );
+    const day = findAdult(facts.prices, ['weekdayDay', 'day']);
+    if (!month || !day) return [];
+    return [{ gym, facts, month: month.amountYen, day: day.amountYen, dayLabel: day.plan === 'weekdayDay' ? '平日1日' : '1日', visits: Math.ceil(month.amountYen / day.amountYen) }];
+  });
+  if (rows.length === 0) return [];
+
+  const visitCounts = [...new Set(rows.map((r) => r.visits))].sort((a, b) => a - b);
+  const bullets = visitCounts.map((visits) => {
+    const names = rows
+      .filter((r) => r.visits === visits)
+      .map((r) => `${r.gym.name}（月パス${yen(r.month)}・${r.dayLabel}${yen(r.day)}）`);
+    return `月${visits}回で元が取れる: ${names.join('、')}`;
+  });
+
+  const date = formatJaDate(latestCheckedAt(rows.map((r) => r.facts)));
+  const medianVisits = Math.ceil(median(rows.map((r) => r.month)) / median(rows.map((r) => r.day)));
+  return [
+    {
+      id: 'data-breakeven',
+      heading: `公式料金で計算した「月パスの元が取れる回数」（${rows.length}店舗）`,
+      body:
+        `${date}までに各ジムの公式サイトで確認した大人の料金で、1か月の通い放題パスの金額を1日料金（平日料金があるジムは平日料金）で割り、何回通えば月パスの方が安くなるかを計算しました。` +
+        `${rows.length}店舗の中央値は月パス${yen(median(rows.map((r) => r.month)))}、1日料金${yen(median(rows.map((r) => r.day)))}で、月${medianVisits}回が目安です。` +
+        `少ないジムは月${visitCounts[0]}回、多いジムは月${visitCounts[visitCounts.length - 1]}回でした。`,
+      bullets,
+      tipBox:
+        '男女で料金が違うジムは男性の料金で計算しています。月パスには「1店舗のみ」「全店共通」「初月の料金」など条件の違いがあり、登録料も別にかかることがあります。申し込む前に、各ジムのページから公式サイトの料金表を確認してください。',
+    },
+  ];
+}
+
+function buildRopeSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipSection[] {
+  const rows = withGym(gyms, list).flatMap(({ gym, facts }) => {
+    const kinds = ROPE_KINDS.filter((k) => facts.disciplines?.includes(k));
+    return kinds.length > 0 ? [{ gym, facts, kinds }] : [];
+  });
+  if (rows.length === 0) return [];
+
+  const count = (kind: keyof typeof ROPE_LABEL) => rows.filter((r) => r.kinds.includes(kind)).length;
+  const date = formatJaDate(latestCheckedAt(rows.map((r) => r.facts)));
+  return [
+    {
+      id: 'data-rope-gyms',
+      heading: `公式サイトでロープの壁を確認できたジム（${rows.length}店舗）`,
+      body:
+        `${date}までに、このサイトで扱うジムの公式サイトを確認し、リード・トップロープ・オートビレイのいずれかがあると分かったジムです。` +
+        `リードができるのは${count('lead')}店舗、確保してくれる相手がいなくても登れるオートビレイがあるのは${count('autobelay')}店舗でした。`,
+      bullets: rows.map((r) => `${r.gym.name}: ${r.kinds.map((k) => ROPE_LABEL[k]).join('・')}`),
+      tipBox:
+        'ロープの壁を使う条件（講習の受講、ビレイ技術の確認、パートナーの有無など）はジムごとに決まっています。初めて行く日は、公式サイトで条件を確認してください。',
+    },
+  ];
+}
+
+function buildKidsSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipSection[] {
+  const rows = withGym(gyms, list).filter(({ facts }) => facts.kids);
+  if (rows.length === 0) return [];
+
+  const notAllowed = rows.filter(({ facts }) => facts.kids?.allowed === false);
+  const conditional = rows.filter(({ facts }) => facts.kids?.allowed && facts.kids.conditionJa);
+  const bullets = rows.flatMap(({ gym, facts }) => {
+    const childPrices = facts.prices.filter((p) => p.audience === 'kids' || p.audience === 'junior');
+    if (childPrices.length === 0) return [];
+    const cheapest = childPrices.reduce((min, p) => (p.amountYen < min.amountYen ? p : min));
+    return [`${gym.name}: ${cheapest.labelJa} ${yen(cheapest.amountYen)}`];
+  });
+
+  const notAllowedText =
+    notAllowed.length > 0
+      ? `子どもは利用できないと案内しているのは${notAllowed.length}店舗（${notAllowed.map((r) => r.gym.name).join('、')}）、`
+      : '';
+  const date = formatJaDate(latestCheckedAt(rows.map((r) => r.facts)));
+  return [
+    {
+      id: 'data-kids',
+      heading: '公式サイトで確認した子どもの利用条件と料金',
+      body:
+        `${date}までに${rows.length}店舗の公式サイトで子どもの利用について確認しました。` +
+        `${notAllowedText}年齢や保護者の同伴などの条件つきで利用できるのは${conditional.length}店舗です。` +
+        '各ジムの条件は、ジムのページの「子どもの利用」に公式の案内のまま載せています。下は、子ども向けの料金を公式サイトに載せているジムと、その中で一番安い料金です。',
+      bullets,
+      tipBox: '子ども料金の対象年齢や、利用できる時間帯はジムごとに違います。料金の名前に書かれた条件もあわせて確認してください。',
+    },
+  ];
+}
+
+function earliestWeekdayClose(gym: Gym): string | null {
+  const closes = WEEKDAYS.flatMap((d) => {
+    const hours = gym.regularHours[d];
+    return hours ? [hours.close] : [];
+  });
+  if (closes.length === 0) return null;
+  return closes.reduce((min, c) => (c < min ? c : min));
+}
+
+function buildLateSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipSection[] {
+  const late = gyms.flatMap((gym) => {
+    const close = earliestWeekdayClose(gym);
+    return close && close >= '23:00' ? [{ gym, close }] : [];
+  });
+  if (late.length === 0) return [];
+
+  const closeTimes = [...new Set(late.map((r) => r.close))].sort().reverse();
+  const bullets = closeTimes.map(
+    (close) => `${formatCloseTime(close)}まで: ${late.filter((r) => r.close === close).map((r) => r.gym.name).join('、')}`,
+  );
+
+  const evening = withGym(gyms, list).flatMap(({ facts }) => {
+    const p = findAdult(facts.prices, ['evening']);
+    return p ? [p.amountYen] : [];
+  });
+  const eveningText =
+    evening.length > 0
+      ? `夜間料金を公式サイトに載せているのは${evening.length}店舗で、大人の夜間料金の中央値は${yen(median(evening))}でした。`
+      : '';
+
+  return [
+    {
+      id: 'data-late-gyms',
+      heading: `平日は23時以降まで開いているジム（${late.length}店舗）`,
+      body:
+        `このサイトに登録している通常の営業時間で、平日の営業日はどの日も23時以降まで開いているジムを、閉店時刻ごとにまとめました。${eveningText}` +
+        '祝日や年末年始、ホールド替えの日は営業時間が変わることがあるので、行く日の営業状況は各ジムのページで確認してください。',
+      bullets,
+    },
+  ];
+}
+
+const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[]) => TipSection[]> = {
+  'bouldering-pass-and-budget-guide': buildPassSection,
+  'tokyo-lead-climbing-gyms-guide': buildRopeSection,
+  'kids-and-family-bouldering-tokyo': buildKidsSection,
+  'bouldering-after-work-checklist': buildLateSection,
+};
+
+export const TIP_DATA_SECTION_SLUGS = Object.keys(BUILDERS);
+
+/** 料金・設備・営業時間のデータから記事の節を組み立てる。対象外の記事は空配列 */
+export function buildTipDataSections(
+  slug: string,
+  gyms: readonly Gym[],
+  list: readonly GymFacts[],
+): TipSection[] {
+  const builder = BUILDERS[slug];
+  return builder ? builder(gyms, list) : [];
+}
+
+export function getTipDataSections(slug: string): TipSection[] {
+  return buildTipDataSections(slug, loadDataset().gyms, loadGymFacts());
+}
