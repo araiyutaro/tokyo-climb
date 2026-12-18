@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { getAllClimbTips } from '../tips';
 import { CLIMB_FEATURES } from '../features';
 import { loadGymFacts } from '../gym-facts';
+import { median, pickAdultDayPrice } from '../gym-price-helpers';
 
 /**
  * 公式サイトで確かめていない一般論・誇張を、記事と特集で言い切らない。
@@ -51,5 +52,36 @@ describe('記事に書いた件数が gym-facts.json と合っている', () => 
   it('レンタルシューズの料金を確認できたジム', () => {
     const n = facts.filter((f) => typeof f.rentalShoesYen === 'number').length;
     expect(text).toContain(`${facts.length}店のうち${n}店でレンタルシューズの料金を確認`);
+  });
+});
+
+describe('初回ガイド（bouldering-first-time-guide）は料金をデータから書く', () => {
+  const facts = loadGymFacts();
+  const tip = getAllClimbTips().find((t) => t.slug === 'bouldering-first-time-guide')!;
+  const text = JSON.stringify(tip);
+  const yen = (n: number) => `${n.toLocaleString('ja-JP')}円`;
+  const sorted = (xs: number[]) => [...xs].sort((a, b) => a - b);
+
+  it('出典の無い相場・割合・混雑の言い切りを書かない', () => {
+    for (const phrase of ['大半', '相場', '6〜7割', '非常に多く', '段違い', '10倍', 'ゴールデンタイム', '共通利用できる場合が多い', '最も空いて', 'ラッシュ', 'ほとんど']) {
+      expect(text, phrase).not.toContain(phrase);
+    }
+  });
+
+  it('登録料・1日料金・シューズの幅と中央値が gym-facts.json と一致する', () => {
+    const reg = sorted(facts.flatMap((f) => (f.registrationFeeYen != null ? [f.registrationFeeYen] : [])));
+    const day = sorted(facts.flatMap((f) => { const p = pickAdultDayPrice(f); return p ? [p.amountYen] : []; }));
+    const shoes = sorted(facts.flatMap((f) => (f.rentalShoesYen != null ? [f.rentalShoesYen] : [])));
+    expect(text).toContain(`登録料は${reg.length}店で${yen(reg[0])}〜${yen(reg.at(-1)!)}（中央値${yen(median(reg))}）`);
+    expect(text).toContain(`1日料金は${day.length}店で${yen(day[0])}〜${yen(day.at(-1)!)}（中央値${yen(median(day))}）`);
+    expect(text).toContain(`シューズは${shoes.length}店で${yen(shoes[0])}〜${yen(shoes.at(-1)!)}（中央値${yen(median(shoes))}）`);
+  });
+
+  it('初回の合計（登録料＋1日料金＋シューズ）がデータと一致する', () => {
+    const totals = sorted(facts.flatMap((f) => {
+      const p = pickAdultDayPrice(f);
+      return p && f.registrationFeeYen != null && f.rentalShoesYen != null ? [f.registrationFeeYen + p.amountYen + f.rentalShoesYen] : [];
+    }));
+    expect(text).toContain(`3つとも確認できた${totals.length}店では${yen(totals[0])}〜${yen(totals.at(-1)!)}（中央値${yen(median(totals))}）`);
   });
 });
