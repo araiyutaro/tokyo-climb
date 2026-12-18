@@ -41,20 +41,20 @@ describe('記事本文は公式サイトと掲載データに合わせる', () =
 
   it('D.Bouldering を追加料金なしの全店共通パスとして紹介しない', () => {
     expect(tipsText).not.toContain('NOBOROCK・ROCKY・D.Bouldering等');
-    expect(tipsText).toContain('1回1,100円');
+    expect(tipsText).toContain('他店舗の月パスを見せると通日1,100円');
   });
 
   it('B-PUMP は 2 店舗目以降も登録料がかかる店舗があると書く', () => {
     expect(tipsText).not.toContain('B-PUMP各店、NOBOROCK各店');
-    expect(tipsText).toContain('荻窪店');
+    expect(tipsText).toContain('B-PUMP荻窪は他のPUMP店の登録者1,100円');
   });
 
   it('月パスとシューズレンタルの相場は確認できた範囲で書く', () => {
     expect(tipsText).not.toContain('13,000〜15,500円');
     expect(tipsText).not.toContain('13,000〜15,000円');
     expect(tipsText).not.toContain('350〜500円');
-    // 2026-12-18 に公式サイトで確認した 64 店舗のレンタルシューズは 220〜500 円
-    expect(tipsText).toContain('220〜500円');
+    // 2026-12-18 に公式サイトで確認した 63 店舗のレンタルシューズは 220〜500 円
+    expect(tipsText).toContain('220円〜500円');
   });
   it('公式サイトで裏が取れなかった言い回しを記事に戻さない', () => {
     for (const phrase of ['国際大会規格', '関東最大級', 'どのジムにも男女別の更衣室', '置きシューズロッカー', '（16cm〜）', '6大リード施設']) {

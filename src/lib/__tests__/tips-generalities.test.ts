@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { getAllClimbTips } from '../tips';
 import { CLIMB_FEATURES } from '../features';
 import { loadGymFacts } from '../gym-facts';
-import { median, pickAdultDayPrice } from '../gym-price-helpers';
+import { median, pickAdultDayPrice, pickUnlimitedMonthPass } from '../gym-price-helpers';
 
 /**
  * 公式サイトで確かめていない一般論・誇張を、記事と特集で言い切らない。
@@ -101,5 +101,30 @@ describe('マナー・ホールド替え・シューズの記事に出典の無�
     const text = JSON.stringify(getAllClimbTips().find((t) => t.slug === 'first-climbing-shoes-guide'));
     expect(text).toContain(`${shoes.length}店のレンタル料の中央値${m}円`);
     expect(text).toContain(`約${Math.ceil(10000 / m)}回`);
+  });
+});
+
+describe('月パスの記事（bouldering-pass-and-budget-guide）は料金をデータから書く', () => {
+  const facts = loadGymFacts();
+  const text = JSON.stringify(getAllClimbTips().find((t) => t.slug === 'bouldering-pass-and-budget-guide'));
+  const yen = (n: number) => `${n.toLocaleString('ja-JP')}円`;
+
+  it('出典の無い相場・言い切りを書かない', () => {
+    for (const phrase of ['相場', '約2,200円', '鉄板', '14,000円', 'も多い', '優秀', '無駄がない', '月7回（週1.7回）']) {
+      expect(text, phrase).not.toContain(phrase);
+    }
+  });
+
+  it('月パスの幅・中央値と、元が取れる回数がデータと一致する', () => {
+    const months = facts.flatMap((f) => { const m = pickUnlimitedMonthPass(f); return m ? [m.amountYen] : []; }).sort((a, b) => a - b);
+    const days = facts.flatMap((f) => { const d = pickAdultDayPrice(f); return d ? [d.amountYen] : []; });
+    const visits = facts.flatMap((f) => {
+      const m = pickUnlimitedMonthPass(f);
+      const d = pickAdultDayPrice(f);
+      return m && d ? [Math.ceil(m.amountYen / d.amountYen)] : [];
+    }).sort((a, b) => a - b);
+    expect(text).toContain(`通い放題の月パスは${months.length}店で${yen(months[0])}〜${yen(months.at(-1)!)}（中央値${yen(median(months))}）`);
+    expect(text).toContain(`1日料金の中央値は${yen(median(days))}`);
+    expect(text).toContain(`${visits.length}店で月${visits[0]}〜${visits.at(-1)}回（中央値${median(visits)}回）`);
   });
 });
