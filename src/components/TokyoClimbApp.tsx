@@ -404,6 +404,12 @@ export function TokyoClimbApp({
               深夜・24時間営業
             </Link>
             <Link
+              href="/prices"
+              className="shrink-0 rounded-full bg-white px-3 py-1 text-rose-800 shadow-2xs ring-1 ring-rose-200/80 transition-colors hover:bg-rose-600 hover:text-white dark:bg-zinc-800 dark:text-rose-300 dark:ring-rose-900/70"
+            >
+              料金比較
+            </Link>
+            <Link
               href="/lines"
               className="shrink-0 rounded-full bg-white px-3 py-1 text-orange-800 shadow-2xs ring-1 ring-orange-200/80 transition-colors hover:bg-orange-600 hover:text-white dark:bg-zinc-800 dark:text-orange-300 dark:ring-orange-900/70"
             >
@@ -547,6 +553,12 @@ export function TokyoClimbApp({
                 className="rounded-lg bg-indigo-50 px-2.5 py-1 font-bold text-indigo-800 hover:bg-indigo-100 dark:bg-indigo-950/60 dark:text-indigo-300"
               >
                 深夜・24時間営業ジム
+              </Link>
+              <Link
+                href="/prices"
+                className="rounded-lg bg-rose-50 px-2.5 py-1 font-bold text-rose-800 hover:bg-rose-100 dark:bg-rose-950/60 dark:text-rose-300"
+              >
+                料金比較（1日料金・月パス）
               </Link>
               <Link
                 href="/gear"
