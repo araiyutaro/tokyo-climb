@@ -52,3 +52,9 @@ describe('チョーク記事', () => {
     expect(text).toContain(`${hasFree ? '無料' : `${Math.min(...yen)}円`}〜${max}円`);
   });
 });
+
+describe('「〜に最適」を使わない', () => {
+  it('深夜営業ページ', () => {
+    expect(read('src/app/late-night/page.tsx')).not.toContain('最適');
+  });
+});
