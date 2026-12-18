@@ -36,6 +36,8 @@ import { getActivePromotions, loadPromotions } from '@/lib/promotions';
 import { buildBreadcrumbJsonLd, buildGymShareText } from '@/lib/seo';
 import { findNearbyGyms, getSiteUrl } from '@/lib/site';
 import { buildGymFaqs, getGymEditorialProfile } from '@/lib/gym-profiles';
+import { getGymFacts } from '@/lib/gym-facts';
+import { GymFactsSection } from '@/components/GymFactsSection';
 import {
   AREA_LABEL_MAP,
   DAY_LABEL_JA,
@@ -345,6 +347,8 @@ export default async function GymDetailPage({
               </p>
             )}
           </div>
+
+          <GymFactsSection gymName={gym.name} facts={getGymFacts(gym.id)} locale="ja" />
 
           {/* Last Hold Change */}
           <section className="mt-5">

@@ -33,6 +33,8 @@ import {
 } from '@/lib/i18n-en';
 import { formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
+import { getGymFacts } from '@/lib/gym-facts';
+import { GymFactsSection } from '@/components/GymFactsSection';
 
 export const revalidate = 86400;
 
@@ -88,6 +90,7 @@ export default async function EnglishGymDetailPage({
   if (!gym) notFound();
 
   const profile = getEnGymProfile(gym);
+  const gymFacts = getGymFacts(gym.id);
   const now = new Date();
   const jst = getJstDateParts(now);
   const dayStatus = evaluateGymDayStatus(gym, jst.dateStr, dataset.events, now);
@@ -296,6 +299,12 @@ export default async function EnglishGymDetailPage({
             </Link>
           </div>
         </section>
+
+        {gymFacts && (
+          <div className="rounded-3xl border border-slate-200/90 bg-white px-5 pb-5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+            <GymFactsSection gymName={profile.enName} facts={gymFacts} locale="en" />
+          </div>
+        )}
 
         {/* Upcoming Resets / Closures */}
         <section className="rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900">

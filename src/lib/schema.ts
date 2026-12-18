@@ -113,6 +113,62 @@ export const OfficialCheckSchema = z.object({
 
 export type OfficialCheck = z.infer<typeof OfficialCheckSchema>;
 
+export const GYM_PRICE_AUDIENCES = ['adult', 'student', 'highschool', 'junior', 'kids', 'senior'] as const;
+export const GYM_PRICE_PLANS = [
+  'day',
+  'weekdayDay',
+  'weekendDay',
+  'evening',
+  'morning',
+  'hours1',
+  'hours2',
+  'hours3',
+  'month',
+] as const;
+export const GYM_DISCIPLINES = ['boulder', 'lead', 'toprope', 'autobelay', 'speed'] as const;
+
+const YenSchema = z.number().int().min(0);
+
+export const GymPriceSchema = z.object({
+  audience: z.enum(GYM_PRICE_AUDIENCES),
+  plan: z.enum(GYM_PRICE_PLANS),
+  amountYen: YenSchema,
+  /** 公式サイトの表記。日本語ページではこれをそのまま見出しに使う。 */
+  labelJa: z.string().min(1),
+});
+
+/**
+ * 公式サイトで確認した料金・設備。確認できなかった項目は持たない（推測で埋めない）。
+ * 営業時間などのマスタ（gyms.json）と分けて、確認日と出典をこの記録ごとに持つ。
+ */
+export const GymFactsSchema = z.object({
+  gymId: z.string().min(1),
+  checkedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  sourceUrls: z.array(z.string().url()).min(1),
+  registrationFeeYen: YenSchema.optional(),
+  prices: z.array(GymPriceSchema).max(8),
+  rentalShoesYen: YenSchema.optional(),
+  rentalChalkYen: YenSchema.optional(),
+  firstTimePack: z
+    .object({ amountYen: YenSchema, labelJa: z.string().min(1), includesJa: z.string().min(1).optional() })
+    .optional(),
+  taxIncluded: z.boolean().optional(),
+  disciplines: z.array(z.enum(GYM_DISCIPLINES)).min(1).optional(),
+  kids: z.object({ allowed: z.boolean(), conditionJa: z.string().min(1).optional() }).optional(),
+  shower: z.boolean().optional(),
+  lockerRoom: z.boolean().optional(),
+  parking: z.boolean().optional(),
+  notes: z.string().min(1).optional(),
+});
+
+export type GymPrice = z.infer<typeof GymPriceSchema>;
+export type GymFacts = z.infer<typeof GymFactsSchema>;
+
+export const GymFactsFileSchema = z.object({
+  updatedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  facts: z.array(GymFactsSchema),
+});
+
 export const GymSchema = z.object({
   id: z.string().min(1),
   name: z.string().min(1),
