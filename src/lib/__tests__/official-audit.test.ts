@@ -2,7 +2,9 @@ import { describe, it, expect } from 'vitest';
 import { loadDataset } from '../data';
 import type { Gym } from '../schema';
 import { EN_GYM_PROFILES } from '../i18n-en';
-import { GYM_EDITORIAL_PROFILES } from '../gym-profiles';
+import { loadGymProfiles } from '../gym-profiles';
+
+const GYM_EDITORIAL_PROFILES = Object.fromEntries(loadGymProfiles().map((p) => [p.gymId, p]));
 import { resolveDayHours } from '../schedule';
 
 /**

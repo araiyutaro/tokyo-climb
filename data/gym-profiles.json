@@ -1,0 +1,1424 @@
+{
+  "updatedAt": "2026-12-18",
+  "profiles": [
+    {
+      "gymId": "bpump-ogikubo",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://pump-climbing.com/gym/bpump/",
+        "https://pump-climbing.com/gym/bpump/kids/",
+        "https://pump-climbing.com/beginner",
+        "https://pump-climbing.com/gym/bpump/discovery/"
+      ],
+      "summary": "荻窪駅から徒歩1分で、平日は13時から23時まで営業しています。土曜・日曜・祝日は10時から21時までです。2003年にボルダリングのために誕生したジムです。ジュニア向けにPJCC（パンプジュニアクライミングクラブ）のクラスがあります。",
+      "wallHighlights": [
+        "荻窪駅から徒歩1分",
+        "2003年にボルダリングのために誕生",
+        "ジュニア向けPJCCのクラス"
+      ],
+      "bestFor": "ボルダリングを中心に登りたい人。",
+      "visitTips": [
+        "初回インストラクションは予約不要で、営業時間内に随時開催されています。",
+        "初めての日は動きやすい服装と靴下を持参すれば、専用の道具は無料で借りられます。",
+        "18歳未満で初めて利用するときは、保護者の署名入りの利用確認書が必要です。"
+      ]
+    },
+    {
+      "gymId": "bpump-akiba",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://pump-climbing.com/gym/akiba/",
+        "https://pump-climbing.com/gym/akiba/discovery/"
+      ],
+      "summary": "公式サイトで「国内最大規模（600坪）のメガ・ボルダリングジム」と紹介され、秋葉原駅・御茶ノ水駅から徒歩5分です。初心者向けのボルダリングガイダンスを、水曜夜と土日祝の昼に開いています。コンディショニングは予約制で受けられます。営業は平日12時から23時、日曜は10時から21時までです。",
+      "wallHighlights": [
+        "国内最大規模をうたう600坪",
+        "秋葉原・御茶ノ水駅から徒歩5分",
+        "水・土日祝に初心者ガイダンス"
+      ],
+      "bestFor": "ボルダリングが初めてで、安全な登り方や施設の使い方を先に学びたい人。",
+      "visitTips": [
+        "初回インストラクションは常時開催で、いつでも来店できます。",
+        "レンタルチョークはなく、粉末チョークを使うときはチョークバッグが必要です。",
+        "18歳未満で初めて利用するときは、保護者の署名入りの利用確認書が必要です。"
+      ],
+      "resetPattern": "セットは「次週セット情報」として公式ニュースに載り、ホールド外しの日時とルートセット日が示されます。"
+    },
+    {
+      "gymId": "pump2-kawasaki",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://pump-climbing.com/gym/pump2/",
+        "https://pump-climbing.com/beginner",
+        "https://pump-climbing.com/gym/pump2/discovery/"
+      ],
+      "summary": "公式は「世界レベルのルートエリアと充実のボルダーエリア」と説明しています。JR中野島駅から徒歩10分で、店の隣と近隣に有料の契約駐車場があります。火〜金は12時〜23時、土曜は10時〜22時、日曜・祝日は10時〜21時の営業で、月曜が定休日です。リードクライミング中心のスクールも開かれています。",
+      "wallHighlights": [
+        "ボルダリングとロープの両方",
+        "公式が「世界レベル」と称するルートエリア",
+        "有料の契約駐車場あり"
+      ],
+      "bestFor": "ボルダリングに加えてロープクライミングもしたい人。",
+      "visitTips": [
+        "体験クライミングは火曜（夕方・夜）と水曜夜に開催されます。",
+        "リード用ロープは貸し出されません。",
+        "車で行くときは、駐車の際に受付スタッフへ伝える必要があります。"
+      ],
+      "resetPattern": "セット予定は月ごとに公式ニュースで告知されます（12月分は12月3日付）。"
+    },
+    {
+      "gymId": "rocky-shinjuku",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rockyclimbing.com/shinjukuakebonobashi/",
+        "https://www.rockyclimbing.com/",
+        "https://www.rockyclimbing.com/kids/",
+        "https://www.rockyclimbing.com/beginner/",
+        "https://www.rockyclimbing.com/set/"
+      ],
+      "summary": "都営新宿線の曙橋駅A2出口から徒歩5分の場所にあるボルダリングジムです。都営大江戸線の若松河田駅からは徒歩10分です。営業時間は平日10:00〜23:00、土日祝10:00〜21:00です。専用駐車場はないため、車の場合は近隣の有料駐車場を使います。",
+      "wallHighlights": [
+        "曙橋駅A2出口から徒歩5分",
+        "平日は23:00まで営業",
+        "ビギナー・キッズ向け課題が豊富"
+      ],
+      "bestFor": "ボルダリングが初めての人から経験者まで、幅広く登りたい人。",
+      "visitTips": [
+        "専用駐車場がないので、車で行くときは近隣の有料駐車場を探す。",
+        "新宿曙橋店は小学生以上から利用できる。",
+        "登り方がわからないときは、スタッフに声をかければ教えてもらえる。"
+      ],
+      "resetPattern": "営業カレンダーのページに、セットスケジュール・時短営業・休業日が載る。"
+    },
+    {
+      "gymId": "rocky-shinagawa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rockyclimbing.com/shinagawa/",
+        "https://www.rockyclimbing.com/school/",
+        "https://www.rockyclimbing.com/kids/",
+        "https://www.rockyclimbing.com/set/"
+      ],
+      "summary": "品川駅から循環バスで5分で、バスは5分間隔で運行しています。天王洲アイル駅からは徒歩12分です。営業時間は平日10:00〜23:00、土日祝10:00〜21:00です。店舗前に専用の無料駐車場が6台分あります。",
+      "wallHighlights": [
+        "専用の無料駐車場が6台分",
+        "スクールの入会受付は品川店",
+        "平日は23:00まで営業"
+      ],
+      "bestFor": "車で来て、無料の専用駐車場を使いたい人。",
+      "visitTips": [
+        "品川駅からバスで行くときは、港南口の24番乗り場から乗り、東京入国管理局前で降りる。",
+        "駐車場が満車のときは、徒歩1分のコインパーキングを使う。",
+        "品川店は小学生以上から利用できる。"
+      ],
+      "resetPattern": "営業カレンダーのページに、セットスケジュール・時短営業・休業日が載る。"
+    },
+    {
+      "gymId": "rocky-ryogoku",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rockyclimbing.com/ryougoku/",
+        "https://www.rockyclimbing.com/kids/",
+        "https://www.rockyclimbing.com/beginner/",
+        "https://www.rockyclimbing.com/set/"
+      ],
+      "summary": "都営大江戸線の蔵前駅から徒歩9分、両国駅から徒歩10分です。JR総武線の両国駅東口からは徒歩15分です。営業時間は平日10:00〜23:00、土日祝10:00〜21:00です。専用駐車場はなく、車の場合は近隣の有料駐車場を使います。",
+      "wallHighlights": [
+        "大江戸線蔵前駅から徒歩9分",
+        "JR両国駅東口から徒歩15分",
+        "平日は23:00まで営業"
+      ],
+      "bestFor": "登り方に不安があり、スタッフに聞きながら登りたい人。",
+      "visitTips": [
+        "両国店は小学生以上から利用できる。",
+        "専用駐車場がないので、車で行くときは近隣の有料駐車場を探す。",
+        "登り方がわからないときは、スタッフに声をかければ教えてもらえる。"
+      ],
+      "resetPattern": "営業カレンダーのページに、セットスケジュール・時短営業・休業日が載る。"
+    },
+    {
+      "gymId": "noborock-shibuya",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/program/shibuya/",
+        "https://noborock-climbing.com/%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e6%96%b9%e3%81%b8/"
+      ],
+      "summary": "渋谷駅から徒歩5分、約170坪の大型ボルダリングジムです。初心者壁と中上級者壁がそれぞれ独立しています。中上級者壁は傾斜80°〜150°で、130課題以上あります。営業は平日10〜23時、土日祝10〜22時で、定休日はありません。",
+      "wallHighlights": [
+        "約170坪の大型ジム",
+        "初心者壁と中上級者壁が独立",
+        "傾斜80°〜150°・130課題以上"
+      ],
+      "bestFor": "未経験者から中上級者まで、レベルに合った壁で登りたい人。",
+      "visitTips": [
+        "予約は不要で、定休日もありません。",
+        "初回は店内のQRコードをスマートフォンで読み取って会員登録します。",
+        "レンタルシューズを使うには靴下の着用が必須です。"
+      ],
+      "resetPattern": "メインウォールは毎月ルートセットを行います。"
+    },
+    {
+      "gymId": "noborock-shinjuku",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/program/%e6%96%b0%e5%ae%bf%e5%ba%97/",
+        "https://noborock-climbing.com/",
+        "https://noborock-climbing.com/%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e6%96%b9%e3%81%b8/"
+      ],
+      "summary": "NOBOROCKの店舗の1つで、西新宿7丁目の新宿旭ビル1Fにあります。営業は平日10〜23時、土日祝10〜21時で、定休日はありません。初めての方向けに、予約不要の無料講習があります。更衣室と空調は、全店舗に完備されています。",
+      "wallHighlights": [
+        "平日は23時まで営業",
+        "定休日なし・予約不要",
+        "初めての方に無料講習"
+      ],
+      "bestFor": "予約なしで、平日23時まで登りたい人。",
+      "visitTips": [
+        "予約は不要で、初めての方には無料講習があります。",
+        "初回は店内のQRコードをスマートフォンで読み取って会員登録します。",
+        "レンタルシューズを使うには靴下の着用が必須です。"
+      ],
+      "resetPattern": "12月のルートセットは、日曜17:00閉店・月曜休業・火曜18:30再開と店舗ページのお知らせで告知されています。"
+    },
+    {
+      "gymId": "noborock-ikebukuro",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/program/ikebukuro/",
+        "https://noborock-climbing.com/",
+        "https://noborock-climbing.com/%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e6%96%b9%e3%81%b8/"
+      ],
+      "summary": "池袋駅西口（C2出口）から徒歩3分、要町駅からも徒歩3分です。壁の角度は80°〜125°で、初心者向けの壁とコースがあります。営業は平日10〜23時、土日祝10〜21時です。住所は豊島区西池袋5-13-12のMKビルB1（地下）です。",
+      "wallHighlights": [
+        "池袋駅C2出口から徒歩3分",
+        "壁の角度は80°〜125°",
+        "初心者向けの壁とコースが充実"
+      ],
+      "bestFor": "初めてボルダリングをする人。",
+      "visitTips": [
+        "予約は不要で、初めての方には無料講習があります。",
+        "車の場合は、近隣のコインパーキングを利用します。",
+        "初回は店内のQRコードをスマートフォンで読み取って会員登録します。"
+      ],
+      "resetPattern": "12月のルートセットは、日曜17:00閉店・月曜休業・火曜18:30再開と店舗ページのお知らせで告知されています。"
+    },
+    {
+      "gymId": "noborock-takadanobaba",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/program/takadanobaba/",
+        "https://noborock-climbing.com/",
+        "https://noborock-climbing.com/%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e6%96%b9%e3%81%b8/"
+      ],
+      "summary": "高田馬場駅から徒歩4分、100坪以上のボルダリングジムです。独立した初心者エリアがあり、メインエリアの高さは4.3mです。メインエリアは毎月第1週目にホールドチェンジがあります。設備として、足洗い場と物販があります。",
+      "wallHighlights": [
+        "100坪以上の駅近ジム",
+        "独立した初心者エリア",
+        "毎月第1週目にホールド替え"
+      ],
+      "bestFor": "初心者エリアが独立しているので、初めてボルダリングをする人。",
+      "visitTips": [
+        "営業は平日22:45まで、土日祝は21:00までです。",
+        "予約は不要で、初めての方には無料講習があります。",
+        "初回は店内のQRコードをスマートフォンで読み取って会員登録します。"
+      ],
+      "resetPattern": "メインエリアは毎月第1週目にホールドチェンジがあります。"
+    },
+    {
+      "gymId": "noborock-machida",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/program/machida/",
+        "https://noborock-climbing.com/",
+        "https://noborock-climbing.com/%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e6%96%b9%e3%81%b8/"
+      ],
+      "summary": "小田急町田駅東口から、マツモトキヨシや新生銀行のある通りを進んだビルの3Fにあります。小田急線東口から徒歩1分、JR横浜線北口から徒歩5分と案内されています。営業は平日10〜23時、土日祝10〜21時です。初めての方向けに、予約不要の無料講習があります。",
+      "wallHighlights": [
+        "小田急線東口から徒歩1分",
+        "JR横浜線北口から徒歩5分",
+        "町田アミックスビル3F"
+      ],
+      "bestFor": "予約なしで、小田急線やJR横浜線の駅から近いジムで登りたい人。",
+      "visitTips": [
+        "予約は不要で、初めての方には無料講習があります。",
+        "車の場合は、近隣のコインパーキングを利用します。",
+        "初回は店内のQRコードをスマートフォンで読み取って会員登録します。"
+      ],
+      "resetPattern": "12月のルートセットは、日曜17:00閉店・月曜休業・火曜18:30再開と店舗ページのお知らせで告知されています。"
+    },
+    {
+      "gymId": "noborock-mizonokuchi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/program/mizonokuchi/"
+      ],
+      "summary": "壁の高さは4m以上で、さまざまな角度の壁があります。シャワーとジャグジーを完備しています。セントラルスポーツ溝ノ口店の中にあり、正面入口から入り、5Fの総合受付で会計します。水曜が定休日で、平日は23時、土曜は20時、日曜・祝日は19時までの営業です。",
+      "wallHighlights": [
+        "壁高4m以上・様々な角度",
+        "シャワー・ジャグジー完備",
+        "初心者・未経験者は無料講習"
+      ],
+      "bestFor": "登ったあとにシャワーやジャグジーも使いたい人。",
+      "visitTips": [
+        "刺青・タトゥーがある方は利用できません。",
+        "ロープクライミングエリアは初来場時は利用できません。",
+        "会計後のレシートはボルダリングエリアで必要なので、捨てずに1Fへ持っていきます。"
+      ],
+      "resetPattern": "12月のルートセットは、日曜18:45閉店・月曜休業・火曜18:30再開と店舗ページのお知らせで告知されています。"
+    },
+    {
+      "gymId": "dbouldering-tachikawa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/tachikawa/",
+        "https://www.d-b-c.jp/tachikawa-news/facility/",
+        "https://www.d-b-c.jp/top/tachikawa/beginner/"
+      ],
+      "summary": "立川駅徒歩4分、立川南駅徒歩2分の場所にあります。約290坪の敷地に、ボルダリング・リード・トレーニング・キッズの各エリアがあります。ボルダリングエリアは壁高5mで、スラブから強傾斜まで多面壁があります。月パスとDボルダリング既会員は24時間入場できます。",
+      "wallHighlights": [
+        "壁高5mのボルダリングエリア",
+        "最大傾斜130度のリードエリア",
+        "国内で珍しいキルターボード"
+      ],
+      "bestFor": "ボルダリングに加えてロープクライミングもしたい人。",
+      "visitTips": [
+        "初めての人は受付で会員登録と誓約書の記入が必要です。",
+        "初めての人やクライミング未経験の人は、スタッフ有人時間に来店します。",
+        "専用シューズはレンタルがあり、動きやすいウェアだけ用意すれば登れます。"
+      ]
+    },
+    {
+      "gymId": "dbouldering-hachioji",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/hachioji/price/",
+        "https://www.d-b-c.jp/facility/",
+        "https://www.d-b-c.jp/top/hachioji/beginner/"
+      ],
+      "summary": "JR八王子駅南口デッキ直結の八王子オーパ6階にあります。壁は高さ3.8m・広さ99坪で、ゆるい傾斜から最大145°まであり、100以上の課題があります。傾斜130°のムーンボードを設置しています。キャンパスラングやフィンガーボードを設置したトレーニングエリアもあります。",
+      "wallHighlights": [
+        "高さ3.8m・広さ99坪のボルダー壁",
+        "最大145°までの多彩な傾斜",
+        "ムーンボード（傾斜130°）を設置"
+      ],
+      "bestFor": "急傾斜の壁やムーンボードでトレーニングしたい人。",
+      "visitTips": [
+        "受付を済ませたら、靴を脱いで入店します。",
+        "持ち物は着替えと、レンタルシューズ用の靴下です。",
+        "駐車場は八王子オーパの提携駐車場を使います。"
+      ]
+    },
+    {
+      "gymId": "dbouldering-tamachi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/tamachi/",
+        "https://www.d-b-c.jp/tamachi-news/facility/",
+        "https://www.d-b-c.jp/tamachi-news/%e7%94%b0%e7%94%ba%e5%ba%97%e3%80%80%e6%99%82%e9%96%93%e5%88%b6%e9%99%90%e9%a7%90%e8%bb%8a%e5%8c%ba%e9%96%93%e3%80%80%e3%81%94%e6%a1%88%e5%86%85/",
+        "https://www.d-b-c.jp/tamachi-news/12%e6%9c%88%ef%bc%9a%e3%83%9b%e3%83%bc%e3%83%ab%e3%83%89%e6%9b%bf%e3%81%88%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/"
+      ],
+      "summary": "都営三田線・浅草線の三田駅に直結し、田町駅からもデッキで接続（徒歩2分）しています。新築高層ビル「田町タワー」の3階にあります。壁は高さ3.8m・広さ99坪で、最大145°の傾斜まであり、100以上の課題があります。国内に数台しかないキルターボード（傾斜140°）も設置しています。",
+      "wallHighlights": [
+        "高さ3.8m・99坪のボルダー壁",
+        "最大145°の傾斜まで多彩な壁",
+        "キルターボード（傾斜140°）"
+      ],
+      "bestFor": "平日の朝7時から夜23時までの間に登りたい人。",
+      "visitTips": [
+        "初めての人は受付で会員登録と誓約書の記入をします。",
+        "レンタルシューズは16〜31cmが用意されています。",
+        "車の場合は田町タワー内の有料駐車場か近隣のコインパーキングを使います。"
+      ],
+      "resetPattern": "ホールド替えの日程は公式のお知らせで告知され、2026年12月は21日（ホールド外し）と22日（ルートセット）が終日休業です。"
+    },
+    {
+      "gymId": "dbouldering-yokohama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/yokohama/",
+        "https://www.d-b-c.jp/yokohama-news/facility/",
+        "https://www.d-b-c.jp/yokohama-news/%e3%83%93%e3%82%b8%e3%82%bf%e3%83%bc%e7%84%a1%e4%ba%ba%e5%96%b6%e6%a5%ad%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "https://www.d-b-c.jp/top/yokohama/news/"
+      ],
+      "summary": "ハマボールビルディング6階にあり、JR横浜駅から徒歩5分です。150坪の敷地に、スラブ・垂壁・緩傾斜・ルーフなどの壁があります。横浜エリア初のキルターボードを設置しています。ボルダリングの合間に使えるコワーキングスペースがあります。",
+      "wallHighlights": [
+        "150坪にスラブ・垂壁・ルーフなど",
+        "横浜エリア初のキルターボード",
+        "トレーニング・ストレッチルーム"
+      ],
+      "bestFor": "ボルダリングの合間に仕事や勉強もしたい人。",
+      "visitTips": [
+        "初めての人は受付で会員登録と誓約書の記入をします。",
+        "受付を済ませたら、靴を脱いで入店します。",
+        "ビジターが無人営業時間を使うには、事前にスタッフ常駐時間内の手続きが必要です。"
+      ],
+      "resetPattern": "全面セットの際は営業時間変更を公式のお知らせで告知しています（2026年11月の例）。"
+    },
+    {
+      "gymId": "westrock-chofu",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.westrock-climbing.com/access/",
+        "https://www.westrock-climbing.com/intro_chofu/",
+        "https://www.westrock-climbing.com/faq/",
+        "https://www.westrock-climbing.com/news/",
+        "https://www.westrock-climbing.com/hours_price/"
+      ],
+      "summary": "京王線の西調布駅の北口を出て、徒歩約5分です。営業時間は平日13:00〜23:00、土曜10:00〜22:00、日祝10:00〜21:00で、定休日はなく年中無休です。初級者向けのボルダリングの壁があります。レンタルシューズは17cmくらいから用意されています。",
+      "wallHighlights": [
+        "西調布駅北口から徒歩約5分",
+        "初級者向けのボルダリング壁",
+        "キッズスクールを開講"
+      ],
+      "bestFor": "ボルダリングが未経験で、スタッフに教わりながら始めたい人。",
+      "visitTips": [
+        "支払いは現金のみ。",
+        "見学は営業中いつでもできる。",
+        "無料駐車場が合計9台ある。"
+      ],
+      "resetPattern": "全面ホールド替えの期間は、お知らせページで告知される（例：9/7〜9/11は全面ホールド替えのため休み）。"
+    },
+    {
+      "gymId": "westrock-fuchu",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.westrock-climbing.com/access/",
+        "https://www.westrock-climbing.com/",
+        "https://www.westrock-climbing.com/intro_fuchu/",
+        "https://www.westrock-climbing.com/hours_price/",
+        "https://www.westrock-climbing.com/faq/",
+        "https://www.westrock-climbing.com/news/"
+      ],
+      "summary": "京王線の中河原駅から徒歩5分、京王線・南武線の分倍河原駅から徒歩10分です。公式サイトでは多摩地区最大級とされ、1〜2階がボルダリング、3階がスラックラインのエリアです。MoonBoardがあり、世界共通規格の課題を登れます。Monthly Wallは毎月課題が替わるエリアです。",
+      "wallHighlights": [
+        "多摩地区最大級（公式）",
+        "3階にスラックラインエリア",
+        "毎月課題が替わるMonthly Wall"
+      ],
+      "bestFor": "ボルダリングに加えて、スラックラインもしたい人。",
+      "visitTips": [
+        "調布店の会員証があると、初回登録料が無料になる。",
+        "支払いは現金のみ。",
+        "無料駐車場が合計10台ある。"
+      ],
+      "resetPattern": "ホールド替えはお知らせページで告知され、府中店は1F全面や2Fのホールド替えの案内が出る。"
+    },
+    {
+      "gymId": "basecamp-shinjuku",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/shinjuku/access/",
+        "https://b-camp.jp/shinjuku/",
+        "https://b-camp.jp/shinjuku/facilities/",
+        "https://b-camp.jp/shinjuku/visitor/"
+      ],
+      "summary": "西武新宿駅から徒歩3分、JR新宿駅西口から徒歩5分の三光パークビル地下1階にあります。オーナーはワールドカップ総合優勝の経歴をもつ平山ユージ氏です。営業は平日10時〜23時、土日祝10時〜22時で、定休日はありません（臨時休業あり）。館内にはストレッチスペース、受付・ショップ、レンタルシューズ・自販機があります。",
+      "wallHighlights": [
+        "西武新宿駅から徒歩3分",
+        "平日は23時まで営業",
+        "ストレッチスペースあり"
+      ],
+      "bestFor": "平日23時まで営業の、新宿駅近くで登りたい人。",
+      "visitTips": [
+        "初回インストラクションは随時行われ、初めての方は来店時にスタッフへ声をかけます。",
+        "全員が会員登録（初回のみ）を済ませる必要があります。",
+        "18歳未満は誓約書に保護者のサインが必要です。"
+      ],
+      "resetPattern": "月ごとに「セットスケジュールのお知らせ」がルート情報に載り、エリア別のセット日が示されます。"
+    },
+    {
+      "gymId": "basecamp-higashimurayama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/higashimurayama/access/",
+        "https://b-camp.jp/higashimurayama/",
+        "https://b-camp.jp/higashimurayama/facilities/",
+        "https://b-camp.jp/higashimurayama/visitor/"
+      ],
+      "summary": "西武線・東村山駅の東口から徒歩4分です。西武新宿線・国分寺線・西武園線の3路線が乗り入れる駅の近くにあり、公式は「ボルダリング専用施設」と案内しています。施設紹介にはHidden oasis、Kusa wall、Sea of dreams、Slab 92などの壁が載っています。営業は平日14時〜22時30分、土曜10時〜21時、日曜・祝日10時〜20時です。",
+      "wallHighlights": [
+        "東村山駅東口から徒歩4分",
+        "ボルダリング専用施設",
+        "平日は14時から営業"
+      ],
+      "bestFor": "ボルダリングだけを目的に、西武線沿線で通いたい人。",
+      "visitTips": [
+        "初回インストラクションは随時行われ、初めての方は来店時にスタッフへ声をかけます。",
+        "全員が会員登録（初回のみ）を済ませる必要があります。",
+        "平日は14時開店なので、平日に行くときは開店時刻に注意が必要です。"
+      ],
+      "resetPattern": "セットは月ごとに告知され、12月は第1週に強傾斜壁、第4週に緩傾斜壁のセット替えがあります。"
+    },
+    {
+      "gymId": "basecamp-edogawabashi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/edogawabashi/access/",
+        "https://b-camp.jp/edogawabashi/",
+        "https://b-camp.jp/edogawabashi/visitor/"
+      ],
+      "summary": "有楽町線の江戸川橋駅4番出口から徒歩6分、東西線の神楽坂駅1a出口から徒歩11分です。ボルダリングに加え、リードクライミング・トップロープも行える施設です。地下にルートクライミングエリアがあります。ボルダーは1階と2階のエリアに分かれています。",
+      "wallHighlights": [
+        "江戸川橋駅4番出口から徒歩6分",
+        "ボルダー・リード・トップロープ",
+        "ルートクライミングスクールあり"
+      ],
+      "bestFor": "ボルダリングに加えてロープクライミングもしたい人。",
+      "visitTips": [
+        "初回ボルダーインストラクションは随時行われ、初めての方は来店時にスタッフへ声をかけます。",
+        "全員が会員登録（初回のみ）を済ませる必要があります。",
+        "自転車で行くときは、店舗の駐輪場を使えます。"
+      ],
+      "resetPattern": "セットはエリアごとに、CLOSEとOPENの日時つきで公式ニュースのルート情報に告知されます。"
+    },
+    {
+      "gymId": "basecamp-shinbashi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/shinbashi/",
+        "https://b-camp.jp/shinbashi/pickup/859/",
+        "https://b-camp.jp/shinbashi/access/",
+        "https://b-camp.jp/shinbashi/facilities/",
+        "https://b-camp.jp/shinbashi/visitor/",
+        "https://b-camp.jp/shinbashi/route/"
+      ],
+      "summary": "内幸町駅・御成門駅から徒歩5分、新橋駅から徒歩8分のボルダリング専用施設です。2027年7月25日をもって閉店することが公式サイトで発表されています。営業は平日10時〜23時、土日祝10時〜21時です。館内にはレンタルシューズ、手洗い場、受付・ショップがあります。",
+      "wallHighlights": [
+        "内幸町・御成門駅から徒歩5分",
+        "平日は23時まで営業",
+        "2027年7月25日に閉店予定"
+      ],
+      "bestFor": "新橋・虎ノ門周辺のオフィス街で、平日の夜に登りたい人。",
+      "visitTips": [
+        "初回インストラクションは随時行われ、初めての方は来店時にスタッフへ声をかけます。",
+        "全員が会員登録（初回のみ）を済ませる必要があります。",
+        "18歳未満は誓約書に保護者のサインが必要です。"
+      ],
+      "resetPattern": "全面ホールド替えは、前日夜から終日休業を挟んで行われます（12月は12/13夜〜12/15夕方）。"
+    },
+    {
+      "gymId": "basecamp-kinshicho",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/kinshicho/",
+        "https://b-camp.jp/kinshicho/access/",
+        "https://b-camp.jp/kinshicho/visitor/"
+      ],
+      "summary": "ボルダリング、リードクライミング・トップロープが行える施設で、公式は「都内最大規模」と表記しています。住吉駅から徒歩5分、錦糸町駅は半蔵門線の出口から徒歩6分、JR南口から徒歩7分です。リードエリアとボルダーの「まぶし壁」があります。クライミングギアのショップを併設しています。",
+      "wallHighlights": [
+        "ボルダーとリードの両方がある",
+        "公式表記は「都内最大規模」",
+        "ギアショップを併設"
+      ],
+      "bestFor": "ボルダリングに加えてリードやトップロープもしたい人。",
+      "visitTips": [
+        "初回ボルダーインストラクションは随時行われ、初めての方は来店時にスタッフへ声をかけます。",
+        "全員が会員登録（初回のみ）を済ませる必要があります。",
+        "平日は12時開店です。"
+      ],
+      "resetPattern": "ボルダーの全面リニューアルセットやリードエリアのセットが、日程つきでお知らせに載ります。"
+    },
+    {
+      "gymId": "quail-nerima",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://quail-climbing.com/access/",
+        "https://quail-climbing.com/price/",
+        "http://quail-climbing.com/",
+        "https://quail-climbing.com/faq/"
+      ],
+      "summary": "有楽町線・副都心線の平和台駅から徒歩6分、練馬区早宮にあるボルダリングジムです。営業は全日13:00〜23:00で、中学生以下は19時までです。小学生対象のキッズスクールを毎週火曜・木曜に開いています。ジム用のチョークは無料で使え、シューズはレンタルできます。",
+      "wallHighlights": [
+        "平和台駅から徒歩6分",
+        "全日13:00〜23:00営業",
+        "日曜に未就学児のキッズタイム"
+      ],
+      "bestFor": "初心者の人や、予約なしで気軽に登り始めたい人。",
+      "visitTips": [
+        "予約は不要で、来店してすぐ利用できます。",
+        "レンタルシューズを使う場合は靴下を持参します。",
+        "車の場合は近くのコインパーキングを利用します。"
+      ],
+      "resetPattern": "壁ごとにホールド替えを行い、前後の営業時間の変更はトップページのお知らせで告知されます。"
+    },
+    {
+      "gymId": "girigiri-nishitokyo",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://climbing-girigiri.com/gym-info/access/",
+        "https://climbing-girigiri.com/facility/climbingwall/",
+        "https://climbing-girigiri.com/gym-info/training/",
+        "https://climbing-girigiri.com/qa/",
+        "https://climbing-girigiri.com/gym-info/fee-hours/",
+        "https://climbing-girigiri.com/"
+      ],
+      "summary": "西武新宿線の田無駅から徒歩15分にあるクライミングジムです。ボルダリング用の壁とリードクライミング用の壁があります。ロープ壁にはオートビレイ機が4台あります。スタッフによる講習会を定期的に開いています。",
+      "wallHighlights": [
+        "ボルダリングとリードの壁",
+        "覆いかぶさる迫力の「６段壁」 オートビレイ機4台完備",
+        "スラブ・六段壁・垂直壁など"
+      ],
+      "bestFor": "ボルダリングに加えて、オートビレイでロープクライミングも試したい人。",
+      "visitTips": [
+        "予約は不要で、そのまま来店できます（講習会は予約が必要な場合あり）。",
+        "動きやすい服装（スカート禁止）と靴下があれば利用でき、シューズ・ハーネス・ロープはレンタルできます。",
+        "支払いは現金かPayPayで、初めての方は初回登録料がかかります。"
+      ],
+      "resetPattern": "ボルダーの外しやセットの日程は、トップページのお知らせで告知されます（12月は1階ボルダーを12/5に外し、12/9〜11にセット）。"
+    },
+    {
+      "gymId": "nextgen-niiza",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.nextgen-bouldering.com/",
+        "https://www.nextgen-bouldering.com/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9",
+        "https://www.nextgen-bouldering.com/price",
+        "https://www.nextgen-bouldering.com/boulder-pass",
+        "https://www.nextgen-bouldering.com/services-9"
+      ],
+      "summary": "オリンピックなどで活躍する野中生萌がプロデュースするジムです。新座駅からバスで5分、志木駅・清瀬駅からはバスで15分です。360度巡れるアイランドウォールと、大会さながらのセットのコンペティションウォールがあります。水曜・金曜は23:00まで、月・火・木曜は22:00まで営業します。",
+      "wallHighlights": [
+        "360度巡るアイランドウォール",
+        "大会さながらのコンペウォール",
+        "トレーニング・ストレッチ用エリア"
+      ],
+      "bestFor": "競技クライミングを意識して、大会さながらのセットで練習したい人。",
+      "visitTips": [
+        "初回来店時は全員が会員登録を行い、事前にアプリ登録しておくと当日の受付がスムーズです。",
+        "18歳未満と高校在学中の人は、保護者の承諾書の提出が必要です。",
+        "車の場合は、隣接施設のトランポランドと間違えずにNEXTGEN専用の駐車スペースを使います。"
+      ],
+      "resetPattern": "セットの情報はInstagramのインフォメーションアカウントで毎日更新されます。"
+    },
+    {
+      "gymId": "fish-and-bird-toyocho",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://fish-bird.co.jp/fishandbird/"
+      ],
+      "summary": "東西線の東陽町駅から徒歩10分です。2階には上級者向けウォールがあり、公式は「都内で珍しい急角度」としています。1階の中庭にはキッズウォールがあります。営業時間は平日14:00〜23:00、土・日・祝10:00〜21:00です。",
+      "wallHighlights": [
+        "2階に急角度の上級者向け壁",
+        "1階に初級者向けウォール",
+        "中庭にキッズウォール"
+      ],
+      "bestFor": "初めてでも、一人でもボルダリングを続けたい人。",
+      "visitTips": [
+        "受付はレセプションで、初めての人には説明してもらえる。",
+        "初めての人は、スタッフのアドバイスを受けながら登れる。",
+        "未就学児と小学生は保護者の同伴が必須。"
+      ]
+    },
+    {
+      "gymId": "rhino-and-bird-nishinippori",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rhino-bird.com/",
+        "https://www.rhino-bird.com/blank-1"
+      ],
+      "summary": "山手線の西日暮里駅と日暮里駅の間の線路脇にあるジムです。西日暮里駅からも日暮里駅からも徒歩4分です。営業時間は平日14:00〜23:00、土日祝10:00〜21:00です。平日7:00〜14:00は、パス会員限定の「朝RaB」として利用できます。",
+      "wallHighlights": [
+        "山手線の線路脇にあるジム",
+        "平日7:00からの朝RaB（会員限定）",
+        "2駅から徒歩4分"
+      ],
+      "bestFor": "パス会員で、平日の朝に登りたい人。",
+      "visitTips": [
+        "初回は、ルールや登り方のコツを教える初心者講習を受ける。",
+        "動きやすい服装と薄手の靴下を持っていく。",
+        "駐車場はないので、車の場合は近隣のコインパーキングを使う。"
+      ],
+      "resetPattern": "ルートセットの日は休みになる（定休日は年始・ルートセット時など）。"
+    },
+    {
+      "gymId": "underground-jujo",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://underground-climb.com/access/",
+        "https://underground-climb.com/about/",
+        "https://underground-climb.com/forbeginners/"
+      ],
+      "summary": "JR東十条駅から徒歩3分のボルダリングジムです。壁はスラブからルーフまで、傾斜の異なる計7面があります。巨大なキャンパスボードエリアとストレッチ・トレーニングスペースがあります。規模の大きなボルダリングコンペを年に数回開催しています。",
+      "wallHighlights": [
+        "傾斜の異なる計7面の壁",
+        "巨大なキャンパスボードエリア",
+        "年に数回のボルダリングコンペ"
+      ],
+      "bestFor": "キャンパスボードなどのトレーニング器具も使って登りたい人。",
+      "visitTips": [
+        "来店時の予約は不要です（会員登録はWebで事前に仮登録もできます）。",
+        "靴下を持参し、爪は短く切っておきます（チョークとシューズはレンタルあり）。",
+        "専用駐車場はないため、車の場合は近くのコインパーキングを使います。"
+      ]
+    },
+    {
+      "gymId": "beta-akebonobashi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://beta-climbing.com/hours",
+        "https://beta-climbing.com/",
+        "https://beta-climbing.com/about",
+        "https://beta-climbing.com/hajimete",
+        "https://beta-climbing.com/guide"
+      ],
+      "summary": "新宿店は都営新宿線の曙橋駅A1出口から徒歩20秒です。年中無休の24時間営業で、初めての人はスタッフ対応時間に来店します。1Fは95°・100°・90°・80°、2Fは110°・120°・160°・140°の壁です。3Fにはリード壁とマントル壁があります。",
+      "wallHighlights": [
+        "1Fは垂壁〜緩傾斜",
+        "2Fに110〜160°の傾斜壁",
+        "3Fにリード壁"
+      ],
+      "bestFor": "ボルダリングに加えて、リードやマルチピッチなどロープの練習もしたい人。",
+      "visitTips": [
+        "初回はスタッフ対応時間（土日祝10:00-21:00、平日14:00-21:00・不定休）に来店します。",
+        "初心者向けの「初めてパック」は予約不要です。",
+        "レンタルシューズを使う場合は薄手の靴下が必須です。"
+      ],
+      "resetPattern": "ホールド替えなどでの休業・営業時間変更は、サイトやFacebook等のSNSで事前に告知されます。"
+    },
+    {
+      "gymId": "rocklands-kasai",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rocklands.tokyo/",
+        "https://www.rocklands.tokyo/post/solo-climbing",
+        "https://www.rocklands.tokyo/post/初めてのボルダリング、何を持っていけばいい？-葛西での体験ガイド",
+        "https://www.rocklands.tokyo/news/december-info-2026"
+      ],
+      "summary": "東京メトロ東西線の葛西駅から徒歩5分にあります。ロープを使うルートクライミングエリアとボルダリングエリアの両方があります。公式サイトでは「東京23区内で屈指の規模」と紹介されています。キッズエリアがあり、ファミリー利用も歓迎です。",
+      "wallHighlights": [
+        "ルートとボルダーの両エリア",
+        "キッズエリアあり",
+        "オートビレイ設備あり"
+      ],
+      "bestFor": "ボルダリングとロープクライミングの両方を楽しみたい人。",
+      "visitTips": [
+        "一般利用は予約不要で、スクール・講習は事前予約制です。",
+        "初回は事前登録（店頭でも可）のうえ、20〜30分のインストラクションを受けてから登ります。",
+        "利用できるエリアは日によって異なるので、来店前に営業カレンダーで確認します。"
+      ],
+      "resetPattern": "ルートセットに伴うエリアごとの休業は、月ごとのお知らせで告知されます（12月はボルダリング・リードの日別クローズあり）。"
+    },
+    {
+      "gymId": "bpump-yokohama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://pump-climbing.com/gym/bpump2/",
+        "https://pump-climbing.com/gym/bpump2/discovery/",
+        "https://pump-climbing.com/gym/bpump2/kids/"
+      ],
+      "summary": "横浜駅から徒歩10分、京急の戸部駅とブルーラインの高島町駅からは徒歩5分です。公式サイトは「クライミングが上手くなる」ことを追求するボルダリングジムと説明しています。2階のCENTERは大きなルーフエリアです。営業は平日13時〜23時、土曜・祝日11時〜21時、日曜10時〜21時です。",
+      "wallHighlights": [
+        "横浜駅徒歩10分、戸部駅徒歩5分",
+        "2階CENTERは大きなルーフエリア",
+        "上達を追求するボルダリングジム"
+      ],
+      "bestFor": "クライミングが上手くなることを目指して通いたい人。",
+      "visitTips": [
+        "初回インストラクションは予約不要で、常時開催されています。",
+        "動きやすい服装と靴下を持参すれば、シューズなどは初回無料で借りられます。",
+        "15歳以下のお子様は保護者・引率者の付き添いが必要です。"
+      ],
+      "resetPattern": "エリア単位でルートチェンジが行われ、ホールド外しと「1DAY SET OPEN」の日時が公式ニュースに載ります。"
+    },
+    {
+      "gymId": "pump1-kawaguchi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://pump-climbing.com/gym/pump1/",
+        "https://pump-climbing.com/beginner",
+        "https://pump-climbing.com/gym/pump1/discovery/"
+      ],
+      "summary": "1993年設立でPUMPが歴史の扉を開いたジムと案内されており、赤羽駅からバス10分・徒歩3分です。ボルダリングとロープクライミングの両方ができます。2階にはボルダーのC・D壁があります。営業は火〜金12時〜23時、土日祝10時〜20時で、月曜が定休日です（祝日は営業）。",
+      "wallHighlights": [
+        "1993年設立のジム",
+        "ボルダリングとロープの両方",
+        "毎週水曜に中級道場を開催"
+      ],
+      "bestFor": "ボルダリングに加えてロープクライミングもしたい人。",
+      "visitTips": [
+        "体験クライミングは飛込みだと開講できない場合があるため、事前に店舗へ確認します。",
+        "リード用ロープは貸し出されません。",
+        "18歳未満で初めて利用するときは、保護者の署名入りの利用確認書が必要です。"
+      ],
+      "resetPattern": "壁ごとのセット替えが公式ニュースで告知されます（例: ダイヤモンド壁の新セット）。"
+    },
+    {
+      "gymId": "basecamp-iruma",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/iruma/trial/",
+        "https://b-camp.jp/iruma/access/",
+        "https://b-camp.jp/iruma/facilities/",
+        "https://b-camp.jp/iruma/route/"
+      ],
+      "summary": "ボルダリング（壁の高さ4.2m）とルートクライミング（同9.2m）の両方ができます。西武池袋線の武蔵藤沢駅から徒歩13分です。更衣室にはシャワーが完備されており、電車で来ても安心と案内されています。キャンパスボードを備え、幅広いトレーニングができると公式は説明しています。",
+      "wallHighlights": [
+        "ボルダー4.2m・ルート9.2m",
+        "シャワー完備の更衣室",
+        "キャンパスボードあり"
+      ],
+      "bestFor": "ボルダリングに加えてロープクライミングもしたい人。",
+      "visitTips": [
+        "初回ボルダリングインストラクションは平日14時〜16時と19時〜20時30分、土日祝10時30分〜15時の枠で受けられます。",
+        "初回ボルダリングインストラクションの前に、会員登録が必要です。",
+        "駐車場は約60台で、満車のときは近くのコインパーキングを案内されます。"
+      ],
+      "resetPattern": "ルートとボルダーのセット情報が月ごとの記事で公開され、セットに伴う利用制限が別ページで告知されます。"
+    },
+    {
+      "gymId": "noborock-asakusa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/program/%e6%b5%85%e8%8d%89%e5%ba%97/",
+        "https://noborock-climbing.com/",
+        "https://noborock-climbing.com/%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e6%96%b9%e3%81%b8/"
+      ],
+      "summary": "浅草駅から徒歩4分、本所吾妻橋駅から徒歩5分です。住所は墨田区吾妻橋1丁目のパトリア吾妻橋102号です。営業は平日10〜23時、土日祝10〜21時です。初めての方向けに、予約不要の無料講習があります。",
+      "wallHighlights": [
+        "浅草駅から徒歩4分",
+        "本所吾妻橋駅から徒歩5分",
+        "平日は23時まで営業"
+      ],
+      "bestFor": "予約なしで、浅草・本所吾妻橋駅周辺で平日23時まで登りたい人。",
+      "visitTips": [
+        "予約は不要で、初めての方には無料講習があります。",
+        "初回は店内のQRコードをスマートフォンで読み取って会員登録します。",
+        "レンタルシューズを使うには靴下の着用が必須です。"
+      ],
+      "resetPattern": "12月のルートセットは、日曜17:00閉店・月曜休業・火曜18:30再開と店舗ページのお知らせで告知されています。"
+    },
+    {
+      "gymId": "noborock-omiya",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/program/omiya/",
+        "https://noborock-climbing.com/",
+        "https://noborock-climbing.com/%e5%88%9d%e3%82%81%e3%81%a6%e3%81%ae%e6%96%b9%e3%81%b8/"
+      ],
+      "summary": "大宮駅から徒歩3分、東口を出て高島屋方面に進んだビジョナリーIIIの地下1階にあります。傾斜80°〜130°の壁があり、待機スペースとストレッチエリアを備えます。クライミング歴の長いスタッフが常にフロアにいて、登り方のコツを質問できます。営業は平日10〜23時、土日祝10〜21時です。",
+      "wallHighlights": [
+        "大宮駅から徒歩3分（東口）",
+        "傾斜80°〜130°の壁",
+        "ストレッチエリア・待機スペース"
+      ],
+      "bestFor": "登り方のコツをスタッフに聞きながら登りたい初心者や、始めて間もない人。",
+      "visitTips": [
+        "予約は不要で、初めての方には無料講習があります。",
+        "車の場合は、近隣のコインパーキングを利用します。",
+        "初回は店内のQRコードをスマートフォンで読み取って会員登録します。"
+      ],
+      "resetPattern": "1月のルートセットは、日曜17:00閉店・月曜休業・火曜18:30再開と店舗ページのお知らせで告知されています。"
+    },
+    {
+      "gymId": "rocky-funabashi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rockyclimbing.com/funabashi/",
+        "https://www.rockyclimbing.com/kids/",
+        "https://www.rockyclimbing.com/beginner/",
+        "https://www.rockyclimbing.com/set/"
+      ],
+      "summary": "船橋駅から徒歩約10分、京成本線の海神駅からも徒歩約10分です。西船橋駅からは徒歩約15分です。営業時間は平日10:00〜23:00、土日祝10:00〜21:00です。キッズ向けのスクールを開講しています。",
+      "wallHighlights": [
+        "船橋駅から徒歩約10分",
+        "京成本線海神駅から徒歩約10分",
+        "キッズスクールを開講"
+      ],
+      "bestFor": "幅広い年齢層で、アットホームな雰囲気の中で登りたい人。",
+      "visitTips": [
+        "船橋店は4歳以上から利用できる。",
+        "小学生以下の子どもが利用するときは、保護者の付き添いが必要。",
+        "登り方がわからないときは、スタッフに声をかければ教えてもらえる。"
+      ],
+      "resetPattern": "営業カレンダーのページに、セットスケジュール・時短営業・休業日が載る。"
+    },
+    {
+      "gymId": "rocky-inzai",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rockyclimbing.com/inzai/",
+        "https://www.rockyclimbing.com/kids/",
+        "https://www.rockyclimbing.com/set/"
+      ],
+      "summary": "印西牧の原駅から徒歩3分で、BIGHOPモール棟の2階にあります。ロッキー6店舗の中で一番広い320坪の店舗です。営業時間は平日10:00〜23:00、土日祝10:00〜21:00です。車ではBIG HOPの専用駐車場を使えます。",
+      "wallHighlights": [
+        "ロッキー6店舗で最も広い320坪",
+        "印西牧の原駅から徒歩3分",
+        "BIG HOPの駐車場を利用できる"
+      ],
+      "bestFor": "家族や友人と、1日ゆっくり過ごしたい人。",
+      "visitTips": [
+        "平日に4時間、土日祝に8時間以上駐車するときは、受付で割引レシートをもらう。",
+        "印西店は4歳以上から利用できる。",
+        "小学生・中学生以下の子どもが利用するときは保護者の付き添いが必要（印西店は中学生以下）。"
+      ],
+      "resetPattern": "営業カレンダーのページに、セットスケジュール・時短営業・休業日が載る。"
+    },
+    {
+      "gymId": "dbouldering-tsunashima",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/tsunashima/",
+        "https://www.d-b-c.jp/top/tsunashima/facility/",
+        "https://www.d-b-c.jp/top/tsunashima/guide/"
+      ],
+      "summary": "綱島駅から徒歩2分で、公式は神奈川最大級のボルダリングジムとしています。メインエリアにはムーンボード・流線壁・ルーフ壁など全18面の壁があり、約200課題があります。ロッカールームにシャワールームがあり、ドライヤーなども用意されています。キッズ向けの壁は、公式によると首都圏でも最大級の4面です。",
+      "wallHighlights": [
+        "全18面・約200課題",
+        "ムーンボード・流線壁・ルーフ壁",
+        "キッズ向けの壁が4面"
+      ],
+      "bestFor": "手ぶらで初めてボルダリングを体験したい人。",
+      "visitTips": [
+        "持ち物は不要で、ウェアもシューズもレンタルできます。",
+        "最終受付は閉店30分前までです（月パス等で利用する人を除く）。",
+        "小学生以下は保護者の同伴が必須です。"
+      ],
+      "resetPattern": "トップページに直近に変更したエリアと次に変更するエリアの日付を載せています。"
+    },
+    {
+      "gymId": "dbouldering-tsudanuma",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/tsudanuma/",
+        "https://www.d-b-c.jp/tsudanuma-news/facility/",
+        "https://www.d-b-c.jp/top/tsudanuma/beginner/",
+        "https://www.d-b-c.jp/tsudanuma-news/%e8%bf%91%e9%9a%a3%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%81%94%e6%a1%88%e5%86%85/",
+        "https://www.d-b-c.jp/tsudanuma-news/12%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc"
+      ],
+      "summary": "JR総武線津田沼駅から徒歩5分、新京成線新津田沼駅から徒歩6分です。広さ約87坪で、ゆるい傾斜から厳しい傾斜まで多彩な壁があり、100以上の課題とトレーニングボードがあります。ショップではシューズやチョークなどを扱い、シューズは取り寄せや試し履きもできます。定休日は月曜日で、都度利用の受付は平日12:00〜21:00、土日祝10:00〜20:00です。",
+      "wallHighlights": [
+        "約87坪・100以上の課題",
+        "トレーニングボード完備",
+        "シューズを試し履きできるショップ"
+      ],
+      "bestFor": "ボルダリングに加えてトレーニングボードも使いたい人。",
+      "visitTips": [
+        "初めての人は受付で会員登録と誓約書の記入をします。",
+        "2回目以降は予約が不要です。",
+        "車の場合は専用駐車場（案内図の③④）を使い、満車なら近隣のパーキングを使います。"
+      ],
+      "resetPattern": "月ごとの営業カレンダーでセットスケジュールを告知しており、2026年12月は1日〜4日が全面セット替えのため休業です。"
+    },
+    {
+      "gymId": "project-yokohama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://project-climbing.com/page-193/",
+        "https://project-climbing.com/page-1765/",
+        "https://project-climbing.com/page-240/",
+        "https://project-climbing.com/",
+        "https://project-climbing.com/page-207/"
+      ],
+      "summary": "2009年12月5日に横浜・鴨居にオープンした、ボルダリング専門のジムです。クライミングエリアは壁面積160坪で、垂壁からルーフまであります。2階にはL字の子供壁と、上級者向けのプロジェクトボードがあります。敷地内に無料駐車場が17台分あります。",
+      "wallHighlights": [
+        "壁面積160坪",
+        "2階にL字の子供壁",
+        "マットを床に埋め込む置き床式"
+      ],
+      "bestFor": "初めてのボルダリングで、インストラクターの講習を受けて始めたい人。",
+      "visitTips": [
+        "水曜はジュニアスクール開催日のため、19時からの営業です。",
+        "初回は会員登録と、注意事項を読んだうえでの誓約書への署名が必要です。",
+        "シューズ・チョークなどはジムで用意されています。"
+      ]
+    },
+    {
+      "gymId": "mitaka-gym",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "http://mitakagym.com/",
+        "http://mitakagym.com/eigyo-2612/2026/11/29/",
+        "http://mitakagym.com/firsttime/"
+      ],
+      "summary": "JR三鷹駅から徒歩1分のボルダリングジムです。公式サイトによると、スタッフとの距離が近いアットホームな雰囲気で、未経験者から経験者まで利用できます。一部の時間帯は無人営業で、入店には事前登録が必要です。初めての方には無料レッスンを行っています。",
+      "wallHighlights": [
+        "三鷹駅から徒歩1分",
+        "初めての方は無料レッスン",
+        "夜間は事前登録で無人営業"
+      ],
+      "bestFor": "仕事帰りに夜遅くまで登りたい人。",
+      "visitTips": [
+        "動きやすい服装・タオル・ふた付きの飲み物・靴下を持っていきます。",
+        "登録用紙を事前に記入して行くと受付がスムーズです（18歳未満は保護者の署名が必要）。",
+        "更衣室があるので、ジムで着替えられます。"
+      ],
+      "resetPattern": "マンスリー課題の更新は月ごとの営業案内で告知され、ホールド替えの間は一部エリアが使えません。"
+    },
+    {
+      "gymId": "jam-session-mitaka",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://xn--xckbj6a9jra6a4gy403a4b6j.com/guide",
+        "https://xn--xckbj6a9jra6a4gy403a4b6j.com/archives/56",
+        "https://xn--xckbj6a9jra6a4gy403a4b6j.com/archives/30",
+        "https://xn--xckbj6a9jra6a4gy403a4b6j.com/",
+        "https://xn--xckbj6a9jra6a4gy403a4b6j.com/archives/401"
+      ],
+      "summary": "JR中央・総武線の三鷹駅南口から徒歩3分、三鷹市上連雀のビル2階にあります。ワイドハンドからフィンガーサイズまで、多数のクラックルートがあるボルダリングジムです。内装には木を多く使い、更衣室やお手洗いにも木が使われています。屋内のクラック講習や外岩の講習も開催しています。",
+      "wallHighlights": [
+        "多数のクラックルート",
+        "ボルダリングジムでは珍しい四層マット",
+        "木を多く使った内装"
+      ],
+      "bestFor": "クラックムーブの習得に取り組みたい人。",
+      "visitTips": [
+        "初回は無料のレクチャーがあります。",
+        "予約は不要で、シューズとチョークはレンタルできます。",
+        "自転車はビル1階奥の駐輪場、車は近くのパーキングを使います。"
+      ],
+      "resetPattern": "ホールドだけでなく、固定されているように見えるクラックも定期的に変更されます。"
+    },
+    {
+      "gymId": "boulcom-tokyo",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://boulcom.jp/tokyo/"
+      ],
+      "summary": "大手町駅C2出口から徒歩5分、小川町・淡路町・神田駅西口からも徒歩5分です。豊島屋ビルの地下2階にあり、天井高は5.5メートルです。グループ店舗で初めてとなる、トップアウトできる壁があります。平日は早朝7:00から営業しています。",
+      "wallHighlights": [
+        "天井高5.5メートル",
+        "トップアウトできる壁",
+        "平日は早朝7:00から営業"
+      ],
+      "bestFor": "出社前や登校前に登りたい人。",
+      "visitTips": [
+        "来店前にオンラインでアカウント登録と予約をする。",
+        "初めての人は、無料の初心者講習を受けられる。",
+        "店内へは専用エレベーターで地下2階まで行く。"
+      ]
+    },
+    {
+      "gymId": "boulcom-kawasaki",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://boulcom.jp/for_beginner/",
+        "https://boulcom.jp/kawasaki/"
+      ],
+      "summary": "JR川崎駅西口から徒歩5分、ラゾーナ川崎から徒歩2分です。公式サイトでは、川崎エリア最大級の広さとされています。壁は140°まで多彩で、緩い傾斜から強傾斜まで揃います。年中無休で、営業時間は10:00〜23:00です。",
+      "wallHighlights": [
+        "壁は140°まで多彩",
+        "川崎エリア最大級の広さ（公式）",
+        "ラゾーナ川崎から徒歩2分"
+      ],
+      "bestFor": "初めてのボルダリングジムを探している人。",
+      "visitTips": [
+        "来店前にオンラインでアカウント登録と予約をする。",
+        "チョークは無料で使える。",
+        "受付では、見学だけでもできる。"
+      ]
+    },
+    {
+      "gymId": "dogwood-takatsu",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://dogwood-climbing.jp/access/",
+        "https://dogwood-climbing.jp/for-beginner/"
+      ],
+      "summary": "高津駅から徒歩約13分、二子新地駅から徒歩約15分です。住所は川崎市高津区久地2-16-1の久地ゴルフガーデン内です。営業は平日13:00〜23:30、土日祝10:00〜21:00で、金曜が定休日です。久地ゴルフガーデン内に駐車場があります。",
+      "wallHighlights": [
+        "平日は13時〜23:30営業",
+        "ゴルフガーデン内に駐車場",
+        "レンタルシューズ15〜32cm"
+      ],
+      "bestFor": "初心者講習を受けて、ひとりで気軽に始めたい人。",
+      "visitTips": [
+        "予約は不要で、営業時間内に来店します。",
+        "初めての方は、10〜15分ほどの初心者講習を受けます。",
+        "小学生未満は通常利用できません（年中・年長のみキッズスクール）。"
+      ]
+    },
+    {
+      "gymId": "everfree-higashinakano",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://everfree-climbing.com/access/",
+        "https://everfree-climbing.com/gym-spec/",
+        "https://everfree-climbing.com/firsttime/",
+        "https://everfree-climbing.com/%e3%80%9011%e6%9c%88%e3%80%91%e3%83%9b%e3%83%bc%e3%83%ab%e3%83%89%e3%83%81%e3%82%a7%e3%83%b3%e3%82%b8%e3%83%bb%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e5%a4%89%e6%9b%b4%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89/"
+      ],
+      "summary": "JR中央線・総武線、メトロ丸ノ内線・南北線の四ツ谷駅（赤坂口）から徒歩4分です。営業は平日13:00〜23:00、土日祝10:00〜20:00です。Aウォールは90°、Bウォールは83°、Eウォールはバルジ、Fウォールは120°です。すぐ隣にスーパー、コンビニ、ドラッグストアがあります。",
+      "wallHighlights": [
+        "四ツ谷駅から徒歩4分",
+        "平日は23時まで営業",
+        "シューズ・チョークのレンタルあり"
+      ],
+      "bestFor": "予約なしで気軽に、初めてのボルダリングを試したい人。",
+      "visitTips": [
+        "Tシャツ・パンツなど動きやすい服装と靴下を用意します。スカート等は不可です。",
+        "最終入店の決まりはなく、閉店が近いと登れる時間が短くなります。",
+        "駐車場はなく、近くのコインパーキングを使います。"
+      ],
+      "resetPattern": "ホールドチェンジは壁ごとに日程を分けて行い、営業時間の変更はニュースで告知されます。"
+    },
+    {
+      "gymId": "camelopardalis-nishitachikawa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://camelopardalis-tokyo.com/",
+        "https://camelopardalis-tokyo.com/about-us/photo.html",
+        "https://camelopardalis-tokyo.com/hello/",
+        "https://camelopardalis-tokyo.com/about-us/",
+        "https://camelopardalis-tokyo.com/welcome/",
+        "https://camelopardalis-tokyo.com/blog/diary/route-set-2026-12.html"
+      ],
+      "summary": "JR青梅線の西立川駅から徒歩5分にあるボルダリングジムです。壁はスラブ、垂壁、120°、105°、110°、140°の6面です。壁の高さは3.8mです。スタッフが常にクライミングエリアにいて、登り方を聞けます。",
+      "wallHighlights": [
+        "スラブから140°まで6面",
+        "壁の高さは3.8m",
+        "土日祝は朝9時から営業"
+      ],
+      "bestFor": "ボルダリングが初めてで、スタッフに見守られながら登りたい人。",
+      "visitTips": [
+        "レンタルシューズを使うので、靴下を持っていきます。",
+        "来店したら、まず最初に会計をします。",
+        "定休日は月曜ですが、祝日は営業します。"
+      ],
+      "resetPattern": "ホールド替えの日は臨時休業になり、日程はブログで告知されます。"
+    },
+    {
+      "gymId": "boulders-adachi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/adachi-hokima/",
+        "https://www.d-b-c.jp/adachi-hokima-news/%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%83%bb%e9%a7%90%e8%bc%aa%e5%a0%b4%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85",
+        "https://www.d-b-c.jp/adachi-hokima-news/d%e3%83%9c%e3%83%ab%e3%83%80%e3%83%aa%e3%83%b3%e3%82%b0%e8%b6%b3%e7%ab%8b%e4%bf%9d%e6%9c%a8%e9%96%93%e5%ba%97%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e8%a8%98%e5%bf%b5%e3%80%80%e6%9c%88%e3%83%91%e3%82%b9",
+        "https://www.d-b-c.jp/top/adachi-hokima/price/",
+        "https://www.d-b-c.jp/top/adachi-hokima/beginner/"
+      ],
+      "summary": "つくばエクスプレス六町駅から徒歩15分です。店舗に4台停められる駐車場があり、満車の場合は店舗から徒歩3分のレックスパーク東保木間の駐車場を使います。3才から使えるキッズ専用エリアがあります。月パス会員は、定休日も含めて24時間利用できます。",
+      "wallHighlights": [
+        "初心者歓迎のボルダリングジム",
+        "3才から使えるキッズ専用エリア",
+        "店舗駐車場は4台"
+      ],
+      "bestFor": "車で通いたい人。",
+      "visitTips": [
+        "開始15分前に来店すると受付がスムーズです。",
+        "持ち物は着替えと、レンタルシューズ用の靴下です。",
+        "定休日は月曜日で、営業時間は平日13:00〜22:00、土日祝11:00〜20:00です。"
+      ]
+    },
+    {
+      "gymId": "dbouldering-honatsugi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/honatsugi/",
+        "https://www.d-b-c.jp/top/honatsugi/facility/",
+        "https://www.d-b-c.jp/top/honatsugi/beginner/",
+        "https://www.d-b-c.jp/honatsugi-news/2026/11/10230/"
+      ],
+      "summary": "アミューあつぎ2階にあり、本厚木駅から徒歩3分です。神奈川最大級の約212坪のスペースに、ボルダリングウォールを展開しています。国内初のキルターボードを導入しており、傾斜は140度です。未就学のお子さま向けのすべり台があり、2歳から使えます。",
+      "wallHighlights": [
+        "約212坪（公式は神奈川最大級）",
+        "キルターボード（傾斜140度）",
+        "国内最大規模をうたうキッズ専用エリア"
+      ],
+      "bestFor": "小さな子どもと一緒に登りたい家族。",
+      "visitTips": [
+        "専用シューズはレンタルがあり、動きやすいウェアだけ用意すれば登れます。",
+        "20時以降の入退店には規制があります。",
+        "予約は不要ですが、事前に予約するとスムーズに案内してもらえます。"
+      ],
+      "resetPattern": "お知らせにエリア別のホールド外し＆セットの日程が載り、2026年12月はエリアCが7〜9日です。"
+    },
+    {
+      "gymId": "dbouldering-funabashi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/funabashi/",
+        "https://www.d-b-c.jp/funabashi-news/facility/",
+        "https://www.d-b-c.jp/funabashi-news/%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%81%ae%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "https://www.d-b-c.jp/funabashi-news/%e5%b9%b3%e6%97%a521%e6%99%82%e4%bb%a5%e9%99%8d%e3%81%ae%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "https://www.d-b-c.jp/funabashi-news/12%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc-2"
+      ],
+      "summary": "東武アーバンパークライン新船橋駅から徒歩1分、イオンモール船橋2階にあります。広さ約120坪で、ゆるい傾斜から最大140°の傾斜まで壁があり、100以上の課題があります。ショップではシューズやチョークなどを扱い、シューズは取り寄せや試し履きもできます。イオンモールの駐車場は、お買上げ金額に関わらず4時間まで無料です。",
+      "wallHighlights": [
+        "約120坪の壁エリア",
+        "最大傾斜140°の壁",
+        "100以上の課題"
+      ],
+      "bestFor": "イオンモールの駐車場を使って車で通いたい人。",
+      "visitTips": [
+        "平日21時以降は、30分ごとにスタッフの誘導で退店します（21時半・22時）。",
+        "初めての人は受付で会員登録と誓約書の記入をします。",
+        "JR船橋駅からは船橋新京成バス（船35）で「新船橋駅」下車です。"
+      ],
+      "resetPattern": "月ごとの営業カレンダーでホールドチェンジの期間と対象エリアを告知します。2026年12月は16〜18日にFUN/SPRY AREAで、セットエリア以外は利用できます。"
+    },
+    {
+      "gymId": "rockcraft-kawagoe",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://rockcraft.jp/",
+        "https://rockcraft.jp/access/",
+        "https://rockcraft.jp/beginner/",
+        "https://rockcraft.jp/service/"
+      ],
+      "summary": "川越市脇田町の三豊ゴム川越ビル1Fにあるクライミング・ボルダリングジムです。400㎡（130坪）超のフロアに、ハング壁中心のボルダリングウォールと高さ7mのリードウォールがあります。営業は平日（月・水・木・金）13:00〜22:30、土日祝9:30〜20:00で、火曜が定休日です。専用駐車場が10台分あります。",
+      "wallHighlights": [
+        "高さ7mのリードウォール",
+        "ハング壁中心のボルダリング壁",
+        "400㎡超のフロア"
+      ],
+      "bestFor": "ボルダリングに加えて、高さ7mのリードウォールも登りたい人。",
+      "visitTips": [
+        "初心者体験プランのうち『お手軽ボルダープラン』は予約不要です。",
+        "18歳未満の初回メンバー登録には保護者・引率者の署名が必要です。",
+        "靴下を着用するので持参します。"
+      ]
+    },
+    {
+      "gymId": "stonemagic-sagamihara",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://stonemagic.jp/access/",
+        "https://stonemagic.jp/"
+      ],
+      "summary": "JR横浜線の淵野辺駅南口から徒歩15分で、無料駐車場もあります。公式サイトでは「250坪、高さ8mは地域最大級」と紹介されています。ボルダリング、トップロープ、リード、アルパイン、ドライツーリング、オートビレイの施設があります。4歳から使えるキッズエリアと、3歳以下向けのわんぱく広場があります。",
+      "wallHighlights": [
+        "250坪・高さ8m",
+        "トップロープ壁12面に17本",
+        "登山靴で登るアルパイン壁"
+      ],
+      "bestFor": "ボルダリング、トップロープ、リードをひとつのジムで楽しみたい人。",
+      "visitTips": [
+        "初めての方・久しぶりの方には、予約不要で遊び方の講習があります。",
+        "中学生以下は、必ず保護者の付き添いが必要です。",
+        "ドライツーリングは、専用のピッケルとヘルメットをレンタルして利用します。"
+      ],
+      "resetPattern": "ボルダリングの課題は、定期的に「マンスリー課題」に入れ替わります。"
+    },
+    {
+      "gymId": "qroche-matsudo",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://q-roche.com/about/",
+        "https://q-roche.com/",
+        "https://q-roche.com/price/"
+      ],
+      "summary": "千葉県松戸市二ツ木にあり、JR常磐線の馬橋駅から徒歩12分、新松戸駅から徒歩15分です。傾斜や形状の異なる全13面のボルダリングエリアで、壁の最大高は4.4mです。常設のスラックラインが2本あります。営業は平日13:00〜23:00、土曜10:00〜23:00、日・祝10:00〜22:00で、月曜が定休日です。",
+      "wallHighlights": [
+        "全13面のボルダリング壁",
+        "マットは通常より厚い40cm",
+        "常設スラックライン2本"
+      ],
+      "bestFor": "ゆとりのあるボルダリングエリアで、高さのある壁を登りたい人。",
+      "visitTips": [
+        "初回登録には約20分の初心者講習が付きます。",
+        "初回は入会申込兼誓約書を提出し、18歳未満は保護者のサインが必要です。",
+        "駐車場は無料で16台分あり、満車の場合は近隣の駐車場を使います。"
+      ],
+      "resetPattern": "年末年始と、不定期のホールド替えなどで臨時休業があります。"
+    },
+    {
+      "gymId": "runout-nishikokubunji",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://runout.info/",
+        "https://runout.info/facility/",
+        "https://runout.info/question/"
+      ],
+      "summary": "ボルダリング、ロープクライミング、クラッククライミング、ドライツーリングができる複合クライミングジムです。JR西国分寺駅北口から徒歩3分で、駐車場もあります。ロープエリアは最大約10mで、自動ビレー機を6台設置しています。ボルダリングルームは1階と2階の2フロアです。",
+      "wallHighlights": [
+        "最大約10mのロープクライミング",
+        "自動ビレー機を6台設置",
+        "1階は最大140度の強傾斜"
+      ],
+      "bestFor": "パートナーなしで、一人でロープクライミングを試したい人。",
+      "visitTips": [
+        "利用できるのは中学生以上で、小学生・幼児は保護者同伴でも入れません。",
+        "予約は不要です。",
+        "シューズを借りる場合は靴下を持っていきます。"
+      ],
+      "resetPattern": "ホールド替えの日程はトップページのお知らせで告知されます（12月は1階ボルダールームで実施）。"
+    },
+    {
+      "gymId": "energy-urawa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.energy-climbing.co.jp/urawa/",
+        "https://www.energy-climbing.co.jp/beginner/"
+      ],
+      "summary": "10mの壁を持つ、さいたま市最大の総合クライミング施設と案内されています。ロープクライミングエリアは全10面（オートビレイ機4台）で、アルパインマルチピッチ練習壁もあり、ボルダリングエリアは3か所に分かれています。中浦和駅から徒歩6分、武蔵浦和駅から徒歩8分です。営業は火〜金10:30〜22:30、土日祝10:00〜20:30で、月曜が定休日です。",
+      "wallHighlights": [
+        "全10面のロープ壁（オートビレイ4台）",
+        "ボルダリングエリアは3か所",
+        "敷地内に無料駐車場17台"
+      ],
+      "bestFor": "ボルダリングに加えて、トップロープやリードのロープクライミングもしたい人。",
+      "visitTips": [
+        "初回は登録用紙の記入が必要で、事前に記入して持参するとスムーズです。",
+        "リードクライミングは、最初は経験者かエナジーのリード講習を受けてから始めます。",
+        "初めての方には、スタッフが一緒に登り基本を教える体験コースがあります。"
+      ],
+      "resetPattern": "ホールド替えは、店舗ページのお知らせに「ホールド替え」として掲載されます。"
+    },
+    {
+      "gymId": "spider-azabujuban",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://climbing-spider.com/",
+        "https://climbing-spider.com/news/post-2083-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2.html",
+        "https://climbing-spider.com/kuraimingu-shoshinsha/"
+      ],
+      "summary": "港区の麻布十番駅1番出口から徒歩5分にあるクライミングジムです。店内はニューヨーク調の空間で、誕生日パーティーやイベントの会場としても使えます。毎週土曜日は朝6:00から営業しています。外国人のお客様が3割ほど来店しています。",
+      "wallHighlights": [
+        "NewYorkスタイルの空間",
+        "土曜は朝6:00から営業",
+        "お子様は5歳から利用可"
+      ],
+      "bestFor": "5歳以上のお子様連れで登りたい家族。",
+      "visitTips": [
+        "靴下を持参します。忘れた場合は受付で買えます。",
+        "18歳未満の利用は、平日18時まで・土日祝16時までです。",
+        "講習はなく、ルール説明と登り方のレクチャーを受けられます。"
+      ]
+    },
+    {
+      "gymId": "dbouldering-nishihachioji",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/nishihachioji/"
+      ],
+      "summary": "西八王子駅から徒歩5分、NSビルB1Fにあります。無料駐車場が5台分あり、お車を日常的に使う人や家族向けの店舗を目指したそうです。短期間で課題コンセプトが変わるラインセットエリアを新設し、「コーディネーション祭り」「カチだらけ」などの期間限定課題を出します。土日祝日は23:00閉店の深夜営業をします。",
+      "wallHighlights": [
+        "コンセプトが変わるラインセットエリア",
+        "ランジ系から岩場系の課題まで",
+        "無料駐車場5台"
+      ],
+      "bestFor": "ランジなどの動きも、岩場のような保持系の課題も登りたい人。",
+      "visitTips": [
+        "ビジター利用の受付は土日が12:00〜17:00で、17時までに受付すれば閉店23:00まで利用できます。",
+        "月パス会員の利用時間とビジターの受付時間は別で、ビジターの受付時間は公式サイトの記載を確認します。"
+      ],
+      "resetPattern": "短期間で課題コンセプトが変わるラインセットエリアで、「コーディネーション祭り」「カチだらけ」など期間限定の課題を出します。"
+    },
+    {
+      "gymId": "zero-saitama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "http://climbing-zero.com/gym/saitama/",
+        "http://climbing-zero.com/beginner/"
+      ],
+      "summary": "クライミングジムZEROの2号店で、さいたま店といいます。店長が筋トレ好きでトレーニンググッズが充実しており、ロープクライミングの練習ができるトップロープ壁もあります。初心者には、施設の利用・安全面・基本ルールなどの初回レクチャーが無料です。営業は平日12:00〜23:00、土日祝10:00〜21:00で、月曜が定休日です。",
+      "wallHighlights": [
+        "トレーニンググッズが充実",
+        "ロープ練習用のトップロープ壁",
+        "駐車場・更衣室・ロッカーあり"
+      ],
+      "bestFor": "クライミングの合間にトレーニンググッズで体を鍛えたい人。",
+      "visitTips": [
+        "予約なしで利用でき、初めてであることを受付に伝えます。",
+        "施設は小学生以上から利用でき、未就学児は利用できません。",
+        "動きやすい服と靴下を用意します。シューズとチョークはレンタルがあります。"
+      ]
+    },
+    {
+      "gymId": "bum-yokohama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.climbingbum.jp/yokohama/",
+        "https://www.climbingbum.jp/kids/"
+      ],
+      "summary": "ノースポートモールの吹き抜け部分とボルダリングルームの2エリアに壁が点在しています。オートビレイ機3台、リード壁、まぶし専用壁、電光ムーンボードがあります。キッズスクールがあります。営業は月〜金12時〜23時、土日祝10時〜21時で、定休日はありません。",
+      "wallHighlights": [
+        "オートビレイ機3台",
+        "リード壁あり",
+        "電光ムーンボード"
+      ],
+      "bestFor": "ボルダリングに加えて、リード壁やオートビレイも使いたい人。",
+      "visitTips": [
+        "小学生はオートビレイが設置されている壁のみ利用できます。",
+        "駐輪場・駐車場は有料で、駐車はノースポートモール駐車場を使います。"
+      ]
+    },
+    {
+      "gymId": "nose-machida",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.noseclimbinggym.com/blank-4",
+        "https://www.noseclimbinggym.com/",
+        "https://www.noseclimbinggym.com/blank-2",
+        "https://www.noseclimbinggym.com/blank-1"
+      ],
+      "summary": "町田市南つくし野のCKすずかけ台2階にあるクライミングジムです。火〜金は16時から23時まで、土日祝は10時から22時まで営業し、月曜が定休日です。トップロープ講習とリード講習があり、ビレイデバイスやハーネスのレンタルもあります。当ジムでクライミングスクールを開催しています。",
+      "wallHighlights": [
+        "トップロープ・リード講習あり",
+        "火〜金は23時まで営業",
+        "駐車場あり（台数に限り）"
+      ],
+      "bestFor": "トップロープやリードの講習を受けて、ロープクライミングを始めたい人。",
+      "visitTips": [
+        "初回はスタッフがルールと注意事項を説明してくれます。",
+        "未就学児は利用できません（外部スクール利用時を除く）。",
+        "リード講習にはレンタルがなく、装備を購入して参加します。"
+      ]
+    },
+    {
+      "gymId": "dbouldering-kasukabe",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/kasukabe/",
+        "https://www.d-b-c.jp/kasukabe-news/facility/",
+        "https://www.d-b-c.jp/top/kasukabe/kids/"
+      ],
+      "summary": "北春日部駅から徒歩12分の場所にあります。高さ4.2m・広さ293坪で、公式は春日部最大級の規模をうたっています。珍しい六角柱壁、まぶし壁、マントル壁、コンペ壁などの壁があります。国内に数台しかないキルターボード（傾斜140°）も設置しています。",
+      "wallHighlights": [
+        "高さ4.2m・広さ293坪",
+        "六角柱壁・まぶし壁・コンペ壁など",
+        "キルターボード（傾斜140°）"
+      ],
+      "bestFor": "ボルダリングに加えてリードクライミングもしたい人。",
+      "visitTips": [
+        "初めての人や都度利用の人は、受付可能時間内に来店します。",
+        "リードエリアを使うには、受付でリードをしたい旨を伝えてビレイ技術の確認を受けます。",
+        "入店したら靴を下駄箱に入れて、まず受付へ行きます。"
+      ]
+    },
+    {
+      "gymId": "dbouldering-kawasaki",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/kawasaki-news/%E6%96%BD%E8%A8%AD%E3%81%AE%E3%81%94%E7%B4%B9%E4%BB%8B/",
+        "https://www.d-b-c.jp/top/kawasaki/",
+        "https://www.d-b-c.jp/top/kawasaki/beginner/",
+        "https://www.d-b-c.jp/kawasaki-news/2026%e5%b9%b411%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc"
+      ],
+      "summary": "JR川崎駅の地下街（30番・31番出口）に直結し、京急川崎駅中央口から徒歩1分の「川崎DICE」7階にあります。160坪の敷地に、スラブ・垂壁・緩傾斜・ルーフなどの壁があります。キッズエリアは4歳から使えます。営業時間は平日10:00〜23:00、土日11:00〜21:00、祝日10:00〜21:00です。",
+      "wallHighlights": [
+        "160坪の広さ",
+        "スラブ・垂壁・緩傾斜・ルーフ",
+        "道具が揃うショップを併設"
+      ],
+      "bestFor": "平日の夜23時近くまで、駅から近い場所で登りたい人。",
+      "visitTips": [
+        "受付を済ませたら、靴を脱いで入店します。",
+        "持ち物は着替えと、レンタルシューズ用の靴下です。",
+        "初めての人は受付で会員登録と誓約書の記入をします。"
+      ],
+      "resetPattern": "月ごとの営業カレンダーでセット予定を告知しています。2026年11月は3D壁を10/29深夜から11/2朝まで解放しました。"
+    },
+    {
+      "gymId": "dbouldering-shinkoiwa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/shin-koiwa/",
+        "https://www.d-b-c.jp/shinkoiwa-news/11%e6%9c%88%e5%85%a8%e9%9d%a2%e3%82%bb%e3%83%83%e3%83%88%e6%b1%ba%e5%ae%9a%ef%bc%81%ef%bc%81/",
+        "https://www.d-b-c.jp/top/shin-koiwa/beginner/"
+      ],
+      "summary": "JR総武線新小岩駅の南口から徒歩12分、江戸川区中央にあります。月パス会員は24時間（年中無休）利用でき、都度利用の受付は平日13:00〜22:00、土日祝11:00〜20:00（最終受付18:00）です。専用駐車場はないため、車の場合は近くのコインパーキングを使います。4才から使えるキッズ専用エリアがあります。",
+      "wallHighlights": [
+        "4才から使えるキッズ専用エリア",
+        "月パス会員は24時間利用",
+        "2026年11月に全面リニューアルセット"
+      ],
+      "bestFor": "月パスで早朝や深夜にも登りたい人。",
+      "visitTips": [
+        "都度利用の土日祝は、最終受付が18:00です。",
+        "持ち物は着替えと、レンタルシューズ用の靴下です。",
+        "支払いは現金とPayPayのみです。"
+      ],
+      "resetPattern": "全面セットのときは、外し＆セットのため休業する日程を公式のニュースで告知します。2026年11月は10日18:30から14日終日が休業でした。"
+    }
+  ]
+}

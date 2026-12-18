@@ -2,7 +2,9 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadDataset } from '../data';
 import { EN_GYM_PROFILES } from '../i18n-en';
-import { GYM_EDITORIAL_PROFILES } from '../gym-profiles';
+import { loadGymProfiles } from '../gym-profiles';
+
+const GYM_EDITORIAL_PROFILES = Object.fromEntries(loadGymProfiles().map((p) => [p.gymId, p]));
 
 const { gyms } = loadDataset();
 

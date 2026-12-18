@@ -49,6 +49,14 @@ describe('summarizeWeeklyHours', () => {
     );
   });
 
+  it('定休日をはさんで同じ営業時間になる曜日は、1 つにまとめて書く', () => {
+    const r = open('12:00', '22:00');
+    const w = open('10:00', '21:00');
+    expect(
+      summarizeWeeklyHours({ mon: r, tue: r, wed: null, thu: r, fri: r, sat: w, sun: w, holiday: w }),
+    ).toBe('月火・木金 12:00〜22:00、土日 10:00〜21:00、祝日 10:00〜21:00、水曜定休');
+  });
+
   it('毎日同じなら「毎日」と書く', () => {
     const daily = open('10:00', '23:00');
     expect(

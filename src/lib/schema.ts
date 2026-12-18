@@ -174,6 +174,28 @@ export const GymFactsFileSchema = z.object({
   facts: z.array(GymFactsSchema),
 });
 
+/**
+ * ジムの紹介文。各文は公式サイトの記載から書き起こし、出典と確認日をこの記録ごとに持つ。
+ * 公式で裏づけの取れない評価（混雑・難易度の印象など）は書かない。
+ */
+export const GymProfileSchema = z.object({
+  gymId: z.string().min(1),
+  checkedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  sourceUrls: z.array(z.string().url()).min(1),
+  summary: z.string().min(1),
+  wallHighlights: z.array(z.string().min(1)).length(3),
+  bestFor: z.string().min(1).optional(),
+  visitTips: z.array(z.string().min(1)).min(1).max(3).optional(),
+  resetPattern: z.string().min(1).optional(),
+});
+
+export type GymProfile = z.infer<typeof GymProfileSchema>;
+
+export const GymProfilesFileSchema = z.object({
+  updatedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  profiles: z.array(GymProfileSchema),
+});
+
 export const GymSchema = z.object({
   id: z.string().min(1),
   name: z.string().min(1),

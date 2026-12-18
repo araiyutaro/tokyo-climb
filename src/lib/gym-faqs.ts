@@ -46,7 +46,14 @@ export function summarizeWeeklyHours(hours: WeeklyHours): string {
     }
   }
 
-  const parts = groups.map((g) => `${dayGroupLabel(g.days)} ${rangeText(g.range)}`);
+  // 定休日をはさんで同じ時間に戻る曜日（例: 月火・木金）は 1 つの項目にまとめる。
+  const merged: { labels: string[]; range: NonNullable<Range> }[] = [];
+  for (const g of groups) {
+    const same = merged.find((m) => sameRange(m.range, g.range));
+    if (same) same.labels.push(dayGroupLabel(g.days));
+    else merged.push({ labels: [dayGroupLabel(g.days)], range: g.range });
+  }
+  const parts = merged.map((m) => `${m.labels.join('・')} ${rangeText(m.range)}`);
   parts.push(hours.holiday ? `祝日 ${rangeText(hours.holiday)}` : '祝日休業');
   const closed = DAYS.filter((d) => hours[d] === null).map((d) => DAY_LABEL[d]);
   if (closed.length > 0) parts.push(`${closed.join('・')}曜定休`);

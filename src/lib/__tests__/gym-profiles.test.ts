@@ -63,7 +63,7 @@ describe('data/gym-profiles.json（実データ）', () => {
     expect(new Set(profiles.map((p) => p.summary)).size).toBe(profiles.length);
     const banned = /日本屈指|ワールドカップ級|辛口|本格派|愛され|混みやす|狙い目|クライマー目線/;
     const offenders = profiles.flatMap((p) =>
-      [p.summary, p.bestFor ?? '', p.visitTips ?? '', p.resetPattern ?? '', ...p.wallHighlights]
+      [p.summary, p.bestFor ?? '', ...(p.visitTips ?? []), p.resetPattern ?? '', ...p.wallHighlights]
         .filter((t) => banned.test(t))
         .map((t) => `${p.gymId}: ${t}`),
     );

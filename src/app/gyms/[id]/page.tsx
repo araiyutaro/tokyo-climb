@@ -82,7 +82,8 @@ export async function generateMetadata({
   const todayStr = getJstDateParts(new Date()).dateStr;
   const gymEvents = events.filter((ev) => ev.gymId === gym.id);
   const title = buildGymSeoTitle(gym.name, gymEvents, todayStr);
-  const baseDescription = `${gym.name}（${gym.nearestStation}・${areaLabel}）の特徴や壁の傾向、今日の営業時間、今後のホールド替え・臨時休業予定、訪問時のポイントを解説。${profile.wallHighlights.join('／')}。`;
+  const highlights = profile.wallHighlights.length > 0 ? `${profile.wallHighlights.join('／')}。` : '';
+  const baseDescription = `${gym.name}（${gym.nearestStation}・${areaLabel}）の料金と設備、今日の営業時間、今後のホールド替え・臨時休業予定を、公式サイトの案内をもとにまとめています。${highlights}`;
   const description = buildGymSeoDescription(baseDescription, gymEvents, todayStr);
 
   return {
@@ -266,32 +267,58 @@ export default async function GymDetailPage({
           <section className="mt-4 rounded-2xl border border-teal-100 bg-teal-50/40 p-4 dark:border-teal-900/50 dark:bg-teal-950/20">
             <h2 className="flex items-center gap-1.5 text-xs font-extrabold text-teal-900 dark:text-teal-300 sm:text-sm">
               <Compass className="h-4 w-4 text-teal-600 dark:text-teal-400" />
-              {gym.name}の特徴・クライマー目線のガイド
+              {gym.name}の特徴
             </h2>
             <p className="mt-2 text-xs leading-relaxed text-slate-700 dark:text-slate-200 sm:text-sm">
               {profile.summary}
             </p>
-            <div className="mt-3 flex flex-wrap gap-1.5">
-              {profile.wallHighlights.map((hl) => (
-                <span
-                  key={hl}
-                  className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-1 text-[11px] font-bold text-slate-800 ring-1 ring-teal-200/80 dark:bg-slate-900 dark:text-slate-200 dark:ring-teal-800/70"
-                >
-                  <CheckCircle2 className="h-3 w-3 text-teal-600 dark:text-teal-400" />
-                  {hl}
-                </span>
-              ))}
-            </div>
-            <div className="mt-3 grid grid-cols-1 gap-2.5 border-t border-teal-100/90 pt-3 text-xs dark:border-teal-900/50 sm:grid-cols-2">
-              <div>
-                <p className="font-extrabold text-slate-900 dark:text-white">こんなクライマーにおすすめ</p>
-                <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-300">{profile.bestFor}</p>
+            {profile.wallHighlights.length > 0 && (
+              <div className="mt-3 flex flex-wrap gap-1.5">
+                {profile.wallHighlights.map((hl) => (
+                  <span
+                    key={hl}
+                    className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-1 text-[11px] font-bold text-slate-800 ring-1 ring-teal-200/80 dark:bg-slate-900 dark:text-slate-200 dark:ring-teal-800/70"
+                  >
+                    <CheckCircle2 className="h-3 w-3 text-teal-600 dark:text-teal-400" />
+                    {hl}
+                  </span>
+                ))}
               </div>
-              <div>
-                <p className="font-extrabold text-slate-900 dark:text-white">行く前のチェック＆攻略ポイント</p>
-                <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-300">{profile.visitTips}</p>
+            )}
+            {(profile.bestFor || profile.visitTips) && (
+              <div className="mt-3 grid grid-cols-1 gap-2.5 border-t border-teal-100/90 pt-3 text-xs dark:border-teal-900/50 sm:grid-cols-2">
+                {profile.bestFor && (
+                  <div>
+                    <p className="font-extrabold text-slate-900 dark:text-white">こんな人に向いています</p>
+                    <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-300">{profile.bestFor}</p>
+                  </div>
+                )}
+                {profile.visitTips && (
+                  <div>
+                    <p className="font-extrabold text-slate-900 dark:text-white">初めて行く前に</p>
+                    <ul className="mt-1 list-disc space-y-1 pl-4 leading-relaxed text-slate-600 dark:text-slate-300">
+                      {profile.visitTips.map((tip) => (
+                        <li key={tip}>{tip}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
-            </div>
+            )}
+            {profile.sourceUrls.length > 0 && profile.checkedAt && (
+              <p className="mt-3 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
+                {`${profile.checkedAt.replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, m, d) => `${y}年${Number(m)}月${Number(d)}日`)}に公式サイトの案内（`}
+                {profile.sourceUrls.map((url, i) => (
+                  <span key={url}>
+                    {i > 0 && ' / '}
+                    <a href={url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+                      {i + 1}
+                    </a>
+                  </span>
+                ))}
+                ）をもとにまとめました。
+              </p>
+            )}
           </section>
 
           {/* Today Status */}
@@ -392,9 +419,11 @@ export default async function GymDetailPage({
               ) : (
                 <div className="space-y-1.5">
                   <p className="font-bold text-slate-800 dark:text-slate-200">
-                    ホールド替え・スケジュール確認のポイント
+                    直近のホールド替えの記録はまだありません
                   </p>
-                  <p className="text-slate-600 dark:text-slate-300">{profile.resetPattern}</p>
+                  {profile.resetPattern && (
+                    <p className="text-slate-600 dark:text-slate-300">{profile.resetPattern}</p>
+                  )}
                 </div>
               )}
             </div>
