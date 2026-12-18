@@ -58,4 +58,9 @@ describe('書き直した tips の厚み', () => {
     expect(text).toContain('医療機関');
     expect(text).toContain('診断や治療の代わりにはなりません');
   });
+
+  it('スラブは奥に倒れた壁と書き、準備運動をマットの上で勧めない', () => {
+    expect(fullText('bouldering-3kyu-training-plan')).not.toContain('手前に寝た');
+    expect(fullText('bouldering-warmup-and-mobility-routine')).not.toContain('マットの隅');
+  });
 });
