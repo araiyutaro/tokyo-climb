@@ -21,6 +21,9 @@ import {
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
 import { buildLanguageAlternates } from '@/lib/hreflang';
+import { GymGroupInsightsSection } from '@/components/GymGroupInsightsSection';
+import { getGymGroupInsights, summarizeProfileLead } from '@/lib/gym-group-insights';
+import { loadGymProfiles } from '@/lib/gym-profiles';
 
 export function generateStaticParams() {
   return RAIL_LINES.map((l) => ({ line: l.slug }));
@@ -57,6 +60,8 @@ export default async function RailLineDetailPage({
   const { gyms } = loadDataset();
   const matched = filterGymsByRailLine(line, gyms);
   const otherLines = RAIL_LINES.filter((l) => l.slug !== line.slug);
+  const insights = getGymGroupInsights(matched);
+  const profileLeads = new Map(loadGymProfiles().map((p) => [p.gymId, summarizeProfileLead(p.summary)]));
 
   const siteUrl = getSiteUrl();
   const breadcrumb = buildBreadcrumbJsonLd(siteUrl, [
@@ -131,6 +136,8 @@ export default async function RailLineDetailPage({
           </ul>
         </article>
 
+        <GymGroupInsightsSection label={`${line.shortName}沿線`} insights={insights} />
+
         <section className="space-y-3">
           <h2 className="text-base font-black text-slate-900 dark:text-white">
             {line.name}のボルダリングジム（{matched.length}店舗）
@@ -159,6 +166,11 @@ export default async function RailLineDetailPage({
                       <MapPin className="h-3.5 w-3.5 shrink-0" />
                       {g.nearestStation}
                     </p>
+                    {profileLeads.get(g.id) && (
+                      <p className="mt-2 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
+                        {profileLeads.get(g.id)}
+                      </p>
+                    )}
                   </div>
                   <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-2.5 text-[11px] font-bold text-slate-500 dark:border-slate-800">
                     <span className="inline-flex items-center gap-1">

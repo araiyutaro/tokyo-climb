@@ -11,6 +11,9 @@ import { formatDateJa, formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 import { buildLanguageAlternates } from '@/lib/hreflang';
 import { getEnAreaById } from '@/lib/en-areas';
+import { GymGroupInsightsSection } from '@/components/GymGroupInsightsSection';
+import { getGymGroupInsights, summarizeProfileLead } from '@/lib/gym-group-insights';
+import { loadGymProfiles } from '@/lib/gym-profiles';
 
 export const revalidate = 86400;
 
@@ -79,6 +82,8 @@ export default async function AreaDetailPage({
     (s) => s.lastHoldChange && s.lastHoldChange.daysAgo <= 14,
   ).length;
   const lateNightCount = areaGyms.filter(isLateNightOr24hGym).length;
+  const insights = getGymGroupInsights(areaGyms);
+  const profileLeads = new Map(loadGymProfiles().map((p) => [p.gymId, summarizeProfileLead(p.summary)]));
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(getSiteUrl(), [
     { name: 'ホーム', path: '/' },
@@ -136,6 +141,8 @@ export default async function AreaDetailPage({
           </div>
         </section>
 
+        <GymGroupInsightsSection label={seo.label} insights={insights} />
+
         <section className="grid grid-cols-1 gap-3.5 md:grid-cols-2">
           {statuses.map((ds) => {
             const statusMeta = getStatusMeta(ds.status);
@@ -176,6 +183,12 @@ export default async function AreaDetailPage({
                     <MapPin className="h-3.5 w-3.5 shrink-0 text-slate-400" />
                     {ds.gym.nearestStation}
                   </p>
+
+                  {profileLeads.get(ds.gym.id) && (
+                    <p className="mt-2 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
+                      {profileLeads.get(ds.gym.id)}
+                    </p>
+                  )}
 
                   <div className="mt-3 flex flex-wrap items-center gap-3 text-xs">
                     <span className="inline-flex items-center gap-1 font-bold text-slate-900 dark:text-white">

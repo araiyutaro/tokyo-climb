@@ -2,28 +2,22 @@ import { loadDataset } from './data';
 import { formatYen, loadGymFacts } from './gym-facts';
 import type { Gym, GymFacts } from './schema';
 import type { ClimbTip } from './tips';
+import {
+  ROPE_KINDS,
+  ROPE_LABEL,
+  earliestWeekdayClose,
+  findAdult,
+  formatCloseTime,
+  median,
+  pickAdultDayPrice,
+  pickUnlimitedMonthPass,
+} from './gym-price-helpers';
+
+export { formatCloseTime } from './gym-price-helpers';
 
 type TipSection = ClimbTip['sections'][number];
-type Price = GymFacts['prices'][number];
-
-const WEEKDAYS = ['mon', 'tue', 'wed', 'thu', 'fri'] as const;
-
-const ROPE_LABEL = { lead: 'リード', toprope: 'トップロープ', autobelay: 'オートビレイ' } as const;
-const ROPE_KINDS = Object.keys(ROPE_LABEL) as (keyof typeof ROPE_LABEL)[];
-
-/** 通い放題ではない回数制のパス（「月7回分」など）は損益分岐の計算に入れない */
-const COUNT_LIMITED_PASS = /回分/;
-
-/** 昼割・「12~17時」・「4時間」のような時間限定の料金は 1 日料金として扱わない */
-const TIME_LIMITED_PRICE = /昼|\d+\s*時間|\d{1,2}\s*[:：]?\s*\d{0,2}\s*[~～〜∼]\s*\d{0,2}/;
 
 const yen = (amount: number) => formatYen(amount, 'ja');
-
-function median(values: readonly number[]): number {
-  const sorted = [...values].sort((a, b) => a - b);
-  const mid = Math.floor(sorted.length / 2);
-  return sorted.length % 2 === 1 ? sorted[mid] : Math.round((sorted[mid - 1] + sorted[mid]) / 2);
-}
 
 function formatJaDate(iso: string): string {
   const [y, m, d] = iso.split('-').map(Number);
@@ -34,13 +28,6 @@ function latestCheckedAt(list: readonly GymFacts[]): string {
   return list.reduce((latest, f) => (f.checkedAt > latest ? f.checkedAt : latest), list[0].checkedAt);
 }
 
-/** "26:00" → "翌2:00"。24 時以降の深夜跨ぎ表記を読みやすくする */
-export function formatCloseTime(close: string): string {
-  const [h, m] = close.split(':');
-  const hour = Number(h);
-  return hour >= 24 ? `翌${hour - 24}:${m}` : close;
-}
-
 function withGym(gyms: readonly Gym[], list: readonly GymFacts[]) {
   const byId = new Map(gyms.map((g) => [g.id, g]));
   return list.flatMap((facts) => {
@@ -49,23 +36,10 @@ function withGym(gyms: readonly Gym[], list: readonly GymFacts[]) {
   });
 }
 
-function findAdult(prices: readonly Price[], plans: readonly Price['plan'][]): Price | undefined {
-  for (const plan of plans) {
-    const hit = prices.find((p) => p.audience === 'adult' && p.plan === plan);
-    if (hit) return hit;
-  }
-  return undefined;
-}
-
 function buildPassSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipSection[] {
   const rows = withGym(gyms, list).flatMap(({ gym, facts }) => {
-    const month = facts.prices.find(
-      (p) => p.audience === 'adult' && p.plan === 'month' && !COUNT_LIMITED_PASS.test(p.labelJa),
-    );
-    const day = findAdult(
-      facts.prices.filter((p) => !TIME_LIMITED_PRICE.test(p.labelJa)),
-      ['weekdayDay', 'day'],
-    );
+    const month = pickUnlimitedMonthPass(facts);
+    const day = pickAdultDayPrice(facts);
     if (!month || !day) return [];
     return [{ gym, facts, month: month.amountYen, day: day.amountYen, dayLabel: day.plan === 'weekdayDay' ? '平日1日' : '1日', visits: Math.ceil(month.amountYen / day.amountYen) }];
   });
@@ -152,15 +126,6 @@ function buildKidsSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
       tipBox: '子ども料金の対象年齢や、利用できる時間帯はジムごとに違います。料金の名前に書かれた条件もあわせて確認してください。',
     },
   ];
-}
-
-function earliestWeekdayClose(gym: Gym): string | null {
-  const closes = WEEKDAYS.flatMap((d) => {
-    const hours = gym.regularHours[d];
-    return hours ? [hours.close] : [];
-  });
-  if (closes.length === 0) return null;
-  return closes.reduce((min, c) => (c < min ? c : min));
 }
 
 function buildLateSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipSection[] {
