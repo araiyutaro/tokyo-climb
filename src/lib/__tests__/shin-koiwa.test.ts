@@ -46,7 +46,6 @@ describe('ディーボルダリングプラス新小岩', () => {
 
 describe('総店舗数の表記', () => {
   const files = [
-    'src/app/en/page.tsx',
     'src/app/features/page.tsx',
     'src/app/hold-changes/page.tsx',
     'src/app/layout.tsx',
@@ -58,6 +57,7 @@ describe('総店舗数の表記', () => {
     'src/lib/tips.ts',
   ];
 
+  // src/app/en/page.tsx は件数をデータから計算する（en-visitor-guide.test.ts で検査）
   it.each(files)('%s は掲載データの件数と一致する', (file) => {
     const text = readFileSync(file, 'utf8');
     const counts = [

@@ -75,7 +75,7 @@ export default function AboutPage() {
                 日本語・英語バイリンガル対応
               </h2>
               <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                国内クライマー向けの路線別・特徴別ガイドに加え、海外からの旅行者向けに英語ガイド（/en）や級・段とVグレード換算表も提供しています。
+                国内クライマー向けの路線別・特徴別ガイドに加え、海外からの旅行者向けに英語ガイド（/en）や級・段とVグレードのおおよその対応表も提供しています。
               </p>
             </div>
           </div>

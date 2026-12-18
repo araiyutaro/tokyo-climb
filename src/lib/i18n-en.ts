@@ -524,35 +524,19 @@ export function getEnStatusMeta(status: LiveGymStatus): {
   }
 }
 
+export const EN_GRADE_CHART_NOTE =
+  'There is no official conversion between the Japanese Kyu/Dan grades and the V or Font scales. This table is a rough guide only: each gym sets its own grades, so on your first visit start a grade or two below your usual level.';
+
 export const EN_GRADE_CHART: Array<{ jp: string; vGrade: string; font: string; note: string }> = [
   { jp: '8級 – 7級 (8–7 Kyu)', vGrade: 'VB – V0', font: '3 – 4', note: 'First-timers / Warm-up' },
   { jp: '6級 (6 Kyu)', vGrade: 'V0 – V1', font: '4+ – 5', note: 'Beginner' },
   { jp: '5級 (5 Kyu)', vGrade: 'V1 – V2', font: '5+', note: 'Upper Beginner' },
-  { jp: '4級 (4 Kyu)', vGrade: 'V2 – V3', font: '6A – 6A+', note: 'Intermediate (Tokyo gyms feel stiff!)' },
+  { jp: '4級 (4 Kyu)', vGrade: 'V2 – V3', font: '6A – 6A+', note: 'Intermediate' },
   { jp: '3級 (3 Kyu)', vGrade: 'V3 – V4', font: '6B – 6B+', note: 'Solid Intermediate' },
   { jp: '2級 (2 Kyu)', vGrade: 'V4 – V5', font: '6C – 6C+', note: 'Advanced' },
   { jp: '1級 (1 Kyu)', vGrade: 'V5 – V6', font: '7A', note: 'Strong Advanced' },
   { jp: '初段 (Shodan)', vGrade: 'V7', font: '7A+', note: 'Expert (Japanese Dan scale begins)' },
   { jp: '二段+ (Nidan+)', vGrade: 'V8 – V10+', font: '7B – 7C+', note: 'Elite / Pro-level' },
-];
-
-export const EN_VISITOR_GUIDE: Array<{ title: string; body: string }> = [
-  {
-    title: 'Registration & Drop-In Fees',
-    body: 'Most Tokyo gyms charge a one-time registration fee (¥1,000–¥2,200) plus a day pass (¥2,000–¥2,700). Bring a photo ID or passport, and note that smaller independent gyms may prefer cash or IC cards (Suica/PASMO).',
-  },
-  {
-    title: 'Shoe & Chalk Rental',
-    body: 'Climbing shoes (¥300–¥500) and chalk (¥100–¥300) are available at almost every gym. Bring your own thin socks if renting shoes! Liquid chalk is universally allowed; some indoor gyms restrict loose powder chalk.',
-  },
-  {
-    title: 'Japanese Gym Etiquette',
-    body: 'Remove street shoes at the entrance. Always wear indoor slippers or shoes when using the restroom (never walk into restrooms in climbing shoes or barefoot). Keep bags off the mats, brush tick marks, and watch out for climbers above you.',
-  },
-  {
-    title: 'Watch Out for Reset Closures ("Hold Changes")',
-    body: 'Japanese gyms frequently close for 1–2 days for full wall resets (ホールド替え). Check our live status and hold-change schedule before heading out so you never arrive at a closed gym!',
-  },
 ];
 
 export function buildEnGymJsonLd(gym: Gym, siteUrl: string) {

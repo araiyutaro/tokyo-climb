@@ -21,17 +21,19 @@ import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
 import {
   EN_AREA_LABELS,
   EN_GRADE_CHART,
-  EN_VISITOR_GUIDE,
+  EN_GRADE_CHART_NOTE,
   getEnGymProfile,
   getEnStatusMeta,
 } from '@/lib/i18n-en';
 import { formatTimeRange } from '@/lib/ui-helpers';
+import type { EnVisitorGuideItem } from '@/lib/en-visitor-guide';
 import { ThemeToggle } from './ThemeToggle';
 
 interface EnTokyoClimbAppProps {
   gyms: Gym[];
   events: ScheduleEvent[];
   initialNowIso: string;
+  visitorGuide: readonly EnVisitorGuideItem[];
 }
 
 function formatJstClock(date: Date): string {
@@ -41,7 +43,7 @@ function formatJstClock(date: Date): string {
   return `${hh}:${mm} JST`;
 }
 
-export function EnTokyoClimbApp({ gyms, events, initialNowIso }: EnTokyoClimbAppProps) {
+export function EnTokyoClimbApp({ gyms, events, initialNowIso, visitorGuide }: EnTokyoClimbAppProps) {
   const [now, setNow] = useState<Date>(() => new Date(initialNowIso));
   const [query, setQuery] = useState('');
   const [selectedArea, setSelectedArea] = useState<AreaId | 'all'>('all');
@@ -371,7 +373,7 @@ export function EnTokyoClimbApp({ gyms, events, initialNowIso }: EnTokyoClimbApp
             </h2>
           </div>
           <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-            {EN_VISITOR_GUIDE.map((item) => (
+            {visitorGuide.map((item) => (
               <div
                 key={item.title}
                 className="rounded-2xl bg-slate-50 p-4 text-xs leading-relaxed dark:bg-slate-800/60"
@@ -394,7 +396,7 @@ export function EnTokyoClimbApp({ gyms, events, initialNowIso }: EnTokyoClimbApp
             Japanese Bouldering Grades (Kyu / Dan) ↔ V-Grade & Font Scale
           </h2>
           <p className="text-xs text-slate-600 dark:text-slate-300">
-            Japanese gyms grade from <strong>8 Kyu (easiest)</strong> down to <strong>1 Kyu</strong>, then move up to <strong>Shodan (初段), Nidan (二段)</strong>. Note: flagship Tokyo gyms like B-PUMP Ogikubo are famously sandbagged by ~1 V-grade!
+            Japanese gyms grade from <strong>8 Kyu (easiest)</strong> down to <strong>1 Kyu</strong>, then move up to <strong>Shodan (初段), Nidan (二段)</strong>.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs">
@@ -424,6 +426,7 @@ export function EnTokyoClimbApp({ gyms, events, initialNowIso }: EnTokyoClimbApp
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-slate-500 dark:text-slate-400">{EN_GRADE_CHART_NOTE}</p>
         </section>
 
         <footer className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-5 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">

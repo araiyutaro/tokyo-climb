@@ -4,7 +4,6 @@ import { AREA_OPTIONS } from '../schema';
 import {
   EN_AREA_LABELS,
   EN_GRADE_CHART,
-  EN_VISITOR_GUIDE,
   buildEnGymJsonLd,
   getEnGymProfile,
   getEnStatusMeta,
@@ -42,7 +41,6 @@ describe('tokyo-climb English inbound localization (i18n-en)', () => {
     expect(getEnStatusMeta('open').label).toBe('Open Now');
     expect(getEnStatusMeta('hold_change_closed').label).toContain('Reset');
     expect(EN_GRADE_CHART.length).toBeGreaterThanOrEqual(7);
-    expect(EN_VISITOR_GUIDE.length).toBeGreaterThanOrEqual(4);
 
     const jsonLd = buildEnGymJsonLd(gyms[0], 'https://tokyo-climb.jp');
     expect(jsonLd['@type']).toBe('SportsActivityLocation');
