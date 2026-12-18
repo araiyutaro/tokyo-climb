@@ -15,43 +15,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2530,
-          "labelJa": "一般 平日・通日"
+          "labelJa": "一般 平日・通日",
+          "labelEn": "Adult, weekdays, full day"
         },
         {
           "audience": "adult",
           "plan": "morning",
           "amountYen": 2310,
-          "labelJa": "一般 平日・昼間（オープン～18:30）"
+          "labelJa": "一般 平日・昼間（オープン～18:30）",
+          "labelEn": "Adult, weekdays, daytime (opening to 18:30)"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 2310,
-          "labelJa": "一般 平日・夜間1（18:00～）"
+          "labelJa": "一般 平日・夜間1（18:00～）",
+          "labelEn": "Adult, weekdays, evening 1 (from 18:00)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2530,
-          "labelJa": "一般 土日祝祭日・通日"
+          "labelJa": "一般 土日祝祭日・通日",
+          "labelEn": "Adult, Sat/Sun/holidays, full day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "学生&高校生以下 平日・通日"
+          "labelJa": "学生&高校生以下 平日・通日",
+          "labelEn": "Students & high school age and under, weekdays, full day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1870,
-          "labelJa": "学生&高校生以下 土日祝祭日・通日"
+          "labelJa": "学生&高校生以下 土日祝祭日・通日",
+          "labelEn": "Students & high school age and under, Sat/Sun/holidays, full day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14960,
-          "labelJa": "月会員(一店舗のみ) 一般"
+          "labelJa": "月会員(一店舗のみ) 一般",
+          "labelEn": "Monthly membership (one gym only), adult"
         }
       ],
       "rentalShoesYen": 220,
@@ -79,37 +86,43 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 2420,
-          "labelJa": "一般 通日"
+          "labelJa": "一般 通日",
+          "labelEn": "Adult, full day"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2200,
-          "labelJa": "一般 昼間 平日のみ（OPEN～18:30）"
+          "labelJa": "一般 昼間 平日のみ（OPEN～18:30）",
+          "labelEn": "Adult, daytime, weekdays only (opening to 18:30)"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 2200,
-          "labelJa": "一般 夜間1（18:00～）"
+          "labelJa": "一般 夜間1（18:00～）",
+          "labelEn": "Adult, evening 1 (from 18:00)"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1870,
-          "labelJa": "学生&高校生以下 通日"
+          "labelJa": "学生&高校生以下 通日",
+          "labelEn": "Students & high school age and under, full day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1320,
-          "labelJa": "学生&高校生以下 昼間 平日のみ（OPEN～18:30）"
+          "labelJa": "学生&高校生以下 昼間 平日のみ（OPEN～18:30）",
+          "labelEn": "Students & high school age and under, daytime, weekdays only (opening to 18:30)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14960,
-          "labelJa": "月会員(一店舗のみ) 一般"
+          "labelJa": "月会員(一店舗のみ) 一般",
+          "labelEn": "Monthly membership (one gym only), adult"
         }
       ],
       "rentalShoesYen": 330,
@@ -137,43 +150,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2420,
-          "labelJa": "一般 通日"
+          "labelJa": "一般 通日",
+          "labelEn": "Adult, full day"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2200,
-          "labelJa": "一般 平日・昼間（OPEN～18:30）"
+          "labelJa": "一般 平日・昼間（OPEN～18:30）",
+          "labelEn": "Adult, weekdays, daytime (opening to 18:30)"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 2200,
-          "labelJa": "一般 平日・夜間1（18:00～）"
+          "labelJa": "一般 平日・夜間1（18:00～）",
+          "labelEn": "Adult, weekdays, evening 1 (from 18:00)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2420,
-          "labelJa": "一般 土日祝祭日・通日(10:00~CLOSE)"
+          "labelJa": "一般 土日祝祭日・通日(10:00~CLOSE)",
+          "labelEn": "Adult, Sat/Sun/holidays, full day (10:00 to closing)"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "学生&高校生以下 通日"
+          "labelJa": "学生&高校生以下 通日",
+          "labelEn": "Students & high school age and under, full day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1320,
-          "labelJa": "学生&高校生以下 平日・昼間（OPEN～18:30）"
+          "labelJa": "学生&高校生以下 平日・昼間（OPEN～18:30）",
+          "labelEn": "Students & high school age and under, weekdays, daytime (opening to 18:30)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14960,
-          "labelJa": "月会員(一店舗のみ) 一般"
+          "labelJa": "月会員(一店舗のみ) 一般",
+          "labelEn": "Monthly membership (one gym only), adult"
         }
       ],
       "rentalShoesYen": 330,
@@ -198,31 +218,36 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2100,
-          "labelJa": "大人 1日料金【単日利用】 平日"
+          "labelJa": "大人 1日料金【単日利用】 平日",
+          "labelEn": "Adult, 1-day rate (single visit), weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2310,
-          "labelJa": "大人 1日料金【単日利用】 休日"
+          "labelJa": "大人 1日料金【単日利用】 休日",
+          "labelEn": "Adult, 1-day rate (single visit), weekends/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1600,
-          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生・小学生を含む）"
+          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生・小学生を含む）",
+          "labelEn": "Student, 1-day rate (single visit), weekdays (university, vocational, high, junior high and elementary school students)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1800,
-          "labelJa": "学生 1日料金【単日利用】 休日"
+          "labelJa": "学生 1日料金【単日利用】 休日",
+          "labelEn": "Student, 1-day rate (single visit), weekends/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 9900,
-          "labelJa": "メンバーシップ【月額利用】 大人 新宿曙橋店のみ"
+          "labelJa": "メンバーシップ【月額利用】 大人 新宿曙橋店のみ",
+          "labelEn": "Monthly membership, adult, Shinjuku Akebonobashi only"
         }
       ],
       "rentalShoesYen": 300,
@@ -248,43 +273,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2100,
-          "labelJa": "大人 1日料金【単日利用】 平日"
+          "labelJa": "大人 1日料金【単日利用】 平日",
+          "labelEn": "Adult, 1-day rate (single visit), weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2310,
-          "labelJa": "大人 1日料金【単日利用】 休日"
+          "labelJa": "大人 1日料金【単日利用】 休日",
+          "labelEn": "Adult, 1-day rate (single visit), weekends/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1600,
-          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）"
+          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）",
+          "labelEn": "Student, 1-day rate (single visit), weekdays (university, vocational, high and junior high school students)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1800,
-          "labelJa": "学生 1日料金【単日利用】 休日"
+          "labelJa": "学生 1日料金【単日利用】 休日",
+          "labelEn": "Student, 1-day rate (single visit), weekends/holidays"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1300,
-          "labelJa": "小学生 1日料金 平日"
+          "labelJa": "小学生 1日料金 平日",
+          "labelEn": "Elementary school student, 1-day rate, weekdays"
         },
         {
           "audience": "junior",
           "plan": "weekendDay",
           "amountYen": 1500,
-          "labelJa": "小学生 1日料金 休日"
+          "labelJa": "小学生 1日料金 休日",
+          "labelEn": "Elementary school student, 1-day rate, weekends/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 9900,
-          "labelJa": "メンバーシップ【月額利用】 大人 品川店のみ"
+          "labelJa": "メンバーシップ【月額利用】 大人 品川店のみ",
+          "labelEn": "Monthly membership, adult, Shinagawa only"
         }
       ],
       "rentalShoesYen": 300,
@@ -310,43 +342,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2100,
-          "labelJa": "大人 1日料金【単日利用】 平日"
+          "labelJa": "大人 1日料金【単日利用】 平日",
+          "labelEn": "Adult, 1-day rate (single visit), weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2310,
-          "labelJa": "大人 1日料金【単日利用】 休日"
+          "labelJa": "大人 1日料金【単日利用】 休日",
+          "labelEn": "Adult, 1-day rate (single visit), weekends/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1600,
-          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）"
+          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）",
+          "labelEn": "Student, 1-day rate (single visit), weekdays (university, vocational, high and junior high school students)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1800,
-          "labelJa": "学生 1日料金【単日利用】 休日"
+          "labelJa": "学生 1日料金【単日利用】 休日",
+          "labelEn": "Student, 1-day rate (single visit), weekends/holidays"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1300,
-          "labelJa": "小学生 1日料金 平日"
+          "labelJa": "小学生 1日料金 平日",
+          "labelEn": "Elementary school student, 1-day rate, weekdays"
         },
         {
           "audience": "junior",
           "plan": "weekendDay",
           "amountYen": 1500,
-          "labelJa": "小学生 1日料金 休日"
+          "labelJa": "小学生 1日料金 休日",
+          "labelEn": "Elementary school student, 1-day rate, weekends/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 9900,
-          "labelJa": "メンバーシップ【月額利用】 大人 両国店のみ"
+          "labelJa": "メンバーシップ【月額利用】 大人 両国店のみ",
+          "labelEn": "Monthly membership, adult, Ryogoku only"
         }
       ],
       "rentalShoesYen": 300,
@@ -370,43 +409,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1890,
-          "labelJa": "男性 1日利用料 平日"
+          "labelJa": "男性 1日利用料 平日",
+          "labelEn": "Men, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1490,
-          "labelJa": "女性 1日利用料 平日"
+          "labelJa": "女性 1日利用料 平日",
+          "labelEn": "Women, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2190,
-          "labelJa": "男性 1日利用料 土日祝日"
+          "labelJa": "男性 1日利用料 土日祝日",
+          "labelEn": "Men, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 1690,
-          "labelJa": "女性 1日利用料 土日祝日"
+          "labelJa": "女性 1日利用料 土日祝日",
+          "labelEn": "Women, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1390,
-          "labelJa": "学生 1日利用料 平日"
+          "labelJa": "学生 1日利用料 平日",
+          "labelEn": "Student, 1-day fee, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1590,
-          "labelJa": "学生 1日利用料 土日祝日"
+          "labelJa": "学生 1日利用料 土日祝日",
+          "labelEn": "Student, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 6980,
-          "labelJa": "のぼスク［カード払い］男性"
+          "labelJa": "のぼスク［カード払い］男性",
+          "labelEn": "Nobosuku monthly subscription (card payment), men"
         }
       ],
       "rentalShoesYen": 300,
@@ -433,43 +479,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1890,
-          "labelJa": "男性 1日利用料 平日"
+          "labelJa": "男性 1日利用料 平日",
+          "labelEn": "Men, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1490,
-          "labelJa": "女性 1日利用料 平日"
+          "labelJa": "女性 1日利用料 平日",
+          "labelEn": "Women, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2190,
-          "labelJa": "男性 1日利用料 土日祝日"
+          "labelJa": "男性 1日利用料 土日祝日",
+          "labelEn": "Men, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 1690,
-          "labelJa": "女性 1日利用料 土日祝日"
+          "labelJa": "女性 1日利用料 土日祝日",
+          "labelEn": "Women, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1390,
-          "labelJa": "学生 1日利用料 平日"
+          "labelJa": "学生 1日利用料 平日",
+          "labelEn": "Student, 1-day fee, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1590,
-          "labelJa": "学生 1日利用料 土日祝日"
+          "labelJa": "学生 1日利用料 土日祝日",
+          "labelEn": "Student, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 6980,
-          "labelJa": "のぼスク［カード払い］男性"
+          "labelJa": "のぼスク［カード払い］男性",
+          "labelEn": "Nobosuku monthly subscription (card payment), men"
         }
       ],
       "rentalShoesYen": 300,
@@ -492,43 +545,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1890,
-          "labelJa": "男性 1日利用料 平日"
+          "labelJa": "男性 1日利用料 平日",
+          "labelEn": "Men, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1490,
-          "labelJa": "女性 1日利用料 平日"
+          "labelJa": "女性 1日利用料 平日",
+          "labelEn": "Women, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2190,
-          "labelJa": "男性 1日利用料 土日祝日"
+          "labelJa": "男性 1日利用料 土日祝日",
+          "labelEn": "Men, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 1690,
-          "labelJa": "女性 1日利用料 土日祝日"
+          "labelJa": "女性 1日利用料 土日祝日",
+          "labelEn": "Women, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1390,
-          "labelJa": "学生 1日利用料 平日"
+          "labelJa": "学生 1日利用料 平日",
+          "labelEn": "Student, 1-day fee, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1590,
-          "labelJa": "学生 1日利用料 土日祝日"
+          "labelJa": "学生 1日利用料 土日祝日",
+          "labelEn": "Student, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 6980,
-          "labelJa": "のぼスク［カード払い］男性"
+          "labelJa": "のぼスク［カード払い］男性",
+          "labelEn": "Nobosuku monthly subscription (card payment), men"
         }
       ],
       "rentalShoesYen": 300,
@@ -554,43 +614,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1890,
-          "labelJa": "男性 1日利用料 平日"
+          "labelJa": "男性 1日利用料 平日",
+          "labelEn": "Men, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1490,
-          "labelJa": "女性 1日利用料 平日"
+          "labelJa": "女性 1日利用料 平日",
+          "labelEn": "Women, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2190,
-          "labelJa": "男性 1日利用料 土日祝日"
+          "labelJa": "男性 1日利用料 土日祝日",
+          "labelEn": "Men, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 1690,
-          "labelJa": "女性 1日利用料 土日祝日"
+          "labelJa": "女性 1日利用料 土日祝日",
+          "labelEn": "Women, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1390,
-          "labelJa": "学生 1日利用料 平日"
+          "labelJa": "学生 1日利用料 平日",
+          "labelEn": "Student, 1-day fee, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1590,
-          "labelJa": "学生 1日利用料 土日祝日"
+          "labelJa": "学生 1日利用料 土日祝日",
+          "labelEn": "Student, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 6980,
-          "labelJa": "のぼスク［カード払い］男性"
+          "labelJa": "のぼスク［カード払い］男性",
+          "labelEn": "Nobosuku monthly subscription (card payment), men"
         }
       ],
       "rentalShoesYen": 300,
@@ -615,43 +682,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1890,
-          "labelJa": "男性 1日利用料 平日"
+          "labelJa": "男性 1日利用料 平日",
+          "labelEn": "Men, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1490,
-          "labelJa": "女性 1日利用料 平日"
+          "labelJa": "女性 1日利用料 平日",
+          "labelEn": "Women, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2190,
-          "labelJa": "男性 1日利用料 土日祝日"
+          "labelJa": "男性 1日利用料 土日祝日",
+          "labelEn": "Men, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 1690,
-          "labelJa": "女性 1日利用料 土日祝日"
+          "labelJa": "女性 1日利用料 土日祝日",
+          "labelEn": "Women, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1390,
-          "labelJa": "学生 1日利用料 平日"
+          "labelJa": "学生 1日利用料 平日",
+          "labelEn": "Student, 1-day fee, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1590,
-          "labelJa": "学生 1日利用料 土日祝日"
+          "labelJa": "学生 1日利用料 土日祝日",
+          "labelEn": "Student, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 6980,
-          "labelJa": "のぼスク［カード払い］男性"
+          "labelJa": "のぼスク［カード払い］男性",
+          "labelEn": "Nobosuku monthly subscription (card payment), men"
         }
       ],
       "rentalShoesYen": 300,
@@ -674,43 +748,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1890,
-          "labelJa": "男性 1日利用料 平日"
+          "labelJa": "男性 1日利用料 平日",
+          "labelEn": "Men, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1490,
-          "labelJa": "女性 1日利用料 平日"
+          "labelJa": "女性 1日利用料 平日",
+          "labelEn": "Women, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2190,
-          "labelJa": "男性 1日利用料 土日祝日"
+          "labelJa": "男性 1日利用料 土日祝日",
+          "labelEn": "Men, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 1690,
-          "labelJa": "女性 1日利用料 土日祝日"
+          "labelJa": "女性 1日利用料 土日祝日",
+          "labelEn": "Women, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1390,
-          "labelJa": "学生 1日利用料 平日"
+          "labelJa": "学生 1日利用料 平日",
+          "labelEn": "Student, 1-day fee, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1590,
-          "labelJa": "学生 1日利用料 土日祝日"
+          "labelJa": "学生 1日利用料 土日祝日",
+          "labelEn": "Student, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 6980,
-          "labelJa": "のぼスク［カード払い］男性"
+          "labelJa": "のぼスク［カード払い］男性",
+          "labelEn": "Nobosuku monthly subscription (card payment), men"
         }
       ],
       "rentalShoesYen": 300,
@@ -741,25 +822,29 @@
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2400,
-          "labelJa": "一般(男性) 土日祝（通日）"
+          "labelJa": "一般(男性) 土日祝（通日）",
+          "labelEn": "Adult (men), Sat/Sun/holidays (full day)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1800,
-          "labelJa": "一般(女性)・学生 土日祝（通日）"
+          "labelJa": "一般(女性)・学生 土日祝（通日）",
+          "labelEn": "Adult (women) / students, Sat/Sun/holidays (full day)"
         },
         {
           "audience": "kids",
           "plan": "weekendDay",
           "amountYen": 1750,
-          "labelJa": "キッズ（小学生以下） 土日祝（通日）"
+          "labelJa": "キッズ（小学生以下） 土日祝（通日）",
+          "labelEn": "Kids (elementary school and younger), Sat/Sun/holidays (full day)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 12870,
-          "labelJa": "月パス 一般(男性)"
+          "labelJa": "月パス 一般(男性)",
+          "labelEn": "Monthly pass, adult (men)"
         }
       ],
       "rentalShoesYen": 330,
@@ -795,37 +880,43 @@
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 2100,
-          "labelJa": "一般 2時間"
+          "labelJa": "一般 2時間",
+          "labelEn": "Adult, 2 hours"
         },
         {
           "audience": "adult",
           "plan": "day",
           "amountYen": 2300,
-          "labelJa": "一般 通日"
+          "labelJa": "一般 通日",
+          "labelEn": "Adult, full day"
         },
         {
           "audience": "student",
           "plan": "hours2",
           "amountYen": 1600,
-          "labelJa": "女性／学生 2時間"
+          "labelJa": "女性／学生 2時間",
+          "labelEn": "Women / students, 2 hours"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1800,
-          "labelJa": "女性／学生 通日"
+          "labelJa": "女性／学生 通日",
+          "labelEn": "Women / students, full day"
         },
         {
           "audience": "kids",
           "plan": "day",
           "amountYen": 1700,
-          "labelJa": "小学生以下 通日"
+          "labelJa": "小学生以下 通日",
+          "labelEn": "Elementary school and younger, full day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 12100,
-          "labelJa": "月パス 一般 八王子OPA店のみ 1ヶ月目"
+          "labelJa": "月パス 一般 八王子OPA店のみ 1ヶ月目",
+          "labelEn": "Monthly pass, adult, Hachioji OPA only, 1st month"
         }
       ],
       "rentalShoesYen": 330,
@@ -860,43 +951,50 @@
           "audience": "adult",
           "plan": "hours1",
           "amountYen": 1480,
-          "labelJa": "一般 1時間"
+          "labelJa": "一般 1時間",
+          "labelEn": "Adult, 1 hour"
         },
         {
           "audience": "adult",
           "plan": "day",
           "amountYen": 2300,
-          "labelJa": "一般 通日"
+          "labelJa": "一般 通日",
+          "labelEn": "Adult, full day"
         },
         {
           "audience": "adult",
           "plan": "morning",
           "amountYen": 1480,
-          "labelJa": "一般 平日 7時～11時"
+          "labelJa": "一般 平日 7時～11時",
+          "labelEn": "Adult, weekdays 7:00-11:00"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1480,
-          "labelJa": "一般 夜間 21時～23時"
+          "labelJa": "一般 夜間 21時～23時",
+          "labelEn": "Adult, night 21:00-23:00"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1540,
-          "labelJa": "学生・キッズ 通日"
+          "labelJa": "学生・キッズ 通日",
+          "labelEn": "Students & kids, full day"
         },
         {
           "audience": "student",
           "plan": "hours1",
           "amountYen": 990,
-          "labelJa": "学生・キッズ 1時間"
+          "labelJa": "学生・キッズ 1時間",
+          "labelEn": "Students & kids, 1 hour"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14300,
-          "labelJa": "通い放題パス 月パス単店 男性"
+          "labelJa": "通い放題パス 月パス単店 男性",
+          "labelEn": "Unlimited monthly pass, single gym, men"
         }
       ],
       "rentalShoesYen": 440,
@@ -929,31 +1027,36 @@
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 2200,
-          "labelJa": "一般 2時間"
+          "labelJa": "一般 2時間",
+          "labelEn": "Adult, 2 hours"
         },
         {
           "audience": "adult",
           "plan": "day",
           "amountYen": 2420,
-          "labelJa": "一般 終日"
+          "labelJa": "一般 終日",
+          "labelEn": "Adult, all day"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1870,
-          "labelJa": "学生 終日"
+          "labelJa": "学生 終日",
+          "labelEn": "Student, all day"
         },
         {
           "audience": "kids",
           "plan": "day",
           "amountYen": 1870,
-          "labelJa": "キッズ （2才～小学生） 終日"
+          "labelJa": "キッズ （2才～小学生） 終日",
+          "labelEn": "Kids (age 2 to elementary school), all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13200,
-          "labelJa": "1ヶ月通い放題パス 一般"
+          "labelJa": "1ヶ月通い放題パス 一般",
+          "labelEn": "1-month unlimited pass, adult"
         }
       ],
       "rentalShoesYen": 330,
@@ -985,43 +1088,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "一般 通日 平日"
+          "labelJa": "一般 通日 平日",
+          "labelEn": "Adult, full day, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2090,
-          "labelJa": "一般 通日 土・日・祝"
+          "labelJa": "一般 通日 土・日・祝",
+          "labelEn": "Adult, full day, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1540,
-          "labelJa": "一般 閉店2時間前～閉店 平日"
+          "labelJa": "一般 閉店2時間前～閉店 平日",
+          "labelEn": "Adult, last 2 hours before closing, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1320,
-          "labelJa": "大学生 通日 平日"
+          "labelJa": "大学生 通日 平日",
+          "labelEn": "University student, full day, weekdays"
         },
         {
           "audience": "highschool",
           "plan": "weekdayDay",
           "amountYen": 1100,
-          "labelJa": "高校生 通日 平日"
+          "labelJa": "高校生 通日 平日",
+          "labelEn": "High school student, full day, weekdays"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 990,
-          "labelJa": "未就学児（5歳以上）・小・中学生（保護者同伴） 平日"
+          "labelJa": "未就学児（5歳以上）・小・中学生（保護者同伴） 平日",
+          "labelEn": "Preschoolers (age 5+), elementary and junior high school students (with a guardian), weekdays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13500,
-          "labelJa": "フリーパス 一般 1ヶ月"
+          "labelJa": "フリーパス 一般 1ヶ月",
+          "labelEn": "Unlimited pass, adult, 1 month"
         }
       ],
       "rentalShoesYen": 330,
@@ -1049,43 +1159,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "一般 通日 平日"
+          "labelJa": "一般 通日 平日",
+          "labelEn": "Adult, full day, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2090,
-          "labelJa": "一般 通日 土・日・祝"
+          "labelJa": "一般 通日 土・日・祝",
+          "labelEn": "Adult, full day, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1540,
-          "labelJa": "一般 閉店2時間前～閉店 平日"
+          "labelJa": "一般 閉店2時間前～閉店 平日",
+          "labelEn": "Adult, last 2 hours before closing, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1320,
-          "labelJa": "大学生 通日 平日"
+          "labelJa": "大学生 通日 平日",
+          "labelEn": "University student, full day, weekdays"
         },
         {
           "audience": "highschool",
           "plan": "weekdayDay",
           "amountYen": 1100,
-          "labelJa": "高校生 通日 平日"
+          "labelJa": "高校生 通日 平日",
+          "labelEn": "High school student, full day, weekdays"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 990,
-          "labelJa": "未就学児（5歳以上）・小・中学生（保護者同伴） 平日"
+          "labelJa": "未就学児（5歳以上）・小・中学生（保護者同伴） 平日",
+          "labelEn": "Preschoolers (age 5+), elementary and junior high school students (with a guardian), weekdays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13500,
-          "labelJa": "フリーパス 一般 1ヶ月"
+          "labelJa": "フリーパス 一般 1ヶ月",
+          "labelEn": "Unlimited pass, adult, 1 month"
         }
       ],
       "rentalShoesYen": 330,
@@ -1111,49 +1228,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2090,
-          "labelJa": "一般男性 平日 終日"
+          "labelJa": "一般男性 平日 終日",
+          "labelEn": "Adult men, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "morning",
           "amountYen": 1650,
-          "labelJa": "一般男性 平日 OPEN〜13:00"
+          "labelJa": "一般男性 平日 OPEN〜13:00",
+          "labelEn": "Adult men, weekdays, opening to 13:00"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2420,
-          "labelJa": "一般男性 土日祝 終日"
+          "labelJa": "一般男性 土日祝 終日",
+          "labelEn": "Adult men, Sat/Sun/holidays, all day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "女性・学生 平日 終日"
+          "labelJa": "女性・学生 平日 終日",
+          "labelEn": "Women & students, weekdays, all day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1870,
-          "labelJa": "女性・学生 土日祝 終日"
+          "labelJa": "女性・学生 土日祝 終日",
+          "labelEn": "Women & students, Sat/Sun/holidays, all day"
         },
         {
           "audience": "junior",
           "plan": "hours2",
           "amountYen": 1100,
-          "labelJa": "中学生以下 平日 2時間"
+          "labelJa": "中学生以下 平日 2時間",
+          "labelEn": "Junior high school and younger, weekdays, 2 hours"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1320,
-          "labelJa": "中学生以下 平日 終日"
+          "labelJa": "中学生以下 平日 終日",
+          "labelEn": "Junior high school and younger, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14300,
-          "labelJa": "一般男性 １ヵ月パス"
+          "labelJa": "一般男性 １ヵ月パス",
+          "labelEn": "Adult men, 1-month pass"
         }
       ],
       "rentalShoesYen": 330,
@@ -1182,49 +1307,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2090,
-          "labelJa": "一般 平日 終日"
+          "labelJa": "一般 平日 終日",
+          "labelEn": "Adult, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2420,
-          "labelJa": "一般 土日祝 終日"
+          "labelJa": "一般 土日祝 終日",
+          "labelEn": "Adult, Sat/Sun/holidays, all day"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1540,
-          "labelJa": "一般 平日 21:00〜CLOSE"
+          "labelJa": "一般 平日 21:00〜CLOSE",
+          "labelEn": "Adult, weekdays, 21:00 to closing"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "学生 平日 終日"
+          "labelJa": "学生 平日 終日",
+          "labelEn": "Student, weekdays, all day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1870,
-          "labelJa": "学生 土日祝 終日"
+          "labelJa": "学生 土日祝 終日",
+          "labelEn": "Student, Sat/Sun/holidays, all day"
         },
         {
           "audience": "junior",
           "plan": "hours2",
           "amountYen": 1100,
-          "labelJa": "中学生以下 平日 2時間"
+          "labelJa": "中学生以下 平日 2時間",
+          "labelEn": "Junior high school and younger, weekdays, 2 hours"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "中学生以下 平日 終日"
+          "labelJa": "中学生以下 平日 終日",
+          "labelEn": "Junior high school and younger, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14300,
-          "labelJa": "一般 １ヵ月パス"
+          "labelJa": "一般 １ヵ月パス",
+          "labelEn": "Adult, 1-month pass"
         }
       ],
       "rentalShoesYen": 330,
@@ -1254,49 +1387,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2420,
-          "labelJa": "一般 平日 終日"
+          "labelJa": "一般 平日 終日",
+          "labelEn": "Adult, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "morning",
           "amountYen": 2090,
-          "labelJa": "一般 平日 OPEN〜18:00"
+          "labelJa": "一般 平日 OPEN〜18:00",
+          "labelEn": "Adult, weekdays, opening to 18:00"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2420,
-          "labelJa": "一般 土日祝 終日"
+          "labelJa": "一般 土日祝 終日",
+          "labelEn": "Adult, Sat/Sun/holidays, all day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "学生 平日 終日"
+          "labelJa": "学生 平日 終日",
+          "labelEn": "Student, weekdays, all day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1870,
-          "labelJa": "学生 土日祝 終日"
+          "labelJa": "学生 土日祝 終日",
+          "labelEn": "Student, Sat/Sun/holidays, all day"
         },
         {
           "audience": "junior",
           "plan": "hours2",
           "amountYen": 1100,
-          "labelJa": "中学生以下 平日 2時間"
+          "labelJa": "中学生以下 平日 2時間",
+          "labelEn": "Junior high school and younger, weekdays, 2 hours"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "中学生以下 平日 終日"
+          "labelJa": "中学生以下 平日 終日",
+          "labelEn": "Junior high school and younger, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14300,
-          "labelJa": "一般 １ヵ月パス"
+          "labelJa": "一般 １ヵ月パス",
+          "labelEn": "Adult, 1-month pass"
         }
       ],
       "rentalShoesYen": 330,
@@ -1327,49 +1468,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2090,
-          "labelJa": "一般男性 平日 終日"
+          "labelJa": "一般男性 平日 終日",
+          "labelEn": "Adult men, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "morning",
           "amountYen": 1650,
-          "labelJa": "一般男性 平日 OPEN〜13:00"
+          "labelJa": "一般男性 平日 OPEN〜13:00",
+          "labelEn": "Adult men, weekdays, opening to 13:00"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2420,
-          "labelJa": "一般男性 土日祝 終日"
+          "labelJa": "一般男性 土日祝 終日",
+          "labelEn": "Adult men, Sat/Sun/holidays, all day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "女性・学生 平日 終日"
+          "labelJa": "女性・学生 平日 終日",
+          "labelEn": "Women & students, weekdays, all day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1870,
-          "labelJa": "女性・学生 土日祝 終日"
+          "labelJa": "女性・学生 土日祝 終日",
+          "labelEn": "Women & students, Sat/Sun/holidays, all day"
         },
         {
           "audience": "junior",
           "plan": "hours2",
           "amountYen": 1100,
-          "labelJa": "中学生以下 平日 2時間"
+          "labelJa": "中学生以下 平日 2時間",
+          "labelEn": "Junior high school and younger, weekdays, 2 hours"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1320,
-          "labelJa": "中学生以下 平日 終日"
+          "labelJa": "中学生以下 平日 終日",
+          "labelEn": "Junior high school and younger, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14300,
-          "labelJa": "一般男性 １ヵ月パス"
+          "labelJa": "一般男性 １ヵ月パス",
+          "labelEn": "Adult men, 1-month pass"
         }
       ],
       "rentalShoesYen": 330,
@@ -1398,49 +1547,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2420,
-          "labelJa": "一般 平日 終日"
+          "labelJa": "一般 平日 終日",
+          "labelEn": "Adult, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "morning",
           "amountYen": 2090,
-          "labelJa": "一般 平日 OPEN〜18:00"
+          "labelJa": "一般 平日 OPEN〜18:00",
+          "labelEn": "Adult, weekdays, opening to 18:00"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2420,
-          "labelJa": "一般 土日祝 終日"
+          "labelJa": "一般 土日祝 終日",
+          "labelEn": "Adult, Sat/Sun/holidays, all day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "学生 平日 終日"
+          "labelJa": "学生 平日 終日",
+          "labelEn": "Student, weekdays, all day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1870,
-          "labelJa": "学生 土日祝 終日"
+          "labelJa": "学生 土日祝 終日",
+          "labelEn": "Student, Sat/Sun/holidays, all day"
         },
         {
           "audience": "junior",
           "plan": "hours2",
           "amountYen": 1100,
-          "labelJa": "中学生以下 平日 2時間"
+          "labelJa": "中学生以下 平日 2時間",
+          "labelEn": "Junior high school and younger, weekdays, 2 hours"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "中学生以下 平日 終日"
+          "labelJa": "中学生以下 平日 終日",
+          "labelEn": "Junior high school and younger, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14300,
-          "labelJa": "一般 １ヵ月パス"
+          "labelJa": "一般 １ヵ月パス",
+          "labelEn": "Adult, 1-month pass"
         }
       ],
       "rentalShoesYen": 330,
@@ -1471,43 +1628,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2500,
-          "labelJa": "一般 ビジター 平日 終日"
+          "labelJa": "一般 ビジター 平日 終日",
+          "labelEn": "Adult visitor, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2800,
-          "labelJa": "一般 ビジター 土日祝日 終日"
+          "labelJa": "一般 ビジター 土日祝日 終日",
+          "labelEn": "Adult visitor, Sat/Sun/holidays, all day"
         },
         {
           "audience": "adult",
           "plan": "hours1",
           "amountYen": 1600,
-          "labelJa": "一般 ビジター 平日 1時間"
+          "labelJa": "一般 ビジター 平日 1時間",
+          "labelEn": "Adult visitor, weekdays, 1 hour"
         },
         {
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 2000,
-          "labelJa": "一般 ビジター 平日 2時間"
+          "labelJa": "一般 ビジター 平日 2時間",
+          "labelEn": "Adult visitor, weekdays, 2 hours"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 2100,
-          "labelJa": "学生 ビジター 平日 終日"
+          "labelJa": "学生 ビジター 平日 終日",
+          "labelEn": "Student visitor, weekdays, all day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 2400,
-          "labelJa": "学生 ビジター 土日祝日 終日"
+          "labelJa": "学生 ビジター 土日祝日 終日",
+          "labelEn": "Student visitor, Sat/Sun/holidays, all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14000,
-          "labelJa": "1ヵ月フリーパス 一般"
+          "labelJa": "1ヵ月フリーパス 一般",
+          "labelEn": "1-month unlimited pass, adult"
         }
       ],
       "rentalShoesYen": 300,
@@ -1535,49 +1699,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2000,
-          "labelJa": "平日 一般終日"
+          "labelJa": "平日 一般終日",
+          "labelEn": "Weekdays, adult, all day"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1600,
-          "labelJa": "平日（18：00～22：00）一般のみ"
+          "labelJa": "平日（18：00～22：00）一般のみ",
+          "labelEn": "Weekdays (18:00-22:00), adults only"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "土日祝 一般"
+          "labelJa": "土日祝 一般",
+          "labelEn": "Sat/Sun/holidays, adult"
         },
         {
           "audience": "highschool",
           "plan": "weekdayDay",
           "amountYen": 1300,
-          "labelJa": "平日 高校・大学生"
+          "labelJa": "平日 高校・大学生",
+          "labelEn": "Weekdays, high school & university students"
         },
         {
           "audience": "highschool",
           "plan": "weekendDay",
           "amountYen": 1600,
-          "labelJa": "土日祝 高校・大学生"
+          "labelJa": "土日祝 高校・大学生",
+          "labelEn": "Sat/Sun/holidays, high school & university students"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1000,
-          "labelJa": "平日 小中学生"
+          "labelJa": "平日 小中学生",
+          "labelEn": "Weekdays, elementary & junior high school students"
         },
         {
           "audience": "junior",
           "plan": "weekendDay",
           "amountYen": 1200,
-          "labelJa": "土日祝 小中学生"
+          "labelJa": "土日祝 小中学生",
+          "labelEn": "Sat/Sun/holidays, elementary & junior high school students"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 12000,
-          "labelJa": "月間パス 一般（30日間登り放題）"
+          "labelJa": "月間パス 一般（30日間登り放題）",
+          "labelEn": "Monthly pass, adult (unlimited climbing for 30 days)"
         }
       ],
       "rentalShoesYen": 300,
@@ -1606,43 +1778,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2420,
-          "labelJa": "一般 平日 通日"
+          "labelJa": "一般 平日 通日",
+          "labelEn": "Adult, weekdays, full day"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1870,
-          "labelJa": "一般 平日 夜間(19:00~)"
+          "labelJa": "一般 平日 夜間(19:00~)",
+          "labelEn": "Adult, weekdays, night (from 19:00)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2530,
-          "labelJa": "一般 土日祝 通日"
+          "labelJa": "一般 土日祝 通日",
+          "labelEn": "Adult, Sat/Sun/holidays, full day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1980,
-          "labelJa": "学生(小中高大学生) 平日 通日"
+          "labelJa": "学生(小中高大学生) 平日 通日",
+          "labelEn": "Students (elementary to university), weekdays, full day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1980,
-          "labelJa": "学生(小中高大学生) 土日祝 通日"
+          "labelJa": "学生(小中高大学生) 土日祝 通日",
+          "labelEn": "Students (elementary to university), Sat/Sun/holidays, full day"
         },
         {
           "audience": "student",
           "plan": "evening",
           "amountYen": 1760,
-          "labelJa": "学生(小中高大学生) 平日 夜間(19:00~)"
+          "labelJa": "学生(小中高大学生) 平日 夜間(19:00~)",
+          "labelEn": "Students (elementary to university), weekdays, night (from 19:00)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 16170,
-          "labelJa": "月パス（月7回分）"
+          "labelJa": "月パス（月7回分）",
+          "labelEn": "Monthly pass (priced at 7 visits)"
         }
       ],
       "rentalShoesYen": 330,
@@ -1664,25 +1843,29 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 2420,
-          "labelJa": "一般 1日利用"
+          "labelJa": "一般 1日利用",
+          "labelEn": "Adult, 1-day use"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 2090,
-          "labelJa": "大学生 /55歳以上 1日利用"
+          "labelJa": "大学生 /55歳以上 1日利用",
+          "labelEn": "University students / age 55+, 1-day use"
         },
         {
           "audience": "highschool",
           "plan": "day",
           "amountYen": 1870,
-          "labelJa": "高校生以下 1日利用"
+          "labelJa": "高校生以下 1日利用",
+          "labelEn": "High school age and under, 1-day use"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14300,
-          "labelJa": "一般 1ヶ月パス"
+          "labelJa": "一般 1ヶ月パス",
+          "labelEn": "Adult, 1-month pass"
         }
       ],
       "rentalShoesYen": 330,
@@ -1713,7 +1896,8 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 1980,
-          "labelJa": "利用料 一般通日利用"
+          "labelJa": "利用料 一般通日利用",
+          "labelEn": "Entry fee, adult, full day"
         }
       ],
       "firstTimePack": {
@@ -1744,31 +1928,36 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1800,
-          "labelJa": "一般 平日(~4h)"
+          "labelJa": "一般 平日(~4h)",
+          "labelEn": "Adult, weekdays (up to 4h)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "一般 平日通日/土日祝"
+          "labelJa": "一般 平日通日/土日祝",
+          "labelEn": "Adult, weekdays full day / Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1500,
-          "labelJa": "大学生/50歳以上 平日(~4h)"
+          "labelJa": "大学生/50歳以上 平日(~4h)",
+          "labelEn": "University students / age 50+, weekdays (up to 4h)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1800,
-          "labelJa": "大学生/50歳以上 平日通日/土日祝"
+          "labelJa": "大学生/50歳以上 平日通日/土日祝",
+          "labelEn": "University students / age 50+, weekdays full day / Sat/Sun/holidays"
         },
         {
           "audience": "junior",
           "plan": "day",
           "amountYen": 1200,
-          "labelJa": "小中高以下 Under 18"
+          "labelJa": "小中高以下 Under 18",
+          "labelEn": "High school age and under (under 18)"
         }
       ],
       "rentalShoesYen": 300,
@@ -1796,43 +1985,50 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 2200,
-          "labelJa": "一般 1日"
+          "labelJa": "一般 1日",
+          "labelEn": "Adult, 1 day"
         },
         {
           "audience": "adult",
           "plan": "hours1",
           "amountYen": 1320,
-          "labelJa": "一般 1時間"
+          "labelJa": "一般 1時間",
+          "labelEn": "Adult, 1 hour"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1540,
-          "labelJa": "昼割（平日10:00～18:00）一般"
+          "labelJa": "昼割（平日10:00～18:00）一般",
+          "labelEn": "Daytime discount (weekdays 10:00-18:00), adult"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1540,
-          "labelJa": "夜割（平日21:00以降、土日祝19:00以降）一般"
+          "labelJa": "夜割（平日21:00以降、土日祝19:00以降）一般",
+          "labelEn": "Night discount (weekdays from 21:00, Sat/Sun/holidays from 19:00), adult"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1650,
-          "labelJa": "学生・シニア 1日"
+          "labelJa": "学生・シニア 1日",
+          "labelEn": "Students & seniors, 1 day"
         },
         {
           "audience": "junior",
           "plan": "day",
           "amountYen": 1320,
-          "labelJa": "小・中学生 1日"
+          "labelJa": "小・中学生 1日",
+          "labelEn": "Elementary & junior high school students, 1 day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13200,
-          "labelJa": "フリーパス30 一般 通常価格"
+          "labelJa": "フリーパス30 一般 通常価格",
+          "labelEn": "Unlimited pass 30, adult, regular price"
         }
       ],
       "rentalShoesYen": 330,
@@ -1867,49 +2063,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2310,
-          "labelJa": "平日 一般 1日"
+          "labelJa": "平日 一般 1日",
+          "labelEn": "Weekdays, adult, 1 day"
         },
         {
           "audience": "adult",
           "plan": "morning",
           "amountYen": 1760,
-          "labelJa": "平日 一般 昼（12:00〜18:30）"
+          "labelJa": "平日 一般 昼（12:00〜18:30）",
+          "labelEn": "Weekdays, adult, daytime (12:00-18:30)"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1980,
-          "labelJa": "平日 一般 夜（18:00〜23:00）"
+          "labelJa": "平日 一般 夜（18:00〜23:00）",
+          "labelEn": "Weekdays, adult, night (18:00-23:00)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2530,
-          "labelJa": "土日祝 一般 1日"
+          "labelJa": "土日祝 一般 1日",
+          "labelEn": "Sat/Sun/holidays, adult, 1 day"
         },
         {
           "audience": "adult",
           "plan": "hours3",
           "amountYen": 2310,
-          "labelJa": "土日祝 一般 3時間"
+          "labelJa": "土日祝 一般 3時間",
+          "labelEn": "Sat/Sun/holidays, adult, 3 hours"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1760,
-          "labelJa": "平日 学生 1日"
+          "labelJa": "平日 学生 1日",
+          "labelEn": "Weekdays, student, 1 day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "土日祝 学生 1日"
+          "labelJa": "土日祝 学生 1日",
+          "labelEn": "Sat/Sun/holidays, student, 1 day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13860,
-          "labelJa": "月間パス・一般"
+          "labelJa": "月間パス・一般",
+          "labelEn": "Monthly pass, adult"
         }
       ],
       "rentalShoesYen": 330,
@@ -1940,43 +2144,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2420,
-          "labelJa": "一般 平日・通日"
+          "labelJa": "一般 平日・通日",
+          "labelEn": "Adult, weekdays, full day"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2200,
-          "labelJa": "一般 平日・昼間（オープン～18:30）"
+          "labelJa": "一般 平日・昼間（オープン～18:30）",
+          "labelEn": "Adult, weekdays, daytime (opening to 18:30)"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 2200,
-          "labelJa": "一般 平日・夜間1（18:00～）"
+          "labelJa": "一般 平日・夜間1（18:00～）",
+          "labelEn": "Adult, weekdays, evening 1 (from 18:00)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2420,
-          "labelJa": "一般 土日祝祭日・通日"
+          "labelJa": "一般 土日祝祭日・通日",
+          "labelEn": "Adult, Sat/Sun/holidays, full day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "学生&高校生以下 平日・通日"
+          "labelJa": "学生&高校生以下 平日・通日",
+          "labelEn": "Students & high school age and under, weekdays, full day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1320,
-          "labelJa": "学生&高校生以下 平日・昼間（オープン～18:30）"
+          "labelJa": "学生&高校生以下 平日・昼間（オープン～18:30）",
+          "labelEn": "Students & high school age and under, weekdays, daytime (opening to 18:30)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14960,
-          "labelJa": "月会員(一店舗のみ) 一般"
+          "labelJa": "月会員(一店舗のみ) 一般",
+          "labelEn": "Monthly membership (one gym only), adult"
         }
       ],
       "rentalShoesYen": 220,
@@ -2004,49 +2215,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2420,
-          "labelJa": "一般 平日・通日"
+          "labelJa": "一般 平日・通日",
+          "labelEn": "Adult, weekdays, full day"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2200,
-          "labelJa": "一般 平日・昼間（オープン～18:30）"
+          "labelJa": "一般 平日・昼間（オープン～18:30）",
+          "labelEn": "Adult, weekdays, daytime (opening to 18:30)"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 2200,
-          "labelJa": "一般 平日・夜間1（18:00～）"
+          "labelJa": "一般 平日・夜間1（18:00～）",
+          "labelEn": "Adult, weekdays, evening 1 (from 18:00)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2420,
-          "labelJa": "一般 土日祝祭日・通日"
+          "labelJa": "一般 土日祝祭日・通日",
+          "labelEn": "Adult, Sat/Sun/holidays, full day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "学生&高校生以下 平日・通日"
+          "labelJa": "学生&高校生以下 平日・通日",
+          "labelEn": "Students & high school age and under, weekdays, full day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1320,
-          "labelJa": "学生&高校生以下 平日・昼間（オープン～18:30）"
+          "labelJa": "学生&高校生以下 平日・昼間（オープン～18:30）",
+          "labelEn": "Students & high school age and under, weekdays, daytime (opening to 18:30)"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1100,
-          "labelJa": "大学生&高校生以下 学生DAY（毎週金曜、祝祭日除く）"
+          "labelJa": "大学生&高校生以下 学生DAY（毎週金曜、祝祭日除く）",
+          "labelEn": "University & high school age and under, Student Day (Fridays, except holidays)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14960,
-          "labelJa": "月会員(一店舗のみ) 一般"
+          "labelJa": "月会員(一店舗のみ) 一般",
+          "labelEn": "Monthly membership (one gym only), adult"
         }
       ],
       "rentalShoesYen": 330,
@@ -2076,49 +2295,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2420,
-          "labelJa": "一般 平日 終日"
+          "labelJa": "一般 平日 終日",
+          "labelEn": "Adult, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "morning",
           "amountYen": 2090,
-          "labelJa": "一般 平日 OPEN〜18:00"
+          "labelJa": "一般 平日 OPEN〜18:00",
+          "labelEn": "Adult, weekdays, opening to 18:00"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2420,
-          "labelJa": "一般 土日祝 終日"
+          "labelJa": "一般 土日祝 終日",
+          "labelEn": "Adult, Sat/Sun/holidays, all day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "学生 平日 終日"
+          "labelJa": "学生 平日 終日",
+          "labelEn": "Student, weekdays, all day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1870,
-          "labelJa": "学生 土日祝 終日"
+          "labelJa": "学生 土日祝 終日",
+          "labelEn": "Student, Sat/Sun/holidays, all day"
         },
         {
           "audience": "junior",
           "plan": "hours2",
           "amountYen": 1100,
-          "labelJa": "中学生以下 平日 2時間"
+          "labelJa": "中学生以下 平日 2時間",
+          "labelEn": "Junior high school and younger, weekdays, 2 hours"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "中学生以下 平日 終日"
+          "labelJa": "中学生以下 平日 終日",
+          "labelEn": "Junior high school and younger, weekdays, all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14300,
-          "labelJa": "一般 １ヵ月パス"
+          "labelJa": "一般 １ヵ月パス",
+          "labelEn": "Adult, 1-month pass"
         }
       ],
       "rentalShoesYen": 330,
@@ -2147,43 +2374,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1890,
-          "labelJa": "男性 1日利用料 平日"
+          "labelJa": "男性 1日利用料 平日",
+          "labelEn": "Men, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1490,
-          "labelJa": "女性 1日利用料 平日"
+          "labelJa": "女性 1日利用料 平日",
+          "labelEn": "Women, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2190,
-          "labelJa": "男性 1日利用料 土日祝日"
+          "labelJa": "男性 1日利用料 土日祝日",
+          "labelEn": "Men, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 1690,
-          "labelJa": "女性 1日利用料 土日祝日"
+          "labelJa": "女性 1日利用料 土日祝日",
+          "labelEn": "Women, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1390,
-          "labelJa": "学生 1日利用料 平日"
+          "labelJa": "学生 1日利用料 平日",
+          "labelEn": "Student, 1-day fee, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1590,
-          "labelJa": "学生 1日利用料 土日祝日"
+          "labelJa": "学生 1日利用料 土日祝日",
+          "labelEn": "Student, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 6980,
-          "labelJa": "のぼスク［カード払い］男性"
+          "labelJa": "のぼスク［カード払い］男性",
+          "labelEn": "Nobosuku monthly subscription (card payment), men"
         }
       ],
       "rentalShoesYen": 300,
@@ -2205,43 +2439,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1890,
-          "labelJa": "男性 1日利用料 平日"
+          "labelJa": "男性 1日利用料 平日",
+          "labelEn": "Men, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1490,
-          "labelJa": "女性 1日利用料 平日"
+          "labelJa": "女性 1日利用料 平日",
+          "labelEn": "Women, 1-day fee, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2190,
-          "labelJa": "男性 1日利用料 土日祝日"
+          "labelJa": "男性 1日利用料 土日祝日",
+          "labelEn": "Men, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 1690,
-          "labelJa": "女性 1日利用料 土日祝日"
+          "labelJa": "女性 1日利用料 土日祝日",
+          "labelEn": "Women, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1390,
-          "labelJa": "学生 1日利用料 平日"
+          "labelJa": "学生 1日利用料 平日",
+          "labelEn": "Student, 1-day fee, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1590,
-          "labelJa": "学生 1日利用料 土日祝日"
+          "labelJa": "学生 1日利用料 土日祝日",
+          "labelEn": "Student, 1-day fee, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 6980,
-          "labelJa": "のぼスク［カード払い］男性"
+          "labelJa": "のぼスク［カード払い］男性",
+          "labelEn": "Nobosuku monthly subscription (card payment), men"
         }
       ],
       "rentalShoesYen": 300,
@@ -2265,43 +2506,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2000,
-          "labelJa": "大人 1日料金【単日利用】 平日"
+          "labelJa": "大人 1日料金【単日利用】 平日",
+          "labelEn": "Adult, 1-day rate (single visit), weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "大人 1日料金【単日利用】 休日"
+          "labelJa": "大人 1日料金【単日利用】 休日",
+          "labelEn": "Adult, 1-day rate (single visit), weekends/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1500,
-          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）"
+          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）",
+          "labelEn": "Student, 1-day rate (single visit), weekdays (university, vocational, high and junior high school students)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1700,
-          "labelJa": "学生 1日料金【単日利用】 休日"
+          "labelJa": "学生 1日料金【単日利用】 休日",
+          "labelEn": "Student, 1-day rate (single visit), weekends/holidays"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1200,
-          "labelJa": "小学生 1日料金 平日"
+          "labelJa": "小学生 1日料金 平日",
+          "labelEn": "Elementary school student, 1-day rate, weekdays"
         },
         {
           "audience": "junior",
           "plan": "weekendDay",
           "amountYen": 1400,
-          "labelJa": "小学生 1日料金 休日"
+          "labelJa": "小学生 1日料金 休日",
+          "labelEn": "Elementary school student, 1-day rate, weekends/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 9900,
-          "labelJa": "メンバーシップ【月額利用】 大人 船橋店のみ"
+          "labelJa": "メンバーシップ【月額利用】 大人 船橋店のみ",
+          "labelEn": "Monthly membership, adult, Funabashi only"
         }
       ],
       "rentalShoesYen": 300,
@@ -2326,43 +2574,50 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2000,
-          "labelJa": "大人 1日料金【単日利用】 平日"
+          "labelJa": "大人 1日料金【単日利用】 平日",
+          "labelEn": "Adult, 1-day rate (single visit), weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "大人 1日料金【単日利用】 休日"
+          "labelJa": "大人 1日料金【単日利用】 休日",
+          "labelEn": "Adult, 1-day rate (single visit), weekends/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1500,
-          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）"
+          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）",
+          "labelEn": "Student, 1-day rate (single visit), weekdays (university, vocational, high and junior high school students)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1700,
-          "labelJa": "学生 1日料金【単日利用】 休日"
+          "labelJa": "学生 1日料金【単日利用】 休日",
+          "labelEn": "Student, 1-day rate (single visit), weekends/holidays"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1200,
-          "labelJa": "小学生以下 1日料金 平日"
+          "labelJa": "小学生以下 1日料金 平日",
+          "labelEn": "Elementary school and younger, 1-day rate, weekdays"
         },
         {
           "audience": "junior",
           "plan": "weekendDay",
           "amountYen": 1400,
-          "labelJa": "小学生以下 1日料金 休日"
+          "labelJa": "小学生以下 1日料金 休日",
+          "labelEn": "Elementary school and younger, 1-day rate, weekends/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 9900,
-          "labelJa": "メンバーシップ【月額利用】 大人 印西店のみ"
+          "labelJa": "メンバーシップ【月額利用】 大人 印西店のみ",
+          "labelEn": "Monthly membership, adult, Inzai only"
         }
       ],
       "rentalShoesYen": 300,
@@ -2387,37 +2642,43 @@
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 1870,
-          "labelJa": "平日 一般 2時間"
+          "labelJa": "平日 一般 2時間",
+          "labelEn": "Weekdays, adult, 2 hours"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2090,
-          "labelJa": "平日 一般 終日"
+          "labelJa": "平日 一般 終日",
+          "labelEn": "Weekdays, adult, all day"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2310,
-          "labelJa": "土日祝日 一般 終日"
+          "labelJa": "土日祝日 一般 終日",
+          "labelEn": "Sat/Sun/holidays, adult, all day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "平日 学生・キッズ 終日"
+          "labelJa": "平日 学生・キッズ 終日",
+          "labelEn": "Weekdays, students & kids, all day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1760,
-          "labelJa": "土日祝日 学生・キッズ 終日"
+          "labelJa": "土日祝日 学生・キッズ 終日",
+          "labelEn": "Sat/Sun/holidays, students & kids, all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13200,
-          "labelJa": "全日月パス 一般 1ヶ月目"
+          "labelJa": "全日月パス 一般 1ヶ月目",
+          "labelEn": "Monthly pass valid every day, adult, 1st month"
         }
       ],
       "rentalShoesYen": 330,
@@ -2451,43 +2712,50 @@
           "audience": "adult",
           "plan": "hours1",
           "amountYen": 1540,
-          "labelJa": "一般 1時間体験パック"
+          "labelJa": "一般 1時間体験パック",
+          "labelEn": "Adult, 1-hour trial pack"
         },
         {
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 1870,
-          "labelJa": "一般 2時間（平日）"
+          "labelJa": "一般 2時間（平日）",
+          "labelEn": "Adult, 2 hours (weekdays)"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2090,
-          "labelJa": "一般 終日（平日）"
+          "labelJa": "一般 終日（平日）",
+          "labelEn": "Adult, all day (weekdays)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "一般 終日（土日祝）"
+          "labelJa": "一般 終日（土日祝）",
+          "labelEn": "Adult, all day (Sat/Sun/holidays)"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1760,
-          "labelJa": "学生・キッズ 終日（平日）"
+          "labelJa": "学生・キッズ 終日（平日）",
+          "labelEn": "Students & kids, all day (weekdays)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1870,
-          "labelJa": "学生・キッズ 終日（土日祝）"
+          "labelJa": "学生・キッズ 終日（土日祝）",
+          "labelEn": "Students & kids, all day (Sat/Sun/holidays)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 12100,
-          "labelJa": "1ヶ月通い放題パス hakomono登録なし 男性"
+          "labelJa": "1ヶ月通い放題パス hakomono登録なし 男性",
+          "labelEn": "1-month unlimited pass, without hakomono registration, men"
         }
       ],
       "rentalShoesYen": 330,
@@ -2520,43 +2788,50 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 2200,
-          "labelJa": "大人全日"
+          "labelJa": "大人全日",
+          "labelEn": "Adult, all day"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1900,
-          "labelJa": "大人夜間（19時以降のご来店）"
+          "labelJa": "大人夜間（19時以降のご来店）",
+          "labelEn": "Adult, night (arrival from 19:00)"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1700,
-          "labelJa": "学生全日"
+          "labelJa": "学生全日",
+          "labelEn": "Student, all day"
         },
         {
           "audience": "student",
           "plan": "evening",
           "amountYen": 1400,
-          "labelJa": "学生夜間"
+          "labelJa": "学生夜間",
+          "labelEn": "Student, night"
         },
         {
           "audience": "adult",
           "plan": "hours3",
           "amountYen": 1650,
-          "labelJa": "早割（平日15:00〜18:00 3時間限定）"
+          "labelJa": "早割（平日15:00〜18:00 3時間限定）",
+          "labelEn": "Early discount (weekdays 15:00-18:00, 3 hours max)"
         },
         {
           "audience": "adult",
           "plan": "hours1",
           "amountYen": 1000,
-          "labelJa": "1時間利用（入店から退店まで70分）平日18:00〜"
+          "labelJa": "1時間利用（入店から退店まで70分）平日18:00〜",
+          "labelEn": "1-hour use (70 minutes from entry to exit), weekdays from 18:00"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 15000,
-          "labelJa": "1ヶ月会員"
+          "labelJa": "1ヶ月会員",
+          "labelEn": "1-month membership"
         }
       ],
       "rentalShoesYen": 330,
@@ -2590,25 +2865,29 @@
           "audience": "adult",
           "plan": "hours1",
           "amountYen": 1540,
-          "labelJa": "1時間利用"
+          "labelJa": "1時間利用",
+          "labelEn": "1-hour use"
         },
         {
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 1870,
-          "labelJa": "2時間利用"
+          "labelJa": "2時間利用",
+          "labelEn": "2-hour use"
         },
         {
           "audience": "adult",
           "plan": "day",
           "amountYen": 2200,
-          "labelJa": "1日利用"
+          "labelJa": "1日利用",
+          "labelEn": "1-day use"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 12320,
-          "labelJa": "一般月パス"
+          "labelJa": "一般月パス",
+          "labelEn": "Adult monthly pass"
         }
       ],
       "rentalShoesYen": 220,
@@ -2638,37 +2917,43 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "一般 通日 平日"
+          "labelJa": "一般 通日 平日",
+          "labelEn": "Adult, full day, weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "一般 通日 土日祝"
+          "labelJa": "一般 通日 土日祝",
+          "labelEn": "Adult, full day, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1540,
-          "labelJa": "一般 ラスト90分 平日"
+          "labelJa": "一般 ラスト90分 平日",
+          "labelEn": "Adult, last 90 minutes, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1540,
-          "labelJa": "学生・子供 平日"
+          "labelJa": "学生・子供 平日",
+          "labelEn": "Students & children, weekdays"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1870,
-          "labelJa": "学生・子供 土日祝"
+          "labelJa": "学生・子供 土日祝",
+          "labelEn": "Students & children, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 12650,
-          "labelJa": "1ヶ月パス（一般）月パス"
+          "labelJa": "1ヶ月パス（一般）月パス",
+          "labelEn": "1-month pass (adult)"
         }
       ],
       "rentalShoesYen": 330,
@@ -2694,43 +2979,50 @@
           "audience": "adult",
           "plan": "morning",
           "amountYen": 1870,
-          "labelJa": "施設利用料 平日 7~12時 一般（事前決済）"
+          "labelJa": "施設利用料 平日 7~12時 一般（事前決済）",
+          "labelEn": "Facility fee, weekdays 7:00-12:00, adult (prepaid)"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1760,
-          "labelJa": "施設利用料 平日 12~17時 一般（事前決済）"
+          "labelJa": "施設利用料 平日 12~17時 一般（事前決済）",
+          "labelEn": "Facility fee, weekdays 12:00-17:00, adult (prepaid)"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1980,
-          "labelJa": "施設利用料 平日 17~23時 一般（事前決済）"
+          "labelJa": "施設利用料 平日 17~23時 一般（事前決済）",
+          "labelEn": "Facility fee, weekdays 17:00-23:00, adult (prepaid)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "施設利用料 土日祝 12~17時 一般（事前決済）"
+          "labelJa": "施設利用料 土日祝 12~17時 一般（事前決済）",
+          "labelEn": "Facility fee, Sat/Sun/holidays 12:00-17:00, adult (prepaid)"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1760,
-          "labelJa": "施設利用料 平日 12~17時 学生（大学生・専門学生）"
+          "labelJa": "施設利用料 平日 12~17時 学生（大学生・専門学生）",
+          "labelEn": "Facility fee, weekdays 12:00-17:00, students (university and vocational school)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1980,
-          "labelJa": "施設利用料 土日祝 12~17時 学生（大学生・専門学生）"
+          "labelJa": "施設利用料 土日祝 12~17時 学生（大学生・専門学生）",
+          "labelEn": "Facility fee, Sat/Sun/holidays 12:00-17:00, students (university and vocational school)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13200,
-          "labelJa": "全店共通フリーパス サブスク 一般 7~23時"
+          "labelJa": "全店共通フリーパス サブスク 一般 7~23時",
+          "labelEn": "Unlimited pass for all gyms, subscription, adult, 7:00-23:00"
         }
       ],
       "rentalShoesYen": 440,
@@ -2760,43 +3052,50 @@
           "audience": "adult",
           "plan": "morning",
           "amountYen": 1870,
-          "labelJa": "施設利用料 平日 10~12時 一般（事前決済）"
+          "labelJa": "施設利用料 平日 10~12時 一般（事前決済）",
+          "labelEn": "Facility fee, weekdays 10:00-12:00, adult (prepaid)"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1760,
-          "labelJa": "施設利用料 平日 12~17時 一般（事前決済）"
+          "labelJa": "施設利用料 平日 12~17時 一般（事前決済）",
+          "labelEn": "Facility fee, weekdays 12:00-17:00, adult (prepaid)"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1980,
-          "labelJa": "施設利用料 平日 17~23時 一般（事前決済）"
+          "labelJa": "施設利用料 平日 17~23時 一般（事前決済）",
+          "labelEn": "Facility fee, weekdays 17:00-23:00, adult (prepaid)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "施設利用料 土日祝 12~17時 一般（事前決済）"
+          "labelJa": "施設利用料 土日祝 12~17時 一般（事前決済）",
+          "labelEn": "Facility fee, Sat/Sun/holidays 12:00-17:00, adult (prepaid)"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1760,
-          "labelJa": "施設利用料 平日 12~17時 学生（大学生・専門学生）"
+          "labelJa": "施設利用料 平日 12~17時 学生（大学生・専門学生）",
+          "labelEn": "Facility fee, weekdays 12:00-17:00, students (university and vocational school)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1980,
-          "labelJa": "施設利用料 土日祝 12~17時 学生（大学生・専門学生）"
+          "labelJa": "施設利用料 土日祝 12~17時 学生（大学生・専門学生）",
+          "labelEn": "Facility fee, Sat/Sun/holidays 12:00-17:00, students (university and vocational school)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13200,
-          "labelJa": "全店共通フリーパス サブスク 一般 10~23時"
+          "labelJa": "全店共通フリーパス サブスク 一般 10~23時",
+          "labelEn": "Unlimited pass for all gyms, subscription, adult, 10:00-23:00"
         }
       ],
       "rentalShoesYen": 440,
@@ -2828,49 +3127,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1870,
-          "labelJa": "一般 平日 一日利用"
+          "labelJa": "一般 平日 一日利用",
+          "labelEn": "Adult, weekdays, day use"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1540,
-          "labelJa": "一般 平日 夜間(21:00-23:30)"
+          "labelJa": "一般 平日 夜間(21:00-23:30)",
+          "labelEn": "Adult, weekdays, night (21:00-23:30)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "一般 土日祝 一日利用"
+          "labelJa": "一般 土日祝 一日利用",
+          "labelEn": "Adult, Sat/Sun/holidays, day use"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1650,
-          "labelJa": "一般 土日祝 夜間(18:00-21:00)"
+          "labelJa": "一般 土日祝 夜間(18:00-21:00)",
+          "labelEn": "Adult, Sat/Sun/holidays, night (18:00-21:00)"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1430,
-          "labelJa": "学生 平日 一日利用"
+          "labelJa": "学生 平日 一日利用",
+          "labelEn": "Student, weekdays, day use"
         },
         {
           "audience": "highschool",
           "plan": "weekdayDay",
           "amountYen": 1210,
-          "labelJa": "高校生以下 平日 一日利用"
+          "labelJa": "高校生以下 平日 一日利用",
+          "labelEn": "High school age and under, weekdays, day use"
         },
         {
           "audience": "highschool",
           "plan": "weekendDay",
           "amountYen": 1430,
-          "labelJa": "高校生以下 土日祝 一日利用"
+          "labelJa": "高校生以下 土日祝 一日利用",
+          "labelEn": "High school age and under, Sat/Sun/holidays, day use"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14300,
-          "labelJa": "1ヶ月 PASS（全店舗で利用可）一般"
+          "labelJa": "1ヶ月 PASS（全店舗で利用可）一般",
+          "labelEn": "1-month pass (valid at all gyms), adult"
         }
       ],
       "rentalShoesYen": 330,
@@ -2897,37 +3204,43 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 1840,
-          "labelJa": "一般 1日料金"
+          "labelJa": "一般 1日料金",
+          "labelEn": "Adult, 1-day rate"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1520,
-          "labelJa": "一般 13:00∼18:00(平日）"
+          "labelJa": "一般 13:00∼18:00(平日）",
+          "labelEn": "Adult, 13:00-18:00 (weekdays)"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1630,
-          "labelJa": "一般 18:00∼23:00(平日）"
+          "labelJa": "一般 18:00∼23:00(平日）",
+          "labelEn": "Adult, 18:00-23:00 (weekdays)"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1370,
-          "labelJa": "学生 1日料金"
+          "labelJa": "学生 1日料金",
+          "labelEn": "Student, 1-day rate"
         },
         {
           "audience": "student",
           "plan": "hours2",
           "amountYen": 970,
-          "labelJa": "学生 2時間料金"
+          "labelJa": "学生 2時間料金",
+          "labelEn": "Student, 2-hour rate"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13260,
-          "labelJa": "マンスリーパス メンズ 新規"
+          "labelJa": "マンスリーパス メンズ 新規",
+          "labelEn": "Monthly pass, men, new"
         }
       ],
       "rentalShoesYen": 330,
@@ -2959,49 +3272,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 1800,
-          "labelJa": "平日（13:00～22:30）4時間 一般"
+          "labelJa": "平日（13:00～22:30）4時間 一般",
+          "labelEn": "Weekdays (13:00-22:30), 4 hours, adult"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1500,
-          "labelJa": "平日 4時間 学生"
+          "labelJa": "平日 4時間 学生",
+          "labelEn": "Weekdays, 4 hours, student"
         },
         {
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 1200,
-          "labelJa": "平日 2時間（一般も学生も同一料金）"
+          "labelJa": "平日 2時間（一般も学生も同一料金）",
+          "labelEn": "Weekdays, 2 hours (same price for adults and students)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2000,
-          "labelJa": "土日祝（9:00～20:00）4時間 一般"
+          "labelJa": "土日祝（9:00～20:00）4時間 一般",
+          "labelEn": "Sat/Sun/holidays (9:00-20:00), 4 hours, adult"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1700,
-          "labelJa": "土日祝 4時間 学生"
+          "labelJa": "土日祝 4時間 学生",
+          "labelEn": "Sat/Sun/holidays, 4 hours, student"
         },
         {
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 1500,
-          "labelJa": "土日祝 2時間（一般も学生も同一料金）"
+          "labelJa": "土日祝 2時間（一般も学生も同一料金）",
+          "labelEn": "Sat/Sun/holidays, 2 hours (same price for adults and students)"
         },
         {
           "audience": "kids",
           "plan": "hours1",
           "amountYen": 800,
-          "labelJa": "平日 キッズ（小学生以下）1時間"
+          "labelJa": "平日 キッズ（小学生以下）1時間",
+          "labelEn": "Weekdays, kids (elementary school and younger), 1 hour"
         },
         {
           "audience": "kids",
           "plan": "hours1",
           "amountYen": 900,
-          "labelJa": "土日祝 キッズ（小学生以下）1時間"
+          "labelJa": "土日祝 キッズ（小学生以下）1時間",
+          "labelEn": "Sat/Sun/holidays, kids (elementary school and younger), 1 hour"
         }
       ],
       "rentalShoesYen": 300,
@@ -3028,19 +3349,22 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 2310,
-          "labelJa": "一般 終日"
+          "labelJa": "一般 終日",
+          "labelEn": "Adult, all day"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 2090,
-          "labelJa": "学生・キッズ 終日"
+          "labelJa": "学生・キッズ 終日",
+          "labelEn": "Students & kids, all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13200,
-          "labelJa": "パス料金 一般 1ヶ月目"
+          "labelJa": "パス料金 一般 1ヶ月目",
+          "labelEn": "Pass, adult, 1st month"
         }
       ],
       "rentalShoesYen": 330,
@@ -3074,49 +3398,57 @@
           "audience": "adult",
           "plan": "hours1",
           "amountYen": 1210,
-          "labelJa": "平日 一般 1時間"
+          "labelJa": "平日 一般 1時間",
+          "labelEn": "Weekdays, adult, 1 hour"
         },
         {
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 1870,
-          "labelJa": "平日 一般 2時間"
+          "labelJa": "平日 一般 2時間",
+          "labelEn": "Weekdays, adult, 2 hours"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2090,
-          "labelJa": "平日 一般 1日"
+          "labelJa": "平日 一般 1日",
+          "labelEn": "Weekdays, adult, 1 day"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2310,
-          "labelJa": "土日祝日 一般 1日"
+          "labelJa": "土日祝日 一般 1日",
+          "labelEn": "Sat/Sun/holidays, adult, 1 day"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1430,
-          "labelJa": "平日 学生 1日"
+          "labelJa": "平日 学生 1日",
+          "labelEn": "Weekdays, student, 1 day"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1760,
-          "labelJa": "土日祝日 学生 1日"
+          "labelJa": "土日祝日 学生 1日",
+          "labelEn": "Sat/Sun/holidays, student, 1 day"
         },
         {
           "audience": "kids",
           "plan": "weekdayDay",
           "amountYen": 1430,
-          "labelJa": "平日 小学生以下 1日"
+          "labelJa": "平日 小学生以下 1日",
+          "labelEn": "Weekdays, elementary school and younger, 1 day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 12100,
-          "labelJa": "全日パス 1ヶ月目（一般）"
+          "labelJa": "全日パス 1ヶ月目（一般）",
+          "labelEn": "Pass valid every day, 1st month (adult)"
         }
       ],
       "rentalShoesYen": 330,
@@ -3150,37 +3482,43 @@
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 1900,
-          "labelJa": "一般（男性） 2時間（平日）"
+          "labelJa": "一般（男性） 2時間（平日）",
+          "labelEn": "Adult (men), 2 hours (weekdays)"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2100,
-          "labelJa": "一般（男性） 終日（平日）"
+          "labelJa": "一般（男性） 終日（平日）",
+          "labelEn": "Adult (men), all day (weekdays)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "一般（男性） 終日（土日祝）"
+          "labelJa": "一般（男性） 終日（土日祝）",
+          "labelEn": "Adult (men), all day (Sat/Sun/holidays)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1800,
-          "labelJa": "学生・キッズ 終日（土日祝）"
+          "labelJa": "学生・キッズ 終日（土日祝）",
+          "labelEn": "Students & kids, all day (Sat/Sun/holidays)"
         },
         {
           "audience": "kids",
           "plan": "weekdayDay",
           "amountYen": 1700,
-          "labelJa": "学生・キッズ （2才～小学生） 終日（平日）"
+          "labelJa": "学生・キッズ （2才～小学生） 終日（平日）",
+          "labelEn": "Students & kids (age 2 to elementary school), all day (weekdays)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13200,
-          "labelJa": "月パス hacomono登録なし 男性"
+          "labelJa": "月パス hacomono登録なし 男性",
+          "labelEn": "Monthly pass, without hacomono registration, men"
         }
       ],
       "rentalShoesYen": 330,
@@ -3214,31 +3552,36 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 2000,
-          "labelJa": "1日のご利用料金 一般"
+          "labelJa": "1日のご利用料金 一般",
+          "labelEn": "1-day fee, adult"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1600,
-          "labelJa": "1日のご利用料金 学生"
+          "labelJa": "1日のご利用料金 学生",
+          "labelEn": "1-day fee, student"
         },
         {
           "audience": "junior",
           "plan": "day",
           "amountYen": 1300,
-          "labelJa": "1日のご利用料金 高校生・中学生・小学生"
+          "labelJa": "1日のご利用料金 高校生・中学生・小学生",
+          "labelEn": "1-day fee, high, junior high and elementary school students"
         },
         {
           "audience": "kids",
           "plan": "day",
           "amountYen": 300,
-          "labelJa": "1日のご利用料金 未就学児"
+          "labelJa": "1日のご利用料金 未就学児",
+          "labelEn": "1-day fee, preschoolers"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13000,
-          "labelJa": "パスポート【一般男性】1ヶ月 初回"
+          "labelJa": "パスポート【一般男性】1ヶ月 初回",
+          "labelEn": "Passport (adult men), 1 month, first time"
         }
       ],
       "rentalShoesYen": 400,
@@ -3273,43 +3616,50 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 2860,
-          "labelJa": "ビジター料金 一般 入場料"
+          "labelJa": "ビジター料金 一般 入場料",
+          "labelEn": "Visitor rate, adult, entry fee"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 2640,
-          "labelJa": "ビジター料金 大学生・専門学校生 入場料"
+          "labelJa": "ビジター料金 大学生・専門学校生 入場料",
+          "labelEn": "Visitor rate, university & vocational school students, entry fee"
         },
         {
           "audience": "highschool",
           "plan": "day",
           "amountYen": 2200,
-          "labelJa": "ビジター料金 中・高校生 入場料"
+          "labelJa": "ビジター料金 中・高校生 入場料",
+          "labelEn": "Visitor rate, junior high & high school students, entry fee"
         },
         {
           "audience": "kids",
           "plan": "day",
           "amountYen": 1210,
-          "labelJa": "ビジター料金 小学生以下 入場料"
+          "labelJa": "ビジター料金 小学生以下 入場料",
+          "labelEn": "Visitor rate, elementary school and younger, entry fee"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1760,
-          "labelJa": "会員 レイトアワーパス(午後5時以降) 一般"
+          "labelJa": "会員 レイトアワーパス(午後5時以降) 一般",
+          "labelEn": "Member, late-hours pass (from 5 pm), adult"
         },
         {
           "audience": "adult",
           "plan": "day",
           "amountYen": 2310,
-          "labelJa": "会員 1日パス 一般"
+          "labelJa": "会員 1日パス 一般",
+          "labelEn": "Member, 1-day pass, adult"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14300,
-          "labelJa": "会員 マンスリーパス 一般"
+          "labelJa": "会員 マンスリーパス 一般",
+          "labelEn": "Member, monthly pass, adult"
         }
       ],
       "rentalShoesYen": 330,
@@ -3342,31 +3692,36 @@
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 1800,
-          "labelJa": "一般(18歳以上) 2時間"
+          "labelJa": "一般(18歳以上) 2時間",
+          "labelEn": "Adult (age 18+), 2 hours"
         },
         {
           "audience": "adult",
           "plan": "day",
           "amountYen": 2700,
-          "labelJa": "一般(18歳以上) 終日"
+          "labelJa": "一般(18歳以上) 終日",
+          "labelEn": "Adult (age 18+), all day"
         },
         {
           "audience": "highschool",
           "plan": "hours2",
           "amountYen": 1400,
-          "labelJa": "高校生以下(18歳未満) 2時間"
+          "labelJa": "高校生以下(18歳未満) 2時間",
+          "labelEn": "High school age and under (under 18), 2 hours"
         },
         {
           "audience": "highschool",
           "plan": "day",
           "amountYen": 2100,
-          "labelJa": "高校生以下(18歳未満) 終日"
+          "labelJa": "高校生以下(18歳未満) 終日",
+          "labelEn": "High school age and under (under 18), all day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13800,
-          "labelJa": "月PASS 初回月"
+          "labelJa": "月PASS 初回月",
+          "labelEn": "Monthly pass, first month"
         }
       ],
       "rentalShoesYen": 400,
@@ -3390,43 +3745,50 @@
           "audience": "adult",
           "plan": "hours1",
           "amountYen": 1800,
-          "labelJa": "共通 ビジター 1時間"
+          "labelJa": "共通 ビジター 1時間",
+          "labelEn": "Shared, visitor, 1 hour"
         },
         {
           "audience": "adult",
           "plan": "hours3",
           "amountYen": 2100,
-          "labelJa": "共通 ビジター 3時間"
+          "labelJa": "共通 ビジター 3時間",
+          "labelEn": "Shared, visitor, 3 hours"
         },
         {
           "audience": "adult",
           "plan": "day",
           "amountYen": 2600,
-          "labelJa": "共通 ビジター 1日"
+          "labelJa": "共通 ビジター 1日",
+          "labelEn": "Shared, visitor, 1 day"
         },
         {
           "audience": "adult",
           "plan": "day",
           "amountYen": 2300,
-          "labelJa": "共通 メンバー 1日"
+          "labelJa": "共通 メンバー 1日",
+          "labelEn": "Shared, member, 1 day"
         },
         {
           "audience": "adult",
           "plan": "day",
           "amountYen": 2200,
-          "labelJa": "ボルダリングのみ ビジター 1日"
+          "labelJa": "ボルダリングのみ ビジター 1日",
+          "labelEn": "Bouldering only, visitor, 1 day"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1900,
-          "labelJa": "学生 共通 ビジター"
+          "labelJa": "学生 共通 ビジター",
+          "labelEn": "Student, shared, visitor"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 17500,
-          "labelJa": "フリーパス 共通 1ヶ月"
+          "labelJa": "フリーパス 共通 1ヶ月",
+          "labelEn": "Unlimited pass, shared, 1 month"
         }
       ],
       "rentalShoesYen": 300,
@@ -3456,49 +3818,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2090,
-          "labelJa": "一般 1日 平日"
+          "labelJa": "一般 1日 平日",
+          "labelEn": "Adult, 1 day, weekdays"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1650,
-          "labelJa": "一般 レイト割（閉店2時間前）平日"
+          "labelJa": "一般 レイト割（閉店2時間前）平日",
+          "labelEn": "Adult, late discount (last 2 hours before closing), weekdays"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2420,
-          "labelJa": "一般 1日 土日祝"
+          "labelJa": "一般 1日 土日祝",
+          "labelEn": "Adult, 1 day, Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1870,
-          "labelJa": "一般 レイト割（18:00～）土日祝"
+          "labelJa": "一般 レイト割（18:00～）土日祝",
+          "labelEn": "Adult, late discount (from 18:00), Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "大学生 平日"
+          "labelJa": "大学生 平日",
+          "labelEn": "University student, weekdays"
         },
         {
           "audience": "highschool",
           "plan": "day",
           "amountYen": 1430,
-          "labelJa": "高校生・中学生"
+          "labelJa": "高校生・中学生",
+          "labelEn": "High school & junior high school students"
         },
         {
           "audience": "kids",
           "plan": "day",
           "amountYen": 1430,
-          "labelJa": "小学生（未就学児含む）"
+          "labelJa": "小学生（未就学児含む）",
+          "labelEn": "Elementary school students (including preschoolers)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 14000,
-          "labelJa": "フリーパス 一般 1ヶ月目（購入店舗のみ利用可）"
+          "labelJa": "フリーパス 一般 1ヶ月目（購入店舗のみ利用可）",
+          "labelEn": "Unlimited pass, adult, 1st month (valid only at the gym of purchase)"
         }
       ],
       "rentalShoesYen": 330,
@@ -3533,49 +3903,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2200,
-          "labelJa": "平日 大人"
+          "labelJa": "平日 大人",
+          "labelEn": "Weekdays, adult"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1650,
-          "labelJa": "平日 大人 18時以降"
+          "labelJa": "平日 大人 18時以降",
+          "labelEn": "Weekdays, adult, from 18:00"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "平日 学生"
+          "labelJa": "平日 学生",
+          "labelEn": "Weekdays, student"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 1100,
-          "labelJa": "平日 中学生以下（14時〜18時まで）"
+          "labelJa": "平日 中学生以下（14時〜18時まで）",
+          "labelEn": "Weekdays, junior high school and younger (14:00-18:00 only)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "土日祝 大人"
+          "labelJa": "土日祝 大人",
+          "labelEn": "Sat/Sun/holidays, adult"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1650,
-          "labelJa": "土日祝 大人 17時以降"
+          "labelJa": "土日祝 大人 17時以降",
+          "labelEn": "Sat/Sun/holidays, adult, from 17:00"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1650,
-          "labelJa": "土日祝 学生"
+          "labelJa": "土日祝 学生",
+          "labelEn": "Sat/Sun/holidays, student"
         },
         {
           "audience": "junior",
           "plan": "weekendDay",
           "amountYen": 1100,
-          "labelJa": "土日祝 中学生以下（10時〜16時まで）"
+          "labelJa": "土日祝 中学生以下（10時〜16時まで）",
+          "labelEn": "Sat/Sun/holidays, junior high school and younger (10:00-16:00 only)"
         }
       ],
       "rentalShoesYen": 330,
@@ -3599,25 +3977,29 @@
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 1980,
-          "labelJa": "ビジター利用 一般土日"
+          "labelJa": "ビジター利用 一般土日",
+          "labelEn": "Visitor, adult, Sat/Sun"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1760,
-          "labelJa": "ビジター利用 学生土日"
+          "labelJa": "ビジター利用 学生土日",
+          "labelEn": "Visitor, student, Sat/Sun"
         },
         {
           "audience": "kids",
           "plan": "weekendDay",
           "amountYen": 1430,
-          "labelJa": "ビジター利用 キッズ土日"
+          "labelJa": "ビジター利用 キッズ土日",
+          "labelEn": "Visitor, kids, Sat/Sun"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 11000,
-          "labelJa": "月パス 一般"
+          "labelJa": "月パス 一般",
+          "labelEn": "Monthly pass, adult"
         }
       ],
       "taxIncluded": true,
@@ -3638,49 +4020,57 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2200,
-          "labelJa": "大人 平日 1日"
+          "labelJa": "大人 平日 1日",
+          "labelEn": "Adult, weekdays, 1 day"
         },
         {
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 1500,
-          "labelJa": "大人 平日 2時間"
+          "labelJa": "大人 平日 2時間",
+          "labelEn": "Adult, weekdays, 2 hours"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1800,
-          "labelJa": "大人 平日 18:00〜"
+          "labelJa": "大人 平日 18:00〜",
+          "labelEn": "Adult, weekdays, from 18:00"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "大人 土日・祭日 1日"
+          "labelJa": "大人 土日・祭日 1日",
+          "labelEn": "Adult, Sat/Sun/holidays, 1 day"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1500,
-          "labelJa": "大人 土日・祭日 18:00〜"
+          "labelJa": "大人 土日・祭日 18:00〜",
+          "labelEn": "Adult, Sat/Sun/holidays, from 18:00"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 2000,
-          "labelJa": "大学生・高校生 平日 1日"
+          "labelJa": "大学生・高校生 平日 1日",
+          "labelEn": "University & high school students, weekdays, 1 day"
         },
         {
           "audience": "junior",
           "plan": "weekdayDay",
           "amountYen": 2000,
-          "labelJa": "中学生以下 平日 1日"
+          "labelJa": "中学生以下 平日 1日",
+          "labelEn": "Junior high school and younger, weekdays, 1 day"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13000,
-          "labelJa": "フリーパス 大人 1ヵ月"
+          "labelJa": "フリーパス 大人 1ヵ月",
+          "labelEn": "Unlimited pass, adult, 1 month"
         }
       ],
       "rentalShoesYen": 330,
@@ -3707,31 +4097,36 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 2200,
-          "labelJa": "会員価格 大人 1日利用"
+          "labelJa": "会員価格 大人 1日利用",
+          "labelEn": "Member rate, adult, 1-day use"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1900,
-          "labelJa": "会員価格 学生・シニア・女性 1日利用"
+          "labelJa": "会員価格 学生・シニア・女性 1日利用",
+          "labelEn": "Member rate, students / seniors / women, 1-day use"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1900,
-          "labelJa": "会員価格 大人 夜割（18:00~23:00）"
+          "labelJa": "会員価格 大人 夜割（18:00~23:00）",
+          "labelEn": "Member rate, adult, night discount (18:00-23:00)"
         },
         {
           "audience": "adult",
           "plan": "day",
           "amountYen": 3500,
-          "labelJa": "ビジター利用（非会員）大人 1日利用"
+          "labelJa": "ビジター利用（非会員）大人 1日利用",
+          "labelEn": "Visitor (non-member), adult, 1-day use"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13000,
-          "labelJa": "1ヶ月パス 大人 新規"
+          "labelJa": "1ヶ月パス 大人 新規",
+          "labelEn": "1-month pass, adult, new"
         }
       ],
       "rentalShoesYen": 500,
@@ -3760,31 +4155,36 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 2200,
-          "labelJa": "一般"
+          "labelJa": "一般",
+          "labelEn": "Adult"
         },
         {
           "audience": "adult",
           "plan": "evening",
           "amountYen": 1650,
-          "labelJa": "18時以降"
+          "labelJa": "18時以降",
+          "labelEn": "From 18:00"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1430,
-          "labelJa": "大学生"
+          "labelJa": "大学生",
+          "labelEn": "University student"
         },
         {
           "audience": "highschool",
           "plan": "day",
           "amountYen": 1100,
-          "labelJa": "高校生以下"
+          "labelJa": "高校生以下",
+          "labelEn": "High school age and under"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13000,
-          "labelJa": "1ヶ月 フリーパス 一般"
+          "labelJa": "1ヶ月 フリーパス 一般",
+          "labelEn": "1-month unlimited pass, adult"
         }
       ],
       "rentalShoesYen": 330,
@@ -3808,25 +4208,29 @@
           "audience": "adult",
           "plan": "day",
           "amountYen": 2400,
-          "labelJa": "一般（男性） 平日・土日祝"
+          "labelJa": "一般（男性） 平日・土日祝",
+          "labelEn": "Adult (men), weekdays & Sat/Sun/holidays"
         },
         {
           "audience": "student",
           "plan": "day",
           "amountYen": 1800,
-          "labelJa": "一般（女性）・学生（中学生〜） 平日・土日祝"
+          "labelJa": "一般（女性）・学生（中学生〜） 平日・土日祝",
+          "labelEn": "Adult (women) / students (junior high and up), weekdays & Sat/Sun/holidays"
         },
         {
           "audience": "kids",
           "plan": "day",
           "amountYen": 1700,
-          "labelJa": "キッズ（2歳〜小学生） 平日・土日祝"
+          "labelJa": "キッズ（2歳〜小学生） 平日・土日祝",
+          "labelEn": "Kids (age 2 to elementary school), weekdays & Sat/Sun/holidays"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 11000,
-          "labelJa": "1ヵ月フリーパス 一般男性"
+          "labelJa": "1ヵ月フリーパス 一般男性",
+          "labelEn": "1-month unlimited pass, adult men"
         }
       ],
       "rentalShoesYen": 330,
@@ -3861,37 +4265,43 @@
           "audience": "adult",
           "plan": "hours2",
           "amountYen": 1760,
-          "labelJa": "一般 平日（2時間）"
+          "labelJa": "一般 平日（2時間）",
+          "labelEn": "Adult, weekdays (2 hours)"
         },
         {
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2090,
-          "labelJa": "一般 平日（終日）"
+          "labelJa": "一般 平日（終日）",
+          "labelEn": "Adult, weekdays (all day)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2200,
-          "labelJa": "一般 土日祝（終日）"
+          "labelJa": "一般 土日祝（終日）",
+          "labelEn": "Adult, Sat/Sun/holidays (all day)"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1650,
-          "labelJa": "学生 平日（終日）"
+          "labelJa": "学生 平日（終日）",
+          "labelEn": "Student, weekdays (all day)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1760,
-          "labelJa": "学生 土日祝（終日）"
+          "labelJa": "学生 土日祝（終日）",
+          "labelEn": "Student, Sat/Sun/holidays (all day)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13200,
-          "labelJa": "1ヶ月通い放題 （一般） 初回"
+          "labelJa": "1ヶ月通い放題 （一般） 初回",
+          "labelEn": "1-month unlimited (adult), first time"
         }
       ],
       "rentalShoesYen": 330,
@@ -3924,31 +4334,36 @@
           "audience": "adult",
           "plan": "weekdayDay",
           "amountYen": 2210,
-          "labelJa": "一般（男性） 終日（平日）"
+          "labelJa": "一般（男性） 終日（平日）",
+          "labelEn": "Adult (men), all day (weekdays)"
         },
         {
           "audience": "adult",
           "plan": "weekendDay",
           "amountYen": 2310,
-          "labelJa": "一般（男性） 終日（土日祝）"
+          "labelJa": "一般（男性） 終日（土日祝）",
+          "labelEn": "Adult (men), all day (Sat/Sun/holidays)"
         },
         {
           "audience": "student",
           "plan": "weekdayDay",
           "amountYen": 1760,
-          "labelJa": "学生・キッズ （4才～小学生） 終日（平日）"
+          "labelJa": "学生・キッズ （4才～小学生） 終日（平日）",
+          "labelEn": "Students & kids (age 4 to elementary school), all day (weekdays)"
         },
         {
           "audience": "student",
           "plan": "weekendDay",
           "amountYen": 1870,
-          "labelJa": "学生・キッズ （4才～小学生） 終日（土日祝）"
+          "labelJa": "学生・キッズ （4才～小学生） 終日（土日祝）",
+          "labelEn": "Students & kids (age 4 to elementary school), all day (Sat/Sun/holidays)"
         },
         {
           "audience": "adult",
           "plan": "month",
           "amountYen": 13200,
-          "labelJa": "1ヶ月通い放題パス 一般（男性）"
+          "labelJa": "1ヶ月通い放題パス 一般（男性）",
+          "labelEn": "1-month unlimited pass, adult (men)"
         }
       ],
       "rentalShoesYen": 330,
