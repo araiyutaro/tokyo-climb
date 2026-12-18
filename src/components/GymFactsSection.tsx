@@ -6,11 +6,15 @@ const TEXT = {
     heading: (name: string) => `${name}の料金と設備`,
     source: (n: number) => `公式の案内${n > 1 ? ` ${n}` : ''}`,
     disclaimer: '料金は改定されることがあります。来店前に公式サイトでご確認ください。',
+    open: '（',
+    close: '）。',
   },
   en: {
     heading: (name: string) => `${name}: prices & facilities`,
     source: (n: number) => `Official page${n > 1 ? ` ${n}` : ''}`,
     disclaimer: 'Prices may change. Please confirm on the official site before you visit.',
+    open: ' (',
+    close: '). ',
   },
 } as const;
 
@@ -42,7 +46,8 @@ export function GymFactsSection({ gymName, facts, locale }: Props) {
         <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-400">{facts.notes}</p>
       )}
       <p className="mt-2 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-        {buildGymFactsSourceLabel(facts, locale)}（
+        {buildGymFactsSourceLabel(facts, locale)}
+        {t.open}
         {facts.sourceUrls.map((url, i) => (
           <span key={url}>
             {i > 0 && ' / '}
@@ -51,7 +56,8 @@ export function GymFactsSection({ gymName, facts, locale }: Props) {
             </a>
           </span>
         ))}
-        ）。{t.disclaimer}
+        {t.close}
+        {t.disclaimer}
       </p>
     </section>
   );

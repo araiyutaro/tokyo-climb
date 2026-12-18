@@ -29,8 +29,10 @@ describe('GymFactsSection', () => {
   it('英語では英語の見出しと円記号で示し、日本語の注記は出さない', () => {
     render(<GymFactsSection gymName="Sample Gym" facts={facts} locale="en" />);
     expect(screen.getByRole('heading', { name: 'Sample Gym: prices & facilities' })).toBeTruthy();
-    expect(screen.getByText('¥2,200')).toBeTruthy();
+    expect(screen.getByText('¥1,650')).toBeTruthy();
     expect(screen.queryByText('2027年1月に料金改定の予告あり')).toBeNull();
+    expect(document.body.textContent).not.toMatch(/[（）。]/);
+    expect(document.body.textContent).toContain('2026-12-18 (Official page / Official page 2). Prices may change.');
   });
 
   it('記録が無ければ何も描画しない', () => {

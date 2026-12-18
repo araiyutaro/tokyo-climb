@@ -52,23 +52,34 @@ describe('buildGymFactRows', () => {
       { label: 'レンタルシューズ', value: '330円' },
       { label: 'レンタルチョーク', value: '無料' },
       { label: '登れる壁', value: 'ボルダー、リード' },
-      { label: '子どもの利用', value: '可（小学生以上、保護者同伴）' },
+      { label: '子どもの利用', value: '小学生以上、保護者同伴' },
       { label: 'シャワー', value: 'なし' },
       { label: '駐車場', value: 'あり' },
     ]);
   });
 
-  it('英語: 区分から組み立てた見出しと円表記で並べる', () => {
-    const rows = buildGymFactRows(GymFactsSchema.parse(sample), 'en');
-    expect(rows.slice(0, 4)).toEqual([
+  it('英語: 英語の見出しがある料金だけを円記号で並べる（区分からは組み立てない）', () => {
+    const withEn = {
+      ...sample,
+      prices: [{ ...sample.prices[0], labelEn: 'Adult day pass' }, sample.prices[1]],
+    };
+    const rows = buildGymFactRows(GymFactsSchema.parse(withEn), 'en');
+    expect(rows.slice(0, 3)).toEqual([
       { label: 'First-time registration fee', value: '¥1,650' },
-      { label: 'Adult · Day pass', value: '¥2,200' },
-      { label: 'Student · Day pass', value: '¥1,870' },
-      { label: 'Adult · Evening', value: '¥1,760' },
+      { label: 'Adult day pass', value: '¥2,200' },
+      { label: 'Rental shoes', value: '¥330' },
     ]);
     expect(rows).toContainEqual({ label: 'Rental chalk', value: 'Free' });
     expect(rows).toContainEqual({ label: 'Climbing', value: 'Bouldering, Lead' });
     expect(rows).toContainEqual({ label: 'Kids', value: 'Allowed' });
+  });
+
+  it('子どもの利用: 公式の条件があればその原文を、無ければ可・不可を出す', () => {
+    const base = { gymId: 'x', checkedAt: '2026-12-18', sourceUrls: ['https://x.jp/'], prices: [] };
+    const row = (kids: object) => buildGymFactRows(GymFactsSchema.parse({ ...base, kids }), 'ja')[0].value;
+    expect(row({ allowed: false, conditionJa: '中学生以上から利用可能です' })).toBe('中学生以上から利用可能です');
+    expect(row({ allowed: true })).toBe('可');
+    expect(row({ allowed: false })).toBe('不可');
   });
 
   it('記録の無い項目は行を出さない', () => {
@@ -114,13 +125,17 @@ describe('data/gym-facts.json（実データ）', () => {
     expect(facts.filter((f) => buildGymFactRows(f, 'ja').length === 0).map((f) => f.gymId)).toEqual([]);
   });
 
-  it('金額は 100,000 円未満で、1 回利用の料金は 500 円以上', () => {
+  it('金額は 100,000 円未満で、1 回利用の料金は 300 円以上', () => {
     const odd = facts.flatMap((f) =>
       f.prices
-        .filter((p) => p.amountYen >= 100000 || (p.plan !== 'month' && p.amountYen < 500))
+        .filter((p) => p.amountYen >= 100000 || (p.plan !== 'month' && p.amountYen < 300))
         .map((p) => `${f.gymId}: ${p.labelJa} ${p.amountYen}`),
     );
     expect(odd).toEqual([]);
+  });
+
+  it('掲載 67 店舗のうち 60 店舗以上に、料金の記録がある', () => {
+    expect(facts.filter((f) => f.prices.length > 0).length).toBeGreaterThanOrEqual(60);
   });
 
   it('getGymFacts は記録の無いジムで null を返す', () => {

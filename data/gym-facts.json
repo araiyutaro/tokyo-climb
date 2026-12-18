@@ -1,4 +1,3974 @@
 {
   "updatedAt": "2026-12-18",
-  "facts": []
+  "facts": [
+    {
+      "gymId": "bpump-ogikubo",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://pump-climbing.com/gym/bpump/",
+        "https://pump-climbing.com/charge/",
+        "https://pump-climbing.com/gym/bpump/kids/"
+      ],
+      "registrationFeeYen": 2200,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2530,
+          "labelJa": "一般 平日・通日"
+        },
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 2310,
+          "labelJa": "一般 平日・昼間（オープン～18:30）"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 2310,
+          "labelJa": "一般 平日・夜間1（18:00～）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2530,
+          "labelJa": "一般 土日祝祭日・通日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "学生&高校生以下 平日・通日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1870,
+          "labelJa": "学生&高校生以下 土日祝祭日・通日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14960,
+          "labelJa": "月会員(一店舗のみ) 一般"
+        }
+      ],
+      "rentalShoesYen": 220,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "当店では、15歳以下（中学生以下）のお子様には保護者・引率者の付き添いが必要となります"
+      }
+    },
+    {
+      "gymId": "bpump-akiba",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://pump-climbing.com/gym/akiba/",
+        "https://pump-climbing.com/charge/",
+        "https://pump-climbing.com/gym/akiba/discovery/"
+      ],
+      "registrationFeeYen": 2200,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2420,
+          "labelJa": "一般 通日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2200,
+          "labelJa": "一般 昼間 平日のみ（OPEN～18:30）"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 2200,
+          "labelJa": "一般 夜間1（18:00～）"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1870,
+          "labelJa": "学生&高校生以下 通日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1320,
+          "labelJa": "学生&高校生以下 昼間 平日のみ（OPEN～18:30）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14960,
+          "labelJa": "月会員(一店舗のみ) 一般"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "当店では、15歳以下（中学生以下）のお子様には保護者・引率者の付き添いが必要となります"
+      }
+    },
+    {
+      "gymId": "pump2-kawasaki",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://pump-climbing.com/gym/pump2/",
+        "https://pump-climbing.com/charge/",
+        "https://pump-climbing.com/gym/pump2/kids/"
+      ],
+      "registrationFeeYen": 2200,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2420,
+          "labelJa": "一般 通日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2200,
+          "labelJa": "一般 平日・昼間（OPEN～18:30）"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 2200,
+          "labelJa": "一般 平日・夜間1（18:00～）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2420,
+          "labelJa": "一般 土日祝祭日・通日(10:00~CLOSE)"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "学生&高校生以下 通日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1320,
+          "labelJa": "学生&高校生以下 平日・昼間（OPEN～18:30）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14960,
+          "labelJa": "月会員(一店舗のみ) 一般"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "当店では、15歳以下（中学生以下）のお子様には保護者・引率者の付き添いが必要となります"
+      },
+      "parking": true
+    },
+    {
+      "gymId": "rocky-shinjuku",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rockyclimbing.com/price/",
+        "https://www.rockyclimbing.com/kids/",
+        "https://www.rockyclimbing.com/shinjukuakebonobashi/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2100,
+          "labelJa": "大人 1日料金【単日利用】 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2310,
+          "labelJa": "大人 1日料金【単日利用】 休日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1600,
+          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生・小学生を含む）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1800,
+          "labelJa": "学生 1日料金【単日利用】 休日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 9900,
+          "labelJa": "メンバーシップ【月額利用】 大人 新宿曙橋店のみ"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 200,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "品川店および新宿曙橋店・両国店は小学生以上、その他店舗は4歳以上からご利用いただけます"
+      },
+      "parking": false
+    },
+    {
+      "gymId": "rocky-shinagawa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rockyclimbing.com/price/",
+        "https://www.rockyclimbing.com/kids/",
+        "https://www.rockyclimbing.com/shinagawa/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2100,
+          "labelJa": "大人 1日料金【単日利用】 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2310,
+          "labelJa": "大人 1日料金【単日利用】 休日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1600,
+          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1800,
+          "labelJa": "学生 1日料金【単日利用】 休日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1300,
+          "labelJa": "小学生 1日料金 平日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekendDay",
+          "amountYen": 1500,
+          "labelJa": "小学生 1日料金 休日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 9900,
+          "labelJa": "メンバーシップ【月額利用】 大人 品川店のみ"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 200,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "品川店および新宿曙橋店・両国店は小学生以上、その他店舗は4歳以上からご利用いただけます"
+      },
+      "parking": true
+    },
+    {
+      "gymId": "rocky-ryogoku",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rockyclimbing.com/price/",
+        "https://www.rockyclimbing.com/kids/",
+        "https://www.rockyclimbing.com/ryougoku/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2100,
+          "labelJa": "大人 1日料金【単日利用】 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2310,
+          "labelJa": "大人 1日料金【単日利用】 休日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1600,
+          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1800,
+          "labelJa": "学生 1日料金【単日利用】 休日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1300,
+          "labelJa": "小学生 1日料金 平日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekendDay",
+          "amountYen": 1500,
+          "labelJa": "小学生 1日料金 休日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 9900,
+          "labelJa": "メンバーシップ【月額利用】 大人 両国店のみ"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 200,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "品川店および新宿曙橋店・両国店は小学生以上、その他店舗は4歳以上からご利用いただけます"
+      },
+      "parking": false
+    },
+    {
+      "gymId": "noborock-shibuya",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/%e6%96%99%e9%87%91%e3%83%97%e3%83%a9%e3%83%b3/",
+        "https://noborock-climbing.com/program/shibuya/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1890,
+          "labelJa": "男性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1490,
+          "labelJa": "女性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2190,
+          "labelJa": "男性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 1690,
+          "labelJa": "女性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1390,
+          "labelJa": "学生 1日利用料 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1590,
+          "labelJa": "学生 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 6980,
+          "labelJa": "のぼスク［カード払い］男性"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "未就学児…原則利用不可。 ・小・中学生…保護者同伴利用（保護者１人につき子供２人まで可）"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "noborock-shinjuku",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/%e6%96%99%e9%87%91%e3%83%97%e3%83%a9%e3%83%b3/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1890,
+          "labelJa": "男性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1490,
+          "labelJa": "女性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2190,
+          "labelJa": "男性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 1690,
+          "labelJa": "女性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1390,
+          "labelJa": "学生 1日利用料 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1590,
+          "labelJa": "学生 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 6980,
+          "labelJa": "のぼスク［カード払い］男性"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "未就学児…原則利用不可。 ・小・中学生…保護者同伴利用（保護者１人につき子供２人まで可）"
+      }
+    },
+    {
+      "gymId": "noborock-ikebukuro",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/%e6%96%99%e9%87%91%e3%83%97%e3%83%a9%e3%83%b3/",
+        "https://noborock-climbing.com/program/ikebukuro/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1890,
+          "labelJa": "男性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1490,
+          "labelJa": "女性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2190,
+          "labelJa": "男性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 1690,
+          "labelJa": "女性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1390,
+          "labelJa": "学生 1日利用料 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1590,
+          "labelJa": "学生 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 6980,
+          "labelJa": "のぼスク［カード払い］男性"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "未就学児…原則利用不可。 ・小・中学生…保護者同伴利用（保護者１人につき子供２人まで可）"
+      }
+    },
+    {
+      "gymId": "noborock-takadanobaba",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/%e6%96%99%e9%87%91%e3%83%97%e3%83%a9%e3%83%b3/",
+        "https://noborock-climbing.com/program/takadanobaba/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1890,
+          "labelJa": "男性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1490,
+          "labelJa": "女性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2190,
+          "labelJa": "男性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 1690,
+          "labelJa": "女性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1390,
+          "labelJa": "学生 1日利用料 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1590,
+          "labelJa": "学生 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 6980,
+          "labelJa": "のぼスク［カード払い］男性"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "未就学児…原則利用不可。 ・小・中学生…保護者同伴利用（保護者１人につき子供２人まで可）"
+      }
+    },
+    {
+      "gymId": "noborock-machida",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/%e6%96%99%e9%87%91%e3%83%97%e3%83%a9%e3%83%b3/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1890,
+          "labelJa": "男性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1490,
+          "labelJa": "女性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2190,
+          "labelJa": "男性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 1690,
+          "labelJa": "女性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1390,
+          "labelJa": "学生 1日利用料 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1590,
+          "labelJa": "学生 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 6980,
+          "labelJa": "のぼスク［カード払い］男性"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "未就学児…原則利用不可。 ・小・中学生…保護者同伴利用（保護者１人につき子供２人まで可）"
+      }
+    },
+    {
+      "gymId": "noborock-mizonokuchi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/%e6%96%99%e9%87%91%e3%83%97%e3%83%a9%e3%83%b3/",
+        "https://noborock-climbing.com/program/mizonokuchi/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1890,
+          "labelJa": "男性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1490,
+          "labelJa": "女性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2190,
+          "labelJa": "男性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 1690,
+          "labelJa": "女性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1390,
+          "labelJa": "学生 1日利用料 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1590,
+          "labelJa": "学生 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 6980,
+          "labelJa": "のぼスク［カード払い］男性"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "未就学児…原則利用不可。 ・小・中学生…保護者同伴利用（保護者１人につき子供２人まで可）"
+      },
+      "shower": true,
+      "lockerRoom": true,
+      "parking": false
+    },
+    {
+      "gymId": "dbouldering-tachikawa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/tachikawa/",
+        "https://www.d-b-c.jp/tachikawa-news/facility/",
+        "https://www.d-b-c.jp/top/tachikawa/beginner/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2400,
+          "labelJa": "一般(男性) 土日祝（通日）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1800,
+          "labelJa": "一般(女性)・学生 土日祝（通日）"
+        },
+        {
+          "audience": "kids",
+          "plan": "weekendDay",
+          "amountYen": 1750,
+          "labelJa": "キッズ（小学生以下） 土日祝（通日）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 12870,
+          "labelJa": "月パス 一般(男性)"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 3960,
+        "labelJa": "お試し1日パック（大人(男性)）"
+      },
+      "disciplines": [
+        "boulder",
+        "lead",
+        "toprope",
+        "autobelay"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "2歳から可能です。きちんとスタッフの話を聞いて登れるお子様であれば問題ございません"
+      },
+      "lockerRoom": true,
+      "parking": false
+    },
+    {
+      "gymId": "dbouldering-hachioji",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/hachioji/price/",
+        "https://www.d-b-c.jp/facility/",
+        "https://www.d-b-c.jp/top/hachioji/facility/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 2100,
+          "labelJa": "一般 2時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2300,
+          "labelJa": "一般 通日"
+        },
+        {
+          "audience": "student",
+          "plan": "hours2",
+          "amountYen": 1600,
+          "labelJa": "女性／学生 2時間"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1800,
+          "labelJa": "女性／学生 通日"
+        },
+        {
+          "audience": "kids",
+          "plan": "day",
+          "amountYen": 1700,
+          "labelJa": "小学生以下 通日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 12100,
+          "labelJa": "月パス 一般 八王子OPA店のみ 1ヶ月目"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 3960,
+        "labelJa": "お試し1日パック（一般）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "お子様のご利用は２歳からとなります。 学生は中学生、高校生、専門学生、大学生、大学院生が対象です"
+      },
+      "shower": true,
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-tamachi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/tamachi/price/",
+        "https://www.d-b-c.jp/tamachi-news/facility/",
+        "https://www.d-b-c.jp/top/tamachi/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours1",
+          "amountYen": 1480,
+          "labelJa": "一般 1時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2300,
+          "labelJa": "一般 通日"
+        },
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 1480,
+          "labelJa": "一般 平日 7時～11時"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1480,
+          "labelJa": "一般 夜間 21時～23時"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1540,
+          "labelJa": "学生・キッズ 通日"
+        },
+        {
+          "audience": "student",
+          "plan": "hours1",
+          "amountYen": 990,
+          "labelJa": "学生・キッズ 1時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "通い放題パス 月パス単店 男性"
+        }
+      ],
+      "rentalShoesYen": 440,
+      "rentalChalkYen": 110,
+      "firstTimePack": {
+        "amountYen": 3960,
+        "labelJa": "お試し1日パック（一般）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズのご利用は3歳から可能でございます。 ボルダリングは習い事としても大人気！"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-yokohama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/yokohama/price/",
+        "https://www.d-b-c.jp/yokohama-news/facility/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 2200,
+          "labelJa": "一般 2時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2420,
+          "labelJa": "一般 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1870,
+          "labelJa": "学生 終日"
+        },
+        {
+          "audience": "kids",
+          "plan": "day",
+          "amountYen": 1870,
+          "labelJa": "キッズ （2才～小学生） 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13200,
+          "labelJa": "1ヶ月通い放題パス 一般"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "firstTimePack": {
+        "amountYen": 3630,
+        "labelJa": "お試し1日パック（一般）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "【キッズ/ビギナー・幼児ウォール】 エリアは2歳からご利用いただけます"
+      },
+      "shower": true,
+      "lockerRoom": true
+    },
+    {
+      "gymId": "westrock-chofu",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.westrock-climbing.com/hours_price/",
+        "https://www.westrock-climbing.com/intro_chofu/"
+      ],
+      "registrationFeeYen": 1320,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "一般 通日 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2090,
+          "labelJa": "一般 通日 土・日・祝"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1540,
+          "labelJa": "一般 閉店2時間前～閉店 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1320,
+          "labelJa": "大学生 通日 平日"
+        },
+        {
+          "audience": "highschool",
+          "plan": "weekdayDay",
+          "amountYen": 1100,
+          "labelJa": "高校生 通日 平日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 990,
+          "labelJa": "未就学児（5歳以上）・小・中学生（保護者同伴） 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13500,
+          "labelJa": "フリーパス 一般 1ヶ月"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "未就学児（5歳以上）・小・中学生は保護者同伴の方でないと施設のご利用はできません"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "westrock-fuchu",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.westrock-climbing.com/hours_price/",
+        "https://www.westrock-climbing.com/intro_fuchu/"
+      ],
+      "registrationFeeYen": 1320,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "一般 通日 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2090,
+          "labelJa": "一般 通日 土・日・祝"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1540,
+          "labelJa": "一般 閉店2時間前～閉店 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1320,
+          "labelJa": "大学生 通日 平日"
+        },
+        {
+          "audience": "highschool",
+          "plan": "weekdayDay",
+          "amountYen": 1100,
+          "labelJa": "高校生 通日 平日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 990,
+          "labelJa": "未就学児（5歳以上）・小・中学生（保護者同伴） 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13500,
+          "labelJa": "フリーパス 一般 1ヶ月"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "未就学児（5歳以上）・小・中学生は保護者同伴の方でないと施設のご利用はできません"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "basecamp-shinjuku",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/shinjuku/charge/",
+        "https://b-camp.jp/shinjuku/",
+        "https://b-camp.jp/shinjuku/visitor/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2090,
+          "labelJa": "一般男性 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 1650,
+          "labelJa": "一般男性 平日 OPEN〜13:00"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2420,
+          "labelJa": "一般男性 土日祝 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "女性・学生 平日 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1870,
+          "labelJa": "女性・学生 土日祝 終日"
+        },
+        {
+          "audience": "junior",
+          "plan": "hours2",
+          "amountYen": 1100,
+          "labelJa": "中学生以下 平日 2時間"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1320,
+          "labelJa": "中学生以下 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "一般男性 １ヵ月パス"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "中学生以下のご利用のお客様は、保護者、引率者(20歳以上)の同伴が必要です"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "basecamp-higashimurayama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/higashimurayama/charge/",
+        "https://b-camp.jp/higashimurayama/",
+        "https://b-camp.jp/higashimurayama/visitor/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2090,
+          "labelJa": "一般 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2420,
+          "labelJa": "一般 土日祝 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1540,
+          "labelJa": "一般 平日 21:00〜CLOSE"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "学生 平日 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1870,
+          "labelJa": "学生 土日祝 終日"
+        },
+        {
+          "audience": "junior",
+          "plan": "hours2",
+          "amountYen": 1100,
+          "labelJa": "中学生以下 平日 2時間"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "中学生以下 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "一般 １ヵ月パス"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "中学生以下のご利用のお客様は、保護者、引率者(20歳以上)の同伴が必要です"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "basecamp-edogawabashi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/edogawabashi/charge/",
+        "https://b-camp.jp/edogawabashi/",
+        "https://b-camp.jp/edogawabashi/visitor/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2420,
+          "labelJa": "一般 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 2090,
+          "labelJa": "一般 平日 OPEN〜18:00"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2420,
+          "labelJa": "一般 土日祝 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "学生 平日 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1870,
+          "labelJa": "学生 土日祝 終日"
+        },
+        {
+          "audience": "junior",
+          "plan": "hours2",
+          "amountYen": 1100,
+          "labelJa": "中学生以下 平日 2時間"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "中学生以下 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "一般 １ヵ月パス"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "toprope"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "中学生以下のご利用のお客様は、保護者、引率者(20歳以上)の同伴が必要です"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "basecamp-shinbashi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/shinbashi/charge/",
+        "https://b-camp.jp/shinbashi/",
+        "https://b-camp.jp/shinbashi/visitor/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2090,
+          "labelJa": "一般男性 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 1650,
+          "labelJa": "一般男性 平日 OPEN〜13:00"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2420,
+          "labelJa": "一般男性 土日祝 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "女性・学生 平日 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1870,
+          "labelJa": "女性・学生 土日祝 終日"
+        },
+        {
+          "audience": "junior",
+          "plan": "hours2",
+          "amountYen": 1100,
+          "labelJa": "中学生以下 平日 2時間"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1320,
+          "labelJa": "中学生以下 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "一般男性 １ヵ月パス"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "中学生以下のご利用のお客様は、保護者、引率者(20歳以上)の同伴が必要です"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "basecamp-kinshicho",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/kinshicho/charge/",
+        "https://b-camp.jp/kinshicho/",
+        "https://b-camp.jp/kinshicho/visitor/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2420,
+          "labelJa": "一般 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 2090,
+          "labelJa": "一般 平日 OPEN〜18:00"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2420,
+          "labelJa": "一般 土日祝 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "学生 平日 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1870,
+          "labelJa": "学生 土日祝 終日"
+        },
+        {
+          "audience": "junior",
+          "plan": "hours2",
+          "amountYen": 1100,
+          "labelJa": "中学生以下 平日 2時間"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "中学生以下 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "一般 １ヵ月パス"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "toprope"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "中学生以下のご利用のお客様は、保護者、引率者(20歳以上)の同伴が必要です"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "quail-nerima",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "http://quail-climbing.com/price/",
+        "https://quail-climbing.com/faq/",
+        "http://quail-climbing.com/beginner/"
+      ],
+      "registrationFeeYen": 1000,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2500,
+          "labelJa": "一般 ビジター 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2800,
+          "labelJa": "一般 ビジター 土日祝日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours1",
+          "amountYen": 1600,
+          "labelJa": "一般 ビジター 平日 1時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 2000,
+          "labelJa": "一般 ビジター 平日 2時間"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 2100,
+          "labelJa": "学生 ビジター 平日 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 2400,
+          "labelJa": "学生 ビジター 土日祝日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14000,
+          "labelJa": "1ヵ月フリーパス 一般"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 0,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学生以上であれば、保護者同伴の場合に限って利用することが出来ます"
+      }
+    },
+    {
+      "gymId": "girigiri-nishitokyo",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://climbing-girigiri.com/gym-info/fee-hours/",
+        "https://climbing-girigiri.com/facility/other-areas/",
+        "https://climbing-girigiri.com/facility/climbingwall/"
+      ],
+      "registrationFeeYen": 1000,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2000,
+          "labelJa": "平日 一般終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1600,
+          "labelJa": "平日（18：00～22：00）一般のみ"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "土日祝 一般"
+        },
+        {
+          "audience": "highschool",
+          "plan": "weekdayDay",
+          "amountYen": 1300,
+          "labelJa": "平日 高校・大学生"
+        },
+        {
+          "audience": "highschool",
+          "plan": "weekendDay",
+          "amountYen": 1600,
+          "labelJa": "土日祝 高校・大学生"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1000,
+          "labelJa": "平日 小中学生"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekendDay",
+          "amountYen": 1200,
+          "labelJa": "土日祝 小中学生"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 12000,
+          "labelJa": "月間パス 一般（30日間登り放題）"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "autobelay"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小・中学生の利用は21：00まで ※付き添いの保護者は、必ず18歳以上の方でお願い致します"
+      },
+      "shower": true,
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "nextgen-niiza",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.nextgen-bouldering.com/price"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2420,
+          "labelJa": "一般 平日 通日"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1870,
+          "labelJa": "一般 平日 夜間(19:00~)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2530,
+          "labelJa": "一般 土日祝 通日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1980,
+          "labelJa": "学生(小中高大学生) 平日 通日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1980,
+          "labelJa": "学生(小中高大学生) 土日祝 通日"
+        },
+        {
+          "audience": "student",
+          "plan": "evening",
+          "amountYen": 1760,
+          "labelJa": "学生(小中高大学生) 平日 夜間(19:00~)"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 16170,
+          "labelJa": "月パス（月7回分）"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学生および中学生は、保護者の方の付き添いが必須となります"
+      },
+      "parking": true
+    },
+    {
+      "gymId": "fish-and-bird-toyocho",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://fish-bird.co.jp/fishandbird/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2420,
+          "labelJa": "一般 1日利用"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 2090,
+          "labelJa": "大学生 /55歳以上 1日利用"
+        },
+        {
+          "audience": "highschool",
+          "plan": "day",
+          "amountYen": 1870,
+          "labelJa": "高校生以下 1日利用"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "一般 1ヶ月パス"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "firstTimePack": {
+        "amountYen": 2970,
+        "labelJa": "初回パック"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "子ども用の課題や、キッズスクールも行っています"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "rhino-and-bird-nishinippori",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rhino-bird.com/",
+        "https://www.rhino-bird.com/blank-1"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 1980,
+          "labelJa": "利用料 一般通日利用"
+        }
+      ],
+      "firstTimePack": {
+        "amountYen": 2530,
+        "labelJa": "初回（初回講習料＋一般通日利用）合計"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小、中学生は付き添いの保護者の方も一緒にご利用いただきます（中学生は初回のみ）。未就学児のお子様はご利用いただけません"
+      },
+      "parking": false
+    },
+    {
+      "gymId": "underground-jujo",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://underground-climb.com/price/",
+        "https://underground-climb.com/wp/wp-content/uploads/2026/04/WEB料金表.png",
+        "https://underground-climb.com/access/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1800,
+          "labelJa": "一般 平日(~4h)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "一般 平日通日/土日祝"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1500,
+          "labelJa": "大学生/50歳以上 平日(~4h)"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1800,
+          "labelJa": "大学生/50歳以上 平日通日/土日祝"
+        },
+        {
+          "audience": "junior",
+          "plan": "day",
+          "amountYen": 1200,
+          "labelJa": "小中高以下 Under 18"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "当ジムをご利用可能な年齢は３歳からです。(2024年3月より)"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "beta-akebonobashi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://beta-climbing.com/price",
+        "https://beta-climbing.com/hajimete",
+        "https://beta-climbing.com/about"
+      ],
+      "registrationFeeYen": 550,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2200,
+          "labelJa": "一般 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours1",
+          "amountYen": 1320,
+          "labelJa": "一般 1時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1540,
+          "labelJa": "昼割（平日10:00～18:00）一般"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1540,
+          "labelJa": "夜割（平日21:00以降、土日祝19:00以降）一般"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1650,
+          "labelJa": "学生・シニア 1日"
+        },
+        {
+          "audience": "junior",
+          "plan": "day",
+          "amountYen": 1320,
+          "labelJa": "小・中学生 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13200,
+          "labelJa": "フリーパス30 一般 通常価格"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "firstTimePack": {
+        "amountYen": 2750,
+        "labelJa": "初めてパック"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "toprope"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "お子様のご利用について 当ジムは、【小学生】から利用できます"
+      },
+      "lockerRoom": true,
+      "parking": false
+    },
+    {
+      "gymId": "rocklands-kasai",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rocklands.tokyo/pricelist",
+        "https://www.rocklands.tokyo/gyminfo"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2310,
+          "labelJa": "平日 一般 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 1760,
+          "labelJa": "平日 一般 昼（12:00〜18:30）"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1980,
+          "labelJa": "平日 一般 夜（18:00〜23:00）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2530,
+          "labelJa": "土日祝 一般 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours3",
+          "amountYen": 2310,
+          "labelJa": "土日祝 一般 3時間"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1760,
+          "labelJa": "平日 学生 1日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "土日祝 学生 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13860,
+          "labelJa": "月間パス・一般"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "autobelay"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "保護者同伴で3歳から利用可能（スクール・イベント利用を除く）"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "bpump-yokohama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://pump-climbing.com/gym/bpump2/",
+        "https://pump-climbing.com/charge/",
+        "https://pump-climbing.com/gym/bpump2/discovery/"
+      ],
+      "registrationFeeYen": 2200,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2420,
+          "labelJa": "一般 平日・通日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2200,
+          "labelJa": "一般 平日・昼間（オープン～18:30）"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 2200,
+          "labelJa": "一般 平日・夜間1（18:00～）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2420,
+          "labelJa": "一般 土日祝祭日・通日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "学生&高校生以下 平日・通日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1320,
+          "labelJa": "学生&高校生以下 平日・昼間（オープン～18:30）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14960,
+          "labelJa": "月会員(一店舗のみ) 一般"
+        }
+      ],
+      "rentalShoesYen": 220,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "当店では、15歳以下（中学生以下）のお子様には保護者・引率者の付き添いが必要となります"
+      }
+    },
+    {
+      "gymId": "pump1-kawaguchi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://pump-climbing.com/gym/pump1/",
+        "https://pump-climbing.com/charge/",
+        "https://pump-climbing.com/gym/pump1/kids/"
+      ],
+      "registrationFeeYen": 2200,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2420,
+          "labelJa": "一般 平日・通日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2200,
+          "labelJa": "一般 平日・昼間（オープン～18:30）"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 2200,
+          "labelJa": "一般 平日・夜間1（18:00～）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2420,
+          "labelJa": "一般 土日祝祭日・通日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "学生&高校生以下 平日・通日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1320,
+          "labelJa": "学生&高校生以下 平日・昼間（オープン～18:30）"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1100,
+          "labelJa": "大学生&高校生以下 学生DAY（毎週金曜、祝祭日除く）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14960,
+          "labelJa": "月会員(一店舗のみ) 一般"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "lead"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "当店では、15歳以下（中学生以下）のお子様には保護者・引率者の付き添いが必要となります"
+      },
+      "parking": true
+    },
+    {
+      "gymId": "basecamp-iruma",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://b-camp.jp/iruma/charge/",
+        "https://b-camp.jp/iruma/facilities/",
+        "https://b-camp.jp/iruma/access/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2420,
+          "labelJa": "一般 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 2090,
+          "labelJa": "一般 平日 OPEN〜18:00"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2420,
+          "labelJa": "一般 土日祝 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "学生 平日 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1870,
+          "labelJa": "学生 土日祝 終日"
+        },
+        {
+          "audience": "junior",
+          "plan": "hours2",
+          "amountYen": 1100,
+          "labelJa": "中学生以下 平日 2時間"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "中学生以下 平日 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "一般 １ヵ月パス"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "toprope"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "中学生以下のご利用のお客様は、保護者、引率者(20歳以上)の同伴が必要です"
+      },
+      "shower": true,
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "noborock-asakusa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/%e6%96%99%e9%87%91%e3%83%97%e3%83%a9%e3%83%b3/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1890,
+          "labelJa": "男性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1490,
+          "labelJa": "女性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2190,
+          "labelJa": "男性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 1690,
+          "labelJa": "女性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1390,
+          "labelJa": "学生 1日利用料 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1590,
+          "labelJa": "学生 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 6980,
+          "labelJa": "のぼスク［カード払い］男性"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "未就学児…原則利用不可。 ・小・中学生…保護者同伴利用（保護者１人につき子供２人まで可）"
+      }
+    },
+    {
+      "gymId": "noborock-omiya",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://noborock-climbing.com/%e6%96%99%e9%87%91%e3%83%97%e3%83%a9%e3%83%b3/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1890,
+          "labelJa": "男性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1490,
+          "labelJa": "女性 1日利用料 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2190,
+          "labelJa": "男性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 1690,
+          "labelJa": "女性 1日利用料 土日祝日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1390,
+          "labelJa": "学生 1日利用料 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1590,
+          "labelJa": "学生 1日利用料 土日祝日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 6980,
+          "labelJa": "のぼスク［カード払い］男性"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "未就学児…原則利用不可。 ・小・中学生…保護者同伴利用（保護者１人につき子供２人まで可）"
+      }
+    },
+    {
+      "gymId": "rocky-funabashi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rockyclimbing.com/price/",
+        "https://www.rockyclimbing.com/kids/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2000,
+          "labelJa": "大人 1日料金【単日利用】 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "大人 1日料金【単日利用】 休日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1500,
+          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1700,
+          "labelJa": "学生 1日料金【単日利用】 休日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1200,
+          "labelJa": "小学生 1日料金 平日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekendDay",
+          "amountYen": 1400,
+          "labelJa": "小学生 1日料金 休日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 9900,
+          "labelJa": "メンバーシップ【月額利用】 大人 船橋店のみ"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 200,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "品川店および新宿曙橋店・両国店は小学生以上、その他店舗は4歳以上からご利用いただけます"
+      }
+    },
+    {
+      "gymId": "rocky-inzai",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.rockyclimbing.com/price/",
+        "https://www.rockyclimbing.com/kids/",
+        "https://www.rockyclimbing.com/inzai/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2000,
+          "labelJa": "大人 1日料金【単日利用】 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "大人 1日料金【単日利用】 休日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1500,
+          "labelJa": "学生 1日料金【単日利用】 平日（大学生・専門学校生・高校生・中学生を含む）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1700,
+          "labelJa": "学生 1日料金【単日利用】 休日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1200,
+          "labelJa": "小学生以下 1日料金 平日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekendDay",
+          "amountYen": 1400,
+          "labelJa": "小学生以下 1日料金 休日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 9900,
+          "labelJa": "メンバーシップ【月額利用】 大人 印西店のみ"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 200,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "品川店および新宿曙橋店・両国店は小学生以上、その他店舗は4歳以上からご利用いただけます"
+      },
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-tsunashima",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/tsunashima/",
+        "https://www.d-b-c.jp/top/tsunashima/guide/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 1870,
+          "labelJa": "平日 一般 2時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2090,
+          "labelJa": "平日 一般 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2310,
+          "labelJa": "土日祝日 一般 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "平日 学生・キッズ 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1760,
+          "labelJa": "土日祝日 学生・キッズ 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13200,
+          "labelJa": "全日月パス 一般 1ヶ月目"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 6600,
+        "labelJa": "スタートダッシュパック（一般（男性））"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "1歳以下のお子様は無料ですが、2歳から施設利用料を頂きます。 小学生以下のお子様：保護者様の同伴が必須です"
+      },
+      "shower": true,
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-tsudanuma",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/tsudanuma/price/",
+        "https://www.d-b-c.jp/tsudanuma-news/facility/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours1",
+          "amountYen": 1540,
+          "labelJa": "一般 1時間体験パック"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 1870,
+          "labelJa": "一般 2時間（平日）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2090,
+          "labelJa": "一般 終日（平日）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "一般 終日（土日祝）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1760,
+          "labelJa": "学生・キッズ 終日（平日）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1870,
+          "labelJa": "学生・キッズ 終日（土日祝）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 12100,
+          "labelJa": "1ヶ月通い放題パス hakomono登録なし 男性"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 3300,
+        "labelJa": "ビギナーパック（お試し1日パック）一般（男性）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズは2才～小学生までとなります。 ・ 学生は中学生、高校生、専門学生、大学生、大学院生が対象です"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "project-yokohama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://project-climbing.com/page-240/",
+        "https://project-climbing.com/page-193/",
+        "https://project-climbing.com/page-207/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2200,
+          "labelJa": "大人全日"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1900,
+          "labelJa": "大人夜間（19時以降のご来店）"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1700,
+          "labelJa": "学生全日"
+        },
+        {
+          "audience": "student",
+          "plan": "evening",
+          "amountYen": 1400,
+          "labelJa": "学生夜間"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours3",
+          "amountYen": 1650,
+          "labelJa": "早割（平日15:00〜18:00 3時間限定）"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours1",
+          "amountYen": 1000,
+          "labelJa": "1時間利用（入店から退店まで70分）平日18:00〜"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 15000,
+          "labelJa": "1ヶ月会員"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 220,
+      "firstTimePack": {
+        "amountYen": 3300,
+        "labelJa": "初回体験コース"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学3年生以上のお子様からご利用頂けます"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "mitaka-gym",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "http://mitakagym.com/price-2/",
+        "http://mitakagym.com/firsttime/",
+        "http://mitakagym.com/access/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours1",
+          "amountYen": 1540,
+          "labelJa": "1時間利用"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 1870,
+          "labelJa": "2時間利用"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2200,
+          "labelJa": "1日利用"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 12320,
+          "labelJa": "一般月パス"
+        }
+      ],
+      "rentalShoesYen": 220,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学生以下のご利用には大人の方の付き添いが必要になります"
+      },
+      "lockerRoom": true,
+      "parking": false
+    },
+    {
+      "gymId": "jam-session-mitaka",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://xn--xckbj6a9jra6a4gy403a4b6j.com/page-2668",
+        "https://xn--xckbj6a9jra6a4gy403a4b6j.com/",
+        "https://xn--xckbj6a9jra6a4gy403a4b6j.com/page-1111"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "一般 通日 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "一般 通日 土日祝"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1540,
+          "labelJa": "一般 ラスト90分 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1540,
+          "labelJa": "学生・子供 平日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1870,
+          "labelJa": "学生・子供 土日祝"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 12650,
+          "labelJa": "1ヶ月パス（一般）月パス"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "保護者（同伴者）：最低一人の方にお子様と入場し付き添っていただきます"
+      }
+    },
+    {
+      "gymId": "boulcom-tokyo",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://boulcom.jp/tokyo/",
+        "https://boulcom.jp/for_beginner/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 1870,
+          "labelJa": "施設利用料 平日 7~12時 一般（事前決済）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1760,
+          "labelJa": "施設利用料 平日 12~17時 一般（事前決済）"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1980,
+          "labelJa": "施設利用料 平日 17~23時 一般（事前決済）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "施設利用料 土日祝 12~17時 一般（事前決済）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1760,
+          "labelJa": "施設利用料 平日 12~17時 学生（大学生・専門学生）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1980,
+          "labelJa": "施設利用料 土日祝 12~17時 学生（大学生・専門学生）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13200,
+          "labelJa": "全店共通フリーパス サブスク 一般 7~23時"
+        }
+      ],
+      "rentalShoesYen": 440,
+      "firstTimePack": {
+        "amountYen": 2980,
+        "labelJa": "初回施設利用料 初回利用料"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学生以下のお子様は、常に保護者同伴が必須となります"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "boulcom-kawasaki",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://boulcom.jp/kawasaki/",
+        "https://boulcom.jp/for_beginner/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 1870,
+          "labelJa": "施設利用料 平日 10~12時 一般（事前決済）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1760,
+          "labelJa": "施設利用料 平日 12~17時 一般（事前決済）"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1980,
+          "labelJa": "施設利用料 平日 17~23時 一般（事前決済）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "施設利用料 土日祝 12~17時 一般（事前決済）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1760,
+          "labelJa": "施設利用料 平日 12~17時 学生（大学生・専門学生）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1980,
+          "labelJa": "施設利用料 土日祝 12~17時 学生（大学生・専門学生）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13200,
+          "labelJa": "全店共通フリーパス サブスク 一般 10~23時"
+        }
+      ],
+      "rentalShoesYen": 440,
+      "firstTimePack": {
+        "amountYen": 2980,
+        "labelJa": "初回施設利用料 初回利用料"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学生以下のお子様は、常に保護者同伴が必須となります"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "dogwood-takatsu",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://dogwood-climbing.jp/price/",
+        "https://dogwood-climbing.jp/for-kids/",
+        "https://dogwood-climbing.jp/for-beginner/"
+      ],
+      "registrationFeeYen": 1320,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "一般 平日 一日利用"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1540,
+          "labelJa": "一般 平日 夜間(21:00-23:30)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "一般 土日祝 一日利用"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1650,
+          "labelJa": "一般 土日祝 夜間(18:00-21:00)"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1430,
+          "labelJa": "学生 平日 一日利用"
+        },
+        {
+          "audience": "highschool",
+          "plan": "weekdayDay",
+          "amountYen": 1210,
+          "labelJa": "高校生以下 平日 一日利用"
+        },
+        {
+          "audience": "highschool",
+          "plan": "weekendDay",
+          "amountYen": 1430,
+          "labelJa": "高校生以下 土日祝 一日利用"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "1ヶ月 PASS（全店舗で利用可）一般"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学生の方のご利用は2名に対して1名の保護者、引率者が必要となります"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "everfree-higashinakano",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://everfree-climbing.com/price/",
+        "https://everfree-climbing.com/",
+        "https://everfree-climbing.com/consent/"
+      ],
+      "registrationFeeYen": 980,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 1840,
+          "labelJa": "一般 1日料金"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1520,
+          "labelJa": "一般 13:00∼18:00(平日）"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1630,
+          "labelJa": "一般 18:00∼23:00(平日）"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1370,
+          "labelJa": "学生 1日料金"
+        },
+        {
+          "audience": "student",
+          "plan": "hours2",
+          "amountYen": 970,
+          "labelJa": "学生 2時間料金"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13260,
+          "labelJa": "マンスリーパス メンズ 新規"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "firstTimePack": {
+        "amountYen": 2080,
+        "labelJa": "特別エントリー（初回2時間）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学3年生以下は保護者の方も必ず一緒に登ってのご利用をお願いしています"
+      },
+      "lockerRoom": true,
+      "parking": false
+    },
+    {
+      "gymId": "camelopardalis-nishitachikawa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://camelopardalis-tokyo.com/about-us/"
+      ],
+      "registrationFeeYen": 1000,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1800,
+          "labelJa": "平日（13:00～22:30）4時間 一般"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1500,
+          "labelJa": "平日 4時間 学生"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 1200,
+          "labelJa": "平日 2時間（一般も学生も同一料金）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2000,
+          "labelJa": "土日祝（9:00～20:00）4時間 一般"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1700,
+          "labelJa": "土日祝 4時間 学生"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 1500,
+          "labelJa": "土日祝 2時間（一般も学生も同一料金）"
+        },
+        {
+          "audience": "kids",
+          "plan": "hours1",
+          "amountYen": 800,
+          "labelJa": "平日 キッズ（小学生以下）1時間"
+        },
+        {
+          "audience": "kids",
+          "plan": "hours1",
+          "amountYen": 900,
+          "labelJa": "土日祝 キッズ（小学生以下）1時間"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 200,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズ（小学生以下） １ 時間 ※同伴の大人もOK 800円"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "boulders-adachi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/adachi-hokima/price/",
+        "https://www.d-b-c.jp/top/adachi-hokima/beginner/",
+        "https://www.d-b-c.jp/adachi-hokima-news/%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%83%bb%e9%a7%90%e8%bc%aa%e5%a0%b4%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2310,
+          "labelJa": "一般 終日"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 2090,
+          "labelJa": "学生・キッズ 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13200,
+          "labelJa": "パス料金 一般 1ヶ月目"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 3300,
+        "labelJa": "お試し1日パック（一般）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズは４才～小学生が対象です。 ・ 学生は中学生、高校生、専門学生、大学生、大学院生が対象です"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-honatsugi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/honatsugi/",
+        "https://www.d-b-c.jp/top/honatsugi/facility/",
+        "https://www.d-b-c.jp/top/honatsugi/beginner/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours1",
+          "amountYen": 1210,
+          "labelJa": "平日 一般 1時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 1870,
+          "labelJa": "平日 一般 2時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2090,
+          "labelJa": "平日 一般 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2310,
+          "labelJa": "土日祝日 一般 1日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1430,
+          "labelJa": "平日 学生 1日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1760,
+          "labelJa": "土日祝日 学生 1日"
+        },
+        {
+          "audience": "kids",
+          "plan": "weekdayDay",
+          "amountYen": 1430,
+          "labelJa": "平日 小学生以下 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 12100,
+          "labelJa": "全日パス 1ヶ月目（一般）"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 2860,
+        "labelJa": "お試し1日パック（平日・一般）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズエリアは2歳～小学生以下のお子様と、その同伴の保護者様のみ利用可能です。 大人のみではご利用頂けません"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-funabashi",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/funabashi/price/",
+        "https://www.d-b-c.jp/funabashi-news/facility/",
+        "https://www.d-b-c.jp/funabashi-news/%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%81%ae%e3%81%94%e5%88%a9%e7%94%a8%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 1900,
+          "labelJa": "一般（男性） 2時間（平日）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2100,
+          "labelJa": "一般（男性） 終日（平日）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "一般（男性） 終日（土日祝）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1800,
+          "labelJa": "学生・キッズ 終日（土日祝）"
+        },
+        {
+          "audience": "kids",
+          "plan": "weekdayDay",
+          "amountYen": 1700,
+          "labelJa": "学生・キッズ （2才～小学生） 終日（平日）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13200,
+          "labelJa": "月パス hacomono登録なし 男性"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 3500,
+        "labelJa": "ビギナーパック(お試し1日パック) 一般（男性）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズ（2才～小学生）の施設利用可能時間は21時までです"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "rockcraft-kawagoe",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://rockcraft.jp/service/",
+        "https://rockcraft.jp/beginner/",
+        "https://rockcraft.jp/"
+      ],
+      "registrationFeeYen": 1200,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2000,
+          "labelJa": "1日のご利用料金 一般"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1600,
+          "labelJa": "1日のご利用料金 学生"
+        },
+        {
+          "audience": "junior",
+          "plan": "day",
+          "amountYen": 1300,
+          "labelJa": "1日のご利用料金 高校生・中学生・小学生"
+        },
+        {
+          "audience": "kids",
+          "plan": "day",
+          "amountYen": 300,
+          "labelJa": "1日のご利用料金 未就学児"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13000,
+          "labelJa": "パスポート【一般男性】1ヶ月 初回"
+        }
+      ],
+      "rentalShoesYen": 400,
+      "rentalChalkYen": 100,
+      "firstTimePack": {
+        "amountYen": 3200,
+        "labelJa": "お手軽ボルダープラン（初心者体験プラン・大人）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "autobelay"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "年齢制限 ： 上限・下限ともございません。ただ目安として5歳くらいからのご利用をお勧めします"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "stonemagic-sagamihara",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://stonemagic.jp/guide/",
+        "https://stonemagic.jp/access/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2860,
+          "labelJa": "ビジター料金 一般 入場料"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 2640,
+          "labelJa": "ビジター料金 大学生・専門学校生 入場料"
+        },
+        {
+          "audience": "highschool",
+          "plan": "day",
+          "amountYen": 2200,
+          "labelJa": "ビジター料金 中・高校生 入場料"
+        },
+        {
+          "audience": "kids",
+          "plan": "day",
+          "amountYen": 1210,
+          "labelJa": "ビジター料金 小学生以下 入場料"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1760,
+          "labelJa": "会員 レイトアワーパス(午後5時以降) 一般"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2310,
+          "labelJa": "会員 1日パス 一般"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "会員 マンスリーパス 一般"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "toprope",
+        "autobelay"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "クライミング施設のご利用は、4歳以上になります"
+      },
+      "shower": true,
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "qroche-matsudo",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://q-roche.com/price/",
+        "https://q-roche.com/",
+        "https://q-roche.com/about/"
+      ],
+      "registrationFeeYen": 1300,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 1800,
+          "labelJa": "一般(18歳以上) 2時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2700,
+          "labelJa": "一般(18歳以上) 終日"
+        },
+        {
+          "audience": "highschool",
+          "plan": "hours2",
+          "amountYen": 1400,
+          "labelJa": "高校生以下(18歳未満) 2時間"
+        },
+        {
+          "audience": "highschool",
+          "plan": "day",
+          "amountYen": 2100,
+          "labelJa": "高校生以下(18歳未満) 終日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13800,
+          "labelJa": "月PASS 初回月"
+        }
+      ],
+      "rentalShoesYen": 400,
+      "rentalChalkYen": 200,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "parking": true
+    },
+    {
+      "gymId": "runout-nishikokubunji",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://runout.info/fee/",
+        "https://runout.info/facility/"
+      ],
+      "registrationFeeYen": 1000,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours1",
+          "amountYen": 1800,
+          "labelJa": "共通 ビジター 1時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours3",
+          "amountYen": 2100,
+          "labelJa": "共通 ビジター 3時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2600,
+          "labelJa": "共通 ビジター 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2300,
+          "labelJa": "共通 メンバー 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2200,
+          "labelJa": "ボルダリングのみ ビジター 1日"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1900,
+          "labelJa": "学生 共通 ビジター"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 17500,
+          "labelJa": "フリーパス 共通 1ヶ月"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "autobelay"
+      ],
+      "kids": {
+        "allowed": false,
+        "conditionJa": "小学生・幼児の利用はできません。中学生以上から利用可能です"
+      },
+      "parking": true
+    },
+    {
+      "gymId": "energy-urawa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://energy-climbing.co.jp/urawa/",
+        "https://energy-climbing.co.jp/beginner/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2090,
+          "labelJa": "一般 1日 平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1650,
+          "labelJa": "一般 レイト割（閉店2時間前）平日"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2420,
+          "labelJa": "一般 1日 土日祝"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1870,
+          "labelJa": "一般 レイト割（18:00～）土日祝"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "大学生 平日"
+        },
+        {
+          "audience": "highschool",
+          "plan": "day",
+          "amountYen": 1430,
+          "labelJa": "高校生・中学生"
+        },
+        {
+          "audience": "kids",
+          "plan": "day",
+          "amountYen": 1430,
+          "labelJa": "小学生（未就学児含む）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14000,
+          "labelJa": "フリーパス 一般 1ヶ月目（購入店舗のみ利用可）"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "firstTimePack": {
+        "amountYen": 4400,
+        "labelJa": "体験コース"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "toprope"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "対象 小学生・未就学児 （※利用時間・エリアに制限があります）"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "spider-azabujuban",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://climbing-spider.com/menu/",
+        "https://climbing-spider.com/",
+        "https://climbing-spider.com/kuraimingu-shoshinsha/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2200,
+          "labelJa": "平日 大人"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1650,
+          "labelJa": "平日 大人 18時以降"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "平日 学生"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 1100,
+          "labelJa": "平日 中学生以下（14時〜18時まで）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "土日祝 大人"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1650,
+          "labelJa": "土日祝 大人 17時以降"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1650,
+          "labelJa": "土日祝 学生"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekendDay",
+          "amountYen": 1100,
+          "labelJa": "土日祝 中学生以下（10時〜16時まで）"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "18歳未満のお客様は平日18時（土日祝は16時まで）まで。小さい頃から体幹を鍛えられるように５歳からご利用できます"
+      },
+      "lockerRoom": true
+    },
+    {
+      "gymId": "dbouldering-nishihachioji",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/nishihachioji/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 1980,
+          "labelJa": "ビジター利用 一般土日"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1760,
+          "labelJa": "ビジター利用 学生土日"
+        },
+        {
+          "audience": "kids",
+          "plan": "weekendDay",
+          "amountYen": 1430,
+          "labelJa": "ビジター利用 キッズ土日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 11000,
+          "labelJa": "月パス 一般"
+        }
+      ],
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズ土日：1,430円 ※キッズは小学生が対象になります。 ※時間制はありません。全て通日となります"
+      }
+    },
+    {
+      "gymId": "zero-saitama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "http://climbing-zero.com/gym/saitama/saitama-price/",
+        "http://climbing-zero.com/gym/saitama/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2200,
+          "labelJa": "大人 平日 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 1500,
+          "labelJa": "大人 平日 2時間"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1800,
+          "labelJa": "大人 平日 18:00〜"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "大人 土日・祭日 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1500,
+          "labelJa": "大人 土日・祭日 18:00〜"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 2000,
+          "labelJa": "大学生・高校生 平日 1日"
+        },
+        {
+          "audience": "junior",
+          "plan": "weekdayDay",
+          "amountYen": 2000,
+          "labelJa": "中学生以下 平日 1日"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13000,
+          "labelJa": "フリーパス 大人 1ヵ月"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "taxIncluded": true,
+      "kids": {
+        "allowed": true,
+        "conditionJa": "施設は小学生以上から利用できます。 未就学児のご利用はご遠慮頂いております"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "bum-yokohama",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.climbingbum.jp/price-yokohama/",
+        "https://www.climbingbum.jp/yokohama/",
+        "https://www.climbingbum.jp/kids/"
+      ],
+      "registrationFeeYen": 1800,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2200,
+          "labelJa": "会員価格 大人 1日利用"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1900,
+          "labelJa": "会員価格 学生・シニア・女性 1日利用"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1900,
+          "labelJa": "会員価格 大人 夜割（18:00~23:00）"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 3500,
+          "labelJa": "ビジター利用（非会員）大人 1日利用"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13000,
+          "labelJa": "1ヶ月パス 大人 新規"
+        }
+      ],
+      "rentalShoesYen": 500,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "autobelay"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学生はオートビレイが設置されている壁のみ利用が可能です"
+      },
+      "parking": true
+    },
+    {
+      "gymId": "nose-machida",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.noseclimbinggym.com/",
+        "https://www.noseclimbinggym.com/blank-1",
+        "https://www.noseclimbinggym.com/blank-2"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2200,
+          "labelJa": "一般"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1650,
+          "labelJa": "18時以降"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1430,
+          "labelJa": "大学生"
+        },
+        {
+          "audience": "highschool",
+          "plan": "day",
+          "amountYen": 1100,
+          "labelJa": "高校生以下"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13000,
+          "labelJa": "1ヶ月 フリーパス 一般"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "kids": {
+        "allowed": true
+      },
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-kasukabe",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/kasukabe/",
+        "https://www.d-b-c.jp/top/kasukabe/kids/",
+        "https://www.d-b-c.jp/kasukabe-news/facility/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2400,
+          "labelJa": "一般（男性） 平日・土日祝"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1800,
+          "labelJa": "一般（女性）・学生（中学生〜） 平日・土日祝"
+        },
+        {
+          "audience": "kids",
+          "plan": "day",
+          "amountYen": 1700,
+          "labelJa": "キッズ（2歳〜小学生） 平日・土日祝"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 11000,
+          "labelJa": "1ヵ月フリーパス 一般男性"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 3520,
+        "labelJa": "お試し1日パック（一般）"
+      },
+      "disciplines": [
+        "boulder",
+        "lead",
+        "autobelay"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズは２歳～小学生までとなります。 学生は中学生、高校生、専門学生、大学生、大学院生が対象です"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-kawasaki",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/kawasaki/price/",
+        "https://www.d-b-c.jp/kawasaki-news/facility/",
+        "https://www.d-b-c.jp/kawasaki-news/%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%83%bb%e9%a7%90%e8%bc%aa%e5%a0%b4%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours2",
+          "amountYen": 1760,
+          "labelJa": "一般 平日（2時間）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2090,
+          "labelJa": "一般 平日（終日）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "一般 土日祝（終日）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1650,
+          "labelJa": "学生 平日（終日）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1760,
+          "labelJa": "学生 土日祝（終日）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13200,
+          "labelJa": "1ヶ月通い放題 （一般） 初回"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 6600,
+        "labelJa": "スタートダッシュパック（SDパック）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズエリアは4歳からご利用いただけます"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-shinkoiwa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/shin-koiwa/price/",
+        "https://www.d-b-c.jp/top/shin-koiwa/beginner/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2210,
+          "labelJa": "一般（男性） 終日（平日）"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2310,
+          "labelJa": "一般（男性） 終日（土日祝）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1760,
+          "labelJa": "学生・キッズ （4才～小学生） 終日（平日）"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1870,
+          "labelJa": "学生・キッズ （4才～小学生） 終日（土日祝）"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13200,
+          "labelJa": "1ヶ月通い放題パス 一般（男性）"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 3740,
+        "labelJa": "ビギナー体験パック（一般（男性））"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズは4才～小学生までとなります。 ・ 学生は中学生、高校生、専門学生、大学生、大学院生が対象です"
+      },
+      "lockerRoom": true,
+      "parking": false
+    }
+  ]
 }

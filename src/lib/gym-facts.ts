@@ -1,5 +1,5 @@
 import gymFactsJson from '../../data/gym-facts.json';
-import { GymFactsFileSchema, type GymFacts, type GymPrice } from './schema';
+import { GymFactsFileSchema, type GymFacts } from './schema';
 
 export type FactsLocale = 'ja' | 'en';
 
@@ -7,27 +7,6 @@ export interface GymFactRow {
   label: string;
   value: string;
 }
-
-const EN_AUDIENCE: Record<GymPrice['audience'], string> = {
-  adult: 'Adult',
-  student: 'Student',
-  highschool: 'High school student',
-  junior: 'Elementary / junior high student',
-  kids: 'Child',
-  senior: 'Senior',
-};
-
-const EN_PLAN: Record<GymPrice['plan'], string> = {
-  day: 'Day pass',
-  weekdayDay: 'Day pass (weekdays)',
-  weekendDay: 'Day pass (weekends & holidays)',
-  evening: 'Evening',
-  morning: 'Morning',
-  hours1: '1 hour',
-  hours2: '2 hours',
-  hours3: '3 hours',
-  month: 'Monthly pass',
-};
 
 const DISCIPLINE_LABEL: Record<NonNullable<GymFacts['disciplines']>[number], Record<FactsLocale, string>> = {
   boulder: { ja: 'ボルダー', en: 'Bouldering' },
@@ -82,10 +61,10 @@ export function formatYen(amount: number, locale: FactsLocale): string {
 }
 
 function kidsValue(kids: NonNullable<GymFacts['kids']>, locale: FactsLocale): string {
-  const t = TEXT[locale];
-  const base = kids.allowed ? t.allowed : t.notAllowed;
-  // 条件は公式の日本語表記なので、英語ページには出さない（訳で意味を変えないため）。
-  return locale === 'ja' && kids.conditionJa ? `${base}（${kids.conditionJa}）` : base;
+  // 条件は公式の原文。「可」「不可」と並べると年齢条件と食い違って読めるので、条件があれば条件だけを出す。
+  // 英語ページには出さない（訳で意味を変えないため）。
+  if (locale === 'ja' && kids.conditionJa) return kids.conditionJa;
+  return kids.allowed ? TEXT[locale].allowed : TEXT[locale].notAllowed;
 }
 
 /** 記録のある項目だけを、表示順に並べた行にする。 */
@@ -98,10 +77,8 @@ export function buildGymFactRows(facts: GymFacts, locale: FactsLocale): GymFactR
     rows.push({ label: t.registration, value: formatYen(facts.registrationFeeYen, locale) });
   }
   for (const price of facts.prices) {
-    rows.push({
-      label: locale === 'ja' ? price.labelJa : `${EN_AUDIENCE[price.audience]} · ${EN_PLAN[price.plan]}`,
-      value: formatYen(price.amountYen, locale),
-    });
+    const label = locale === 'ja' ? price.labelJa : price.labelEn;
+    if (label) rows.push({ label, value: formatYen(price.amountYen, locale) });
   }
   if (facts.firstTimePack && locale === 'ja') {
     const includes = facts.firstTimePack.includesJa ? `（${facts.firstTimePack.includesJa}）` : '';

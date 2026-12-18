@@ -135,6 +135,11 @@ export const GymPriceSchema = z.object({
   amountYen: YenSchema,
   /** 公式サイトの表記。日本語ページではこれをそのまま見出しに使う。 */
   labelJa: z.string().min(1),
+  /**
+   * 英語ページの見出し。audience / plan は並べ替え用の目安で、男女別や時間制の料金を
+   * 正確に表せないため、英語ではこの欄がある行だけを表示する。
+   */
+  labelEn: z.string().min(1).optional(),
 });
 
 /**
