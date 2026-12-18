@@ -12,7 +12,8 @@ describe('英語の紹介文と日本語データの整合', () => {
   const jaProfiles = new Map(loadGymProfiles().map((p) => [p.gymId, p]));
 
   const walkMinutes = (text: string) => [...text.matchAll(/(\d+)\s*min/g)].map((m) => Number(m[1])).sort((a, b) => a - b);
-  const jaMinutes = (text: string) => [...text.matchAll(/徒歩\s*(\d+)\s*分/g)].map((m) => Number(m[1])).sort((a, b) => a - b);
+  // バスの所要時間（「バス10分・下車徒歩3分」）も含めて、分数の並びを比べる。
+  const jaMinutes = (text: string) => [...text.matchAll(/(\d+)\s*分/g)].map((m) => Number(m[1])).sort((a, b) => a - b);
 
   it('enStation の徒歩分数は、日本語の最寄り駅の分数と同じ', () => {
     const offenders = gyms
