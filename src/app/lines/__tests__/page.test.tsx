@@ -38,3 +38,10 @@ describe('/lines', () => {
     expect(String(metadata.description)).not.toContain('6大路線');
   });
 });
+
+describe('/lines の料金の注記', () => {
+  it('性別で料金が分かれるジムは男性（一般）料金で数えることを書く', () => {
+    const { container } = render(LinesPage());
+    expect(container.textContent).toContain('男性（一般）料金');
+  });
+});

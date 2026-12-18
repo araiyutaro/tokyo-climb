@@ -41,7 +41,7 @@ export function GymGroupInsightsSection({ label, insights }: { label: string; in
     <section className="space-y-3 rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6">
       <h2 className="text-base font-extrabold text-slate-900 dark:text-white">{`${label}のジムを比べる`}</h2>
       <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-        {`${insights.checkedAt}までに公式サイトで料金・設備を確認できた${insights.factsCount}店舗（掲載${insights.gymCount}店舗のうち）と、通常の営業時間から集計しました。料金は時間限定の割引を除いた大人の1日料金（平日料金があるジムは平日料金）です。`}
+        {`${insights.checkedAt}までに公式サイトで料金・設備を確認できた${insights.factsCount}店舗（掲載${insights.gymCount}店舗のうち）と、通常の営業時間から集計しました。料金は時間限定の割引を除いた大人の1日料金（平日料金があるジムは平日料金、性別で分かれるジムは男性（一般）料金）です。`}
       </p>
       <dl className="divide-y divide-slate-100 overflow-hidden rounded-2xl border border-slate-200/80 text-xs dark:divide-slate-800 dark:border-slate-800">
         {rows.map((row) => (

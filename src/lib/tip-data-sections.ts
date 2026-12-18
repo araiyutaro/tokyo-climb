@@ -60,7 +60,7 @@ function buildPassSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
       id: 'data-breakeven',
       heading: `公式料金で計算した「月パスの元が取れる回数」（${rows.length}店舗）`,
       body:
-        `${date}までに各ジムの公式サイトで確認した大人の料金で、1か月の通い放題パスの金額を1日料金（平日料金があるジムは平日料金。昼割などの時間限定の料金は除く）で割り、何回通えば都度払いの合計が月パスの金額以上になる（元が取れる）かを計算しました。` +
+        `${date}までに各ジムの公式サイトで確認した大人の料金で、1か月の通い放題パスの金額を1日料金（平日料金があるジムは平日料金、性別で分かれるジムは男性（一般）料金。昼割などの時間限定の料金は除く）で割り、何回通えば都度払いの合計が月パスの金額以上になる（元が取れる）かを計算しました。` +
         `${rows.length}店舗の中央値は月パス${yen(median(rows.map((r) => r.month)))}、1日料金${yen(median(rows.map((r) => r.day)))}で、月${medianVisits}回が目安です。` +
         `少ないジムは月${visitCounts[0]}回、多いジムは月${visitCounts[visitCounts.length - 1]}回でした。`,
       bullets,

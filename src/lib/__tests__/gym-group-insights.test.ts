@@ -81,6 +81,18 @@ describe('時間限定の料金', () => {
   });
 });
 
+describe('性別で分かれる料金', () => {
+  it('女性料金が先に書かれていても、男性（一般）料金を 1 日料金にする', () => {
+    const g = [gym('w', 'Wジム')];
+    const f = [
+      facts('w', {
+        prices: [p('adult', 'weekdayDay', 1490, '女性 1日利用料 平日'), p('adult', 'weekdayDay', 1890, '男性 1日利用料 平日')] as GymFacts['prices'],
+      }),
+    ];
+    expect(buildGymGroupInsights(g, f).dayPrice?.min).toBe(1890);
+  });
+});
+
 describe('summarizeProfileLead', () => {
   it('紹介文の最初の一文を返す', () => {
     expect(summarizeProfileLead('最初の文です。次の文です。')).toBe('最初の文です。');

@@ -28,10 +28,17 @@ export function findAdult(prices: readonly Price[], plans: readonly Price['plan'
 }
 
 /** 大人の 1 日料金。平日料金があればそれを、時間限定の料金は除いて選ぶ */
+const FEMALE_ONLY_PRICE = /女性/;
+
+/**
+ * 大人の 1 日料金。時間限定の料金は除き、平日料金を優先する。
+ * 性別で料金が分かれるジムは、男性（一般）料金を使う（女性料金は比較の基準にしない）。
+ */
 export function pickAdultDayPrice(facts: GymFacts): Price | undefined {
-  return findAdult(
-    facts.prices.filter((p) => !TIME_LIMITED_PRICE.test(p.labelJa)),
-    ['weekdayDay', 'day'],
+  const candidates = facts.prices.filter((p) => !TIME_LIMITED_PRICE.test(p.labelJa));
+  return (
+    findAdult(candidates.filter((p) => !FEMALE_ONLY_PRICE.test(p.labelJa)), ['weekdayDay', 'day']) ??
+    findAdult(candidates, ['weekdayDay', 'day'])
   );
 }
 

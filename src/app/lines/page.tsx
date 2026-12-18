@@ -107,7 +107,7 @@ export default function RailLinesIndexPage() {
         <section className="space-y-3 rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6">
           <h2 className="text-base font-black text-slate-900 dark:text-white">6路線を比べる</h2>
           <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-            大人1日料金は、公式サイトで料金を確認できたジムの平日の1日料金（時間制・昼割を除く）の中央値と最安値です。複数の路線に入るジムは、それぞれの路線で数えています。
+            大人1日料金は、公式サイトで料金を確認できたジムの平日の1日料金（時間制・昼割を除く）の中央値と最安値です。性別で料金が分かれるジムは男性（一般）料金で数えています。複数の路線に入るジムは、それぞれの路線で数えています。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full min-w-[520px] text-left text-xs">
