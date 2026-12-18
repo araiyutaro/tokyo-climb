@@ -19,6 +19,9 @@ import {
 } from '@/lib/features';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
+import { GymGroupInsightsSection } from '@/components/GymGroupInsightsSection';
+import { getGymGroupInsights, summarizeProfileLead } from '@/lib/gym-group-insights';
+import { loadGymProfiles } from '@/lib/gym-profiles';
 
 export function generateStaticParams() {
   return CLIMB_FEATURES.map((f) => ({ slug: f.slug }));
@@ -51,6 +54,8 @@ export default async function ClimbFeatureDetailPage({
 
   const { gyms } = loadDataset();
   const matched = filterGymsByFeature(feature, gyms);
+  const insights = getGymGroupInsights(matched);
+  const profileLeads = new Map(loadGymProfiles().map((p) => [p.gymId, summarizeProfileLead(p.summary)]));
   const otherFeatures = CLIMB_FEATURES.filter((f) => f.slug !== feature.slug);
 
   const siteUrl = getSiteUrl();
@@ -113,6 +118,8 @@ export default async function ClimbFeatureDetailPage({
           </ul>
         </article>
 
+        <GymGroupInsightsSection label={feature.groupLabel} insights={insights} />
+
         <section className="space-y-3">
           <h2 className="text-base font-black text-slate-900 dark:text-white">
             該当するクライミングジム（{matched.length}店舗）
@@ -141,6 +148,11 @@ export default async function ClimbFeatureDetailPage({
                       <p className="mt-1 flex items-center gap-1 text-xs text-slate-500">
                         <MapPin className="h-3.5 w-3.5 shrink-0" />
                         {g.nearestStation}
+                      </p>
+                    )}
+                    {profileLeads.get(g.id) && (
+                      <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                        {profileLeads.get(g.id)}
                       </p>
                     )}
                   </div>
