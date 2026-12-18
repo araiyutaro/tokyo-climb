@@ -6,11 +6,25 @@ import { getJstDateParts } from '@/lib/schedule';
 import { buildBreadcrumbJsonLd } from '@/lib/seo';
 import { getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
+import { formatYen } from '@/lib/gym-facts';
+import { getRentalSummary, type RentalPriceStats } from '@/lib/rental-summary';
+
+const RELATED_TIPS = [
+  { slug: 'first-climbing-shoes-guide', label: '初めてのクライミングシューズの選び方' },
+  { slug: 'chalk-and-skincare-tips', label: 'チョークの使い方と指皮のケア' },
+  { slug: 'tokyo-climbing-gear-shops-guide', label: '東京のクライミングギアショップ' },
+] as const;
+
+function describeStats(stats: RentalPriceStats | null): string {
+  if (!stats) return '確認中';
+  const yen = (n: number) => formatYen(n, 'ja');
+  return `${stats.count}店舗で確認：${yen(stats.min)}〜${yen(stats.max)}（中央値 ${yen(stats.median)}）`;
+}
 
 export const metadata: Metadata = {
   title: '東京ボルダリング 定番ギア・消耗品ガイド（チョーク・ブラシ・ケア） | Tokyo Climb',
   description:
-    '都内ボルダリングジム通いで本当に役立つ定番ギア＆消耗品（松脂不使用の液体チョーク・国産粉チョーク・豚毛ブラシ・テーピング・指皮ケア・1足目シューズ）の選び方まとめ。',
+    'ボルダリングジム通いで使う消耗品とギア（液体チョーク・粉チョーク・ブラシ・テーピング・指皮ケア・シューズ）の選び方と、掲載ジムで確認したレンタルシューズ・チョークの料金をまとめました。',
   alternates: { canonical: '/gear' },
 };
 
@@ -18,6 +32,7 @@ export default function GearGuidePage() {
   const jst = getJstDateParts(new Date());
   const allPromotions = loadPromotions();
   const gearItems = getActivePromotions(allPromotions, 'gear', jst.dateStr);
+  const rental = getRentalSummary();
   const hasAffiliateLinks = gearItems.some((item) => Boolean(item.affiliateUrl));
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(getSiteUrl(), [
@@ -68,7 +83,7 @@ export default function GearGuidePage() {
             都内ボルダリングジム通いの定番ギア・消耗品ガイド
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            複数のジムを巡るクライマーが「これだけはバッグに入れておくと安心」と感じる消耗品とギアの選び方を厳選してまとめました。ホールド替え直後の高フリクション対策や、粉チョーク制限ジムへの遠征準備にもご活用ください。
+            ジム通いでよく使う消耗品とギアの役割と選び方をまとめました。シューズやチョークは借りられるジムも多いので、まずは下の「掲載ジムのレンタル料金」で、借りた場合の費用を確かめてから買うかどうかを決めると無駄がありません。
           </p>
         </section>
 
@@ -123,6 +138,39 @@ export default function GearGuidePage() {
               )}
             </article>
           ))}
+        </section>
+
+        <section className="space-y-3 rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6">
+          <h2 className="text-base font-black text-slate-900 dark:text-white">掲載ジムのレンタル料金</h2>
+          <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+            Tokyo Climb が料金・設備を確認した{rental.factsCount}店舗のうち、公式サイトにレンタル料金が載っているジムの集計です。初回は無料で借りられるジムや、初回パックに含まれるジムもあります。
+          </p>
+          <dl className="grid grid-cols-1 gap-2 text-xs sm:grid-cols-2">
+            <div className="rounded-2xl bg-slate-50 p-3 dark:bg-slate-800/60">
+              <dt className="font-bold text-slate-500 dark:text-slate-400">レンタルシューズ（1回）</dt>
+              <dd className="mt-1 font-extrabold text-slate-900 dark:text-white">{describeStats(rental.shoes)}</dd>
+            </div>
+            <div className="rounded-2xl bg-slate-50 p-3 dark:bg-slate-800/60">
+              <dt className="font-bold text-slate-500 dark:text-slate-400">レンタルチョーク（1回）</dt>
+              <dd className="mt-1 font-extrabold text-slate-900 dark:text-white">{describeStats(rental.chalk)}</dd>
+            </div>
+          </dl>
+          <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+            各ジムの料金は、それぞれの詳細ページの「料金と設備」で確認できます。
+          </p>
+        </section>
+
+        <section className="space-y-2 rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6">
+          <h2 className="text-base font-black text-slate-900 dark:text-white">あわせて読みたい記事</h2>
+          <ul className="space-y-1.5 text-xs font-bold">
+            {RELATED_TIPS.map((tip) => (
+              <li key={tip.slug}>
+                <Link href={`/tips/${tip.slug}`} className="text-teal-700 hover:underline dark:text-teal-400">
+                  {tip.label} →
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <AdSlot variant="detail" />
