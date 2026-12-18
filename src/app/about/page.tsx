@@ -2,16 +2,25 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, CalendarClock, CheckCircle2, Mail, MapPin, Mountain, RefreshCw, ShieldCheck, UserCheck } from 'lucide-react';
 import { loadDataset } from '@/lib/data';
+import { SITE_CHANGELOG, buildAboutStats, formatJstDate } from '@/lib/about-stats';
+import { loadGymFacts } from '@/lib/gym-facts';
+import { loadGymProfiles } from '@/lib/gym-profiles';
 
 export const metadata: Metadata = {
   title: 'このサイトについて・運営者情報と編集方針 | Tokyo Climb',
   description:
-    'Tokyo Climb の特徴、運営者情報、一次情報にもとづくデータ検証・編集方針、スケジュール自動収集の仕組み、お問い合わせ方法についてご紹介します。',
+    'Tokyo Climb の特徴、運営者情報、公式サイトにもとづく情報の確認方法と確認できた店舗数、スケジュール自動収集の仕組み、更新履歴、お問い合わせ方法をご紹介します。',
   alternates: { canonical: '/about' },
 };
 
 export default function AboutPage() {
   const dataset = loadDataset();
+  const stats = buildAboutStats({
+    gyms: dataset.gyms,
+    facts: loadGymFacts(),
+    profiles: loadGymProfiles(),
+    eventsUpdatedAt: dataset.eventsUpdatedAt,
+  });
 
   return (
     <div className="min-h-screen bg-slate-50 pb-16 dark:bg-slate-950">
@@ -45,19 +54,19 @@ export default function AboutPage() {
             <div className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/60">
               <MapPin className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />
               <h2 className="mt-2 text-sm font-extrabold text-slate-900 dark:text-white">
-                主要 {dataset.gyms.length} 店舗を網羅
+                首都圏の {stats.gymCount} 店舗を掲載
               </h2>
               <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                B-PUMP、NOBOROCK、ROCKY、Base Camp、D.Bouldering など主要チェーンから首都圏の実力派独立系ジムまで、全店舗を独自解説付きで掲載しています。
+                B-PUMP、NOBOROCK、ROCKY、Base Camp、D.Bouldering などのチェーンから個人経営のジムまで掲載しています。うち {stats.profileCount} 店舗は、公式サイトの記載をもとに紹介文と料金・設備をまとめています。
               </p>
             </div>
             <div className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/60">
               <RefreshCw className="h-5 w-5 text-indigo-600 dark:text-indigo-400" />
               <h2 className="mt-2 text-sm font-extrabold text-slate-900 dark:text-white">
-                6時間ごとに自動巡回＋手動検証
+                6時間ごとに自動収集
               </h2>
               <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                各ジムの公式サイト・ニュースフィード・公式カレンダーからホールド替えや臨時休業、特別営業時間を自動収集し、手動チェックで精度を保っています。
+                ホールド替えや臨時休業、特別営業時間は、各ジムの公式サイトのお知らせ・公式カレンダーから6時間ごとに自動で集めています。自動で集められないものは、公式の告知を確認して手動で登録しています。
               </p>
             </div>
             <div className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/60">
@@ -118,21 +127,80 @@ export default function AboutPage() {
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-teal-600" />
                 <span>
-                  <strong>一次情報の参照を徹底：</strong>営業時間・定休日・住所・移転・閉店情報および税制・マナー解説は、必ず各ジム公式サイト・公式SNS・公的機関の一次情報と照合して掲載しています。
+                  <strong>公式サイトを出典にする：</strong>営業時間・定休日・住所・料金・設備・紹介文は、各ジムの公式サイト・公式SNSの記載をもとに掲載し、出典のページと確認日をジムごとのページに示しています。まとめサイトや口コミは出典にしません。
                 </span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-teal-600" />
                 <span>
-                  <strong>祝日・深夜営業の厳密判定：</strong>日本の国民の祝日カレンダーと24時以降の深夜営業を考慮したロジックを自動テストで検証したうえでリアルタイム判定を行っています。
+                  <strong>祝日・深夜営業の判定：</strong>国民の祝日と、24時を過ぎる深夜営業を考慮して営業中かどうかを判定しています。判定の仕組みは自動テストで確認しています。
                 </span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-teal-600" />
                 <span>
-                  <strong>迅速な修正対応：</strong>店舗の定休日変更や移転・閉店などのご指摘をいただいた場合は、公式案内を確認のうえ速やかにデータを更新します。なお、Instagramストーリー限定の当日急な貸切・臨時休業は自動取得できない場合があるため、ご来店前の公式SNS確認もあわせてご案内しています。
+                  <strong>誤りの修正：</strong>定休日の変更や移転・閉店などのご指摘をいただいた場合は、公式の案内を確認したうえでデータを更新します。Instagram のストーリーだけで告知される当日の貸切・臨時休業は自動で取得できないことがあるため、お出かけ前に公式SNSもご確認ください。
                 </span>
               </li>
+            </ul>
+          </section>
+
+          <section className="mt-7 space-y-3 border-t border-slate-100 pt-6 text-sm leading-relaxed text-slate-700 dark:border-slate-800 dark:text-slate-300">
+            <h2 className="text-base font-extrabold text-slate-900 dark:text-white">情報の確認方法と、確認できた範囲</h2>
+            <p>
+              ジムの情報は、次の方法で集めて確認しています。数字は掲載データから自動で計算しています。
+            </p>
+            <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-50/70 text-xs dark:border-slate-800 dark:bg-slate-800/50">
+              <dl className="divide-y divide-slate-200/70 dark:divide-slate-800">
+                <div className="grid grid-cols-3 gap-2 px-4 py-2.5">
+                  <dt className="font-bold text-slate-500 dark:text-slate-400">掲載店舗</dt>
+                  <dd className="col-span-2 font-semibold text-slate-900 dark:text-white">{`${stats.gymCount}店舗`}</dd>
+                </div>
+                <div className="grid grid-cols-3 gap-2 px-4 py-2.5">
+                  <dt className="font-bold text-slate-500 dark:text-slate-400">料金・設備</dt>
+                  <dd className="col-span-2 font-semibold text-slate-900 dark:text-white">
+                    {`${stats.factsCount}店舗を公式サイトの料金表・施設案内で確認（最新の確認日: ${stats.latestCheckedAt}）`}
+                  </dd>
+                </div>
+                <div className="grid grid-cols-3 gap-2 px-4 py-2.5">
+                  <dt className="font-bold text-slate-500 dark:text-slate-400">紹介文</dt>
+                  <dd className="col-span-2 font-semibold text-slate-900 dark:text-white">
+                    {`${stats.profileCount}店舗を公式サイトの記載から書き起こし、出典のページを明記`}
+                  </dd>
+                </div>
+                <div className="grid grid-cols-3 gap-2 px-4 py-2.5">
+                  <dt className="font-bold text-slate-500 dark:text-slate-400">出典にした公式ページ</dt>
+                  <dd className="col-span-2 font-semibold text-slate-900 dark:text-white">{`${stats.sourceUrlCount}ページ`}</dd>
+                </div>
+                <div className="grid grid-cols-3 gap-2 px-4 py-2.5">
+                  <dt className="font-bold text-slate-500 dark:text-slate-400">ホールド替え・臨時休業</dt>
+                  <dd className="col-span-2 font-semibold text-slate-900 dark:text-white">
+                    {`${stats.autoCollectCount}店舗は公式サイトから6時間ごとに自動収集、${stats.manualOnlyCount}店舗は公式の告知を見て手動で登録（最終の自動収集: ${stats.eventsCollectedAt}）`}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            {stats.uncheckedGymNames.length > 0 && (
+              <p className="text-xs text-slate-600 dark:text-slate-400">
+                {`${stats.uncheckedGymNames.join('、')}は、公式サイトの料金・施設のページを読み取れなかったため、料金・設備と紹介文を載せていません。営業時間などは掲載しているので、お出かけ前に公式サイトをご確認ください。`}
+              </p>
+            )}
+            <p className="text-xs text-slate-600 dark:text-slate-400">
+              ボルダリングガイドの記事も、店舗名・料金・営業時間などの事実は公式サイトや掲載データと照合しています。照合できない数字や言い切りは載せない方針です。
+            </p>
+          </section>
+
+          <section className="mt-7 space-y-3 border-t border-slate-100 pt-6 text-sm leading-relaxed text-slate-700 dark:border-slate-800 dark:text-slate-300">
+            <h2 className="text-base font-extrabold text-slate-900 dark:text-white">更新履歴</h2>
+            <ul className="space-y-2 text-xs leading-relaxed sm:text-sm">
+              {SITE_CHANGELOG.map((entry) => (
+                <li key={`${entry.date}-${entry.text}`} className="grid grid-cols-[7.5rem_1fr] gap-2">
+                  <time dateTime={entry.date} className="font-bold text-slate-500 dark:text-slate-400">
+                    {formatJstDate(entry.date)}
+                  </time>
+                  <span>{entry.text}</span>
+                </li>
+              ))}
             </ul>
           </section>
 
