@@ -196,11 +196,36 @@ function buildLateSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
   ];
 }
 
+function buildSoloSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipSection[] {
+  const joined = withGym(gyms, list);
+  const packs = joined
+    .flatMap(({ gym, facts }) => (facts.firstTimePack ? [{ gym, facts, pack: facts.firstTimePack }] : []))
+    .sort((a, b) => a.pack.amountYen - b.pack.amountYen);
+  if (packs.length === 0) return [];
+
+  const autobelay = joined.filter(({ facts }) => facts.disciplines?.includes('autobelay')).map(({ gym }) => gym.name);
+  const autobelayText =
+    autobelay.length > 0
+      ? `また、確保してくれる相手がいなくても1人でロープの壁を登れるオートビレイがあるのは${autobelay.join('、')}です。`
+      : '';
+  const date = formatJaDate(latestCheckedAt(packs.map((p) => p.facts)));
+  return [
+    {
+      id: 'data-first-time-packs',
+      heading: `初回向けのパック・料金があるジム（${packs.length}店舗）`,
+      body:
+        `${date}までに公式サイトで確認した、初めての人向けのパックや料金があるジムです。1人で初めて行くジムを選ぶときの目安になります。含まれる内容（登録料・レンタル・講習など）と対象（平日のみ・男女別など）はジムごとに違うので、各ジムのページから公式サイトで確認してください。${autobelayText}`,
+      bullets: packs.map(({ gym, pack }) => `${gym.name}: ${pack.labelJa} ${yen(pack.amountYen)}`),
+    },
+  ];
+}
+
 const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[]) => TipSection[]> = {
   'bouldering-pass-and-budget-guide': buildPassSection,
   'tokyo-lead-climbing-gyms-guide': buildRopeSection,
   'kids-and-family-bouldering-tokyo': buildKidsSection,
   'bouldering-after-work-checklist': buildLateSection,
+  'solo-bouldering-tips-and-gym-picks': buildSoloSection,
 };
 
 export const TIP_DATA_SECTION_SLUGS = Object.keys(BUILDERS);

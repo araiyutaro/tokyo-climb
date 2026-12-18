@@ -6,6 +6,8 @@ const REWRITTEN_SLUGS = [
   'bouldering-3kyu-training-plan',
   'bouldering-finger-injury-prevention',
   'bouldering-warmup-and-mobility-routine',
+  'mitake-outdoor-bouldering-day-trip',
+  'solo-bouldering-tips-and-gym-picks',
 ];
 
 /** 根拠を示せない数値の言い切りや誇張。書き直した記事に戻さない */
@@ -20,6 +22,12 @@ const UNSUPPORTED = [
   /1級上がる/,
   /鉄則/,
   /一発で/,
+  /世界屈指/,
+  /聖地/,
+  /日本一/,
+  /過半数/,
+  /半数以上/,
+  /1ミリも/,
 ];
 
 function fullText(slug: string): string {

@@ -167,6 +167,21 @@ describe('buildTipDataSections: 仕事帰り', () => {
   });
 });
 
+describe('buildTipDataSections: 1人で行く', () => {
+  it('初回向けパックとオートビレイのあるジムを並べる', () => {
+    const gyms = [gym('a', 'Aジム'), gym('b', 'Bジム'), gym('c', 'Cジム')];
+    const list = [
+      facts('a', { firstTimePack: { amountYen: 3300, labelJa: 'お試し1日パック（一般）' } }),
+      facts('b', { firstTimePack: { amountYen: 2750, labelJa: '初めてパック' }, disciplines: ['boulder', 'autobelay'] }),
+      facts('c'),
+    ];
+    const [sec] = buildTipDataSections('solo-bouldering-tips-and-gym-picks', gyms, list);
+    expect(sec.heading).toContain('2店舗');
+    expect(sec.bullets).toEqual(['Bジム: 初めてパック 2,750円', 'Aジム: お試し1日パック（一般） 3,300円']);
+    expect(sec.body).toContain('オートビレイがあるのはBジム');
+  });
+});
+
 describe('実データ', () => {
   it('対象の 4 記事はどれも節を 1 つ以上持つ', () => {
     for (const slug of TIP_DATA_SECTION_SLUGS) {
