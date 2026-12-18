@@ -56,7 +56,10 @@ export function summarizeWeeklyHours(hours: WeeklyHours): string {
   const parts = merged.map((m) => `${m.labels.join('・')} ${rangeText(m.range)}`);
   parts.push(hours.holiday ? `祝日 ${rangeText(hours.holiday)}` : '祝日休業');
   const closed = DAYS.filter((d) => hours[d] === null).map((d) => DAY_LABEL[d]);
-  if (closed.length > 0) parts.push(`${closed.join('・')}曜定休`);
+  // 営業判定（schedule.ts）では祝日の営業時間が曜日より優先するので、定休日でも祝日なら開く。
+  if (closed.length > 0) {
+    parts.push(`${closed.join('・')}曜定休${hours.holiday ? '（祝日は祝日の営業時間）' : ''}`);
+  }
   return parts.join('、');
 }
 
@@ -113,7 +116,10 @@ function firstVisitFaq(gym: Gym, facts: GymFacts): GymFaqItem | null {
       : facts.rentalShoesYen === 0
         ? 'レンタルシューズは無料です'
         : `レンタルシューズは ${formatYen(facts.rentalShoesYen, 'ja')}です`;
-  const lines = [...sentences, ...(shoes ? [shoes] : [])];
+  const pack = facts.firstTimePack
+    ? `初回向けの「${facts.firstTimePack.labelJa}」は ${formatYen(facts.firstTimePack.amountYen, 'ja')}です`
+    : null;
+  const lines = [...sentences, ...(shoes ? [shoes] : []), ...(pack ? [pack] : [])];
   if (lines.length === 0) return null;
 
   const [y, m, d] = facts.checkedAt.split('-').map(Number);
