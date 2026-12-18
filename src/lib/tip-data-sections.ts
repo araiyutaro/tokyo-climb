@@ -14,6 +14,9 @@ const ROPE_KINDS = Object.keys(ROPE_LABEL) as (keyof typeof ROPE_LABEL)[];
 /** 通い放題ではない回数制のパス（「月7回分」など）は損益分岐の計算に入れない */
 const COUNT_LIMITED_PASS = /回分/;
 
+/** 昼割・「12~17時」・「4時間」のような時間限定の料金は 1 日料金として扱わない */
+const TIME_LIMITED_PRICE = /昼|\d+\s*時間|\d{1,2}\s*[:：]?\s*\d{0,2}\s*[~～〜∼]\s*\d{0,2}/;
+
 const yen = (amount: number) => formatYen(amount, 'ja');
 
 function median(values: readonly number[]): number {
@@ -59,7 +62,10 @@ function buildPassSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
     const month = facts.prices.find(
       (p) => p.audience === 'adult' && p.plan === 'month' && !COUNT_LIMITED_PASS.test(p.labelJa),
     );
-    const day = findAdult(facts.prices, ['weekdayDay', 'day']);
+    const day = findAdult(
+      facts.prices.filter((p) => !TIME_LIMITED_PRICE.test(p.labelJa)),
+      ['weekdayDay', 'day'],
+    );
     if (!month || !day) return [];
     return [{ gym, facts, month: month.amountYen, day: day.amountYen, dayLabel: day.plan === 'weekdayDay' ? '平日1日' : '1日', visits: Math.ceil(month.amountYen / day.amountYen) }];
   });
@@ -80,7 +86,7 @@ function buildPassSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
       id: 'data-breakeven',
       heading: `公式料金で計算した「月パスの元が取れる回数」（${rows.length}店舗）`,
       body:
-        `${date}までに各ジムの公式サイトで確認した大人の料金で、1か月の通い放題パスの金額を1日料金（平日料金があるジムは平日料金）で割り、何回通えば月パスの方が安くなるかを計算しました。` +
+        `${date}までに各ジムの公式サイトで確認した大人の料金で、1か月の通い放題パスの金額を1日料金（平日料金があるジムは平日料金。昼割などの時間限定の料金は除く）で割り、何回通えば都度払いの合計が月パスの金額以上になる（元が取れる）かを計算しました。` +
         `${rows.length}店舗の中央値は月パス${yen(median(rows.map((r) => r.month)))}、1日料金${yen(median(rows.map((r) => r.day)))}で、月${medianVisits}回が目安です。` +
         `少ないジムは月${visitCounts[0]}回、多いジムは月${visitCounts[visitCounts.length - 1]}回でした。`,
       bullets,
@@ -118,7 +124,7 @@ function buildKidsSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
   if (rows.length === 0) return [];
 
   const notAllowed = rows.filter(({ facts }) => facts.kids?.allowed === false);
-  const conditional = rows.filter(({ facts }) => facts.kids?.allowed && facts.kids.conditionJa);
+  const allowed = rows.filter(({ facts }) => facts.kids?.allowed);
   const bullets = rows.flatMap(({ gym, facts }) => {
     const childPrices = facts.prices.filter((p) => p.audience === 'kids' || p.audience === 'junior');
     if (childPrices.length === 0) return [];
@@ -126,10 +132,13 @@ function buildKidsSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
     return [`${gym.name}: ${cheapest.labelJa} ${yen(cheapest.amountYen)}`];
   });
 
-  const notAllowedText =
-    notAllowed.length > 0
-      ? `子どもは利用できないと案内しているのは${notAllowed.length}店舗（${notAllowed.map((r) => r.gym.name).join('、')}）、`
-      : '';
+  const notAllowedText = notAllowed
+    .map(({ gym, facts }) =>
+      facts.kids?.conditionJa
+        ? `${gym.name}は「${facts.kids.conditionJa}」と案内しています。`
+        : `${gym.name}は子どもの利用を受け付けていないと案内しています。`,
+    )
+    .join('');
   const date = formatJaDate(latestCheckedAt(rows.map((r) => r.facts)));
   return [
     {
@@ -137,7 +146,7 @@ function buildKidsSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
       heading: '公式サイトで確認した子どもの利用条件と料金',
       body:
         `${date}までに${rows.length}店舗の公式サイトで子どもの利用について確認しました。` +
-        `${notAllowedText}年齢や保護者の同伴などの条件つきで利用できるのは${conditional.length}店舗です。` +
+        `子どもも利用できると案内しているのは${allowed.length}店舗で、対象年齢や保護者の同伴などの条件はジムごとに違います。${notAllowedText}` +
         '各ジムの条件は、ジムのページの「子どもの利用」に公式の案内のまま載せています。下は、子ども向けの料金を公式サイトに載せているジムと、その中で一番安い料金です。',
       bullets,
       tipBox: '子ども料金の対象年齢や、利用できる時間帯はジムごとに違います。料金の名前に書かれた条件もあわせて確認してください。',

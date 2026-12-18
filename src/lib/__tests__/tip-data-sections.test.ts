@@ -61,6 +61,7 @@ describe('buildTipDataSections: 月パスの損益分岐', () => {
     }),
     facts('b', {
       prices: [
+        price('adult', 'weekdayDay', 1000, '昼割（平日10:00～18:00）男性'),
         price('adult', 'weekdayDay', 1500, '男性 平日'),
         price('adult', 'day', 1200, '女性 1日'),
         price('adult', 'month', 7000, 'サブスク 男性'),
@@ -85,6 +86,20 @@ describe('buildTipDataSections: 月パスの損益分岐', () => {
     expect(sec.bullets).toEqual(['月5回で元が取れる: Bジム（月パス7,000円・平日1日1,500円）', '月7回で元が取れる: Aジム（月パス13,000円・1日2,000円）']);
     expect(sec.body).toContain('2026年12月18日');
     expect(sec.body).not.toContain('Cジム');
+    expect(sec.body).toContain('元が取れる');
+  });
+
+  it('時間限定の料金しか無いジムは計算に入れない', () => {
+    const limited = [
+      facts('a', {
+        prices: [
+          price('adult', 'weekdayDay', 1760, '施設利用料 平日 12~17時 一般'),
+          price('adult', 'weekdayDay', 1520, '一般 13:00∼18:00(平日）'),
+          price('adult', 'month', 13200, '全店共通フリーパス'),
+        ],
+      }),
+    ];
+    expect(buildTipDataSections('bouldering-pass-and-budget-guide', gyms, limited)).toEqual([]);
   });
 
   it('料金が足りないジムしか無ければ節を出さない', () => {
@@ -116,13 +131,14 @@ describe('buildTipDataSections: 子どもの利用', () => {
         kids: { allowed: true, conditionJa: '小学生以上・保護者同伴' },
         prices: [price('junior', 'weekdayDay', 1300, '小学生 平日'), price('junior', 'weekendDay', 1500, '小学生 休日')],
       }),
-      facts('b', { kids: { allowed: false } }),
+      facts('b', { kids: { allowed: false, conditionJa: '小学生以下は利用できません。中学生から利用できます' } }),
       facts('c', { kids: { allowed: true } }),
     ];
     const [sec] = buildTipDataSections('kids-and-family-bouldering-tokyo', gyms, list);
     expect(sec.body).toContain('3店舗');
-    expect(sec.body).toContain('利用できないと案内しているのは1店舗（Bジム）');
-    expect(sec.body).toContain('条件つきで利用できるのは1店舗');
+    expect(sec.body).toContain('Bジムは「小学生以下は利用できません。中学生から利用できます」と案内しています');
+    expect(sec.body).toContain('子どもも利用できると案内しているのは2店舗');
+    expect(sec.body).not.toContain('子どもは利用できない');
     expect(sec.bullets).toEqual(['Aジム: 小学生 平日 1,300円']);
   });
 });
