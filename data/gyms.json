@@ -4249,7 +4249,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "埼玉県",
       "address": "埼玉県春日部市栄町1-451",
-      "nearestStation": "東武スカイツリーライン 北春日部駅 徒歩12分（無料駐車場35台）",
+      "nearestStation": "東武スカイツリーライン 北春日部駅 徒歩12分",
       "regularHours": {
         "mon": {
           "open": "14:00",
@@ -4284,7 +4284,7 @@
           "close": "18:00"
         }
       },
-      "notes": "年中無休・リード壁併設＆無料駐車場35台。表示はビジター受付時間目安（月パス会員はボルダー24時間利用可）。",
+      "notes": "年中無休・リード壁併設。表示はビジター受付時間目安（月パス会員はボルダー24時間利用可）。",
       "links": {
         "website": "https://www.d-b-c.jp/top/kasukabe/",
         "scheduleUrl": "https://www.d-b-c.jp/top/kasukabe/",

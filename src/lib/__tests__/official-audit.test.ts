@@ -96,7 +96,7 @@ describe('最寄駅: 2・3 組目', () => {
     expect(EN_GYM_PROFILES['dbouldering-honatsugi'].enStation).toContain('3 min');
     expect(EN_GYM_PROFILES['dbouldering-nishihachioji'].enStation).toContain('5 min');
     expect(EN_GYM_PROFILES['stonemagic-sagamihara'].enStation).toContain('15 min');
-    expect(EN_GYM_PROFILES['qroche-matsudo'].enStation).toContain('15 min from Shin-Matsudo');
+    expect(EN_GYM_PROFILES['qroche-matsudo'].enStation).toContain('15 min walk from Shin-Matsudo');
     const profiles = JSON.stringify(GYM_EDITORIAL_PROFILES);
     for (const stale of ['川口元郷駅から徒歩約12分', '淵野辺駅から徒歩12分', '新松戸駅徒歩14分', '西立川駅から徒歩10分', '新綱島駅徒歩4分', '本厚木駅東口徒歩5分', '西八王子駅南口徒歩3分', '大宮駅東口から徒歩4分', '大宮駅東口徒歩4分']) {
       expect(profiles).not.toContain(stale);

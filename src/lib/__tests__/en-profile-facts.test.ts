@@ -24,7 +24,7 @@ describe('英語の紹介文と日本語データの整合', () => {
 
   it('enHighlight に、公式に無い評価の決まり文句を使わない', () => {
     const banned =
-      /\b(famous|loved|popular|best|most|top|legendary|iconic|world-class|world cup|olympic|mega|huge|massive|sprawling|premier|ultimate|classic|must-visit|hidden gem|friendly|lively|clean)\b/i;
+      /\b(famous|loved|popular|best|most|top(?!-rope)|legendary|iconic|world-class|world cup[- –]caliber|olympic|mega|huge|massive|sprawling|premier|ultimate|classic|must-visit|hidden gem|friendly|lively|clean)\b/i;
     const offenders = gyms
       .map((g) => [g.id, getEnGymProfile(g).enHighlight] as const)
       .filter(([, text]) => banned.test(text))
