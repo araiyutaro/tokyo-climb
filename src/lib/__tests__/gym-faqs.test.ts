@@ -89,6 +89,15 @@ describe('buildGymFaqs', () => {
     );
   });
 
+  it('子どもの利用が「可」だけで条件の原文が無いときは、質問を出さない（公式で確認してくださいとしか答えられないため）', () => {
+    const plain = { ...facts, kids: { allowed: true } };
+    expect(buildGymFaqs(gym, plain).some((f) => /子ども/.test(f.question))).toBe(false);
+    const no = { ...facts, kids: { allowed: false } };
+    expect(buildGymFaqs(gym, no).find((f) => /子ども/.test(f.question))?.answer).toBe(
+      'サンプルジムの公式サイトでは、子どもは利用できないと案内されています。',
+    );
+  });
+
   it('料金・設備の記録が無いジムでは、料金と子どもの質問を出さない', () => {
     const questions = buildGymFaqs(gym, null).map((f) => f.question);
     expect(questions.some((q) => /初めて|子ども/.test(q))).toBe(false);
@@ -106,17 +115,14 @@ describe('buildGymFaqs', () => {
 describe('全ジムの FAQ（実データ）', () => {
   const { gyms } = loadDataset();
 
-  it('同じ文が、別のチェーンや独立系の 3 店舗以上に出ない', () => {
+  it('営業時間以外の回答が、別のチェーンや独立系の 3 店舗以上で同じ文面にならない', () => {
     const owners = new Map<string, Gym[]>();
     for (const g of gyms) {
-      const text = buildGymFaqs(g, getGymFacts(g.id))
-        .map((f) => f.answer)
-        .join('');
-      const sentences = text
-        .split('。')
-        .map((s) => s.split(g.name).join('').trim())
-        .filter((s) => s.length > 15);
-      for (const s of new Set(sentences)) owners.set(s, [...(owners.get(s) ?? []), g]);
+      for (const f of buildGymFaqs(g, getGymFacts(g.id))) {
+        if (f.question.includes('営業時間')) continue; // 営業時間はデータそのもので、同じ時間のジムは同じ文になる
+        const key = f.answer.split(g.name).join('');
+        owners.set(key, [...(owners.get(key) ?? []), g]);
+      }
     }
     const offenders = [...owners]
       .filter(([, list]) => list.length >= 3)

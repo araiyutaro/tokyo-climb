@@ -2,7 +2,6 @@ import { describe, it, expect } from 'vitest';
 import { loadDataset } from '../data';
 import {
   GYM_EDITORIAL_PROFILES,
-  buildGymFaqs,
   getGymEditorialProfile,
 } from '../gym-profiles';
 import { getClimbTipBySlug } from '../tips';
@@ -27,19 +26,6 @@ describe('gym editorial profiles (AdSense content quality)', () => {
       expect(summaries.has(profile.summary), `Duplicate summary for ${gym.id}`).toBe(false);
       summaries.add(profile.summary);
     }
-  });
-
-  it('builds at least 3 gym-specific FAQs referencing the gym name', () => {
-    const sample = gyms[0];
-    const profile = getGymEditorialProfile(sample);
-    const faqs = buildGymFaqs(sample, profile);
-
-    expect(faqs.length).toBeGreaterThanOrEqual(3);
-    for (const faq of faqs) {
-      expect(faq.question.length).toBeGreaterThanOrEqual(10);
-      expect(faq.answer.length).toBeGreaterThanOrEqual(25);
-    }
-    expect(faqs.some((f) => f.question.includes(sample.name) || f.answer.includes(sample.name))).toBe(true);
   });
 
   it('ensures the 6 flagship Japanese tips guides have deep multi-section content', () => {

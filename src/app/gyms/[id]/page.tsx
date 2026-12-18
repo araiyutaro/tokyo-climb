@@ -35,7 +35,8 @@ import { buildGoogleCalendarUrl } from '@/lib/calendar-export';
 import { getActivePromotions, loadPromotions } from '@/lib/promotions';
 import { buildBreadcrumbJsonLd, buildGymShareText } from '@/lib/seo';
 import { findNearbyGyms, getSiteUrl } from '@/lib/site';
-import { buildGymFaqs, getGymEditorialProfile } from '@/lib/gym-profiles';
+import { getGymEditorialProfile } from '@/lib/gym-profiles';
+import { buildGymFaqs } from '@/lib/gym-faqs';
 import { getGymFacts } from '@/lib/gym-facts';
 import { GymFactsSection } from '@/components/GymFactsSection';
 import {
@@ -133,7 +134,7 @@ export default async function GymDetailPage({
       : [];
 
   const profile = getGymEditorialProfile(gym);
-  const gymFaqs = buildGymFaqs(gym, profile);
+  const gymFaqs = buildGymFaqs(gym, getGymFacts(gym.id));
 
   const siteUrl = getSiteUrl();
   const detailPromos = getActivePromotions(loadPromotions(), 'detail', jst.dateStr);

@@ -1,5 +1,5 @@
 import type { Gym } from './schema';
-import { AREA_LABEL_MAP, formatTimeRange } from './ui-helpers';
+import { AREA_LABEL_MAP } from './ui-helpers';
 import { GYM_EDITORIAL_PROFILES_PART1 } from './gym-profiles-part1';
 import { GYM_EDITORIAL_PROFILES_PART2 } from './gym-profiles-part2';
 
@@ -9,11 +9,6 @@ export interface GymEditorialProfile {
   bestFor: string;
   visitTips: string;
   resetPattern: string;
-}
-
-export interface GymFaqItem {
-  question: string;
-  answer: string;
 }
 
 export const GYM_EDITORIAL_PROFILES: Record<string, GymEditorialProfile> = {
@@ -39,36 +34,4 @@ export function getGymEditorialProfile(gym: Gym): GymEditorialProfile {
     resetPattern:
       'ボルダリングジムは1〜2か月周期で壁面ごとのホールド替えや全面セット作業が行われます。出発前に公式サイトおよびInstagramで臨時休業・一部壁制限の有無を確認しておくと安心です。',
   };
-}
-
-export function buildGymFaqs(gym: Gym, profile: GymEditorialProfile): GymFaqItem[] {
-  const weekdayHours = formatTimeRange(gym.regularHours.wed ?? gym.regularHours.thu ?? gym.regularHours.fri);
-  const weekendHours = formatTimeRange(gym.regularHours.sat);
-  const closedDays = (['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'] as const)
-    .filter((d) => gym.regularHours[d] === null)
-    .map((d) => ({ mon: '月曜', tue: '火曜', wed: '水曜', thu: '木曜', fri: '金曜', sat: '土曜', sun: '日曜' }[d]));
-
-  const closedAnswer =
-    closedDays.length > 0
-      ? `${gym.name}の通常定休日は${closedDays.join('・')}です（祝日の場合は営業・振替休となる場合があります）。平日の通常営業目安は${weekdayHours}、土曜は${weekendHours}です。`
-      : `${gym.name}は通常定休日なし（年中無休または不定休）で、平日の営業目安は${weekdayHours}、土曜は${weekendHours}です。ホールド替えや年末年始は臨時休業となる場合があります。`;
-
-  return [
-    {
-      question: `${gym.name}のアクセスと最寄り駅はどこですか？`,
-      answer: `${gym.name}の最寄り駅は「${gym.nearestStation}」、住所は「${gym.address}」です。${profile.visitTips}`,
-    },
-    {
-      question: `${gym.name}の定休日や営業時間の目安を教えてください。`,
-      answer: closedAnswer,
-    },
-    {
-      question: `${gym.name}は初心者や手ぶらでも利用できますか？`,
-      answer: `東京・首都圏の多くのボルダリングジム同様、動きやすい服装と靴下があればレンタルシューズ・チョークを利用して始められます。${gym.name}は特に「${profile.bestFor}」におすすめです。最新の初回登録料・利用料金や予約要否は公式サイトをご確認ください。`,
-    },
-    {
-      question: `${gym.name}のホールド替え（セット替え）はどう確認すればいいですか？`,
-      answer: profile.resetPattern,
-    },
-  ];
 }
