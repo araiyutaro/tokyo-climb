@@ -85,3 +85,21 @@ describe('初回ガイド（bouldering-first-time-guide）は料金をデータ�
     expect(text).toContain(`3つとも確認できた${totals.length}店では${yen(totals[0])}〜${yen(totals.at(-1)!)}（中央値${yen(median(totals))}）`);
   });
 });
+
+describe('マナー・ホールド替え・シューズの記事に出典の無い言い切りを書かない', () => {
+  const slugs = ['climbing-gym-etiquette', 'hold-change-strategy', 'first-climbing-shoes-guide'];
+  const banned = ['大半', '相場', '非常に', '賑わ', '鉄板', '1.2〜1.8万', '12,000円〜18,000円', '400円', '35〜40回', '半年〜1年', '嘘のように', '強烈', '混雑も落ち着'];
+
+  it.each(slugs)('%s', (slug) => {
+    const text = JSON.stringify(getAllClimbTips().find((t) => t.slug === slug));
+    for (const phrase of banned) expect(text, phrase).not.toContain(phrase);
+  });
+
+  it('シューズの元を取る回数はレンタル料の中央値から計算する', () => {
+    const shoes = loadGymFacts().flatMap((f) => (f.rentalShoesYen != null ? [f.rentalShoesYen] : []));
+    const m = median(shoes);
+    const text = JSON.stringify(getAllClimbTips().find((t) => t.slug === 'first-climbing-shoes-guide'));
+    expect(text).toContain(`${shoes.length}店のレンタル料の中央値${m}円`);
+    expect(text).toContain(`約${Math.ceil(10000 / m)}回`);
+  });
+});
