@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadGymFacts } from '../gym-facts';
+import { pickAdultDayPrice } from '../gym-price-helpers';
 import { buildEnVisitorGuide } from '../en-visitor-guide';
 import { EN_GRADE_CHART, EN_GRADE_CHART_NOTE } from '../i18n-en';
 import { getAllClimbTips } from '../tips';
@@ -34,6 +35,10 @@ describe('英語トップの来店ガイドを gym-facts.json から組み立て
   it('登録料・レンタル料の幅と件数がデータと一致する', () => {
     const reg = range(facts.map((f) => f.registrationFeeYen));
     const shoes = range(facts.map((f) => f.rentalShoesYen));
+    // 時間限定の料金（昼割・4時間など）を除いた大人の 1 日料金
+    const day = range(facts.map((f) => pickAdultDayPrice(f)?.amountYen));
+    expect(text).toContain(`${yen(day.min)}–${yen(day.max)}`);
+    expect(text).toContain(`${day.n} of the ${facts.length} gyms`);
     expect(text).toContain(`${yen(reg.min)}–${yen(reg.max)}`);
     expect(text).toContain(`${reg.n} of the ${facts.length} gyms`);
     expect(text).toContain(`${yen(shoes.min)}–${yen(shoes.max)}`);

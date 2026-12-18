@@ -1,3 +1,4 @@
+import { pickAdultDayPrice } from './gym-price-helpers';
 import type { GymFacts } from './schema';
 
 export interface EnVisitorGuideItem {
@@ -30,6 +31,7 @@ function rangeSentence(label: string, r: Range | null, total: number): string {
 export function buildEnVisitorGuide(facts: readonly GymFacts[]): EnVisitorGuideItem[] {
   const total = facts.length;
   const registration = toRange(facts.map((f) => f.registrationFeeYen));
+  const dayPass = toRange(facts.map((f) => pickAdultDayPrice(f)?.amountYen));
   const shoes = toRange(facts.map((f) => f.rentalShoesYen));
   const lockers = facts.filter((f) => f.lockerRoom === true).length;
 
@@ -39,7 +41,8 @@ export function buildEnVisitorGuide(facts: readonly GymFacts[]): EnVisitorGuideI
       body: [
         'First-time visitors pay a one-time registration fee in addition to the day pass.',
         rangeSentence('The registration fee', registration, total),
-        'Day passes, daytime discounts and time-limited plans differ by gym; each gym page lists the plans confirmed on its official site.',
+        rangeSentence('An adult full-day pass (the weekday rate where weekday and weekend prices differ)', dayPass, total),
+        'Daytime discounts and time-limited plans are not included in that range; each gym page lists the plans confirmed on its official site.',
         'Payment methods and ID requirements differ between gyms, so check the official site before you go.',
       ]
         .filter(Boolean)
