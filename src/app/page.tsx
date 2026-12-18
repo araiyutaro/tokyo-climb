@@ -90,7 +90,7 @@ export default function HomePage() {
           <div className="mt-5 border-t border-slate-100 pt-5 dark:border-slate-800">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h3 className="text-sm font-black text-slate-900 dark:text-white">
-                人気のボルダリング完全ガイド（編集部書き下ろし）
+                ボルダリングの基礎ガイド（編集部書き下ろし）
               </h3>
               <Link href="/tips" className="text-xs font-bold text-teal-700 hover:underline dark:text-teal-400">
                 全16記事を見る →

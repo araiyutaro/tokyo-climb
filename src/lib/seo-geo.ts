@@ -31,7 +31,7 @@ export function buildLlmsTxt(siteUrl: string): string {
 - [チェーン・条件別ジム特集](${base}/features)
 - [深夜・24時間営業ジム一覧](${base}/late-night)
 - [ボルダリング初心者＆上達ガイド（全16記事）](${base}/tips)
-- [定番ギア・チョーク紹介](${base}/gear)
+- [ギア・チョーク紹介](${base}/gear)
 
 ## English Inbound Guide for Travelers
 - [Tokyo Bouldering Gym Guide (English — 67 Gyms Live Hours & Etiquette)](${base}/en)

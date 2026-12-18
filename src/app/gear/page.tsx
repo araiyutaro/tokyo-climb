@@ -22,7 +22,7 @@ function describeStats(stats: RentalPriceStats | null): string {
 }
 
 export const metadata: Metadata = {
-  title: '東京ボルダリング 定番ギア・消耗品ガイド（チョーク・ブラシ・ケア） | Tokyo Climb',
+  title: '東京ボルダリング ギア・消耗品ガイド（チョーク・ブラシ・ケア） | Tokyo Climb',
   description:
     'ボルダリングジム通いで使う消耗品とギア（液体チョーク・粉チョーク・ブラシ・テーピング・指皮ケア・シューズ）の選び方と、掲載ジムで確認したレンタルシューズ・チョークの料金をまとめました。',
   alternates: { canonical: '/gear' },
@@ -37,7 +37,7 @@ export default function GearGuidePage() {
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(getSiteUrl(), [
     { name: 'ホーム', path: '/' },
-    { name: '定番ギア・消耗品ガイド', path: '/gear' },
+    { name: 'ギア・消耗品ガイド', path: '/gear' },
   ]);
 
   return (
@@ -80,7 +80,7 @@ export default function GearGuidePage() {
             )}
           </div>
           <h1 className="mt-2.5 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
-            都内ボルダリングジム通いの定番ギア・消耗品ガイド
+            都内ボルダリングジム通いのギア・消耗品ガイド
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
             ジム通いでよく使う消耗品とギアの役割と選び方をまとめました。シューズやチョークは借りられるジムも多いので、まずは下の「掲載ジムのレンタル料金」で、借りた場合の費用を確かめてから買うかどうかを決めると無駄がありません。

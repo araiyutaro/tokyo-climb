@@ -431,7 +431,7 @@ export function TokyoClimbApp({
               href="/gear"
               className="shrink-0 rounded-full bg-white px-3 py-1 text-slate-700 shadow-2xs ring-1 ring-slate-200/90 transition-colors hover:bg-slate-900 hover:text-white dark:bg-zinc-800 dark:text-slate-200 dark:ring-zinc-700"
             >
-              定番ギア・チョーク
+              ギア・チョーク
             </Link>
             <a
               href={getTokyoPoolUrl()}
@@ -564,7 +564,7 @@ export function TokyoClimbApp({
                 href="/gear"
                 className="rounded-lg bg-amber-50 px-2.5 py-1 font-bold text-amber-900 hover:bg-amber-100 dark:bg-amber-950/60 dark:text-amber-300"
               >
-                定番ギア・消耗品ガイド
+                ギア・消耗品ガイド
               </Link>
               <a
                 href={getTokyoPoolUrl()}
