@@ -47,6 +47,7 @@ const TEXT = {
     no: 'No',
     allowed: 'Allowed',
     notAllowed: 'Not allowed',
+    conditions: 'Conditions apply (see the official site)',
     separator: ', ',
   },
 } as const;
@@ -62,8 +63,8 @@ export function formatYen(amount: number, locale: FactsLocale): string {
 
 function kidsValue(kids: NonNullable<GymFacts['kids']>, locale: FactsLocale): string {
   // 条件は公式の原文。「可」「不可」と並べると年齢条件と食い違って読めるので、条件があれば条件だけを出す。
-  // 英語ページには出さない（訳で意味を変えないため）。
-  if (locale === 'ja' && kids.conditionJa) return kids.conditionJa;
+  // 英語ページでは訳さず（意味を変えないため）、条件があることだけを伝える。
+  if (kids.conditionJa) return locale === 'ja' ? kids.conditionJa : TEXT.en.conditions;
   return kids.allowed ? TEXT[locale].allowed : TEXT[locale].notAllowed;
 }
 

@@ -37,8 +37,8 @@ export function GymFactsSection({ gymName, facts, locale }: Props) {
       <dl className="mt-2 divide-y divide-slate-100 rounded-2xl border border-slate-200 text-xs dark:divide-slate-800 dark:border-slate-800 sm:text-sm">
         {rows.map((row) => (
           <div key={`${row.label}:${row.value}`} className="flex items-baseline justify-between gap-3 px-3 py-2">
-            <dt className="text-slate-600 dark:text-slate-300">{row.label}</dt>
-            <dd className="shrink-0 text-right font-bold text-slate-900 dark:text-white">{row.value}</dd>
+            <dt className="min-w-0 text-slate-600 [overflow-wrap:anywhere] dark:text-slate-300">{row.label}</dt>
+            <dd className="max-w-[60%] text-right font-bold text-slate-900 [overflow-wrap:anywhere] dark:text-white">{row.value}</dd>
           </div>
         ))}
       </dl>

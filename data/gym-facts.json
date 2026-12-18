@@ -3009,8 +3009,7 @@
         "boulder"
       ],
       "kids": {
-        "allowed": true,
-        "conditionJa": "キッズ（小学生以下） １ 時間 ※同伴の大人もOK 800円"
+        "allowed": true
       },
       "lockerRoom": true
     },
@@ -3514,8 +3513,7 @@
         "toprope"
       ],
       "kids": {
-        "allowed": true,
-        "conditionJa": "対象 小学生・未就学児 （※利用時間・エリアに制限があります）"
+        "allowed": true
       },
       "lockerRoom": true,
       "parking": true
@@ -3623,8 +3621,7 @@
       ],
       "taxIncluded": true,
       "kids": {
-        "allowed": true,
-        "conditionJa": "キッズ土日：1,430円 ※キッズは小学生が対象になります。 ※時間制はありません。全て通日となります"
+        "allowed": true
       }
     },
     {

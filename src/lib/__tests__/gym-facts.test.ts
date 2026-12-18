@@ -71,7 +71,7 @@ describe('buildGymFactRows', () => {
     ]);
     expect(rows).toContainEqual({ label: 'Rental chalk', value: 'Free' });
     expect(rows).toContainEqual({ label: 'Climbing', value: 'Bouldering, Lead' });
-    expect(rows).toContainEqual({ label: 'Kids', value: 'Allowed' });
+    expect(rows).toContainEqual({ label: 'Kids', value: 'Conditions apply (see the official site)' });
   });
 
   it('子どもの利用: 公式の条件があればその原文を、無ければ可・不可を出す', () => {
@@ -79,6 +79,12 @@ describe('buildGymFactRows', () => {
     const row = (kids: object) => buildGymFactRows(GymFactsSchema.parse({ ...base, kids }), 'ja')[0].value;
     expect(row({ allowed: false, conditionJa: '中学生以上から利用可能です' })).toBe('中学生以上から利用可能です');
     expect(row({ allowed: true })).toBe('可');
+    const en = (kids: object) => buildGymFactRows(GymFactsSchema.parse({ ...base, kids }), 'en')[0].value;
+    expect(en({ allowed: true })).toBe('Allowed');
+    expect(en({ allowed: false })).toBe('Not allowed');
+    expect(en({ allowed: false, conditionJa: '中学生以上から利用可能です' })).toBe(
+      'Conditions apply (see the official site)',
+    );
     expect(row({ allowed: false })).toBe('不可');
   });
 
