@@ -144,7 +144,11 @@
         "https://pump-climbing.com/gym/pump2/kids/"
       ],
       "registrationFeeYen": 2200,
-      "disciplines": ["boulder", "lead", "toprope"],
+      "disciplines": [
+        "boulder",
+        "lead",
+        "toprope"
+      ],
       "prices": [
         {
           "audience": "adult",
@@ -4382,6 +4386,84 @@
       },
       "lockerRoom": true,
       "parking": false
+    },
+    {
+      "gymId": "energy-kashiwa",
+      "checkedAt": "2026-12-18",
+      "sourceUrls": [
+        "https://nrg-climbing.jp/kashiwa/price/",
+        "https://nrg-climbing.jp/kashiwa/beginners/",
+        "https://nrg-climbing.jp/kashiwa/access/"
+      ],
+      "registrationFeeYen": 1000,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1870,
+          "labelJa": "一般（1日利用） 平日（月〜金） OPEN - 23:00",
+          "labelEn": "Adult, 1-day use, weekdays (Mon–Fri), opening to 23:00"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 1980,
+          "labelJa": "一般（1日利用） 土日祝 10:00 - 21:00",
+          "labelEn": "Adult, 1-day use, Sat/Sun/holidays, 10:00–21:00"
+        },
+        {
+          "audience": "adult",
+          "plan": "morning",
+          "amountYen": 1540,
+          "labelJa": "一般（昼割） 平日 OPEN - 14:00",
+          "labelEn": "Adult, daytime discount, weekdays, opening to 14:00"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1540,
+          "labelJa": "一般（夜間） 平日 21:00 - 23:00",
+          "labelEn": "Adult, night, weekdays, 21:00–23:00"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1540,
+          "labelJa": "大学生 ※要学生証",
+          "labelEn": "University students (student ID required)"
+        },
+        {
+          "audience": "junior",
+          "plan": "day",
+          "amountYen": 1430,
+          "labelJa": "小中高生 ※要学生証",
+          "labelEn": "Elementary to high school students (student ID required)"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13500,
+          "labelJa": "月パス（一般） 1ヶ月目（新規）",
+          "labelEn": "Monthly pass, adult, 1st month (new)"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 110,
+      "firstTimePack": {
+        "amountYen": 3520,
+        "labelJa": "体験コース",
+        "includesJa": "登録料・1日利用料・レンタル一式・初心者講習・次回レンタル無料券"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学生以上のお子様も保護者同伴で利用できます"
+      },
+      "lockerRoom": true,
+      "parking": true
     }
   ]
 }
