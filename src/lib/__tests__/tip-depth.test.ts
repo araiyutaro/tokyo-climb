@@ -8,6 +8,7 @@ const REWRITTEN_SLUGS = [
   'bouldering-warmup-and-mobility-routine',
   'mitake-outdoor-bouldering-day-trip',
   'solo-bouldering-tips-and-gym-picks',
+  'tokyo-climbing-gear-shops-guide',
 ];
 
 /** 根拠を示せない数値の言い切りや誇張。書き直した記事に戻さない */
@@ -28,6 +29,9 @@ const UNSUPPORTED = [
   /過半数/,
   /半数以上/,
   /1ミリも/,
+  /都内屈指/,
+  /3大定番/,
+  /圧倒的/,
 ];
 
 function fullText(slug: string): string {
