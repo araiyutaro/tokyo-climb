@@ -34,6 +34,7 @@ import {
 import { formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 import { getGymFacts } from '@/lib/gym-facts';
+import { buildEnFirstVisitItems } from '@/lib/en-gym-first-visit';
 import { GymFactsSection } from '@/components/GymFactsSection';
 
 export const revalidate = 86400;
@@ -255,29 +256,19 @@ export default async function EnglishGymDetailPage({
             <BookOpen className="h-4.5 w-4.5 text-amber-600" />
             Practical Visitor Guide for {profile.enName}
           </h2>
-          <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-            Planning a drop-in session at {profile.enName} in {EN_AREA_LABELS[gym.area]}? Japanese climbing gyms operate smoothly for solo travelers and visiting climbers once you know a few local norms:
-          </p>
-          <ul className="space-y-2 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
-            <li className="flex items-start gap-2">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
-              <span>
-                <strong>Registration &amp; Fees:</strong> Expect a one-time registration fee (typically ¥1,000–¥2,200) plus a day pass (¥2,000–¥2,700). Bring a photo ID or passport, and carry some yen cash or an IC card (Suica/PASMO) as backup.
-              </span>
-            </li>
-            <li className="flex items-start gap-2">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
-              <span>
-                <strong>Rental Gear &amp; Socks:</strong> Climbing shoes and chalk are widely available to rent at reception. Thin socks are required when wearing rental shoes.
-              </span>
-            </li>
-            <li className="flex items-start gap-2">
-              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
-              <span>
-                <strong>Local Etiquette &amp; Grades:</strong> Take off street shoes at the entrance, wear slippers (never climbing shoes) in restrooms, and note that Japanese Kyu/Dan grades (especially 4-Kyu / V2–V3 and up) often feel stiffer than North American or European gym grades.
-              </span>
-            </li>
+          <ul className="space-y-2 text-xs leading-relaxed text-slate-700 dark:text-slate-300" data-en-first-visit>
+            {buildEnFirstVisitItems(gymFacts).map((item) => (
+              <li key={item.label} className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+                <span>
+                  <strong>{item.label}:</strong> {item.text}
+                </span>
+              </li>
+            ))}
           </ul>
+          <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+            House rules, payment methods and ID requirements differ between gyms, so check the official site before you go.
+          </p>
           <div className="flex flex-wrap gap-2 pt-1 text-xs font-bold">
             <Link
               href="/en/guides/complete-guide-bouldering-tokyo"
