@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:00:00Z",
+  "updatedAt": "2026-12-19T12:00:00Z",
   "events": [
     {
       "id": "manual-bpump-ogikubo-2026-12-29-hours-change",
@@ -1402,6 +1402,246 @@
         "label": "公式サイトのお知らせ",
         "confidence": "verified",
         "fetchedAt": "2026-12-15T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-everfree-higashinakano-2026-12-29-hours-change",
+      "gymId": "everfree-higashinakano",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜18:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "18:00"
+      },
+      "source": {
+        "url": "https://everfree-climbing.com/year-end-hours-2026/",
+        "label": "公式サイトのお知らせ",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-everfree-higashinakano-2026-12-31-hours-change",
+      "gymId": "everfree-higashinakano",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜17:00）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://everfree-climbing.com/year-end-hours-2026/",
+        "label": "公式サイトのお知らせ",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-everfree-higashinakano-2027-01-01-closed",
+      "gymId": "everfree-higashinakano",
+      "type": "closed",
+      "title": "元旦休業",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://everfree-climbing.com/year-end-hours-2026/",
+        "label": "公式サイトのお知らせ",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-everfree-higashinakano-2027-01-02-hours-change",
+      "gymId": "everfree-higashinakano",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜18:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "10:00",
+        "close": "18:00"
+      },
+      "source": {
+        "url": "https://everfree-climbing.com/year-end-hours-2026/",
+        "label": "公式サイトのお知らせ",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-boulcom-tokyo-2026-12-29-hours-change",
+      "gymId": "boulcom-tokyo",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜19:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://boulcom.jp/post-1089/",
+        "label": "公式サイトのお知らせ（画像）",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-boulcom-tokyo-2026-12-31-hours-change",
+      "gymId": "boulcom-tokyo",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜17:00）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://boulcom.jp/post-1089/",
+        "label": "公式サイトのお知らせ（画像）",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-boulcom-tokyo-2027-01-01-closed",
+      "gymId": "boulcom-tokyo",
+      "type": "closed",
+      "title": "元日休業",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://boulcom.jp/post-1089/",
+        "label": "公式サイトのお知らせ（画像）",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-boulcom-tokyo-2027-01-02-hours-change",
+      "gymId": "boulcom-tokyo",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜17:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://boulcom.jp/post-1089/",
+        "label": "公式サイトのお知らせ（画像）",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-boulcom-tokyo-2027-01-03-hours-change",
+      "gymId": "boulcom-tokyo",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜19:00）",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "10:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://boulcom.jp/post-1089/",
+        "label": "公式サイトのお知らせ（画像）",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-boulcom-kawasaki-2026-12-29-hours-change",
+      "gymId": "boulcom-kawasaki",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜19:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://boulcom.jp/post-1090/",
+        "label": "公式サイトのお知らせ（画像）",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-boulcom-kawasaki-2026-12-31-hours-change",
+      "gymId": "boulcom-kawasaki",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜17:00）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://boulcom.jp/post-1090/",
+        "label": "公式サイトのお知らせ（画像）",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-boulcom-kawasaki-2027-01-01-closed",
+      "gymId": "boulcom-kawasaki",
+      "type": "closed",
+      "title": "元日休業",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://boulcom.jp/post-1090/",
+        "label": "公式サイトのお知らせ（画像）",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-boulcom-kawasaki-2027-01-02-hours-change",
+      "gymId": "boulcom-kawasaki",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜17:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://boulcom.jp/post-1090/",
+        "label": "公式サイトのお知らせ（画像）",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-boulcom-kawasaki-2027-01-03-hours-change",
+      "gymId": "boulcom-kawasaki",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜19:00）",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "10:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://boulcom.jp/post-1090/",
+        "label": "公式サイトのお知らせ（画像）",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-19T12:00:00.000Z"
       }
     }
   ]

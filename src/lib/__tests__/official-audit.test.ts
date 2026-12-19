@@ -379,6 +379,28 @@ describe('年末年始の営業（公式告知）', () => {
     ['rockcraft-kawagoe', '2027-01-02', '12:00-18:00'],
     ['rockcraft-kawagoe', '2027-01-03', '10:00-19:00'],
     ['rockcraft-kawagoe', '2027-01-04', '10:00-19:00'],
+    // Everfree 四谷「年末年始営業時間のお知らせ」（2026-12-15）12/29・30 10:00〜18:00、12/31 10:00〜17:00、1/1 元旦休業、1/2・3 10:00〜18:00
+    ['everfree-higashinakano', '2026-12-29', '10:00-18:00'],
+    ['everfree-higashinakano', '2026-12-30', '10:00-18:00'],
+    ['everfree-higashinakano', '2026-12-31', '10:00-17:00'],
+    ['everfree-higashinakano', '2027-01-01', 'closed'],
+    ['everfree-higashinakano', '2027-01-02', '10:00-18:00'],
+    ['everfree-higashinakano', '2027-01-03', '10:00-18:00'],
+    // BOULCOM 東京・川崎「年末年始営業時間のお知らせ」画像（2026-12-18）12/29・30 10:00〜19:00、12/31 10:00〜17:00、1/1 休業、1/2 10:00〜17:00、1/3 10:00〜19:00
+    ['boulcom-tokyo', '2026-12-28', '07:00-23:00'],
+    ['boulcom-tokyo', '2026-12-29', '10:00-19:00'],
+    ['boulcom-tokyo', '2026-12-30', '10:00-19:00'],
+    ['boulcom-tokyo', '2026-12-31', '10:00-17:00'],
+    ['boulcom-tokyo', '2027-01-01', 'closed'],
+    ['boulcom-tokyo', '2027-01-02', '10:00-17:00'],
+    ['boulcom-tokyo', '2027-01-03', '10:00-19:00'],
+    ['boulcom-tokyo', '2027-01-04', '07:00-23:00'],
+    ['boulcom-kawasaki', '2026-12-29', '10:00-19:00'],
+    ['boulcom-kawasaki', '2026-12-30', '10:00-19:00'],
+    ['boulcom-kawasaki', '2026-12-31', '10:00-17:00'],
+    ['boulcom-kawasaki', '2027-01-01', 'closed'],
+    ['boulcom-kawasaki', '2027-01-02', '10:00-17:00'],
+    ['boulcom-kawasaki', '2027-01-03', '10:00-19:00'],
   ])('%s %s は %s', (id, date, expected) => {
     expect(day(id, date)).toBe(expected);
   });
