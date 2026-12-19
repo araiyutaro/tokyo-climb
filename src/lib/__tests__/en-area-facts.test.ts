@@ -42,3 +42,21 @@ describe('英語エリアページの要点と FAQ（データから組み立て
     expect(text).toContain(`${late.length} of`);
   });
 });
+
+describe('Codex 指摘の再発防止', () => {
+  it('未確認の設備を「0 件」と断定しない（港・品川は shower 未確認）', () => {
+    const text = buildEnAreaHighlights('minato-shinagawa', gyms, facts).join(' ');
+    expect(text).not.toMatch(/0 mention showers/);
+    expect(text).toMatch(/not checked for/);
+  });
+
+  it('深夜まで営業するジムに会員限定の注記があれば添える（D.Bouldering 横浜）', () => {
+    const text = buildEnAreaFaqs('kanagawa-saitama', gyms, facts).map((f) => f.a).join(' ');
+    expect(text).toMatch(/D\.Bouldering Yokohama \(until 02:00 next day; some hours are for registered members only/);
+  });
+
+  it('祝日の閉店時刻も 24 時以降を翌日表記にする', () => {
+    const text = buildEnAreaFaqs('kanagawa-saitama', gyms, facts).map((f) => f.a).join(' ');
+    expect(text).not.toMatch(/2[4-9]:\d\d/);
+  });
+});

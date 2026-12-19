@@ -23,3 +23,9 @@ describe('英語ジムページの定休日の注記', () => {
     expect(buildEnClosedDayNote(open)).toMatch(/every day/);
   });
 });
+
+describe('深夜跨ぎの祝日営業', () => {
+  it('祝日の閉店が 24 時以降なら翌日表記にする', () => {
+    for (const g of gyms) expect(buildEnClosedDayNote(g)).not.toMatch(/2[4-9]:\d\d/);
+  });
+});

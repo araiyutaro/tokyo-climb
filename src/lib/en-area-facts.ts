@@ -16,6 +16,9 @@ const PUMP_GROUP = /^b?pump/;
 
 const yen = (n: number) => formatYen(n, 'en');
 const name = (g: Gym) => getEnGymProfile(g).enName;
+/** gyms.json に会員限定・無人営業の注記があるジムは、閉店時刻が初回の人に当てはまらないことがある */
+const MEMBER_NOTE = '; some hours are for registered members only, see the gym page';
+const closeLabel = (g: Gym, close: string) => `${formatEnClose(close)}${g.memberHoursNote ? MEMBER_NOTE : ''}`;
 
 interface AreaData {
   areaName: string;
@@ -65,9 +68,9 @@ function lateSentence({ areaName, gyms }: AreaData): string {
       .map((g) => ({ g, close: latestWeekdayClose(g) }))
       .filter((x): x is { g: Gym; close: string } => x.close !== null)
       .sort((a, b) => b.close.localeCompare(a.close))[0];
-    return `None of the ${gyms.length} gyms we list in ${areaName} close at ${LATE} or later on weekdays${latest ? `; the latest weekday closing time is ${formatEnClose(latest.close)} (${name(latest.g)})` : ''}.`;
+    return `None of the ${gyms.length} gyms we list in ${areaName} close at ${LATE} or later on weekdays${latest ? `; the latest weekday closing time is ${formatEnClose(latest.close)} (${name(latest.g)}${latest.g.memberHoursNote ? MEMBER_NOTE : ''})` : ''}.`;
   }
-  const list = late.map((x) => `${name(x.g)} (until ${formatEnClose(x.close)})`).join(', ');
+  const list = late.map((x) => `${name(x.g)} (until ${closeLabel(x.g, x.close)})`).join(', ');
   return `${late.length} of the ${gyms.length} gyms we list in ${areaName} close at ${LATE} or later on at least one weekday: ${list}.`;
 }
 
@@ -78,7 +81,7 @@ function lateHighlight(data: AreaData): string {
     .sort((a, b) => b.close.localeCompare(a.close));
   const late = withClose.filter((x) => x.close >= LATE).length;
   const top = withClose[0];
-  return `${late} of the ${data.gyms.length} gyms we list in ${data.areaName} close at ${LATE} or later on at least one weekday${top ? `; the latest weekday closing time is ${formatEnClose(top.close)} (${name(top.g)})` : ''}.`;
+  return `${late} of the ${data.gyms.length} gyms we list in ${data.areaName} close at ${LATE} or later on at least one weekday${top ? `; the latest weekday closing time is ${formatEnClose(top.close)} (${name(top.g)}${top.g.memberHoursNote ? MEMBER_NOTE : ''})` : ''}.`;
 }
 
 function admissionHighlight({ gyms, facts }: AreaData): string | null {
@@ -94,7 +97,7 @@ function admissionHighlight({ gyms, facts }: AreaData): string | null {
   const low = priced[0];
   const high = priced.at(-1)!;
   if (priced.length === 1) return `Adult full-day admission listed on the official site: ${name(low.g)} ${yen(low.amount)}.`;
-  return `Adult full-day admission listed on official sites (weekday rate where it differs) ranges from ${yen(low.amount)} at ${name(low.g)} to ${yen(high.amount)} at ${name(high.g)}, across ${priced.length} gyms.`;
+  return `Adult full-day admission listed on official sites (weekday rate where it differs; the general rate where a separate women’s rate exists) ranges from ${yen(low.amount)} at ${name(low.g)} to ${yen(high.amount)} at ${name(high.g)}, across ${priced.length} gyms.`;
 }
 
 function feeSentence({ facts }: AreaData): string | null {
@@ -103,7 +106,7 @@ function feeSentence({ facts }: AreaData): string | null {
   const shoes = facts.filter((f) => f.rentalShoesYen !== undefined).map((f) => f.rentalShoesYen!);
   const parts = [
     range(reg) && `registration fee ${range(reg)} (${reg.length} gyms)`,
-    range(day) && `adult full-day admission ${range(day)} (${day.length} gyms)`,
+    range(day) && `adult full-day admission ${range(day)} (${day.length} gyms; weekday and general rate where weekday or women’s rates differ)`,
     range(shoes) && `shoe rental ${range(shoes)} (${shoes.length} gyms)`,
   ].filter(Boolean);
   if (parts.length === 0) return null;
@@ -119,15 +122,34 @@ function ropeGyms({ gyms, facts }: AreaData): string[] {
 
 function ropeSentence(data: AreaData): string {
   const list = ropeGyms(data);
-  return list.length > 0
-    ? `Rope climbing is listed on the official pages of ${list.join(', ')}.`
-    : `None of the gyms we list in ${data.areaName} mention lead, top-rope or auto-belay climbing on the official pages we checked.`;
+  const unchecked = data.gyms.filter((g) => !data.facts.find((f) => f.gymId === g.id)?.disciplines?.length);
+  const uncheckedText = unchecked.length > 0 ? ` We have not checked the climbing styles of ${unchecked.map(name).join(', ')}.` : '';
+  const head =
+    list.length > 0
+      ? `Rope climbing is listed on the official pages of ${list.join(', ')}.`
+      : `None of the gyms whose climbing styles we checked in ${data.areaName} list lead, top-rope or auto-belay climbing.`;
+  return `${head}${uncheckedText}`;
+}
+
+function countFlag(gyms: readonly Gym[], facts: readonly GymFacts[], key: 'shower' | 'lockerRoom') {
+  const value = (g: Gym) => facts.find((f) => f.gymId === g.id)?.[key];
+  return {
+    yes: gyms.filter((g) => value(g) === true).length,
+    no: gyms.filter((g) => value(g) === false).length,
+    unknown: gyms.filter((g) => value(g) === undefined).length,
+  };
+}
+
+function flagText(label: string, c: { yes: number; no: number; unknown: number }): string {
+  if (c.yes === 0 && c.no === 0) return `${label} not checked yet`;
+  const parts = [`listed for ${c.yes}`];
+  if (c.no > 0) parts.push(`stated as not available for ${c.no}`);
+  if (c.unknown > 0) parts.push(`not checked for ${c.unknown}`);
+  return `${label} ${parts.join(', ')}`;
 }
 
 function facilitySentence({ gyms, facts }: AreaData): string {
-  const shower = facts.filter((f) => f.shower === true).length;
-  const locker = facts.filter((f) => f.lockerRoom === true).length;
-  return `Of the ${gyms.length} gyms, the official pages of ${shower} mention showers and ${locker} mention changing rooms; each gym page shows what was confirmed.`;
+  return `Of the ${gyms.length} gyms on the official pages we checked: ${flagText('showers', countFlag(gyms, facts, 'shower'))}; ${flagText('changing rooms', countFlag(gyms, facts, 'lockerRoom'))}.`;
 }
 
 /** 英語エリアページの要点。営業時間（gyms.json）と公式で確かめた料金・設備（gym-facts.json）だけから作る。 */
@@ -145,7 +167,7 @@ function holidayAnswer({ gyms }: AreaData): string {
   const closes = open.map((g) => g.regularHours.holiday!.close).sort();
   const head =
     open.length > 0
-      ? `${open.length} of the ${gyms.length} gyms have national-holiday hours in our data (opening ${opens[0]}–${opens.at(-1)}, closing ${closes[0]}–${closes.at(-1)}).`
+      ? `${open.length} of the ${gyms.length} gyms have national-holiday hours in our data (opening ${opens[0]}–${opens.at(-1)}, closing ${formatEnClose(closes[0])}–${formatEnClose(closes.at(-1)!)}).`
       : `None of the ${gyms.length} gyms have national-holiday hours in our data.`;
   const tail = closed.length > 0 ? ` Closed on holidays: ${closed.map(name).join(', ')}.` : '';
   return `${head}${tail} The live status on this page uses the holiday hours on holidays, and announced reset closures take priority.`;
