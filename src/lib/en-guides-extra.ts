@@ -308,7 +308,7 @@ export const EXTRA_EN_GUIDES: EnGuide[] = [
     faqs: [
       {
         q: 'Can I climb at two Tokyo gyms on the same day?',
-        a: 'You can, but a full session at one gym is usually enough. If you do two, keep the first one light and allow for the registration fee at the second gym.',
+        a: 'You can. Budget for a separate registration fee at each gym you visit for the first time; the PUMP group’s price page says this applies to each PUMP/B-PUMP store as well. Check both gyms’ hold-change dates before you go.',
       },
       {
         q: 'Which Tokyo neighborhood is a good base for a climbing trip?',
