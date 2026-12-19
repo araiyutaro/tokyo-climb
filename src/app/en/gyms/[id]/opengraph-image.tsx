@@ -3,6 +3,7 @@ import { EN_OGP_CONTENT_TYPE, EN_OGP_SIZE, renderEnOgpCardResponse } from '@/lib
 export const size = EN_OGP_SIZE;
 export const contentType = EN_OGP_CONTENT_TYPE;
 export const runtime = 'nodejs';
+export { generateStaticParams } from './page';
 
 export default async function EnGymOpenGraphImage({
   params,

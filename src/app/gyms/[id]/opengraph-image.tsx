@@ -8,6 +8,7 @@ export const size = {
 };
 export const contentType = 'image/png';
 export const runtime = 'nodejs';
+export { generateStaticParams } from './page';
 
 async function loadJapaneseFontSubset(text: string): Promise<ArrayBuffer | null> {
   try {
