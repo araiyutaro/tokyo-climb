@@ -12,6 +12,8 @@ import {
   TrainFront,
 } from 'lucide-react';
 import { loadDataset } from '@/lib/data';
+import { buildEnGroupFaqs, buildEnGroupHighlights } from '@/lib/en-area-facts';
+import { loadGymFacts } from '@/lib/gym-facts';
 import {
   EN_RAIL_LINES,
   buildEnRailLineFaqJsonLd,
@@ -70,7 +72,11 @@ export default async function EnRailLineDetailPage({
     { name: 'Gyms by Train Line', path: '/en/lines' },
     { name: enLine.shortName, path: `/en/lines/${enLine.slug}` },
   ]);
-  const faqJsonLd = buildEnRailLineFaqJsonLd(enLine);
+  const gymFacts = loadGymFacts();
+  const where = `near ${enLine.shortName} stations`;
+  const highlights = buildEnGroupHighlights(where, matchedGyms, gymFacts);
+  const faqs = buildEnGroupFaqs(where, matchedGyms, gymFacts);
+  const faqJsonLd = buildEnRailLineFaqJsonLd(faqs);
 
   return (
     <div className="min-h-screen bg-stone-50 pb-16 dark:bg-zinc-950">
@@ -134,10 +140,10 @@ export default async function EnRailLineDetailPage({
         {/* Visitor Tips */}
         <section className="rounded-3xl border border-stone-200/90 bg-white p-5 shadow-xs dark:border-zinc-800 dark:bg-zinc-900 sm:p-6">
           <h2 className="text-base font-black text-zinc-900 dark:text-white">
-            Climber Logistics & Tips for the {enLine.shortName}
+            {enLine.shortName} Gyms at a Glance
           </h2>
           <ul className="mt-3 space-y-2 text-xs leading-relaxed text-slate-700 dark:text-slate-300 sm:text-sm">
-            {enLine.tips.map((t) => (
+            {highlights.map((t) => (
               <li key={t} className="flex items-start gap-2">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-amber-600 dark:text-amber-400" />
                 <span>{t}</span>
@@ -206,7 +212,7 @@ export default async function EnRailLineDetailPage({
             {enLine.shortName} Climbing FAQs
           </h2>
           <div className="mt-3 space-y-3">
-            {enLine.faqs.map((faq) => (
+            {faqs.map((faq) => (
               <div key={faq.q} className="rounded-2xl bg-stone-50 p-4 dark:bg-zinc-800/50">
                 <h3 className="text-sm font-extrabold text-zinc-900 dark:text-white">Q. {faq.q}</h3>
                 <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300 sm:text-sm">

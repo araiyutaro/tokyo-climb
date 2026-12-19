@@ -21,19 +21,19 @@ const MEMBER_NOTE = '; some hours are for registered members only, see the gym p
 const closeLabel = (g: Gym, close: string) => `${formatEnClose(close)}${g.memberHoursNote ? MEMBER_NOTE : ''}`;
 
 interface AreaData {
+  /** 前置詞を含む句（in Shinjuku & Shibuya / near JR Yamanote Line stations） */
   areaName: string;
   gyms: Gym[];
   facts: GymFacts[];
 }
 
 function collect(area: AreaId, gyms: readonly Gym[], allFacts: readonly GymFacts[]): AreaData {
-  const areaGyms = gyms.filter((g) => g.area === area);
-  const ids = new Set(areaGyms.map((g) => g.id));
-  return {
-    areaName: getEnAreaById(area)?.nameEn ?? area,
-    gyms: areaGyms,
-    facts: allFacts.filter((f) => ids.has(f.gymId)),
-  };
+  return collectGroup(`in ${getEnAreaById(area)?.nameEn ?? area}`, gyms.filter((g) => g.area === area), allFacts);
+}
+
+function collectGroup(groupName: string, groupGyms: readonly Gym[], allFacts: readonly GymFacts[]): AreaData {
+  const ids = new Set(groupGyms.map((g) => g.id));
+  return { areaName: groupName, gyms: [...groupGyms], facts: allFacts.filter((f) => ids.has(f.gymId)) };
 }
 
 /** 深夜跨ぎの「26:00」は英語の読者に通じにくいので「02:00 next day」と書く */
@@ -68,10 +68,10 @@ function lateSentence({ areaName, gyms }: AreaData): string {
       .map((g) => ({ g, close: latestWeekdayClose(g) }))
       .filter((x): x is { g: Gym; close: string } => x.close !== null)
       .sort((a, b) => b.close.localeCompare(a.close))[0];
-    return `None of the ${gyms.length} gyms we list in ${areaName} close at ${LATE} or later on weekdays${latest ? `; the latest weekday closing time is ${formatEnClose(latest.close)} (${name(latest.g)}${latest.g.memberHoursNote ? MEMBER_NOTE : ''})` : ''}.`;
+    return `None of the ${gyms.length} gyms we list ${areaName} close at ${LATE} or later on weekdays${latest ? `; the latest weekday closing time is ${formatEnClose(latest.close)} (${name(latest.g)}${latest.g.memberHoursNote ? MEMBER_NOTE : ''})` : ''}.`;
   }
   const list = late.map((x) => `${name(x.g)} (until ${closeLabel(x.g, x.close)})`).join(', ');
-  return `${late.length} of the ${gyms.length} gyms we list in ${areaName} close at ${LATE} or later on at least one weekday: ${list}.`;
+  return `${late.length} of the ${gyms.length} gyms we list ${areaName} close at ${LATE} or later on at least one weekday: ${list}.`;
 }
 
 function lateHighlight(data: AreaData): string {
@@ -81,7 +81,7 @@ function lateHighlight(data: AreaData): string {
     .sort((a, b) => b.close.localeCompare(a.close));
   const late = withClose.filter((x) => x.close >= LATE).length;
   const top = withClose[0];
-  return `${late} of the ${data.gyms.length} gyms we list in ${data.areaName} close at ${LATE} or later on at least one weekday${top ? `; the latest weekday closing time is ${formatEnClose(top.close)} (${name(top.g)}${top.g.memberHoursNote ? MEMBER_NOTE : ''})` : ''}.`;
+  return `${late} of the ${data.gyms.length} gyms we list ${data.areaName} close at ${LATE} or later on at least one weekday${top ? `; the latest weekday closing time is ${formatEnClose(top.close)} (${name(top.g)}${top.g.memberHoursNote ? MEMBER_NOTE : ''})` : ''}.`;
 }
 
 function admissionHighlight({ gyms, facts }: AreaData): string | null {
@@ -127,7 +127,7 @@ function ropeSentence(data: AreaData): string {
   const head =
     list.length > 0
       ? `Rope climbing is listed on the official pages of ${list.join(', ')}.`
-      : `None of the gyms whose climbing styles we checked in ${data.areaName} list lead, top-rope or auto-belay climbing.`;
+      : `None of the gyms whose climbing styles we checked ${data.areaName} list lead, top-rope or auto-belay climbing.`;
   return `${head}${uncheckedText}`;
 }
 
@@ -154,7 +154,15 @@ function facilitySentence({ gyms, facts }: AreaData): string {
 
 /** 英語エリアページの要点。営業時間（gyms.json）と公式で確かめた料金・設備（gym-facts.json）だけから作る。 */
 export function buildEnAreaHighlights(area: AreaId, gyms: readonly Gym[], facts: readonly GymFacts[]): string[] {
-  const data = collect(area, gyms, facts);
+  return highlightsOf(collect(area, gyms, facts));
+}
+
+/** 路線など任意のジムの集まりの要点。groupName は前置詞を含む英語の句（例: near JR Yamanote Line stations）。 */
+export function buildEnGroupHighlights(groupName: string, groupGyms: readonly Gym[], facts: readonly GymFacts[]): string[] {
+  return highlightsOf(collectGroup(groupName, groupGyms, facts));
+}
+
+function highlightsOf(data: AreaData): string[] {
   return [lateHighlight(data), admissionHighlight(data), ropeSentence(data), facilitySentence(data)].filter(
     (s): s is string => Boolean(s),
   );
@@ -175,21 +183,29 @@ function holidayAnswer({ gyms }: AreaData): string {
 
 /** 英語エリアページの FAQ。データから組み立て、記録の無いことは書かない。 */
 export function buildEnAreaFaqs(area: AreaId, gyms: readonly Gym[], facts: readonly GymFacts[]): EnAreaFaq[] {
-  const data = collect(area, gyms, facts);
+  return faqsOf(collect(area, gyms, facts));
+}
+
+/** 路線など任意のジムの集まりの FAQ */
+export function buildEnGroupFaqs(groupName: string, groupGyms: readonly Gym[], facts: readonly GymFacts[]): EnAreaFaq[] {
+  return faqsOf(collectGroup(groupName, groupGyms, facts));
+}
+
+function faqsOf(data: AreaData): EnAreaFaq[] {
   const fee = feeSentence(data);
   const pump = data.gyms.some((g) => PUMP_GROUP.test(g.id))
     ? ' The PUMP group’s price page says the first-visit registration fee is charged at each PUMP/B-PUMP store you use for the first time.'
     : '';
   const faqs: EnAreaFaq[] = [
     {
-      q: `How much does a first visit cost at gyms in ${data.areaName}?`,
+      q: `How much does a first visit cost at gyms ${data.areaName}?`,
       a: `${fee ?? 'We have not checked the fees of the gyms in this area yet.'}${pump} Prices change, so check the official site before you go.`,
     },
-    { q: `Which gyms in ${data.areaName} are open late on weekdays?`, a: lateSentence(data) },
-    { q: `Are gyms in ${data.areaName} open on Japanese national holidays?`, a: holidayAnswer(data) },
+    { q: `Which gyms ${data.areaName} are open late on weekdays?`, a: lateSentence(data) },
+    { q: `Are gyms ${data.areaName} open on Japanese national holidays?`, a: holidayAnswer(data) },
   ];
   if (ropeGyms(data).length > 0) {
-    faqs.push({ q: `Where can I rope climb in ${data.areaName}?`, a: `${ropeSentence(data)} Check each gym’s official site for the rules and checks required before rope climbing.` });
+    faqs.push({ q: `Where can I rope climb ${data.areaName}?`, a: `${ropeSentence(data)} Check each gym’s official site for the rules and checks required before rope climbing.` });
   }
   return faqs;
 }

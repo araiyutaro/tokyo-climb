@@ -1,3 +1,5 @@
+import { buildEnGroupFaqs } from '../en-area-facts';
+import { loadGymFacts } from '../gym-facts';
 import { describe, it, expect } from 'vitest';
 import { loadDataset } from '../data';
 import { RAIL_LINES, filterGymsByRailLine, getRailLineBySlug } from '../lines';
@@ -27,9 +29,14 @@ describe('tokyo-climb English rail-line guides (/en/lines)', () => {
       expect(jpLine, `Missing matching JP line for ${enLine.slug}`).toBeDefined();
       expect(filterGymsByRailLine(jpLine!, gyms).length).toBeGreaterThanOrEqual(4);
 
-      const faq = buildEnRailLineFaqJsonLd(enLine);
+      const matched = filterGymsByRailLine(jpLine!, gyms);
+      const faqs = buildEnGroupFaqs(`near ${enLine.shortName} stations`, matched, loadGymFacts());
+      const faq = buildEnRailLineFaqJsonLd(faqs);
       expect(faq['@type']).toBe('FAQPage');
       expect(faq.mainEntity.length).toBeGreaterThanOrEqual(3);
+
+      const fixed = [enLine.title, enLine.description, enLine.lead].join(' ');
+      expect(fixed).not.toMatch(/best|iconic|world-class|beloved|famous|legendary|cult|unforgettable|relaxed|bright|welcoming|typically|most /i);
     }
 
     expect(getEnRailLineBySlug('yamanote')?.name).toContain('Yamanote');
