@@ -73,7 +73,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'rocky-ryogoku': {
     enName: 'ROCKY Ryogoku',
-    enStation: "9 min walk from Kuramae Sta. / 10 min from Ryogoku Sta.",
+    enStation: "9 min walk from Kuramae Sta. / 10 min from Ryogoku Sta. (Toei Oedo Line) / 15 min from JR Ryogoku Sta. East Exit",
     enPrefecture: 'Tokyo',
     enHighlight: "Bouldering gym served by Toei Oedo Line Kuramae Station and the east exit of JR Ryogoku Station. There is no dedicated parking lot, so drivers use nearby paid parking.",
   },

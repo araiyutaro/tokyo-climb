@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-20",
   "gyms": [
     {
       "id": "bpump-ogikubo",
@@ -351,7 +351,7 @@
       "area": "akiba-east",
       "prefecture": "東京都",
       "address": "東京都墨田区本所1-9-7",
-      "nearestStation": "蔵前駅 徒歩9分 / 両国駅 徒歩10分",
+      "nearestStation": "蔵前駅 徒歩9分 / 都営両国駅 徒歩10分 / JR両国駅東口 徒歩15分",
       "regularHours": {
         "mon": {
           "open": "10:00",

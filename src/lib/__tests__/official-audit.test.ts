@@ -44,6 +44,8 @@ describe('最寄駅', () => {
     ['pump2-kawasaki', '中野島駅 徒歩10分'],
     // https://b-camp.jp/shinbashi/ 「新橋駅徒歩8分、内幸町駅徒歩5分、御成門駅徒歩5分」
     ['basecamp-shinbashi', '内幸町駅・御成門駅 徒歩5分 / 新橋駅 徒歩8分'],
+    // https://www.rockyclimbing.com/ryougoku/ 「都営大江戸線蔵前駅から徒歩9分 都営大江戸線両国駅から徒歩10分 JR総武線両国駅東口から徒歩15分」
+    ['rocky-ryogoku', '蔵前駅 徒歩9分 / 都営両国駅 徒歩10分 / JR両国駅東口 徒歩15分'],
   ])('%s: %s', (id, station) => {
     expect(gym(id).nearestStation).toBe(station);
   });
