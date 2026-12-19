@@ -35,6 +35,7 @@ import { formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 import { getGymFacts } from '@/lib/gym-facts';
 import { buildEnFirstVisitItems } from '@/lib/en-gym-first-visit';
+import { buildEnClosedDayNote } from '@/lib/en-closed-days';
 import { GymFactsSection } from '@/components/GymFactsSection';
 
 export const revalidate = 86400;
@@ -101,10 +102,6 @@ export default async function EnglishGymDetailPage({
     : getDayKeyForDateStr(dayStatus.dateStr);
   const upcoming = getUpcomingEventsForGym(gym.id, jst.dateStr, dataset.events, 60);
   const nearbyGyms = findNearbyGyms(gym, dataset.gyms, 4);
-
-  const closedEnDays = (['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'] as const)
-    .filter((d) => gym.regularHours[d] === null)
-    .map((d) => EN_DAY_LABELS[d]);
 
   const siteUrl = getSiteUrl();
   const structuredData = buildEnGymJsonLd(gym, siteUrl);
@@ -195,9 +192,7 @@ export default async function EnglishGymDetailPage({
                 {dayStatus.effectiveHours ? formatTimeRange(dayStatus.effectiveHours) : statusMeta.label}
               </p>
               <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
-                {closedEnDays.length > 0
-                  ? `Regular closed day: ${closedEnDays.join(', ')} (often open on national holidays).`
-                  : 'Generally open daily (check official feed for occasional reset closures).'}
+                {buildEnClosedDayNote(gym)}
               </p>
             </div>
             <div className="rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/70">
@@ -372,7 +367,7 @@ export default async function EnglishGymDetailPage({
               Nearby Bouldering Gyms
             </h2>
             <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-              Handy backup options near {profile.enName} in case of a reset closure or busy evening session.
+              Handy backup options near {profile.enName} in case of a wall-reset closure.
             </p>
             <div className="mt-3 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               {nearbyGyms.map((near) => {
