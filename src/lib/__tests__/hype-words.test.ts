@@ -14,9 +14,10 @@ const FILES = [
   'src/lib/seo-geo.ts',
   'src/lib/tips.ts',
   'src/lib/tips-extra.ts',
+  'src/lib/features.ts',
 ];
 
-const HYPE = ['人気の', '定番', '王道', '狙い目', '段違い', 'ベストです！', '完全ガイド'];
+const HYPE = ['人気の', '定番', '王道', '狙い目', '段違い', 'ベストです！', '完全ガイド', '完全版', '穴場', 'おすすめジム20選'];
 
 describe('根拠のない宣伝的な表現を使わない', () => {
   it.each(FILES)('%s', (path) => {

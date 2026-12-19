@@ -28,7 +28,7 @@ describe('記事本文は公式サイトと掲載データに合わせる', () =
   it('独立系ジムの件数表記は掲載データと一致する', () => {
     const total = countByChain('独立系');
     expect(featuresText).not.toContain('21選');
-    expect(featuresText).toContain(`独立系おすすめジム${total}選`);
+    expect(featuresText).toContain(`独立系ジム${total}店舗`);
   });
 
   it('D ボルダリング立川を立川駅徒歩5分と書かない', () => {

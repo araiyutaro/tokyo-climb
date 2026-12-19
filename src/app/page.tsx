@@ -106,7 +106,7 @@ export default function HomePage() {
                 <p className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">傾斜別コツとケガしない練習頻度</p>
               </Link>
               <Link href="/tips/climbing-gym-etiquette" className="rounded-xl border border-slate-200/80 bg-slate-50/60 p-3 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-800/40">
-                <p className="font-extrabold text-slate-900 dark:text-white">安全ルール＆ジムマナー完全版</p>
+                <p className="font-extrabold text-slate-900 dark:text-white">安全ルールとジムマナー</p>
                 <p className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">落下範囲・トイレ・ブラッシング配慮</p>
               </Link>
               <Link href="/tips/hold-change-strategy" className="rounded-xl border border-slate-200/80 bg-slate-50/60 p-3 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-800/40">
