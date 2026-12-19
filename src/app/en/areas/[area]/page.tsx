@@ -12,6 +12,8 @@ import {
   Mountain,
 } from 'lucide-react';
 import { loadDataset } from '@/lib/data';
+import { buildEnAreaFaqs, buildEnAreaHighlights } from '@/lib/en-area-facts';
+import { loadGymFacts } from '@/lib/gym-facts';
 import { EN_AREA_GUIDES, buildEnAreaFaqJsonLd, getEnAreaById } from '@/lib/en-areas';
 import { getEnGymProfile, getEnStatusMeta } from '@/lib/i18n-en';
 import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
@@ -82,7 +84,10 @@ export default async function EnAreaDetailPage({
     { name: 'Gyms by Neighborhood', path: '/en/areas' },
     { name: guide.shortNameEn, path: `/en/areas/${guide.id}` },
   ]);
-  const faqJsonLd = buildEnAreaFaqJsonLd(guide);
+  const gymFacts = loadGymFacts();
+  const highlights = buildEnAreaHighlights(guide.id, gyms, gymFacts);
+  const faqs = buildEnAreaFaqs(guide.id, gyms, gymFacts);
+  const faqJsonLd = buildEnAreaFaqJsonLd(faqs);
   const otherAreas = EN_AREA_GUIDES.filter((a) => a.id !== guide.id);
 
   return (
@@ -213,10 +218,10 @@ export default async function EnAreaDetailPage({
         <section className="rounded-3xl border border-stone-200/90 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-900">
           <h2 className="flex items-center gap-2 text-base font-black text-zinc-900 dark:text-white">
             <CheckCircle2 className="h-5 w-5 text-amber-600" />
-            Local Visitor Tips for {guide.nameEn}
+            {guide.nameEn} at a Glance
           </h2>
           <ul className="mt-3 space-y-2.5 text-xs leading-relaxed text-slate-700 dark:text-slate-300 sm:text-sm">
-            {guide.highlights.map((tip) => (
+            {highlights.map((tip) => (
               <li key={tip} className="flex items-start gap-2">
                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500" />
                 <span>{tip}</span>
@@ -234,7 +239,7 @@ export default async function EnAreaDetailPage({
             Frequently Asked Questions
           </h2>
           <div className="mt-4 space-y-3">
-            {guide.faqs.map((faq) => (
+            {faqs.map((faq) => (
               <div
                 key={faq.q}
                 className="rounded-2xl bg-stone-50 p-4 text-xs leading-relaxed dark:bg-zinc-800/60 sm:text-sm"
