@@ -211,7 +211,12 @@ async function main() {
   });
 
   await fs.writeFile(EVENTS_PATH, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
-  await appendHoldHistory(finalEvents, now);
+  // 履歴の保存に失敗しても、営業情報（events.json）の更新は止めない
+  try {
+    await appendHoldHistory(finalEvents, now);
+  } catch (err) {
+    console.warn(`hold-history.json was not updated: ${err instanceof Error ? err.message : String(err)}`);
+  }
 
   const okCount = syncStatus.filter((s) => s.status === 'ok').length;
   const errCount = syncStatus.filter((s) => s.status === 'error').length;
