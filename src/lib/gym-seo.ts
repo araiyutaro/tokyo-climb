@@ -65,3 +65,27 @@ export function buildGymSeoDescription(
   ].filter((n): n is string => n !== null);
   return notices.length > 0 ? `${notices.join('')}。${baseDescription}` : baseDescription;
 }
+
+/**
+ * 英字のジム名と、検索で使われるカタカナの呼び名の対応。
+ * 各ジムの公式サイトにはカタカナ表記が無いため、Search Console の検索語
+ * （2026-11-20〜12-20 の表示回数）で実際に使われている呼び名だけを載せる。
+ * 先に一致したものを使うので、長い名前（B-PUMP）を短い名前（PUMP）より前に置く。
+ */
+const SEARCH_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
+  [/NOBOROCK/, 'ノボロック'],
+  [/ROCKY/, 'ロッキー'],
+  [/B-PUMP/, 'ビーパンプ'],
+  [/^PUMP\d/, 'パンプ'],
+  [/Base Camp/, 'ベースキャンプ'],
+  [/^Next Gen Bouldering/, 'ネクストジェン'],
+  [/WESTROCK/, 'ウエストロック'],
+  [/BOULCOM/, 'ボルコム'],
+];
+
+/** 英字のジム名の後ろに、検索で使われるカタカナの呼び名を（）で添える */
+export function withSearchReading(gymName: string): string {
+  const hit = SEARCH_READINGS.find(([pattern]) => pattern.test(gymName));
+  if (!hit || gymName.includes(hit[1])) return gymName;
+  return `${gymName}（${hit[1]}）`;
+}
