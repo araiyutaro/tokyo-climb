@@ -12,10 +12,12 @@ import { parseNoborockCalendarHtml } from '../src/collector/noborock-calendar';
 import { extractScheduleEventFromArticle } from '../src/collector/text-extractor';
 import { extractWithGemini } from '../src/collector/llm-extractor';
 import type { FeedArticle } from '../src/collector/types';
+import { HoldHistoryFileSchema, mergeHoldHistory } from '../src/lib/hold-history';
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const GYMS_PATH = path.join(DATA_DIR, 'gyms.json');
 const EVENTS_PATH = path.join(DATA_DIR, 'events.json');
+const HOLD_HISTORY_PATH = path.join(DATA_DIR, 'hold-history.json');
 
 const USER_AGENT =
   'TokyoClimbBot/1.0 (+https://github.com/araiyutaro/tokyo-climb; bouldering schedule aggregator)';
@@ -154,6 +156,15 @@ async function collectForGym(
   }
 }
 
+/** events.json は収集のたびに作り直されるので、ホールド替えだけは別ファイルに履歴として残す。増えたときだけ書く。 */
+async function appendHoldHistory(events: ScheduleEvent[], now: Date) {
+  const current = HoldHistoryFileSchema.parse(JSON.parse(await fs.readFile(HOLD_HISTORY_PATH, 'utf8')));
+  const records = mergeHoldHistory(current.records, events);
+  if (records.length === current.records.length) return;
+  const next = HoldHistoryFileSchema.parse({ updatedAt: now.toISOString(), records });
+  await fs.writeFile(HOLD_HISTORY_PATH, `${JSON.stringify(next, null, 2)}\n`, 'utf8');
+}
+
 async function main() {
   const now = new Date();
   const gymsRaw = JSON.parse(await fs.readFile(GYMS_PATH, 'utf8'));
@@ -200,6 +211,7 @@ async function main() {
   });
 
   await fs.writeFile(EVENTS_PATH, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
+  await appendHoldHistory(finalEvents, now);
 
   const okCount = syncStatus.filter((s) => s.status === 'ok').length;
   const errCount = syncStatus.filter((s) => s.status === 'error').length;

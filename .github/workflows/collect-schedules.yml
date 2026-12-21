@@ -40,12 +40,12 @@ jobs:
 
       - name: Commit updated schedules if changed
         run: |
-          if git diff --quiet data/events.json; then
+          if git diff --quiet data/events.json data/hold-history.json; then
             echo "No schedule changes detected."
           else
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add data/events.json
+            git add data/events.json data/hold-history.json
             git commit -m "chore(data): update gym schedules [skip ci]"
             git push
           fi

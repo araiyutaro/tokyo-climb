@@ -21,7 +21,8 @@ import {
   Mountain,
   Navigation,
 } from 'lucide-react';
-import { loadDataset } from '@/lib/data';
+import { loadDataset, loadHoldHistory } from '@/lib/data';
+import { HoldHistorySection } from '@/components/HoldHistorySection';
 import type { DayKey } from '@/lib/schema';
 import {
   evaluateGymDayStatus,
@@ -128,6 +129,7 @@ export default async function GymDetailPage({
     ? 'holiday'
     : getDayKeyForDateStr(dayStatus.dateStr);
   const upcoming60 = getUpcomingEventsForGym(gym.id, jst.dateStr, dataset.events, 60);
+  const holdHistory = loadHoldHistory(dataset.events);
   const nearbyGyms = findNearbyGyms(gym, dataset.gyms, 4);
   const sameChainGyms =
     gym.chain && gym.chain !== '独立系'
@@ -427,6 +429,7 @@ export default async function GymDetailPage({
                 </div>
               )}
             </div>
+            <HoldHistorySection gymId={gym.id} records={holdHistory} todayStr={jst.dateStr} />
           </section>
 
           {/* Upcoming 60 Days */}

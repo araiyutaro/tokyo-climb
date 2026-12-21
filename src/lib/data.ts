@@ -3,6 +3,8 @@ import path from 'path';
 import gymsJson from '../../data/gyms.json';
 import eventsJson from '../../data/events.json';
 import overridesJson from '../../data/overrides.json';
+import holdHistoryJson from '../../data/hold-history.json';
+import { HoldHistoryFileSchema, mergeHoldHistory, type HoldHistoryRecord } from './hold-history';
 import {
   EventsFileSchema,
   GymsFileSchema,
@@ -21,7 +23,7 @@ export interface LoadedDataset {
 }
 
 function readDataJsonSafe(
-  fileName: 'gyms.json' | 'events.json' | 'overrides.json',
+  fileName: 'gyms.json' | 'events.json' | 'overrides.json' | 'hold-history.json',
   fallback: unknown,
 ): unknown {
   try {
@@ -49,4 +51,10 @@ export function loadDataset(): LoadedDataset {
     eventsUpdatedAt: eventsFile.updatedAt,
     syncStatus: eventsFile.syncStatus ?? [],
   };
+}
+
+/** 蓄積済みのホールド替えの履歴に、いま表示しているイベント（自動収集＋手動）のホールド替えを足したもの。 */
+export function loadHoldHistory(events: readonly ScheduleEvent[]): HoldHistoryRecord[] {
+  const file = HoldHistoryFileSchema.parse(readDataJsonSafe('hold-history.json', holdHistoryJson));
+  return mergeHoldHistory(file.records, events);
 }
