@@ -403,6 +403,11 @@ describe('年末年始の営業（公式告知）', () => {
     ['boulcom-kawasaki', '2027-01-01', 'closed'],
     ['boulcom-kawasaki', '2027-01-02', '10:00-17:00'],
     ['boulcom-kawasaki', '2027-01-03', '10:00-19:00'],
+    // エナジー柏: 公式の 2026年12月 営業スケジュール（画像）。28日は14時OPEN、30日は10時〜18時、31日は年末休業
+    ['energy-kashiwa', '2026-12-28', '14:00-23:00'],
+    ['energy-kashiwa', '2026-12-29', '10:30-23:00'],
+    ['energy-kashiwa', '2026-12-30', '10:00-18:00'],
+    ['energy-kashiwa', '2026-12-31', 'closed'],
   ])('%s %s は %s', (id, date, expected) => {
     expect(day(id, date)).toBe(expected);
   });
