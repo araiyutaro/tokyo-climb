@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-22",
   "facts": [
     {
       "gymId": "bpump-ogikubo",
@@ -474,9 +474,10 @@
     },
     {
       "gymId": "noborock-shinjuku",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-22",
       "sourceUrls": [
-        "https://noborock-climbing.com/%e6%96%99%e9%87%91%e3%83%97%e3%83%a9%e3%83%b3/"
+        "https://noborock-climbing.com/%e6%96%99%e9%87%91%e3%83%97%e3%83%a9%e3%83%b3/",
+        "https://noborock-climbing.com/"
       ],
       "prices": [
         {
@@ -535,7 +536,8 @@
       "kids": {
         "allowed": true,
         "conditionJa": "未就学児…原則利用不可。 ・小・中学生…保護者同伴利用（保護者１人につき子供２人まで可）"
-      }
+      },
+      "lockerRoom": true
     },
     {
       "gymId": "noborock-ikebukuro",
@@ -2705,10 +2707,11 @@
     },
     {
       "gymId": "dbouldering-tsudanuma",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-22",
       "sourceUrls": [
         "https://www.d-b-c.jp/top/tsudanuma/price/",
-        "https://www.d-b-c.jp/tsudanuma-news/facility/"
+        "https://www.d-b-c.jp/tsudanuma-news/facility/",
+        "https://www.d-b-c.jp/tsudanuma-news/%e8%bf%91%e9%9a%a3%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%81%94%e6%a1%88%e5%86%85/"
       ],
       "registrationFeeYen": 1650,
       "prices": [
@@ -2776,7 +2779,8 @@
         "allowed": true,
         "conditionJa": "キッズは2才～小学生までとなります。 ・ 学生は中学生、高校生、専門学生、大学生、大学院生が対象です"
       },
-      "lockerRoom": true
+      "lockerRoom": true,
+      "parking": true
     },
     {
       "gymId": "project-yokohama",
