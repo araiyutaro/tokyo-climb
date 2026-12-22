@@ -555,6 +555,12 @@ export function TokyoClimbApp({
                 深夜・24時間営業ジム
               </Link>
               <Link
+                href="/year-end"
+                className="rounded-lg bg-amber-50 px-2.5 py-1 font-bold text-amber-800 hover:bg-amber-100 dark:bg-amber-950/60 dark:text-amber-300"
+              >
+                年末年始の営業
+              </Link>
+              <Link
                 href="/prices"
                 className="rounded-lg bg-rose-50 px-2.5 py-1 font-bold text-rose-800 hover:bg-rose-100 dark:bg-rose-950/60 dark:text-rose-300"
               >

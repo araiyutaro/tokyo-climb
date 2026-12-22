@@ -30,7 +30,7 @@ describe('/year-end 年末年始の営業ページ', () => {
     const rows = within(screen.getByTestId('year-end-table')).getAllByRole('row').slice(1);
     expect(rows).toHaveLength(schedule.rows.length);
     const ogikubo = rows.find((r) => r.textContent?.includes('B-PUMP 荻窪'))!;
-    expect(within(ogikubo).getByRole('link').getAttribute('href')).toBe('/gyms/bpump-ogikubo');
+    expect(within(ogikubo).getAllByRole('link')[0].getAttribute('href')).toBe('/gyms/bpump-ogikubo');
     expect(ogikubo.textContent).toContain('休業');
   });
 

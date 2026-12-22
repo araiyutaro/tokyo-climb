@@ -30,6 +30,7 @@ export function buildLlmsTxt(siteUrl: string): string {
 - [路線別ジム特集（山手線・中央線・総武線・東横線・京王線・田園都市線）](${base}/lines)
 - [チェーン・条件別ジム特集](${base}/features)
 - [深夜・24時間営業ジム一覧](${base}/late-night)
+- [年末年始の営業（休業日・特別営業時間の一覧）](${base}/year-end)
 - [ボルダリング初心者＆上達ガイド（全16記事）](${base}/tips)
 - [ギア・チョーク紹介](${base}/gear)
 

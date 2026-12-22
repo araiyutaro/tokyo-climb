@@ -60,9 +60,9 @@ describe('buildYearEndSchedule', () => {
     }
   });
 
-  it('日ごとの営業ジム数は、表の行のうち休業でない数', () => {
+  it('日ごとの営業ジム数は、表の行のうち営業する（休業・定休日でない）数', () => {
     for (const day of schedule.days) {
-      const open = schedule.rows.filter((r) => r.cells.find((c) => c.date === day)!.kind !== 'closed').length;
+      const open = schedule.rows.filter((r) => ['special', 'regular'].includes(r.cells.find((c) => c.date === day)!.kind)).length;
       expect(schedule.openCounts[day]).toBe(open);
     }
     expect(schedule.openCounts['2027-01-01']).toBeLessThan(schedule.openCounts['2026-12-28']);
