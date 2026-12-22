@@ -148,3 +148,19 @@ describe('data/gym-facts.json（実データ）', () => {
     expect(getGymFacts('no-such-gym')).toBeNull();
   });
 });
+
+describe('設備の追加確認（2026-12-22）', () => {
+  it('Dボルダリング津田沼: 専用駐車場がある（近隣駐車場ご案内）', () => {
+    const f = getGymFacts('dbouldering-tsudanuma');
+    expect(f?.parking).toBe(true);
+    expect(f?.sourceUrls).toContain(
+      'https://www.d-b-c.jp/tsudanuma-news/%e8%bf%91%e9%9a%a3%e9%a7%90%e8%bb%8a%e5%a0%b4%e3%81%94%e6%a1%88%e5%86%85/',
+    );
+  });
+
+  it('NOBOROCK新宿: 「全店舗更衣室・空調完備。」で更衣室あり', () => {
+    const f = getGymFacts('noborock-shinjuku');
+    expect(f?.lockerRoom).toBe(true);
+    expect(f?.sourceUrls).toContain('https://noborock-climbing.com/');
+  });
+});
