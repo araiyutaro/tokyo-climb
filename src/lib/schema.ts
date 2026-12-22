@@ -113,6 +113,20 @@ export const OfficialCheckSchema = z.object({
 
 export type OfficialCheck = z.infer<typeof OfficialCheckSchema>;
 
+const IsoDateSchema = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+
+/** 公式に告知された閉店（最終営業日・告知日・告知の原文と出典）。 */
+export const ClosingNoticeSchema = z.object({
+  lastOpenDate: IsoDateSchema,
+  announcedAt: IsoDateSchema,
+  quote: z.string().min(10),
+  sourceUrl: z.string().url(),
+  extraLinks: z.array(z.object({ label: z.string().min(1), url: z.string().url() })).optional(),
+  checkedAt: IsoDateSchema,
+});
+
+export type ClosingNotice = z.infer<typeof ClosingNoticeSchema>;
+
 export const GYM_PRICE_AUDIENCES = ['adult', 'student', 'highschool', 'junior', 'kids', 'senior'] as const;
 export const GYM_PRICE_PLANS = [
   'day',
@@ -214,6 +228,7 @@ export const GymSchema = z.object({
   links: GymLinksSchema,
   collector: CollectorConfigSchema.optional(),
   officialChecks: z.array(OfficialCheckSchema).optional(),
+  closingNotice: ClosingNoticeSchema.optional(),
 });
 
 export type Gym = z.infer<typeof GymSchema>;

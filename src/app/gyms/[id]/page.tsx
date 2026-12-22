@@ -40,6 +40,7 @@ import { getGymEditorialProfile } from '@/lib/gym-profiles';
 import { buildGymFaqs } from '@/lib/gym-faqs';
 import { getGymFacts } from '@/lib/gym-facts';
 import { GymFactsSection } from '@/components/GymFactsSection';
+import { ClosingNotice } from '@/components/ClosingNotice';
 import {
   AREA_LABEL_MAP,
   DAY_LABEL_JA,
@@ -264,6 +265,10 @@ export default async function GymDetailPage({
             <MapPin className="h-4 w-4 shrink-0 text-slate-400" />
             {gym.nearestStation}（{gym.address}）
           </p>
+
+          {gym.closingNotice && (
+            <ClosingNotice gymName={gym.name} notice={gym.closingNotice} todayStr={jst.dateStr} />
+          )}
 
           {/* Editorial Overview */}
           <section className="mt-4 rounded-2xl border border-teal-100 bg-teal-50/40 p-4 dark:border-teal-900/50 dark:bg-teal-950/20">
