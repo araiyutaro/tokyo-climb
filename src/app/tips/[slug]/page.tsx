@@ -144,6 +144,24 @@ export default async function ClimbTipDetailPage({
                     <span>{sec.tipBox}</span>
                   </div>
                 )}
+                {sec.sources && sec.sources.length > 0 && (
+                  <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+                    出典：
+                    {sec.sources.map((s, i) => (
+                      <span key={s.url}>
+                        {i > 0 && '・'}
+                        <a
+                          href={s.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="underline underline-offset-2 hover:text-teal-700 dark:hover:text-teal-300"
+                        >
+                          {s.label}
+                        </a>
+                      </span>
+                    ))}
+                  </p>
+                )}
               </section>
             ))}
           </div>

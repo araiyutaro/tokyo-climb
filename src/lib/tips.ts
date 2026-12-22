@@ -40,6 +40,7 @@ export const ClimbTipSchema = z.object({
         body: z.string().min(1),
         bullets: z.array(z.string().min(1)).optional(),
         tipBox: z.string().min(1).optional(),
+        sources: z.array(z.object({ label: z.string().min(1), url: z.string().url() })).optional(),
       }),
     )
     .min(2),
@@ -154,7 +155,7 @@ const RAW_TIPS: ClimbTip[] = [
     category: 'beginner',
     tag: 'ステップアップ',
     readingMinutes: 6,
-    updatedAt: '2026-12-18',
+    updatedAt: '2026-12-22',
     keywords: ['ボルダリング グレード 目安', 'ボルダリング 5級 コツ', 'ボルダリング 上達'],
     summaryPoints: [
       '初回の目標は8級〜6級。上達のペースは人それぞれなので、まずは同じ級を安定して登れるようにする',
@@ -174,6 +175,30 @@ const RAW_TIPS: ClimbTip[] = [
           '初段以上（V7+・上級）：上級者向けの課題',
         ],
         tipBox: '同じ級でも、ジムによって難しさの感じ方は違います。初めてのジムでは、ふだん登っている級より1〜2級やさしい課題から試して、そのジムの基準をつかみましょう。',
+      },
+      {
+        id: 'gym-grade-examples',
+        heading: '東京近郊のジムが公式サイトに書いている級の例',
+        body: '級の基準や色分けはジムごとに違います。ここでは、掲載ジムの公式サイトに文章で書かれている級の範囲・初心者の始め方・グレードの合わせ方を、原文のまま紹介します（2026年12月22日に各公式ページで確認）。色と級の対応表を画像だけで載せているジムは含めていません。',
+        bullets: [
+          'BETA Climbing Gym（曙橋）：「初めての方は紺色テープの課題から挑戦してください♪」「2Fには2段以上の課題（ピンクテープ）も！」「グレーディングは外岩の段級グレードと同様になるように調整しています。」',
+          'BETA Climbing Gym の初心者向けセッション：「セッション形式で5級（V0+/V1）まで登るので、クライミングが初めての方でも大歓迎です。」',
+          'NOBOROCK 渋谷：「中上級者壁の傾斜バリエーションは80°～150°で6級～3段以上まで130課題以上用意しています。」',
+          'UNDERGROUND（十条）の初めての方へ：「自分のペースでグレード順にテープ課題をトライしたり、同じ課題を登っている人とセッションしてみたり、」',
+          'エナジークライミングジム（浦和・柏）の初心者向け案内：「10種類のグレードに分けたコースがありますので、1つ上のレベルにチャレンジしてみましょう！！」',
+          'Fish and Bird（東陽町）のスクール：5才以上が対象のエントリークラスは「目標は5級を登れるようになること」。上のクラスは3級・1級・二段が目標です',
+          'GIRI.GIRI（西東京）の講習：対象は「ボルダリングの基礎的な技術がある方（当ジム5級が全て登れる程度）」',
+        ],
+        tipBox: '同じ「5級」でも、BETA のように外岩のグレードに合わせるジムもあれば、級の数や色分けが違うジムもあります。初めてのジムでは受付やグレード表で、そのジムの級と色の対応を確かめてから登りましょう。',
+        sources: [
+          { label: 'BETA Climbing Gym「About」', url: 'https://beta-climbing.com/about' },
+          { label: 'BETA Climbing Gym「Beginner Session in English」', url: 'https://beta-climbing.com/lesson/beginner-session-in-english' },
+          { label: 'NOBOROCK 渋谷店', url: 'https://noborock-climbing.com/program/shibuya/' },
+          { label: 'UNDERGROUND「初めての方へ」', url: 'https://underground-climb.com/forbeginners/' },
+          { label: 'エナジークライミングジム「初めての方へ」', url: 'https://www.energy-climbing.co.jp/beginner/' },
+          { label: 'Fish and Bird「スクール」', url: 'https://fish-bird.co.jp/fishandbird/school/' },
+          { label: 'GIRI.GIRI「講習」', url: 'https://climbing-girigiri.com/gym-info/training/' },
+        ],
       },
       {
         id: 'three-tips',
@@ -210,7 +235,7 @@ const RAW_TIPS: ClimbTip[] = [
     faqs: [
       {
         question: 'ジムによって同じ5級でも難しさが違うのはなぜですか？',
-        answer: 'グレードに全国統一基準はなく、B-PUMP荻窪などの競技志向ジムはやや辛口（難しめ）、初心者歓迎の店舗は登りやすい設定など個性があります。複数ジムを回ると偏りなく強くなれます。',
+        answer: 'グレードに全国統一の基準はなく、各ジムが自分のジムの課題に級を付けています。たとえば BETA Climbing Gym は公式サイトで「グレーディングは外岩の段級グレードと同様になるように調整しています。」と書いています。初めてのジムでは、ふだんより1〜2級やさしい課題から試して基準をつかみましょう。',
       },
       {
         question: 'どのくらいの頻度で通うと上達しますか？',
