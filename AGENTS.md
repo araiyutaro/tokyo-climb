@@ -32,9 +32,19 @@ node /Users/arai/antigravity/scripts/fact-check.mjs tokyo-climb
 - **HTTP 200 だけで生存判定しない**。パークドメインや海外カジノ等への乗っ取りがあるため、必ず遷移先 URL・タイトル・本文まで確認する。
 
 ## 設計ガードレール
-- **Vercel Hobby ISR Writes 節約**: 静的ページ（詳細・ガイド・比較など）には `export const revalidate` を付けない**純粋 SSG（ISR Writes = 0）**を原則とする。日付依存ページのみ `86400`（24h）または `43200`（12h）を上限とし、デプロイ後の大量 IndexNow 一括送信は行わない。
+- **配信は Cloudflare Workers Static Assets（静的書き出し）**: `STATIC_EXPORT=1` のときだけ `output: 'export'` で `out/` に書き出し、`.github/workflows/deploy-cloudflare.yml` が main への push・毎日 JST 0:05 の再ビルド・手動実行で Workers にデプロイする（Vercel は移行後の様子見で残しているだけ）。ISR は効かないので、日付で変わる表示は毎日の再ビルドで、分単位で変わる表示（営業中・カウントダウンなど）はクライアント側でマウント後に計算し、サーバーの HTML ではビルド時刻の状態を断定しない。Route Handler とメタデータルート（robots / sitemap / manifest / OGP 画像 / ads.txt など）には `export const dynamic = 'force-static'` が要る。
 - **JST 日付処理**: 実行環境（UTC）に依存させないため、JST の `YYYY-MM-DD` 文字列を手計算で扱う。`toLocaleDateString` やローカル `Date` メソッドを持ち込まない。
 
 ## Orca でのクロスレビュー運用
 - データ追加・計算ロジック改修・大型変更時は、実装後に Orca 上で別エージェント（`codex` / `claude`）へ差分レビューを依頼し、事実性・エッジケース・ISR/JST 違反をダブルチェックする。
 - 6サイト横断の GA4 + Search Console 分析は `/Users/arai/antigravity/ga4-analytics/` から実行可能。
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
