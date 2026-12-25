@@ -26,7 +26,6 @@ import { HoldHistorySection } from '@/components/HoldHistorySection';
 import type { DayKey } from '@/lib/schema';
 import {
   evaluateGymDayStatus,
-  formatMinutesToDuration,
   getDayKeyForDateStr,
   getJstDateParts,
   getUpcomingEventsForGym,
@@ -41,6 +40,8 @@ import { buildGymFaqs } from '@/lib/gym-faqs';
 import { getGymFacts } from '@/lib/gym-facts';
 import { GymFactsSection } from '@/components/GymFactsSection';
 import { ClosingNotice } from '@/components/ClosingNotice';
+import { LiveGymStatus } from '@/components/LiveGymStatus';
+import { pickLiveStatusEvents } from '@/lib/live-status';
 import {
   AREA_LABEL_MAP,
   DAY_LABEL_JA,
@@ -49,7 +50,6 @@ import {
   formatTimeRange,
   getConfidenceLabel,
   getEventTypeMeta,
-  getStatusMeta,
 } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 import { NativePromoCard } from '@/components/NativePromoCard';
@@ -122,10 +122,10 @@ export default async function GymDetailPage({
   }
   const officialCheckLabel = buildOfficialCheckLabel(gym.officialChecks);
 
-  const now = new Date();
-  const jst = getJstDateParts(now);
-  const dayStatus = evaluateGymDayStatus(gym, jst.dateStr, dataset.events, now);
-  const statusMeta = getStatusMeta(dayStatus.status);
+  const jst = getJstDateParts(new Date());
+  // 日付単位の情報（今日の営業時間・祝日）だけをサーバーで出す。分単位の営業状態は LiveGymStatus が計算する
+  const dayStatus = evaluateGymDayStatus(gym, jst.dateStr, dataset.events);
+  const liveStatusEvents = pickLiveStatusEvents(gym.id, dataset.events, jst.dateStr);
   const activeDayKey: DayKey = dayStatus.isHoliday
     ? 'holiday'
     : getDayKeyForDateStr(dayStatus.dateStr);
@@ -332,22 +332,7 @@ export default async function GymDetailPage({
           <div className="mt-5 rounded-2xl bg-slate-50 p-4 ring-1 ring-slate-200/70 dark:bg-slate-800/70 dark:ring-slate-700/70">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-2">
-                <span
-                  className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold ${statusMeta.badgeClass}`}
-                >
-                  <span className={`h-2 w-2 rounded-full ${statusMeta.dotClass}`} />
-                  {statusMeta.label}
-                </span>
-                {dayStatus.minutesUntilClose !== undefined && (
-                  <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
-                    閉店まであと{formatMinutesToDuration(dayStatus.minutesUntilClose)}
-                  </span>
-                )}
-                {dayStatus.minutesUntilOpen !== undefined && (
-                  <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
-                    開店まで{formatMinutesToDuration(dayStatus.minutesUntilOpen)}
-                  </span>
-                )}
+                <LiveGymStatus gym={gym} events={liveStatusEvents} showCountdown />
               </div>
               <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
                 本日 {formatDateJa(dayStatus.dateStr)}

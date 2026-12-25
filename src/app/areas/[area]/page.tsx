@@ -9,6 +9,8 @@ import { AREA_SEO_META, buildBreadcrumbJsonLd, getAreaOptionById, isLateNightOr2
 import { getSiteUrl } from '@/lib/site';
 import { formatDateJa, formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
+import { LiveGymStatus } from '@/components/LiveGymStatus';
+import { pickLiveStatusEvents } from '@/lib/live-status';
 import { buildLanguageAlternates } from '@/lib/hreflang';
 import { getEnAreaById } from '@/lib/en-areas';
 import { GymGroupInsightsSection } from '@/components/GymGroupInsightsSection';
@@ -62,12 +64,12 @@ export default async function AreaDetailPage({
   const areaId: AreaId = opt.id;
   const seo = AREA_SEO_META[areaId];
   const dataset = loadDataset();
-  const now = new Date();
-  const jst = getJstDateParts(now);
+  const jst = getJstDateParts(new Date());
 
   const areaGyms = dataset.gyms.filter((g) => g.area === areaId);
   const statuses = areaGyms
-    .map((gym) => evaluateGymDayStatus(gym, jst.dateStr, dataset.events, now))
+    // 並び順と「本日営業」の件数は日付単位の状態で決める。分単位の営業状態は LiveGymStatus が計算する
+    .map((gym) => evaluateGymDayStatus(gym, jst.dateStr, dataset.events))
     .sort((a, b) => {
       const wA = getStatusMeta(a.status).sortWeight;
       const wB = getStatusMeta(b.status).sortWeight;
@@ -145,7 +147,6 @@ export default async function AreaDetailPage({
 
         <section className="grid grid-cols-1 gap-3.5 md:grid-cols-2">
           {statuses.map((ds) => {
-            const statusMeta = getStatusMeta(ds.status);
             return (
               <Link
                 key={ds.gym.id}
@@ -171,12 +172,12 @@ export default async function AreaDetailPage({
                         {ds.gym.name}
                       </h2>
                     </div>
-                    <span
-                      className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold ${statusMeta.badgeClass}`}
-                    >
-                      <span className={`h-1.5 w-1.5 rounded-full ${statusMeta.dotClass}`} />
-                      {statusMeta.label}
-                    </span>
+                    <LiveGymStatus
+                      gym={ds.gym}
+                      events={pickLiveStatusEvents(ds.gym.id, dataset.events, jst.dateStr)}
+                      badgeClassName="inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold"
+                      dotClassName="h-1.5 w-1.5 rounded-full"
+                    />
                   </div>
 
                   <p className="mt-1.5 flex items-center gap-1 text-xs text-slate-600 dark:text-slate-400">

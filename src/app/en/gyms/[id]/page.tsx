@@ -37,6 +37,8 @@ import { getGymFacts } from '@/lib/gym-facts';
 import { buildEnFirstVisitItems } from '@/lib/en-gym-first-visit';
 import { buildEnClosedDayNote } from '@/lib/en-closed-days';
 import { GymFactsSection } from '@/components/GymFactsSection';
+import { LiveGymStatus } from '@/components/LiveGymStatus';
+import { pickLiveStatusEvents } from '@/lib/live-status';
 
 export const revalidate = 86400;
 
@@ -93,10 +95,11 @@ export default async function EnglishGymDetailPage({
 
   const profile = getEnGymProfile(gym);
   const gymFacts = getGymFacts(gym.id);
-  const now = new Date();
-  const jst = getJstDateParts(now);
-  const dayStatus = evaluateGymDayStatus(gym, jst.dateStr, dataset.events, now);
-  const statusMeta = getEnStatusMeta(dayStatus.status);
+  const jst = getJstDateParts(new Date());
+  // 日付単位の情報（今日の営業時間・休業）だけをサーバーで出す。分単位の営業状態は LiveGymStatus が計算する
+  const dayStatus = evaluateGymDayStatus(gym, jst.dateStr, dataset.events);
+  const dayLabel = getEnStatusMeta(dayStatus.status).label;
+  const liveStatusEvents = pickLiveStatusEvents(gym.id, dataset.events, jst.dateStr);
   const activeDayKey: DayKey = dayStatus.isHoliday
     ? 'holiday'
     : getDayKeyForDateStr(dayStatus.dateStr);
@@ -152,10 +155,12 @@ export default async function EnglishGymDetailPage({
       <main className="mx-auto max-w-4xl space-y-5 px-4 pt-6 sm:px-6">
         <article className="space-y-4 rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-7">
           <div className="flex flex-wrap items-center gap-2 text-xs font-extrabold">
-            <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 ${statusMeta.badgeClass}`}>
-              <span className={`h-2 w-2 rounded-full ${statusMeta.dotClass}`} />
-              {statusMeta.label}
-            </span>
+            <LiveGymStatus
+              gym={gym}
+              events={liveStatusEvents}
+              locale="en"
+              badgeClassName="inline-flex items-center gap-1.5 rounded-full px-3 py-1"
+            />
             <Link
               href={`/en/areas/${gym.area}`}
               className="rounded-full bg-slate-100 px-3 py-1 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300"
@@ -189,7 +194,7 @@ export default async function EnglishGymDetailPage({
               </span>
               <p className="mt-1 flex items-center gap-1.5 text-lg font-black text-slate-900 dark:text-white">
                 <Clock className="h-4.5 w-4.5 text-amber-600" />
-                {dayStatus.effectiveHours ? formatTimeRange(dayStatus.effectiveHours) : statusMeta.label}
+                {dayStatus.effectiveHours ? formatTimeRange(dayStatus.effectiveHours) : dayLabel}
               </p>
               <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
                 {buildEnClosedDayNote(gym)}

@@ -5,8 +5,10 @@ import { loadDataset } from '@/lib/data';
 import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
 import { buildBreadcrumbJsonLd, getLatestCloseTime, isLateNightOr24hGym } from '@/lib/seo';
 import { getSiteUrl } from '@/lib/site';
-import { AREA_LABEL_MAP, formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
+import { AREA_LABEL_MAP, formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
+import { LiveGymStatus } from '@/components/LiveGymStatus';
+import { pickLiveStatusEvents } from '@/lib/live-status';
 
 export const revalidate = 86400;
 
@@ -19,8 +21,7 @@ export const metadata: Metadata = {
 
 export default function LateNightGymsPage() {
   const dataset = loadDataset();
-  const now = new Date();
-  const jst = getJstDateParts(now);
+  const jst = getJstDateParts(new Date());
 
   const member24hGyms = dataset.gyms.filter((g) => g.is24HoursForMembers);
   const lateNightGyms = dataset.gyms
@@ -33,8 +34,8 @@ export default function LateNightGymsPage() {
   ]);
 
   const renderCard = (gym: (typeof dataset.gyms)[number]) => {
-    const ds = evaluateGymDayStatus(gym, jst.dateStr, dataset.events, now);
-    const statusMeta = getStatusMeta(ds.status);
+    // 今日の営業時間だけをサーバーで出す。分単位の営業状態は LiveGymStatus が計算する
+    const ds = evaluateGymDayStatus(gym, jst.dateStr, dataset.events);
     const latestClose = getLatestCloseTime(gym);
 
     return (
@@ -65,12 +66,12 @@ export default function LateNightGymsPage() {
                 {gym.name}
               </h3>
             </div>
-            <span
-              className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold ${statusMeta.badgeClass}`}
-            >
-              <span className={`h-1.5 w-1.5 rounded-full ${statusMeta.dotClass}`} />
-              {statusMeta.label}
-            </span>
+            <LiveGymStatus
+              gym={gym}
+              events={pickLiveStatusEvents(gym.id, dataset.events, jst.dateStr)}
+              badgeClassName="inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold"
+              dotClassName="h-1.5 w-1.5 rounded-full"
+            />
           </div>
 
           <p className="mt-1.5 flex items-center gap-1 text-xs text-slate-600 dark:text-slate-400">

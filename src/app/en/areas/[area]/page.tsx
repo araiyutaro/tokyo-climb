@@ -15,11 +15,13 @@ import { loadDataset } from '@/lib/data';
 import { buildEnAreaFaqs, buildEnAreaHighlights } from '@/lib/en-area-facts';
 import { loadGymFacts } from '@/lib/gym-facts';
 import { EN_AREA_GUIDES, buildEnAreaFaqJsonLd, getEnAreaById } from '@/lib/en-areas';
-import { getEnGymProfile, getEnStatusMeta } from '@/lib/i18n-en';
+import { getEnGymProfile } from '@/lib/i18n-en';
 import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
+import { LiveGymStatus } from '@/components/LiveGymStatus';
+import { pickLiveStatusEvents } from '@/lib/live-status';
 import { buildLanguageAlternates } from '@/lib/hreflang';
 
 export const revalidate = 86400;
@@ -63,11 +65,11 @@ export default async function EnAreaDetailPage({
 
   const { gyms, events } = loadDataset();
   const areaGyms = gyms.filter((g) => g.area === guide.id);
-  const now = new Date();
-  const jst = getJstDateParts(now);
+  const jst = getJstDateParts(new Date());
 
   const statuses = areaGyms
-    .map((gym) => evaluateGymDayStatus(gym, jst.dateStr, events, now))
+    // 並び順と「Open Today」の件数は日付単位の状態で決める。分単位の営業状態は LiveGymStatus が計算する
+    .map((gym) => evaluateGymDayStatus(gym, jst.dateStr, events))
     .sort((a, b) => {
       const wA = getStatusMeta(a.status).sortWeight;
       const wB = getStatusMeta(b.status).sortWeight;
@@ -151,7 +153,6 @@ export default async function EnAreaDetailPage({
           </h2>
           <div className="grid grid-cols-1 gap-3.5 md:grid-cols-2">
             {statuses.map((ds) => {
-              const statusMeta = getEnStatusMeta(ds.status);
               const enProfile = getEnGymProfile(ds.gym);
               return (
                 <Link
@@ -174,12 +175,13 @@ export default async function EnAreaDetailPage({
                           {ds.gym.name}
                         </p>
                       </div>
-                      <span
-                        className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold ${statusMeta.badgeClass}`}
-                      >
-                        <span className={`h-1.5 w-1.5 rounded-full ${statusMeta.dotClass}`} />
-                        {statusMeta.label}
-                      </span>
+                      <LiveGymStatus
+                        gym={ds.gym}
+                        events={pickLiveStatusEvents(ds.gym.id, events, jst.dateStr)}
+                        locale="en"
+                        badgeClassName="inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold"
+                        dotClassName="h-1.5 w-1.5 rounded-full"
+                      />
                     </div>
 
                     <p className="mt-2 flex items-center gap-1 text-xs text-slate-600 dark:text-slate-300">

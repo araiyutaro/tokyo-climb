@@ -20,11 +20,13 @@ import {
   getEnRailLineBySlug,
 } from '@/lib/en-lines';
 import { filterGymsByRailLine, getRailLineBySlug } from '@/lib/lines';
-import { getEnGymProfile, getEnStatusMeta } from '@/lib/i18n-en';
+import { getEnGymProfile } from '@/lib/i18n-en';
 import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
+import { LiveGymStatus } from '@/components/LiveGymStatus';
+import { pickLiveStatusEvents } from '@/lib/live-status';
 import { buildLanguageAlternates } from '@/lib/hreflang';
 
 export const revalidate = 86400;
@@ -64,8 +66,7 @@ export default async function EnRailLineDetailPage({
 
   const { gyms, events } = loadDataset();
   const matchedGyms = filterGymsByRailLine(jpLine, gyms);
-  const now = new Date();
-  const jst = getJstDateParts(now);
+  const jst = getJstDateParts(new Date());
 
   const breadcrumb = buildBreadcrumbJsonLd(getSiteUrl(), [
     { name: 'Tokyo Climb EN', path: '/en' },
@@ -160,8 +161,8 @@ export default async function EnRailLineDetailPage({
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             {matchedGyms.map((gym) => {
               const profile = getEnGymProfile(gym);
-              const dayStatus = evaluateGymDayStatus(gym, jst.dateStr, events, now);
-              const statusMeta = getEnStatusMeta(dayStatus.status);
+              // 今日の営業時間だけをサーバーで出す。分単位の営業状態は LiveGymStatus が計算する
+              const dayStatus = evaluateGymDayStatus(gym, jst.dateStr, events);
               return (
                 <Link
                   key={gym.id}
@@ -170,9 +171,13 @@ export default async function EnRailLineDetailPage({
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 text-[11px] font-extrabold">
-                      <span className={`rounded-full px-2.5 py-0.5 ${statusMeta.badgeClass}`}>
-                        {statusMeta.label}
-                      </span>
+                      <LiveGymStatus
+                        gym={gym}
+                        events={pickLiveStatusEvents(gym.id, events, jst.dateStr)}
+                        locale="en"
+                        showDot={false}
+                        badgeClassName="rounded-full px-2.5 py-0.5"
+                      />
                       {profile.touristPick && (
                         <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300">
                           Tourist Pick
