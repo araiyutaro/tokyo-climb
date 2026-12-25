@@ -1864,7 +1864,30 @@
       "coordinates": {
         "lat": 35.6752,
         "lng": 139.8172
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://fish-bird.co.jp/fishandbird/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://fish-bird.co.jp/fishandbird/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://fish-bird.co.jp/fishandbird/"
+          ]
+        }
+      ]
     },
     {
       "id": "rhino-and-bird-nishinippori",
@@ -1924,7 +1947,30 @@
       "coordinates": {
         "lat": 35.7309,
         "lng": 139.7689
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://www.rhino-bird.com/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://www.rhino-bird.com/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://www.rhino-bird.com/"
+          ]
+        }
+      ]
     },
     {
       "id": "underground-jujo",
@@ -1983,7 +2029,30 @@
       "coordinates": {
         "lat": 35.7627,
         "lng": 139.7267
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://underground-climb.com/access/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://underground-climb.com/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://underground-climb.com/access/"
+          ]
+        }
+      ]
     },
     {
       "id": "beta-akebonobashi",
@@ -2043,7 +2112,30 @@
         "lat": 35.6925,
         "lng": 139.7224
       },
-      "notes": "年中無休・24時間営業（公式サイトの営業時間案内による）。初めての利用はスタッフ対応時間に来店が必要で、対応時間は公式サイト・カレンダーで確認。"
+      "notes": "年中無休・24時間営業（公式サイトの営業時間案内による）。初めての利用はスタッフ対応時間に来店が必要で、対応時間は公式サイト・カレンダーで確認。",
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://beta-climbing.com/hours"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://beta-climbing.com/hours"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://beta-climbing.com/hours"
+          ]
+        }
+      ]
     },
     {
       "id": "rocklands-kasai",
@@ -2951,7 +3043,30 @@
       "coordinates": {
         "lat": 35.7003,
         "lng": 139.5608
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://xn--xckbj6a9jra6a4gy403a4b6j.com/guide"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://xn--xckbj6a9jra6a4gy403a4b6j.com/guide"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://xn--xckbj6a9jra6a4gy403a4b6j.com/page-2668"
+          ]
+        }
+      ]
     },
     {
       "id": "boulcom-tokyo",
@@ -3012,7 +3127,30 @@
       "coordinates": {
         "lat": 35.6904,
         "lng": 139.7664
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://boulcom.jp/tokyo/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://boulcom.jp/tokyo/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://boulcom.jp/tokyo/"
+          ]
+        }
+      ]
     },
     {
       "id": "boulcom-kawasaki",
@@ -3073,7 +3211,30 @@
       "coordinates": {
         "lat": 35.5326,
         "lng": 139.6948
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://boulcom.jp/kawasaki/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://boulcom.jp/kawasaki/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://boulcom.jp/kawasaki/"
+          ]
+        }
+      ]
     },
     {
       "id": "dogwood-takatsu",
@@ -3129,7 +3290,30 @@
       "coordinates": {
         "lat": 35.6104,
         "lng": 139.6097
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://dogwood-climbing.jp/access/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://dogwood-climbing.jp/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://dogwood-climbing.jp/access/"
+          ]
+        }
+      ]
     },
     {
       "id": "moripark-sports-wall",
@@ -3185,7 +3369,30 @@
       "coordinates": {
         "lat": 35.7166,
         "lng": 139.3616
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://moripark-sports-wallstudio.jimdosite.com/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://moripark-sports-wallstudio.jimdosite.com/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://moripark-sports-wallstudio.jimdosite.com/"
+          ]
+        }
+      ]
     },
     {
       "id": "everfree-higashinakano",
@@ -3195,7 +3402,7 @@
       "area": "chuo-west",
       "prefecture": "東京都",
       "address": "東京都新宿区四谷2-1 四谷ビル1F",
-      "nearestStation": "四ツ谷駅 徒歩4分 / 四谷三丁目駅 徒歩6分",
+      "nearestStation": "四ツ谷駅 赤坂口 徒歩4分",
       "regularHours": {
         "mon": {
           "open": "13:00",
@@ -3243,7 +3450,30 @@
       "coordinates": {
         "lat": 35.6865,
         "lng": 139.7267
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://everfree-climbing.com/access/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://everfree-climbing.com/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://everfree-climbing.com/access/"
+          ]
+        }
+      ]
     },
     {
       "id": "camelopardalis-nishitachikawa",
@@ -3317,7 +3547,7 @@
       "area": "akiba-east",
       "prefecture": "東京都",
       "address": "東京都足立区東保木間2-25-16",
-      "nearestStation": "六町駅 徒歩15分 / 竹ノ塚駅 バス8分",
+      "nearestStation": "六町駅 徒歩15分",
       "regularHours": {
         "mon": null,
         "tue": {
@@ -3362,7 +3592,30 @@
       "coordinates": {
         "lat": 35.7924,
         "lng": 139.8112
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/adachi-hokima/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/adachi-hokima/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/adachi-hokima/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-honatsugi",
@@ -3879,7 +4132,30 @@
       "coordinates": {
         "lat": 35.8648,
         "lng": 139.9675
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://nrg-climbing.jp/kashiwa/access/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://nrg-climbing.jp/kashiwa/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://nrg-climbing.jp/kashiwa/"
+          ]
+        }
+      ]
     },
     {
       "id": "energy-urawa",
@@ -3934,7 +4210,30 @@
       "coordinates": {
         "lat": 35.8506,
         "lng": 139.6348
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://energy-climbing.co.jp/urawa/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://energy-climbing.co.jp/urawa/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://energy-climbing.co.jp/urawa/"
+          ]
+        }
+      ]
     },
     {
       "id": "spider-azabujuban",
@@ -4122,7 +4421,23 @@
       "coordinates": {
         "lat": 35.9896,
         "lng": 139.6311
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "http://climbing-zero.com/gym/saitama/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "http://climbing-zero.com/gym/saitama/"
+          ]
+        }
+      ]
     },
     {
       "id": "bum-yokohama",
@@ -4132,7 +4447,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "神奈川県",
       "address": "神奈川県横浜市都筑区中川中央1-25-1 ノースポート・モールB1F",
-      "nearestStation": "横浜市営地下鉄 センター北駅 2番出口徒歩3分",
+      "nearestStation": "横浜市営地下鉄ブルーライン センター北駅 徒歩3分",
       "regularHours": {
         "mon": {
           "open": "12:00",
@@ -4179,7 +4494,30 @@
       "coordinates": {
         "lat": 35.5535,
         "lng": 139.5784
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://climbingbum.jp/yokohama/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://climbingbum.jp/yokohama/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://climbingbum.jp/yokohama/"
+          ]
+        }
+      ]
     },
     {
       "id": "nose-machida",
@@ -4325,7 +4663,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "神奈川県",
       "address": "神奈川県川崎市川崎区駅前本町8 川崎DICE 7F",
-      "nearestStation": "JR川崎駅 東口・京急川崎駅 徒歩1分（アゼリア直結）",
+      "nearestStation": "JR川崎駅 アゼリア地下街直結（30番・31番出口） / 京急川崎駅 中央口 徒歩1分",
       "regularHours": {
         "mon": {
           "open": "10:00",
@@ -4372,7 +4710,30 @@
       "coordinates": {
         "lat": 35.5318,
         "lng": 139.6991
-      }
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/kawasaki/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/kawasaki/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/kawasaki/"
+          ]
+        }
+      ]
     },
     {
       "id": "dbouldering-shinkoiwa",

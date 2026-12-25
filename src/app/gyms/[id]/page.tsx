@@ -15,13 +15,13 @@ import {
   ExternalLink,
   Globe,
   HelpCircle,
-  History,
   Info,
   MapPin,
   Mountain,
   Navigation,
 } from 'lucide-react';
 import { loadDataset, loadHoldHistory } from '@/lib/data';
+import { HoldChangeSummary } from '@/components/HoldChangeSummary';
 import { HoldHistorySection } from '@/components/HoldHistorySection';
 import type { DayKey } from '@/lib/schema';
 import {
@@ -131,6 +131,7 @@ export default async function GymDetailPage({
     : getDayKeyForDateStr(dayStatus.dateStr);
   const upcoming60 = getUpcomingEventsForGym(gym.id, jst.dateStr, dataset.events, 60);
   const holdHistory = loadHoldHistory(dataset.events);
+  const hasHoldHistory = holdHistory.some((r) => r.gymId === gym.id);
   const nearbyGyms = findNearbyGyms(gym, dataset.gyms, 4);
   const sameChainGyms =
     gym.chain && gym.chain !== '独立系'
@@ -371,56 +372,11 @@ export default async function GymDetailPage({
           <GymFactsSection gymName={gym.name} facts={getGymFacts(gym.id)} locale="ja" />
 
           {/* Last Hold Change */}
-          <section className="mt-5">
-            <h2 className="flex items-center gap-1.5 text-sm font-extrabold text-slate-900 dark:text-white">
-              <History className="h-4 w-4 text-teal-600 dark:text-teal-400" />
-              最終ホールド替え情報・セット傾向
-            </h2>
-            <div
-              className={`mt-2 rounded-2xl p-4 text-xs leading-relaxed ${
-                dayStatus.lastHoldChange && dayStatus.lastHoldChange.daysAgo <= 7
-                  ? 'bg-teal-50 text-teal-950 ring-1 ring-teal-200 dark:bg-teal-950/60 dark:text-teal-100 dark:ring-teal-800'
-                  : 'bg-slate-50 text-slate-700 ring-1 ring-slate-200/70 dark:bg-slate-800/60 dark:text-slate-300 dark:ring-slate-700/70'
-              }`}
-            >
-              {dayStatus.lastHoldChange ? (
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div>
-                    <p className="text-sm font-extrabold">
-                      {formatDateJa(dayStatus.lastHoldChange.date)}（
-                      {dayStatus.lastHoldChange.daysAgo === 0
-                        ? '本日'
-                        : dayStatus.lastHoldChange.daysAgo === 1
-                          ? '昨日'
-                          : `${dayStatus.lastHoldChange.daysAgo}日前`}
-                      ）
-                    </p>
-                    <p className="mt-1 opacity-90">{dayStatus.lastHoldChange.title}</p>
-                  </div>
-                  {dayStatus.lastHoldChange.sourceUrl && (
-                    <a
-                      href={dayStatus.lastHoldChange.sourceUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 font-bold underline"
-                    >
-                      公式記事を見る <ExternalLink className="h-3.5 w-3.5" />
-                    </a>
-                  )}
-                </div>
-              ) : (
-                <div className="space-y-1.5">
-                  <p className="font-bold text-slate-800 dark:text-slate-200">
-                    直近のホールド替えの記録はまだありません
-                  </p>
-                  {profile.resetPattern && (
-                    <p className="text-slate-600 dark:text-slate-300">{profile.resetPattern}</p>
-                  )}
-                </div>
-              )}
-            </div>
-            <HoldHistorySection gymId={gym.id} records={holdHistory} todayStr={jst.dateStr} />
-          </section>
+          <HoldChangeSummary lastHoldChange={dayStatus.lastHoldChange} resetPattern={profile.resetPattern}>
+            {hasHoldHistory && (
+              <HoldHistorySection gymId={gym.id} records={holdHistory} todayStr={jst.dateStr} />
+            )}
+          </HoldChangeSummary>
 
           {/* Upcoming 60 Days */}
           <section className="mt-6">

@@ -335,7 +335,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'everfree-higashinakano': {
     enName: 'Everfree Climbing Gym Yotsuya',
-    enStation: "4 min walk from Yotsuya Sta. / 6 min from Yotsuya-Sanchome Sta.",
+    enStation: "4 min walk from Yotsuya Sta. Akasaka Exit",
     enPrefecture: 'Tokyo',
     enHighlight: "Walls come at different angles: the A wall is 90°, the B wall 83° and the F wall 120°, and the E wall is a bulge. A supermarket, convenience store and drugstore are right next door.",
   },
@@ -347,7 +347,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'boulders-adachi': {
     enName: 'D.Bouldering Plus Adachi-Hokima (formerly BOULDERS)',
-    enStation: "15 min walk from Rokucho Sta. / 8 min by bus from Takenotsuka Sta.",
+    enStation: "15 min walk from Rokucho Sta.",
     enPrefecture: 'Tokyo',
     enHighlight: "Has a kids-only area usable from age 3 and a 4-car parking lot at the gym. Monthly-pass members can use it 24 hours a day, including regular closing days.",
   },
@@ -425,7 +425,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'bum-yokohama': {
     enName: 'Climbing Bum Yokohama',
-    enStation: "3 min walk from Center-Kita Sta. Exit 2 (Yokohama Municipal Subway)",
+    enStation: "3 min walk from Center-Kita Sta. (Yokohama Municipal Subway Blue Line)",
     enPrefecture: 'Kanagawa',
     enHighlight: "Walls are spread across the atrium of Northport Mall and a bouldering room. It has 3 auto-belay machines, a lead wall, a dedicated mabushi wall and an electronic MoonBoard, and a kids school.",
   },
@@ -443,7 +443,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'dbouldering-kawasaki': {
     enName: 'D.Bouldering Kawasaki',
-    enStation: "1 min walk from JR Kawasaki Sta. East Exit / Keikyu Kawasaki Sta. (directly connected to Azalea)",
+    enStation: "Directly connected to JR Kawasaki Sta. via the Azalea underground mall (Exits 30/31) / 1 min walk from Keikyu Kawasaki Sta. Central Exit",
     enPrefecture: 'Kanagawa',
     enHighlight: "On the 7th floor of Kawasaki DICE, covering 160 tsubo, with slab, vertical, gently overhanging and roof walls. There is a kids area from age 4 and an attached shop selling climbing gear.",
   },
