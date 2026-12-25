@@ -412,3 +412,80 @@ describe('年末年始の営業（公式告知）', () => {
     expect(day(id, date)).toBe(expected);
   });
 });
+
+/**
+ * 確認記録が無かった 18 ジムの照合（確認日 2026-12-25、Issue #27）。
+ * 公式ページの原文と突き合わせ、合っていた項目だけを officialChecks に記録する。
+ */
+describe('最寄駅: 2026-12-25 の照合で公式の表記に合わせた 4 ジム', () => {
+  it.each([
+    // https://everfree-climbing.com/access/ 「四ツ谷駅（赤坂口）より 徒歩4分」。四谷三丁目駅の記載は無い
+    ['everfree-higashinakano', '四ツ谷駅 赤坂口 徒歩4分', '4 min walk from Yotsuya Sta. Akasaka Exit'],
+    // https://www.d-b-c.jp/top/adachi-hokima/ 「「六町」駅より徒歩15分」。竹ノ塚駅からのバスの記載は無い
+    ['boulders-adachi', '六町駅 徒歩15分', '15 min walk from Rokucho Sta.'],
+    // https://climbingbum.jp/yokohama/ 「横浜市営地下鉄ブルーライン センター北駅徒歩3分」。出口番号の記載は無い
+    [
+      'bum-yokohama',
+      '横浜市営地下鉄ブルーライン センター北駅 徒歩3分',
+      '3 min walk from Center-Kita Sta. (Yokohama Municipal Subway Blue Line)',
+    ],
+    // https://www.d-b-c.jp/top/kawasaki/ 「JR川崎駅 アゼリア地下街と直結（30番・31番出口）」「京急川崎駅 中央口より徒歩1分」
+    [
+      'dbouldering-kawasaki',
+      'JR川崎駅 アゼリア地下街直結（30番・31番出口） / 京急川崎駅 中央口 徒歩1分',
+      'Directly connected to JR Kawasaki Sta. via the Azalea underground mall (Exits 30/31) / 1 min walk from Keikyu Kawasaki Sta. Central Exit',
+    ],
+  ])('%s', (id, station, enStation) => {
+    expect(gym(id).nearestStation).toBe(station);
+    expect(EN_GYM_PROFILES[id].enStation).toBe(enStation);
+  });
+});
+
+describe('確認記録: 2026-12-25 の照合', () => {
+  const ALL = ['address', 'access', 'hours'];
+  it.each([
+    ['fish-and-bird-toyocho', ALL, ['https://fish-bird.co.jp/fishandbird/']],
+    ['rhino-and-bird-nishinippori', ALL, ['https://www.rhino-bird.com/']],
+    ['underground-jujo', ALL, ['https://underground-climb.com/access/']],
+    ['beta-akebonobashi', ALL, ['https://beta-climbing.com/hours']],
+    ['dogwood-takatsu', ALL, ['https://dogwood-climbing.jp/access/']],
+    ['boulcom-tokyo', ALL, ['https://boulcom.jp/tokyo/']],
+    ['boulcom-kawasaki', ALL, ['https://boulcom.jp/kawasaki/']],
+    ['moripark-sports-wall', ALL, ['https://moripark-sports-wallstudio.jimdosite.com/']],
+    ['energy-urawa', ALL, ['https://energy-climbing.co.jp/urawa/']],
+    ['everfree-higashinakano', ALL, ['https://everfree-climbing.com/access/']],
+    ['boulders-adachi', ALL, ['https://www.d-b-c.jp/top/adachi-hokima/']],
+    ['bum-yokohama', ALL, ['https://climbingbum.jp/yokohama/']],
+    ['dbouldering-kawasaki', ALL, ['https://www.d-b-c.jp/top/kawasaki/']],
+    // 最寄駅からの徒歩分数は公式ページに記載が無いので、アクセスは記録しない
+    ['zero-saitama', ['address', 'hours'], ['http://climbing-zero.com/gym/saitama/']],
+  ])('%s: 照合できた項目と出典', (id, items, urls) => {
+    const checks = (gym(id).officialChecks ?? []).filter((c) => c.checkedAt === '2026-12-25');
+    expect(checks.map((c) => c.item).sort()).toEqual([...items].sort());
+    for (const c of checks) expect(c.sourceUrls).toEqual(urls);
+  });
+
+  it.each([
+    [
+      'jam-session-mitaka',
+      'https://xn--xckbj6a9jra6a4gy403a4b6j.com/guide',
+      'https://xn--xckbj6a9jra6a4gy403a4b6j.com/page-2668',
+    ],
+    ['energy-kashiwa', 'https://nrg-climbing.jp/kashiwa/access/', 'https://nrg-climbing.jp/kashiwa/'],
+  ])('%s: 住所・アクセスと営業時間で出典ページが分かれる', (id, placeUrl, hoursUrl) => {
+    const byItem = new Map((gym(id).officialChecks ?? []).map((c) => [c.item, c]));
+    expect(byItem.get('address')?.sourceUrls).toEqual([placeUrl]);
+    expect(byItem.get('access')?.sourceUrls).toEqual([placeUrl]);
+    expect(byItem.get('hours')?.sourceUrls).toEqual([hoursUrl]);
+    expect(byItem.get('hours')?.checkedAt).toBe('2026-12-25');
+  });
+
+  it.each([
+    // 公式サイトが HTTP 500 を返し、原文を取得できなかった
+    'quail-nerima',
+    // 公式サイトが無く、照合できる原文が無い
+    'maboo-musashimurayama',
+  ])('%s: 原文を取得できていないので確認済みにしない', (id) => {
+    expect(gym(id).officialChecks ?? []).toEqual([]);
+  });
+});
