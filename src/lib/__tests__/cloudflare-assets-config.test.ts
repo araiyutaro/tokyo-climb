@@ -47,6 +47,11 @@ describe('Cloudflare Workers Static Assets の設定', () => {
     expect(wrangler.assets.not_found_handling).toBe('404-page');
   });
 
+  it('workers.dev の URL は公開しない（本番ドメインと同じ内容が別の URL で出るため）', () => {
+    expect(wrangler.workers_dev).toBe(false);
+    expect(wrangler.preview_urls).toBe(false);
+  });
+
   it('Worker のスクリプトは持たない（静的配信のみ）', () => {
     expect(wrangler.main).toBeUndefined();
   });
