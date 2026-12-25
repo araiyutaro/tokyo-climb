@@ -17,6 +17,7 @@ const ROUTES = [
   'en/gyms/[id]/opengraph-image.tsx',
   'en/guides/[slug]/opengraph-image.tsx',
   'tips/[slug]/opengraph-image.tsx',
+  'apple-icon.tsx',
 ] as const;
 
 const APP_DIR = path.resolve(__dirname, '..');

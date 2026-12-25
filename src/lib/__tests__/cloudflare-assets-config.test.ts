@@ -24,7 +24,7 @@ describe('Cloudflare Workers Static Assets の設定', () => {
   const headers = parseHeaders(readFileSync(path.join(ROOT, 'public/_headers'), 'utf8'));
 
   // `*` は Cloudflare の _headers では `/` をまたいで一致する（/en/gyms/x/opengraph-image も対象）
-  it.each(['/opengraph-image', '/*/opengraph-image'])(
+  it.each(['/opengraph-image', '/*/opengraph-image', '/apple-icon'])(
     '%s を image/png で返す',
     (rule) => {
       expect(headers.get(rule)).toContain('Content-Type: image/png');
