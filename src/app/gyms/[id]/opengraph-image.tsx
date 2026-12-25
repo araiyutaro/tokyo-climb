@@ -2,6 +2,8 @@ import { ImageResponse } from 'next/og';
 import { loadDataset } from '@/lib/data';
 import { AREA_LABEL_MAP, formatTimeRange } from '@/lib/ui-helpers';
 
+export const dynamic = 'force-static';
+
 export const size = {
   width: 1200,
   height: 630,

@@ -9,6 +9,8 @@ import { EN_RAIL_LINES } from '@/lib/en-lines';
 import { RAIL_LINES } from '@/lib/lines';
 import { getAllClimbTips } from '@/lib/tips';
 
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = getSiteUrl();
   const { gyms, eventsUpdatedAt } = loadDataset();

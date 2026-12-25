@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers Static Assets（静的配信のみ。Worker のスクリプトは持たない）
+  "name": "tokyo-climb",
+  "compatibility_date": "2026-12-23",
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

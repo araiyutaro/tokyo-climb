@@ -1,0 +1,72 @@
+name: Deploy to Cloudflare Workers
+
+# 静的書き出し（STATIC_EXPORT=1）した out/ を Cloudflare Workers Static Assets に上げる。
+# ISR が使えないため、毎日 JST 0:05 に再ビルドして日付に依存する表示を更新する。
+# 収集ワークフローは GITHUB_TOKEN で [skip ci] のコミットを push するので push トリガーでは動かない。
+# その完了（成功）を workflow_run で受けて、新しい events.json で再ビルドする。
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '5 15 * * *'
+  workflow_run:
+    workflows: ['Collect Bouldering Gym Schedules']
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    steps:
+      - name: Secret の登録を確認
+        id: secrets
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID が未登録のためデプロイを飛ばします"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.secrets.outputs.ready == 'true'
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        if: steps.secrets.outputs.ready == 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+        if: steps.secrets.outputs.ready == 'true'
+
+      - name: 静的書き出し
+        if: steps.secrets.outputs.ready == 'true'
+        env:
+          STATIC_EXPORT: '1'
+          NEXT_PUBLIC_SITE_URL: https://tokyo-climb.jp
+          NEXT_PUBLIC_ADSENSE_CLIENT: ca-pub-6854244012194574
+          NEXT_PUBLIC_GA_ID: G-SHS6SZ2693
+        run: npm run build
+
+      - name: Workers にデプロイ
+        if: steps.secrets.outputs.ready == 'true'
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: '4'
+          command: deploy

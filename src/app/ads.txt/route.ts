@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import { buildAdsTxtLine, getAdSenseConfig } from '@/lib/site';
 
+export const dynamic = 'force-static';
+
 export function GET() {
   const { client } = getAdSenseConfig();
   const line = buildAdsTxtLine(client);

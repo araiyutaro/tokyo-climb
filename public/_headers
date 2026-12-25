@@ -1,0 +1,7 @@
+# Cloudflare Workers Static Assets 用（Vercel では使われない）
+/opengraph-image
+  Content-Type: image/png
+/*/opengraph-image
+  Content-Type: image/png
+/apple-icon
+  Content-Type: image/png

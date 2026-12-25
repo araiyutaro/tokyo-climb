@@ -1,5 +1,7 @@
 import { ImageResponse } from 'next/og';
 
+export const dynamic = 'force-static';
+
 export const alt = 'Tokyo Climb | 東京・近郊ボルダリングジム 営業時間・ホールド替えまとめ';
 export const size = {
   width: 1200,
