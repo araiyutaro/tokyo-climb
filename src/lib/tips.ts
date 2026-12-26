@@ -4,6 +4,7 @@ import { EXTRA_CLIMB_TIPS_PART2 } from './tips-extra-2';
 import { COMPETITION_TIPS } from './tips-competition';
 import { LESSON_TIPS } from './tips-lessons';
 import { GROUP_TIPS } from './tips-groups';
+import { MEMBERSHIP_TIPS } from './tips-membership';
 import { INJURY_INSURANCE_TIPS } from './tips-injury-insurance';
 import { REGISTRATION_TIPS } from './tips-registration';
 import { STUDENT_TIPS } from './tips-student';
@@ -98,7 +99,7 @@ const RAW_TIPS: ClimbTip[] = [
       {
         id: 'cost-and-flow',
         heading: '初回にかかる料金と受付から登るまでの流れ',
-        body: '初めてのジムでは、1日料金のほかに初回登録料がかかります。2回目からは利用料とレンタル料だけです。以下は、このサイトで各ジムの公式サイトを確認した80店の値です（税込・2026年12月18〜26日確認。大人の1日料金は、昼割・時間制を除いた平日料金）。',
+        body: '初めてのジムでは、1日料金のほかに初回登録料がかかります。2回目からは利用料とレンタル料だけです。以下は、このサイトで各ジムの公式サイトを確認した80店の値です（税込・2026年12月18〜27日確認。大人の1日料金は、昼割・時間制を除いた平日料金）。',
         bullets: [
           '初回登録料は66店で550円〜2,200円（中央値1,100円）',
           '大人の1日料金は75店で1,650円〜2,860円（中央値2,150円）',
@@ -574,6 +575,7 @@ const VALIDATED_TIPS: readonly ClimbTip[] = [
   ...LESSON_TIPS,
   ...REGISTRATION_TIPS,
   ...GROUP_TIPS,
+  ...MEMBERSHIP_TIPS,
   ...INJURY_INSURANCE_TIPS,
 ].map((t) => ClimbTipSchema.parse(t));
 const TIP_BY_SLUG = new Map(VALIDATED_TIPS.map((t) => [t.slug, t]));

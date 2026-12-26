@@ -159,7 +159,7 @@ export const INJURY_INSURANCE_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'independent',
-    relatedTipSlugs: [
+    relatedTipSlugs: ['bouldering-gym-membership-ticket-rules', 
       'climbing-gym-etiquette',
       'bouldering-gym-registration-minor-consent',
       'bouldering-finger-injury-prevention',

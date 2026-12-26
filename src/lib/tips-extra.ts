@@ -21,7 +21,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       {
         id: 'breakeven',
         heading: '月パスと都度払いの損益分岐点はジムごとに月4〜8回',
-        body: 'このサイトで各ジムの公式サイトを確認した料金（税込・2026年12月18〜26日確認）では、通い放題の月パスは74店で6,980円〜17,500円（中央値13,200円）、大人の1日料金の中央値は2,150円です。月パスの料金を1日料金で割ると、月パスの方が安くなる回数は、両方を確認できた71店で月4〜8回（中央値6回）でした。自分が通うジムの料金で計算すると、どちらが得かがはっきりします。',
+        body: 'このサイトで各ジムの公式サイトを確認した料金（税込・2026年12月18〜27日確認）では、通い放題の月パスは74店で6,980円〜17,500円（中央値13,200円）、大人の1日料金の中央値は2,150円です。月パスの料金を1日料金で割ると、月パスの方が安くなる回数は、両方を確認できた71店で月4〜8回（中央値6回）でした。自分が通うジムの料金で計算すると、どちらが得かがはっきりします。',
         bullets: [
           '計算のしかた：月パスの料金 ÷ 1日料金 を切り上げた回数以上通う月は、月パスの方が安くなる',
           '例：月パス13,200円・1日料金2,150円のジムなら、13,200 ÷ 2,150 ＝ 約6.1 なので月7回から月パスが得（月6回なら都度払い12,900円の方が安い）',
@@ -47,7 +47,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'noborock',
-    relatedTipSlugs: ['bouldering-gym-private-rental-group-discount', 'bouldering-student-price-tokyo', 'bouldering-first-time-guide', 'bouldering-after-work-checklist'],
+    relatedTipSlugs: ['bouldering-gym-membership-ticket-rules', 'bouldering-gym-private-rental-group-discount', 'bouldering-student-price-tokyo', 'bouldering-first-time-guide', 'bouldering-after-work-checklist'],
   },
   {
     slug: 'bouldering-3kyu-training-plan',

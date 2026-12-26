@@ -2,6 +2,7 @@ import { loadDataset } from './data';
 import { formatYen, loadGymFacts } from './gym-facts';
 import { GYM_LESSONS, GYM_LESSON_KIND_LABELS, GYM_LESSON_KIND_ORDER } from './gym-lessons';
 import { GROUP_KIND_LABELS, GROUP_KIND_ORDER, GYM_GROUPS, type GroupKind } from './gym-groups';
+import { GYM_MEMBERSHIPS, MEMBERSHIP_FIELDS } from './gym-memberships';
 import { ALONE_LABELS, ALONE_ORDER, GYM_REGISTRATION, type AloneFrom } from './gym-registration';
 import type { Gym, GymFacts } from './schema';
 import { listStudentPrices } from './student-prices';
@@ -319,6 +320,27 @@ function buildGroupSections(gyms: readonly Gym[]): TipSection[] {
   });
 }
 
+const MEMBERSHIP_LEAD =
+  '2026年12月27日に各ジムの公式サイトで確認した内容です。名前が無いジムに、その扱いが無いとは限りません。出典は、各ジムのページにまとめています。';
+
+function buildMembershipSections(gyms: readonly Gym[]): TipSection[] {
+  return MEMBERSHIP_FIELDS.flatMap(({ key, heading, label }, index) => {
+    const list = gyms.flatMap((gym) => {
+      const text = GYM_MEMBERSHIPS[gym.id]?.[key];
+      return text ? [{ name: gym.name, text }] : [];
+    });
+    if (list.length === 0) return [];
+    return [
+      {
+        id: `data-membership-${key}`,
+        heading: `${heading}の案内があるジム（${list.length}店舗）`,
+        body: index === 0 ? MEMBERSHIP_LEAD : `${label}について、公式サイトに案内があったジムです。`,
+        bullets: groupByText(list),
+      },
+    ];
+  });
+}
+
 const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[]) => TipSection[]> = {
   'bouldering-pass-and-budget-guide': buildPassSection,
   'tokyo-lead-climbing-gyms-guide': buildRopeSection,
@@ -329,6 +351,7 @@ const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[])
   'climbing-lessons-for-adults-tokyo': buildLessonSections,
   'bouldering-gym-registration-minor-consent': buildRegistrationSections,
   'bouldering-gym-private-rental-group-discount': buildGroupSections,
+  'bouldering-gym-membership-ticket-rules': buildMembershipSections,
 };
 
 export const TIP_DATA_SECTION_SLUGS = Object.keys(BUILDERS);
