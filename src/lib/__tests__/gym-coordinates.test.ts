@@ -38,8 +38,8 @@ const ADDRESS_POINTS: Record<string, [number, number]> = {
 
 describe('ジムの座標', () => {
   it.each(Object.entries(ADDRESS_POINTS))('%s は住所の位置から 150m 以内', (id, [lat, lng]) => {
-    const gym = loadDataset().gyms.find((g) => g.id === id);
-    expect(gym).toBeDefined();
-    expect(haversineDistanceKm(gym!.coordinates, { lat, lng })).toBeLessThan(0.15);
+    const coordinates = loadDataset().gyms.find((g) => g.id === id)?.coordinates;
+    expect(coordinates).toBeDefined();
+    expect(haversineDistanceKm(coordinates!, { lat, lng })).toBeLessThan(0.15);
   });
 });

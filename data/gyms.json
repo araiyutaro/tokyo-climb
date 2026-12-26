@@ -122,8 +122,8 @@
         "feedUrl": "https://pump-climbing.com/gym/akiba/feed/"
       },
       "coordinates": {
-        "lat": 35.701,
-        "lng": 139.7694
+        "lat": 35.7,
+        "lng": 139.768
       },
       "officialChecks": [
         {
@@ -187,8 +187,8 @@
         "feedUrl": "https://pump-climbing.com/gym/pump2/feed/"
       },
       "coordinates": {
-        "lat": 35.6295,
-        "lng": 139.5553
+        "lat": 35.6257,
+        "lng": 139.5491
       },
       "officialChecks": [
         {
@@ -262,8 +262,8 @@
         "storeKeyword": "新宿曙橋"
       },
       "coordinates": {
-        "lat": 35.6939,
-        "lng": 139.7243
+        "lat": 35.6936,
+        "lng": 139.7178
       },
       "officialChecks": [
         {
@@ -330,8 +330,8 @@
         "storeKeyword": "品川"
       },
       "coordinates": {
-        "lat": 35.6263,
-        "lng": 139.7544
+        "lat": 35.6268,
+        "lng": 139.7567
       },
       "officialChecks": [
         {
@@ -398,8 +398,8 @@
         "storeKeyword": "両国"
       },
       "coordinates": {
-        "lat": 35.6998,
-        "lng": 139.7966
+        "lat": 35.7027,
+        "lng": 139.7985
       },
       "officialChecks": [
         {
@@ -466,8 +466,8 @@
         "storeKeyword": "渋谷"
       },
       "coordinates": {
-        "lat": 35.6557,
-        "lng": 139.7017
+        "lat": 35.6549,
+        "lng": 139.703
       },
       "officialChecks": [
         {
@@ -534,8 +534,8 @@
         "storeKeyword": "新宿"
       },
       "coordinates": {
-        "lat": 35.6994,
-        "lng": 139.6989
+        "lat": 35.6979,
+        "lng": 139.6982
       },
       "officialChecks": [
         {
@@ -670,8 +670,8 @@
         "storeKeyword": "高田馬場"
       },
       "coordinates": {
-        "lat": 35.7124,
-        "lng": 139.7019
+        "lat": 35.7135,
+        "lng": 139.7023
       },
       "officialChecks": [
         {
@@ -745,8 +745,8 @@
         "storeKeyword": "町田"
       },
       "coordinates": {
-        "lat": 35.5432,
-        "lng": 139.4455
+        "lat": 35.5442,
+        "lng": 139.4465
       },
       "officialChecks": [
         {
@@ -880,8 +880,8 @@
         "feedUrl": "https://www.d-b-c.jp/top/tachikawa/"
       },
       "coordinates": {
-        "lat": 35.6952,
-        "lng": 139.4106
+        "lat": 35.6961,
+        "lng": 139.4108
       },
       "officialChecks": [
         {
@@ -955,8 +955,8 @@
         "feedUrl": "https://www.d-b-c.jp/top/hachioji/"
       },
       "coordinates": {
-        "lat": 35.6553,
-        "lng": 139.3388
+        "lat": 35.6558,
+        "lng": 139.3362
       },
       "officialChecks": [
         {
@@ -1167,8 +1167,8 @@
         "storeKeyword": "調布"
       },
       "coordinates": {
-        "lat": 35.6579,
-        "lng": 139.5284
+        "lat": 35.6609,
+        "lng": 139.5331
       },
       "officialChecks": [
         {
@@ -1236,8 +1236,8 @@
         "storeKeyword": "府中"
       },
       "coordinates": {
-        "lat": 35.6708,
-        "lng": 139.4937
+        "lat": 35.6624,
+        "lng": 139.4626
       },
       "officialChecks": [
         {
@@ -1303,8 +1303,8 @@
         "feedUrl": "https://b-camp.jp/shinjuku/feed/"
       },
       "coordinates": {
-        "lat": 35.6946,
-        "lng": 139.6987
+        "lat": 35.6957,
+        "lng": 139.6989
       },
       "officialChecks": [
         {
@@ -1370,8 +1370,8 @@
         "feedUrl": "https://b-camp.jp/higashimurayama/feed/"
       },
       "coordinates": {
-        "lat": 35.7598,
-        "lng": 139.4673
+        "lat": 35.7628,
+        "lng": 139.4669
       },
       "officialChecks": [
         {
@@ -1443,8 +1443,8 @@
         "sourceUrl": "https://b-camp.jp/edogawabashi/"
       },
       "coordinates": {
-        "lat": 35.7099,
-        "lng": 139.7351
+        "lat": 35.7097,
+        "lng": 139.7374
       },
       "officialChecks": [
         {
@@ -1601,8 +1601,8 @@
         "sourceUrl": "https://b-camp.jp/kinshicho/"
       },
       "coordinates": {
-        "lat": 35.6915,
-        "lng": 139.8147
+        "lat": 35.6929,
+        "lng": 139.8171
       },
       "officialChecks": [
         {
@@ -1668,8 +1668,8 @@
         "feedUrl": "http://quail-climbing.com/"
       },
       "coordinates": {
-        "lat": 35.7546,
-        "lng": 139.654
+        "lat": 35.7564,
+        "lng": 139.6499
       }
     },
     {
@@ -1726,8 +1726,8 @@
         "feedUrl": "https://climbing-girigiri.com/feed/"
       },
       "coordinates": {
-        "lat": 35.7385,
-        "lng": 139.5341
+        "lat": 35.7376,
+        "lng": 139.5344
       },
       "officialChecks": [
         {
@@ -1794,8 +1794,8 @@
         "feedUrl": "https://www.nextgen-bouldering.com/"
       },
       "coordinates": {
-        "lat": 35.7966,
-        "lng": 139.5637
+        "lat": 35.7921,
+        "lng": 139.5541
       },
       "officialChecks": [
         {
@@ -1862,8 +1862,8 @@
         "feedUrl": "https://fish-bird.co.jp/"
       },
       "coordinates": {
-        "lat": 35.6752,
-        "lng": 139.8172
+        "lat": 35.6759,
+        "lng": 139.818
       },
       "officialChecks": [
         {
@@ -2027,8 +2027,8 @@
         "feedUrl": "https://underground-climb.com/feed/"
       },
       "coordinates": {
-        "lat": 35.7627,
-        "lng": 139.7267
+        "lat": 35.7643,
+        "lng": 139.7285
       },
       "officialChecks": [
         {
@@ -2191,8 +2191,8 @@
         "feedUrl": "https://www.rocklands.tokyo/"
       },
       "coordinates": {
-        "lat": 35.6606,
-        "lng": 139.8732
+        "lat": 35.6635,
+        "lng": 139.8779
       },
       "officialChecks": [
         {
@@ -2324,8 +2324,8 @@
         "feedUrl": "https://pump-climbing.com/gym/pump1/feed/"
       },
       "coordinates": {
-        "lat": 35.8027,
-        "lng": 139.7347
+        "lat": 35.7933,
+        "lng": 139.73
       },
       "officialChecks": [
         {
@@ -2405,8 +2405,8 @@
         "feedUrl": "https://b-camp.jp/iruma/feed/"
       },
       "coordinates": {
-        "lat": 35.8294,
-        "lng": 139.4048
+        "lat": 35.826,
+        "lng": 139.4034
       },
       "officialChecks": [
         {
@@ -2623,8 +2623,8 @@
         "storeKeyword": "船橋"
       },
       "coordinates": {
-        "lat": 35.7019,
-        "lng": 139.9749
+        "lat": 35.7002,
+        "lng": 139.9738
       },
       "officialChecks": [
         {
@@ -2691,8 +2691,8 @@
         "storeKeyword": "印西"
       },
       "coordinates": {
-        "lat": 35.8012,
-        "lng": 140.1558
+        "lat": 35.8031,
+        "lng": 140.1649
       },
       "officialChecks": [
         {
@@ -2766,8 +2766,8 @@
         "feedUrl": "https://www.d-b-c.jp/top/tsunashima/"
       },
       "coordinates": {
-        "lat": 35.5372,
-        "lng": 139.6334
+        "lat": 35.5362,
+        "lng": 139.6336
       },
       "officialChecks": [
         {
@@ -2838,8 +2838,8 @@
         "feedUrl": "https://www.d-b-c.jp/top/tsudanuma/"
       },
       "coordinates": {
-        "lat": 35.6942,
-        "lng": 140.0229
+        "lat": 35.6938,
+        "lng": 140.0206
       },
       "officialChecks": [
         {
@@ -2904,8 +2904,8 @@
         "feedUrl": "https://project-climbing.com/feed/"
       },
       "coordinates": {
-        "lat": 35.5141,
-        "lng": 139.5681
+        "lat": 35.5126,
+        "lng": 139.5607
       },
       "officialChecks": [
         {
@@ -2974,7 +2974,7 @@
       },
       "coordinates": {
         "lat": 35.7035,
-        "lng": 139.5612
+        "lng": 139.56
       },
       "officialChecks": [
         {
@@ -3041,8 +3041,8 @@
         "feedUrl": "https://xn--xckbj6a9jra6a4gy403a4b6j.com/feed/"
       },
       "coordinates": {
-        "lat": 35.7003,
-        "lng": 139.5608
+        "lat": 35.7014,
+        "lng": 139.5588
       },
       "officialChecks": [
         {
@@ -3125,8 +3125,8 @@
         "storeKeyword": "東京"
       },
       "coordinates": {
-        "lat": 35.6904,
-        "lng": 139.7664
+        "lat": 35.6909,
+        "lng": 139.7651
       },
       "officialChecks": [
         {
@@ -3209,8 +3209,8 @@
         "storeKeyword": "川崎"
       },
       "coordinates": {
-        "lat": 35.5326,
-        "lng": 139.6948
+        "lat": 35.5318,
+        "lng": 139.6915
       },
       "officialChecks": [
         {
@@ -3590,8 +3590,8 @@
         "feedUrl": "https://www.d-b-c.jp/top/adachi-hokima/"
       },
       "coordinates": {
-        "lat": 35.7924,
-        "lng": 139.8112
+        "lat": 35.7934,
+        "lng": 139.8156
       },
       "officialChecks": [
         {
@@ -3807,8 +3807,8 @@
         "feedUrl": "https://rockcraft.jp/"
       },
       "coordinates": {
-        "lat": 35.9089,
-        "lng": 139.4851
+        "lat": 35.9111,
+        "lng": 139.4804
       },
       "officialChecks": [
         {
@@ -3874,8 +3874,8 @@
         "feedUrl": "https://stonemagic.jp/"
       },
       "coordinates": {
-        "lat": 35.5632,
-        "lng": 139.3932
+        "lat": 35.5609,
+        "lng": 139.4009
       },
       "officialChecks": [
         {
@@ -3938,8 +3938,8 @@
         "feedUrl": "https://q-roche.com/"
       },
       "coordinates": {
-        "lat": 35.8186,
-        "lng": 139.9209
+        "lat": 35.8173,
+        "lng": 139.9258
       },
       "officialChecks": [
         {
@@ -4072,8 +4072,8 @@
         "adapter": "manual-only"
       },
       "coordinates": {
-        "lat": 35.7483,
-        "lng": 139.3736
+        "lat": 35.7426,
+        "lng": 139.376
       }
     },
     {
@@ -4208,8 +4208,8 @@
         "feedUrl": "https://www.energy-climbing.co.jp/"
       },
       "coordinates": {
-        "lat": 35.8506,
-        "lng": 139.6348
+        "lat": 35.8494,
+        "lng": 139.6395
       },
       "officialChecks": [
         {
@@ -4283,7 +4283,7 @@
       },
       "coordinates": {
         "lat": 35.6518,
-        "lng": 139.7356
+        "lng": 139.7333
       },
       "officialChecks": [
         {
@@ -4419,8 +4419,8 @@
         "feedUrl": "https://climbing-zero.com/"
       },
       "coordinates": {
-        "lat": 35.9896,
-        "lng": 139.6311
+        "lat": 35.9901,
+        "lng": 139.6327
       },
       "officialChecks": [
         {
@@ -4642,8 +4642,8 @@
         "adapter": "manual-only"
       },
       "coordinates": {
-        "lat": 35.9951,
-        "lng": 139.7493
+        "lat": 35.9885,
+        "lng": 139.7359
       },
       "officialChecks": [
         {
@@ -4708,8 +4708,8 @@
         "adapter": "manual-only"
       },
       "coordinates": {
-        "lat": 35.5318,
-        "lng": 139.6991
+        "lat": 35.5314,
+        "lng": 139.7002
       },
       "officialChecks": [
         {
