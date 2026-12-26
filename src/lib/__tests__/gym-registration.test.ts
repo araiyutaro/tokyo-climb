@@ -59,4 +59,14 @@ describe('初回の登録と同意書の記事', () => {
     for (const w of ['同意書', '誓約書', '保護者', '18歳未満', '登録料']) expect(text).toContain(w);
     expect(getAllClimbTips().filter((t) => t.relatedTipSlugs.includes(SLUG)).length).toBeGreaterThanOrEqual(3);
   });
+
+  it('題名と要点の店舗数が、データから数えた値と合う', () => {
+    const tip = getClimbTipBySlug(SLUG)!;
+    const required = entries.filter(([, r]) => r.consent && !r.consent.includes('みなされる'));
+    const points = tip.summaryPoints.join('\n');
+    expect(tip.title).toContain(`${entries.length}店`);
+    expect(points).toContain(`${entries.length}店のうち${required.length}店`);
+    expect(points).toContain(`${inGroup('junior').length}店が中学生から、${inGroup('high').length}店が高校生から`);
+    expect(points).toContain(`ジムも${inGroup('elementary-upper').length}店ある`);
+  });
 });

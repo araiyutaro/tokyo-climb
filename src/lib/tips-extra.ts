@@ -300,7 +300,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'noborock',
-    relatedTipSlugs: ['bouldering-first-time-guide', 'climbing-gym-etiquette'],
+    relatedTipSlugs: ['bouldering-gym-registration-minor-consent', 'bouldering-first-time-guide', 'climbing-gym-etiquette'],
   },
   {
     slug: 'bouldering-after-work-checklist',

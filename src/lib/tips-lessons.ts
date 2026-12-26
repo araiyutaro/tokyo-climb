@@ -130,6 +130,6 @@ export const LESSON_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'basecamp-dbouldering',
-    relatedTipSlugs: ['bouldering-first-time-guide', 'tokyo-lead-climbing-gyms-guide', 'solo-bouldering-tips-and-gym-picks', 'bouldering-pass-and-budget-guide'],
+    relatedTipSlugs: ['bouldering-gym-registration-minor-consent', 'bouldering-first-time-guide', 'tokyo-lead-climbing-gyms-guide', 'solo-bouldering-tips-and-gym-picks', 'bouldering-pass-and-budget-guide'],
   },
 ];

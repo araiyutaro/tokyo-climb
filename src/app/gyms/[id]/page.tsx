@@ -40,7 +40,9 @@ import { buildGymFaqs } from '@/lib/gym-faqs';
 import { getGymFacts } from '@/lib/gym-facts';
 import { GymFactsSection } from '@/components/GymFactsSection';
 import { GymLessonsSection } from '@/components/GymLessonsSection';
+import { GymRegistrationSection } from '@/components/GymRegistrationSection';
 import { GYM_LESSONS } from '@/lib/gym-lessons';
+import { GYM_REGISTRATION } from '@/lib/gym-registration';
 import { ClosingNotice } from '@/components/ClosingNotice';
 import { LiveGymStatus } from '@/components/LiveGymStatus';
 import { pickLiveStatusEvents } from '@/lib/live-status';
@@ -372,6 +374,10 @@ export default async function GymDetailPage({
           </div>
 
           <GymFactsSection gymName={gym.name} facts={getGymFacts(gym.id)} locale="ja" />
+
+          {GYM_REGISTRATION[gym.id] && (
+            <GymRegistrationSection gymName={gym.name} registration={GYM_REGISTRATION[gym.id]} />
+          )}
 
           {GYM_LESSONS[gym.id] && <GymLessonsSection gymName={gym.name} lessons={GYM_LESSONS[gym.id]} />}
 

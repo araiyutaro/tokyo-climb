@@ -1,6 +1,7 @@
 import { loadDataset } from './data';
 import { formatYen, loadGymFacts } from './gym-facts';
 import { GYM_LESSONS, GYM_LESSON_KIND_LABELS, GYM_LESSON_KIND_ORDER } from './gym-lessons';
+import { ALONE_LABELS, ALONE_ORDER, GYM_REGISTRATION, type AloneFrom } from './gym-registration';
 import type { Gym, GymFacts } from './schema';
 import { listStudentPrices } from './student-prices';
 import type { ClimbTip } from './tips';
@@ -234,6 +235,57 @@ function buildLessonSections(gyms: readonly Gym[]): TipSection[] {
   });
 }
 
+const ALONE_NOTES: Record<AloneFrom, string> = {
+  elementary: '保護者なしで利用できる時間や手続きも、あわせて確かめてください。',
+  'elementary-upper': '学年によって条件が変わります。初回の手続きも、あわせて確かめてください。',
+  junior:
+    '「小学生以下は保護者同伴」のように案内しているジムも、ここに入れています。中学生でも、初回だけは保護者の来店や署名した書類が必要なことがあります。',
+  high: '「中学生以下は保護者同伴」のように案内しているジムです。高校生でも、初回は保護者が署名した書類が必要なことがあります。',
+  adult: '高校生でも、18歳未満は保護者と一緒に行く必要があります。',
+  conditional: '条件は、各ジムのページで確かめてください。',
+  unknown: '公式サイトで確認できた条件だけを載せています。子どもだけで行く前に、ジムに問い合わせてください。',
+};
+
+/** 同じ条件の店舗（チェーン店など）を1行にまとめる */
+function groupByText(rows: readonly { name: string; text: string }[]): string[] {
+  const texts = [...new Set(rows.map((r) => r.text))];
+  return texts.map((text) => `${rows.filter((r) => r.text === text).map((r) => r.name).join('、')}: ${text}`);
+}
+
+function buildRegistrationSections(gyms: readonly Gym[]): TipSection[] {
+  const rows = gyms.flatMap((gym) => {
+    const registration = GYM_REGISTRATION[gym.id];
+    return registration ? [{ gym, registration }] : [];
+  });
+  if (rows.length === 0) return [];
+
+  const date = formatJaDate(rows.reduce((d, r) => (r.registration.checkedAt > d ? r.registration.checkedAt : d), ''));
+  const consent = rows.filter((r) => r.registration.consent);
+  const alone = ALONE_ORDER.flatMap((key) => {
+    const group = rows.filter((r) => r.registration.alone === key);
+    if (group.length === 0) return [];
+    return [
+      {
+        id: `data-alone-${key}`,
+        heading: `${ALONE_LABELS[key]}（${group.length}店舗）`,
+        body: ALONE_NOTES[key],
+        bullets: groupByText(group.map(({ gym, registration }) => ({ name: gym.name, text: registration.age || registration.consent }))),
+      },
+    ];
+  });
+  return [
+    {
+      id: 'data-consent',
+      heading: `未成年の同意書・保護者の署名の案内があるジム（${consent.length}店舗）`,
+      body:
+        `${date}までに各ジムの公式サイトで確認した内容です。確認できたものだけを載せているので、名前が無いジムで同意書がいらないとは限りません。` +
+        '出典と登録の方法は、各ジムのページにまとめています。',
+      bullets: groupByText(consent.map(({ gym, registration }) => ({ name: gym.name, text: registration.consent }))),
+    },
+    ...alone,
+  ];
+}
+
 const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[]) => TipSection[]> = {
   'bouldering-pass-and-budget-guide': buildPassSection,
   'tokyo-lead-climbing-gyms-guide': buildRopeSection,
@@ -242,6 +294,7 @@ const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[])
   'solo-bouldering-tips-and-gym-picks': buildSoloSection,
   'bouldering-student-price-tokyo': buildStudentSection,
   'climbing-lessons-for-adults-tokyo': buildLessonSections,
+  'bouldering-gym-registration-minor-consent': buildRegistrationSections,
 };
 
 export const TIP_DATA_SECTION_SLUGS = Object.keys(BUILDERS);

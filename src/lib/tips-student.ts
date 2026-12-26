@@ -107,6 +107,6 @@ export const STUDENT_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'noborock',
-    relatedTipSlugs: ['bouldering-pass-and-budget-guide', 'bouldering-first-time-guide', 'solo-bouldering-tips-and-gym-picks'],
+    relatedTipSlugs: ['bouldering-gym-registration-minor-consent', 'bouldering-pass-and-budget-guide', 'bouldering-first-time-guide', 'solo-bouldering-tips-and-gym-picks'],
   },
 ];
