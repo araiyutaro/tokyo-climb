@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "facts": [
     {
       "gymId": "bpump-ogikubo",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-27",
       "sourceUrls": [
         "https://pump-climbing.com/gym/bpump/",
+        "https://pump-climbing.com/gym/bpump/%e9%87%8d%e8%a6%81%e3%81%aa%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
         "https://pump-climbing.com/charge/",
         "https://pump-climbing.com/gym/bpump/kids/"
       ],
@@ -56,7 +57,7 @@
         {
           "audience": "adult",
           "plan": "month",
-          "amountYen": 14960,
+          "amountYen": 15950,
           "labelJa": "月会員(一店舗のみ) 一般",
           "labelEn": "Monthly membership (one gym only), adult"
         }

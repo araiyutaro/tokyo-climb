@@ -149,6 +149,14 @@ describe('data/gym-facts.json（実データ）', () => {
   });
 });
 
+describe('B-PUMP 荻窪の料金（2025年2月改定）', () => {
+  it('月会員は、共通ページではなく店舗の料金表の金額を載せる', () => {
+    const month = (id: string) => getGymFacts(id)?.prices.find((p) => p.plan === 'month' && p.audience === 'adult')?.amountYen;
+    expect(month('bpump-ogikubo')).toBe(15950);
+    expect(month('bpump-akiba')).toBe(14960);
+  });
+});
+
 describe('設備の追加確認（2026-12-22）', () => {
   it('Dボルダリング津田沼: 専用駐車場がある（近隣駐車場ご案内）', () => {
     const f = getGymFacts('dbouldering-tsudanuma');

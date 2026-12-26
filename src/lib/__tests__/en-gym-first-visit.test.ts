@@ -12,7 +12,7 @@ describe('英語ジムページの初回来店ガイド', () => {
     expect(text).toContain('¥2,530');
     expect(text).toContain('¥220');
     expect(text).toContain('¥110');
-    expect(text).toContain('2026-12-18');
+    expect(text).toContain('2026-12-27');
   });
 
   it('登録料の記録が無いジムでは登録料の金額を書かない', () => {
