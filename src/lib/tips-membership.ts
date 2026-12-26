@@ -115,6 +115,6 @@ export const MEMBERSHIP_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'noborock',
-    relatedTipSlugs: ['bouldering-pass-and-budget-guide', 'bouldering-gym-registration-minor-consent', 'bouldering-injury-accident-insurance', 'bouldering-student-price-tokyo', 'bouldering-gym-private-rental-group-discount', 'bouldering-after-work-checklist'],
+    relatedTipSlugs: ['bouldering-gym-shower-locker-payment-board', 'bouldering-pass-and-budget-guide', 'bouldering-gym-registration-minor-consent', 'bouldering-injury-accident-insurance', 'bouldering-student-price-tokyo', 'bouldering-gym-private-rental-group-discount', 'bouldering-after-work-checklist'],
   },
 ];

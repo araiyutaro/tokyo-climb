@@ -51,7 +51,7 @@ describe('ジムの設備と支払い方法の記事', () => {
   });
 
   it('要点の店舗数が、データから数えた値と合う', () => {
-    const showers = entries.filter(([, r]) => r.shower.includes('シャワー')).length;
-    expect(getClimbTipBySlug(SLUG)?.summaryPoints.join('\n')).toContain(`シャワーの案内があるジムは${showers}店舗`);
+    const showers = entries.filter(([, r]) => /シャワー/.test(r.shower) && !/シャワーはない|使用中止/.test(r.shower)).length;
+    expect(getClimbTipBySlug(SLUG)?.summaryPoints.join('\n')).toContain(`使えるシャワーの案内があるジムは${showers}店舗`);
   });
 });

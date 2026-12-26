@@ -4,6 +4,7 @@ import { EXTRA_CLIMB_TIPS_PART2 } from './tips-extra-2';
 import { COMPETITION_TIPS } from './tips-competition';
 import { LESSON_TIPS } from './tips-lessons';
 import { GROUP_TIPS } from './tips-groups';
+import { AMENITY_TIPS } from './tips-amenities';
 import { MEMBERSHIP_TIPS } from './tips-membership';
 import { INJURY_INSURANCE_TIPS } from './tips-injury-insurance';
 import { REGISTRATION_TIPS } from './tips-registration';
@@ -151,7 +152,7 @@ const RAW_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'noborock',
-    relatedTipSlugs: ['bouldering-injury-accident-insurance', 'bouldering-gym-private-rental-group-discount', 'bouldering-gym-registration-minor-consent', 'climbing-lessons-for-adults-tokyo', 'bouldering-student-price-tokyo', 'bouldering-grades-explained', 'climbing-gym-etiquette'],
+    relatedTipSlugs: ['bouldering-gym-shower-locker-payment-board', 'bouldering-injury-accident-insurance', 'bouldering-gym-private-rental-group-discount', 'bouldering-gym-registration-minor-consent', 'climbing-lessons-for-adults-tokyo', 'bouldering-student-price-tokyo', 'bouldering-grades-explained', 'climbing-gym-etiquette'],
   },
   {
     slug: 'bouldering-grades-explained',
@@ -576,6 +577,7 @@ const VALIDATED_TIPS: readonly ClimbTip[] = [
   ...REGISTRATION_TIPS,
   ...GROUP_TIPS,
   ...MEMBERSHIP_TIPS,
+  ...AMENITY_TIPS,
   ...INJURY_INSURANCE_TIPS,
 ].map((t) => ClimbTipSchema.parse(t));
 const TIP_BY_SLUG = new Map(VALIDATED_TIPS.map((t) => [t.slug, t]));

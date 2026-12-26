@@ -125,7 +125,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'bpump',
-    relatedTipSlugs: ['bouldering-grades-explained', 'bouldering-finger-injury-prevention', 'bouldering-japan-cup-2027-watch-guide'],
+    relatedTipSlugs: ['bouldering-gym-shower-locker-payment-board', 'bouldering-grades-explained', 'bouldering-finger-injury-prevention', 'bouldering-japan-cup-2027-watch-guide'],
   },
   {
     slug: 'bouldering-finger-injury-prevention',
@@ -248,7 +248,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'basecamp-dbouldering',
-    relatedTipSlugs: ['climbing-lessons-for-adults-tokyo', 'first-climbing-shoes-guide', 'bouldering-3kyu-training-plan', 'bouldering-japan-cup-2027-watch-guide'],
+    relatedTipSlugs: ['bouldering-gym-shower-locker-payment-board', 'climbing-lessons-for-adults-tokyo', 'first-climbing-shoes-guide', 'bouldering-3kyu-training-plan', 'bouldering-japan-cup-2027-watch-guide'],
   },
   {
     slug: 'kids-and-family-bouldering-tokyo',
@@ -347,6 +347,6 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'near-station',
-    relatedTipSlugs: ['bouldering-student-price-tokyo', 'bouldering-pass-and-budget-guide', 'bouldering-finger-injury-prevention'],
+    relatedTipSlugs: ['bouldering-gym-shower-locker-payment-board', 'bouldering-student-price-tokyo', 'bouldering-pass-and-budget-guide', 'bouldering-finger-injury-prevention'],
   },
 ];
