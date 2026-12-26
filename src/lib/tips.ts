@@ -2,6 +2,7 @@ import { z } from 'zod';
 import { EXTRA_CLIMB_TIPS } from './tips-extra';
 import { EXTRA_CLIMB_TIPS_PART2 } from './tips-extra-2';
 import { COMPETITION_TIPS } from './tips-competition';
+import { LESSON_TIPS } from './tips-lessons';
 import { STUDENT_TIPS } from './tips-student';
 
 export const ClimbTipCategorySchema = z.enum(['beginner', 'gear', 'training']);
@@ -146,7 +147,7 @@ const RAW_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'noborock',
-    relatedTipSlugs: ['bouldering-student-price-tokyo', 'bouldering-grades-explained', 'climbing-gym-etiquette'],
+    relatedTipSlugs: ['climbing-lessons-for-adults-tokyo', 'bouldering-student-price-tokyo', 'bouldering-grades-explained', 'climbing-gym-etiquette'],
   },
   {
     slug: 'bouldering-grades-explained',
@@ -189,7 +190,7 @@ const RAW_TIPS: ClimbTip[] = [
           'UNDERGROUND（十条）の初めての方へ：「自分のペースでグレード順にテープ課題をトライしたり、同じ課題を登っている人とセッションしてみたり、」',
           'エナジークライミングジム（浦和・柏）の初心者向け案内：「10種類のグレードに分けたコースがありますので、1つ上のレベルにチャレンジしてみましょう！！」',
           'Fish and Bird（東陽町）のスクール：5才以上が対象のエントリークラスは「目標は5級を登れるようになること」。上のクラスは3級・1級・二段が目標です',
-          'GIRI.GIRI（西東京）の講習：対象は「ボルダリングの基礎的な技術がある方（当ジム5級が全て登れる程度）」',
+          'GIRI.GIRI（西東京）の小学生リード入門クラス：対象の条件の1つは「ボルダリングの基礎的な技術がある方（当ジム5級が全て登れる程度）」',
         ],
         tipBox: '同じ「5級」でも、BETA のように外岩のグレードに合わせるジムもあれば、級の数や色分けが違うジムもあります。初めてのジムでは受付やグレード表で、そのジムの級と色の対応を確かめてから登りましょう。',
         sources: [
@@ -249,7 +250,7 @@ const RAW_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'near-station',
-    relatedTipSlugs: ['bouldering-first-time-guide', 'first-climbing-shoes-guide', 'bouldering-japan-cup-2027-watch-guide'],
+    relatedTipSlugs: ['climbing-lessons-for-adults-tokyo', 'bouldering-first-time-guide', 'first-climbing-shoes-guide', 'bouldering-japan-cup-2027-watch-guide'],
   },
   {
     slug: 'climbing-gym-etiquette',
@@ -567,6 +568,7 @@ const VALIDATED_TIPS: readonly ClimbTip[] = [
   ...EXTRA_CLIMB_TIPS_PART2,
   ...COMPETITION_TIPS,
   ...STUDENT_TIPS,
+  ...LESSON_TIPS,
 ].map((t) => ClimbTipSchema.parse(t));
 const TIP_BY_SLUG = new Map(VALIDATED_TIPS.map((t) => [t.slug, t]));
 

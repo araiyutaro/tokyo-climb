@@ -39,6 +39,8 @@ import { getGymEditorialProfile } from '@/lib/gym-profiles';
 import { buildGymFaqs } from '@/lib/gym-faqs';
 import { getGymFacts } from '@/lib/gym-facts';
 import { GymFactsSection } from '@/components/GymFactsSection';
+import { GymLessonsSection } from '@/components/GymLessonsSection';
+import { GYM_LESSONS } from '@/lib/gym-lessons';
 import { ClosingNotice } from '@/components/ClosingNotice';
 import { LiveGymStatus } from '@/components/LiveGymStatus';
 import { pickLiveStatusEvents } from '@/lib/live-status';
@@ -370,6 +372,8 @@ export default async function GymDetailPage({
           </div>
 
           <GymFactsSection gymName={gym.name} facts={getGymFacts(gym.id)} locale="ja" />
+
+          {GYM_LESSONS[gym.id] && <GymLessonsSection gymName={gym.name} lessons={GYM_LESSONS[gym.id]} />}
 
           {/* Last Hold Change */}
           <HoldChangeSummary lastHoldChange={dayStatus.lastHoldChange} resetPattern={profile.resetPattern}>

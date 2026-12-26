@@ -248,7 +248,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'basecamp-dbouldering',
-    relatedTipSlugs: ['first-climbing-shoes-guide', 'bouldering-3kyu-training-plan', 'bouldering-japan-cup-2027-watch-guide'],
+    relatedTipSlugs: ['climbing-lessons-for-adults-tokyo', 'first-climbing-shoes-guide', 'bouldering-3kyu-training-plan', 'bouldering-japan-cup-2027-watch-guide'],
   },
   {
     slug: 'kids-and-family-bouldering-tokyo',

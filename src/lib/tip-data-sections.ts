@@ -1,5 +1,6 @@
 import { loadDataset } from './data';
 import { formatYen, loadGymFacts } from './gym-facts';
+import { GYM_LESSONS, GYM_LESSON_KIND_LABELS, GYM_LESSON_KIND_ORDER } from './gym-lessons';
 import type { Gym, GymFacts } from './schema';
 import { listStudentPrices } from './student-prices';
 import type { ClimbTip } from './tips';
@@ -211,6 +212,28 @@ function buildStudentSection(gyms: readonly Gym[], list: readonly GymFacts[]): T
   ];
 }
 
+function buildLessonSections(gyms: readonly Gym[]): TipSection[] {
+  return GYM_LESSON_KIND_ORDER.flatMap((kind, i) => {
+    const rows = gyms.flatMap((gym) => {
+      const lessons = (GYM_LESSONS[gym.id] ?? []).filter((l) => l.kind === kind);
+      return lessons.length > 0 ? [{ gym, lessons }] : [];
+    });
+    if (rows.length === 0) return [];
+    const lead =
+      i === 0
+        ? '2026年12月27日に各ジムの公式サイトで確認した内容です。確認できたものだけを載せているので、名前が無いジムに講習が無いとは限りません。対象・日時・出典は、各ジムのページの「講習・スクール」にまとめています。'
+        : '講習の名前と料金です。対象と日時は、各ジムのページで確認できます。';
+    return [
+      {
+        id: `data-lessons-${kind}`,
+        heading: `${GYM_LESSON_KIND_LABELS[kind]}があるジム（${rows.length}店舗）`,
+        body: lead,
+        bullets: rows.map(({ gym, lessons }) => `${gym.name}: ${lessons.map((l) => `${l.name}（${l.fee}）`).join('、')}`),
+      },
+    ];
+  });
+}
+
 const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[]) => TipSection[]> = {
   'bouldering-pass-and-budget-guide': buildPassSection,
   'tokyo-lead-climbing-gyms-guide': buildRopeSection,
@@ -218,6 +241,7 @@ const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[])
   'bouldering-after-work-checklist': buildLateSection,
   'solo-bouldering-tips-and-gym-picks': buildSoloSection,
   'bouldering-student-price-tokyo': buildStudentSection,
+  'climbing-lessons-for-adults-tokyo': buildLessonSections,
 };
 
 export const TIP_DATA_SECTION_SLUGS = Object.keys(BUILDERS);
