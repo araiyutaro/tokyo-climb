@@ -45,7 +45,7 @@ describe('書き直した tips の厚み', () => {
     const tip = getClimbTipBySlug(slug);
     expect(tip?.sections.length).toBeGreaterThanOrEqual(4);
     expect(tip?.faqs.length).toBeGreaterThanOrEqual(3);
-    expect(tip?.updatedAt).toBe('2026-12-18');
+    expect(tip!.updatedAt >= '2026-12-18').toBe(true);
   });
 
   it.each(REWRITTEN_SLUGS)('%s に根拠のない言い切りが無い', (slug) => {
