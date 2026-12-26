@@ -44,13 +44,13 @@ describe('tokyo-climb feature & chain LPs engine', () => {
 });
 
 describe('tokyo-climb beginner & training tips dataset', () => {
-  it('validates 18 climbing guides with cross-links, filtering, and JSON-LD', () => {
+  it('validates 19 climbing guides with cross-links, filtering, and JSON-LD', () => {
     const tips = getAllClimbTips();
-    expect(tips).toHaveLength(18);
+    expect(tips).toHaveLength(19);
     expect(CLIMB_TIP_CATEGORIES).toHaveLength(3);
 
     const slugs = new Set(tips.map((t) => t.slug));
-    expect(slugs.size).toBe(18);
+    expect(slugs.size).toBe(19);
 
     for (const tip of tips) {
       expect(ClimbTipSchema.safeParse(tip).success, `Invalid tip ${tip.slug}`).toBe(true);
