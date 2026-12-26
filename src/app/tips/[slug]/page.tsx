@@ -111,7 +111,7 @@ export default async function ClimbTipDetailPage({
           </h1>
 
           <div className="rounded-2xl bg-teal-50/70 p-4 dark:bg-teal-950/30">
-            <p className="text-xs font-black text-teal-800 dark:text-teal-300">この記事の3ポイント</p>
+            <p className="text-xs font-black text-teal-800 dark:text-teal-300">この記事の{tip.summaryPoints.length}ポイント</p>
             <ul className="mt-2 space-y-1.5 text-xs font-bold text-slate-800 dark:text-slate-200 sm:text-sm">
               {tip.summaryPoints.map((pt) => (
                 <li key={pt} className="flex items-start gap-2">
