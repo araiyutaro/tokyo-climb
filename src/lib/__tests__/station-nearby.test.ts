@@ -1,0 +1,42 @@
+import { describe, expect, it } from 'vitest';
+import { loadDataset } from '@/lib/data';
+import { AREA_OPTIONS } from '@/lib/schema';
+import { AREA_HUB_STATIONS, buildNearbyGyms } from '@/lib/station-nearby';
+import { loadGymFacts } from '@/lib/gym-facts';
+
+const gyms = loadDataset().gyms;
+const nearby = (name: string) => {
+  const hub = Object.values(AREA_HUB_STATIONS).flat().find((h) => h.name === name)!;
+  return buildNearbyGyms(hub, gyms, loadGymFacts());
+};
+
+describe('駅から近い順のジム', () => {
+  it('全エリアに中心の駅がある', () => {
+    for (const { id } of AREA_OPTIONS) expect(AREA_HUB_STATIONS[id].length, id).toBeGreaterThan(0);
+  });
+
+  it('近い順に並び、上限の件数と距離に収まる', () => {
+    for (const hub of Object.values(AREA_HUB_STATIONS).flat()) {
+      const rows = buildNearbyGyms(hub, gyms, loadGymFacts());
+      expect(rows.length, hub.name).toBeGreaterThanOrEqual(3);
+      expect(rows.length).toBeLessThanOrEqual(6);
+      const distances = rows.map((r) => r.distanceKm);
+      expect(distances).toEqual([...distances].sort((a, b) => a - b));
+      expect(Math.max(...distances)).toBeLessThanOrEqual(10);
+    }
+  });
+
+  it('秋葉原駅は B-PUMP TOKYO 秋葉原が先頭で、別エリアのジムも含む', () => {
+    const rows = nearby('秋葉原駅');
+    expect(rows[0].gym.id).toBe('bpump-akiba');
+    expect(rows[1].gym.id).toBe('boulcom-tokyo');
+    expect(new Set(rows.map((r) => r.gym.area)).size).toBeGreaterThan(1);
+  });
+
+  it('料金は確認済みのデータから出し、未確認なら null にする', () => {
+    const akiba = nearby('秋葉原駅')[0];
+    expect(akiba).toMatchObject({ dayPriceYen: 2420, rentalShoesYen: 330, registrationFeeYen: 2200 });
+    const hub = AREA_HUB_STATIONS['akiba-east'][0];
+    expect(buildNearbyGyms(hub, gyms, [])[0]).toMatchObject({ dayPriceYen: null, rentalShoesYen: null, registrationFeeYen: null });
+  });
+});

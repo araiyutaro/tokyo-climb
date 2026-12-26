@@ -20,6 +20,16 @@ describe('/areas/[area]', () => {
     }
   });
 
+  it('中心の駅から近い順の比較表を出し、ジムのページへリンクする', async () => {
+    render(await AreaPage({ params: Promise.resolve({ area: 'akiba-east' }) }));
+    const heading = screen.getByRole('heading', { level: 2, name: '秋葉原駅から近いボルダリングジム' });
+    const section = heading.closest('section')!;
+    const links = [...section.querySelectorAll('a')].map((a) => a.getAttribute('href'));
+    expect(links[0]).toBe('/gyms/bpump-akiba');
+    expect(section.textContent).toContain('2,420円');
+    expect(section.textContent).toContain('直線距離');
+  });
+
   it('エリアの紹介文に根拠のない評価語を使わない', () => {
     for (const meta of Object.values(AREA_SEO_META)) {
       expect(meta.lead).not.toMatch(/名門|実力派|愛され|激戦区|遠征価値|網羅|抜群/);
