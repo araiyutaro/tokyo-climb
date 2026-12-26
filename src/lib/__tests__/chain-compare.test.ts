@@ -46,7 +46,7 @@ describe('B-PUMP・NOBOROCK の使い分けの節', () => {
     const pump = JSON.stringify(sections('bpump'));
     for (const t of ['18:30', '15:00', '21:30', '1,100円', '17,160円']) expect(pump).toContain(t);
     const nobo = JSON.stringify(sections('noborock'));
-    for (const t of ['13時', '21時', '6,980円', '8,000円', '制限解除試験']) expect(nobo).toContain(t);
+    for (const t of ['10:00〜19:00', '13時', '21時', '6,980円', '8,000円', '制限解除試験']) expect(nobo).toContain(t);
   });
 });
 

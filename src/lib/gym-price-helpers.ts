@@ -42,6 +42,18 @@ export function pickAdultDayPrice(facts: GymFacts): Price | undefined {
   );
 }
 
+/** 「通日(10:00~CLOSE)」のように、時刻が書いてあっても終日使える料金 */
+const FULL_DAY_PRICE = /通日/;
+
+/** 大人の土日祝の 1 日料金。曜日で分けていないジムは共通の 1 日料金。選び方は pickAdultDayPrice と同じ */
+export function pickAdultWeekendPrice(facts: GymFacts): Price | undefined {
+  const candidates = facts.prices.filter((p) => FULL_DAY_PRICE.test(p.labelJa) || !TIME_LIMITED_PRICE.test(p.labelJa));
+  return (
+    findAdult(candidates.filter((p) => !FEMALE_ONLY_PRICE.test(p.labelJa)), ['weekendDay', 'day']) ??
+    findAdult(candidates, ['weekendDay', 'day'])
+  );
+}
+
 /** 大人の通い放題の月パス（回数制のパスは除く） */
 export function pickUnlimitedMonthPass(facts: GymFacts): Price | undefined {
   return facts.prices.find((p) => p.audience === 'adult' && p.plan === 'month' && !COUNT_LIMITED_PASS.test(p.labelJa));

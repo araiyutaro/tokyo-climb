@@ -10,7 +10,8 @@ const countByChain = (chain: string) => gyms.filter((g) => g.chain === chain).le
 
 describe('記事本文は公式サイトと掲載データに合わせる', () => {
   it('ROCKY は系列の全店舗数ではなく掲載店舗数として書く', () => {
-    expect(featuresText).not.toContain('全5店舗');
+    // B-PUMP は公式サイトの店舗案内で全5店舗と確認済みなので、ROCKY の特集だけを見る
+    expect(JSON.stringify(CLIMB_FEATURES.find((f) => f.slug === 'rocky'))).not.toContain('全5店舗');
     expect(featuresText).toContain(`掲載${countByChain('ROCKY')}店舗`);
   });
 

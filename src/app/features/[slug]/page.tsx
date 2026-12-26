@@ -10,6 +10,7 @@ import {
   MapPin,
   Mountain,
 } from 'lucide-react';
+import { buildChainCompareRows, CHAIN_COMPARE_SLUGS } from '@/lib/chain-compare';
 import { loadDataset } from '@/lib/data';
 import {
   buildClimbFeatureFaqJsonLd,
@@ -19,6 +20,8 @@ import {
 } from '@/lib/features';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
+import { ChainCompareTable } from '@/components/ChainCompareTable';
+import { FeatureSections } from '@/components/FeatureSections';
 import { GymGroupInsightsSection } from '@/components/GymGroupInsightsSection';
 import { getGymGroupInsights, summarizeProfileLead } from '@/lib/gym-group-insights';
 import { loadGymProfiles } from '@/lib/gym-profiles';
@@ -117,6 +120,12 @@ export default async function ClimbFeatureDetailPage({
             ))}
           </ul>
         </article>
+
+        {CHAIN_COMPARE_SLUGS.includes(feature.slug) && (
+          <ChainCompareTable label={feature.groupLabel} rows={buildChainCompareRows(matched)} />
+        )}
+
+        {feature.sections && <FeatureSections sections={feature.sections} />}
 
         <GymGroupInsightsSection label={feature.groupLabel} insights={insights} />
 

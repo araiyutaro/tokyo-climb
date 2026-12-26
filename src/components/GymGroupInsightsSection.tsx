@@ -14,11 +14,20 @@ function buildRows(insights: GymGroupInsights): Row[] {
   if (dayPrice) {
     rows.push({
       label: '1日料金（大人）',
-      value: `${yen(dayPrice.min)}〜${yen(dayPrice.max)}（中央値${yen(dayPrice.median)}、${dayPrice.count}店舗）。いちばん安いのは${dayPrice.cheapestNames.join('、')}`,
+      value:
+        dayPrice.min === dayPrice.max && dayPrice.count > 1
+          ? `${dayPrice.count}店舗とも${yen(dayPrice.min)}`
+          : `${yen(dayPrice.min)}〜${yen(dayPrice.max)}（中央値${yen(dayPrice.median)}、${dayPrice.count}店舗）。いちばん安いのは${dayPrice.cheapestNames.join('、')}`,
     });
   }
   if (monthPass) {
-    rows.push({ label: '月パス（通い放題）', value: `${yen(monthPass.min)}〜${yen(monthPass.max)}（${monthPass.count}店舗）` });
+    rows.push({
+      label: '月パス（通い放題）',
+      value:
+        monthPass.min === monthPass.max && monthPass.count > 1
+          ? `${monthPass.count}店舗とも${yen(monthPass.min)}`
+          : `${yen(monthPass.min)}〜${yen(monthPass.max)}（${monthPass.count}店舗）`,
+    });
   }
   const lists: [string, string[]][] = [
     ['平日も23時以降まで営業', insights.lateGyms],

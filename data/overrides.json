@@ -55,14 +55,14 @@
       "id": "manual-bpump-yokohama-2026-12-31-closed",
       "gymId": "bpump-yokohama",
       "type": "closed",
-      "title": "年末休業（12/31）",
+      "title": "年末年始休業（12/31〜1/2）",
       "startDate": "2026-12-31",
-      "endDate": "2026-12-31",
+      "endDate": "2027-01-02",
       "source": {
-        "url": "https://pump-climbing.com/gym/bpump2/12%e6%9c%88%e3%81%ae%e9%81%93%e5%a0%b4%e3%82%bb%e3%83%83%e3%83%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/",
+        "url": "https://pump-climbing.com/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e5%96%b6%e6%a5%ad%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-3/",
         "label": "公式サイト",
         "confidence": "verified",
-        "fetchedAt": "2026-12-11T13:30:00.000Z"
+        "fetchedAt": "2026-12-26T06:45:00.000Z"
       }
     },
     {
