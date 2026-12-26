@@ -47,6 +47,13 @@ describe('駅から近い順のジム', () => {
     expect(rows[1]).toMatchObject({ dayPriceYen: 1980, weekendOnlyPrice: true });
   });
 
+  it('多摩エリアは府中駅・調布駅・町田駅からも引ける', () => {
+    expect(AREA_HUB_STATIONS.tama.map((h) => h.name)).toEqual(['立川駅', '八王子駅', '府中駅', '調布駅', '町田駅']);
+    expect(nearby('府中駅')[0].gym.id).toBe('westrock-fuchu');
+    expect(nearby('調布駅')[0].gym.id).toBe('westrock-chofu');
+    expect(nearby('町田駅')[0].gym.id).toBe('noborock-machida');
+  });
+
   it('Dボルダリング立川の1日料金は、曜日を分けない「通日」2,400円', () => {
     expect(nearby('立川駅')[0]).toMatchObject({ dayPriceYen: 2400, weekendOnlyPrice: false });
     const facts = loadGymFacts().find((f) => f.gymId === 'dbouldering-tachikawa')!;
