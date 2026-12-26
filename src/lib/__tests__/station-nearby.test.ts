@@ -39,4 +39,29 @@ describe('駅から近い順のジム', () => {
     const hub = AREA_HUB_STATIONS['akiba-east'][0];
     expect(buildNearbyGyms(hub, gyms, [])[0]).toMatchObject({ dayPriceYen: null, rentalShoesYen: null, registrationFeeYen: null });
   });
+
+  it('八王子駅は八王子OPA・西八王子の順で、土日だけ料金があるジムはそれと分かるようにする', () => {
+    const rows = nearby('八王子駅');
+    expect(rows.slice(0, 2).map((r) => r.gym.id)).toEqual(['dbouldering-hachioji', 'dbouldering-nishihachioji']);
+    expect(rows[0]).toMatchObject({ dayPriceYen: 2300, weekendOnlyPrice: false });
+    expect(rows[1]).toMatchObject({ dayPriceYen: 1980, weekendOnlyPrice: true });
+  });
+
+  it('Dボルダリング立川の1日料金は、曜日を分けない「通日」2,400円', () => {
+    expect(nearby('立川駅')[0]).toMatchObject({ dayPriceYen: 2400, weekendOnlyPrice: false });
+    const facts = loadGymFacts().find((f) => f.gymId === 'dbouldering-tachikawa')!;
+    const daily = facts.prices.filter((p) => p.plan !== 'month');
+    expect(daily.map((p) => [p.audience, p.plan, p.amountYen])).toEqual([
+      ['adult', 'day', 2400],
+      ['student', 'day', 1800],
+      ['kids', 'day', 1750],
+    ]);
+    for (const p of daily) expect(p.labelJa).not.toContain('土日');
+  });
+
+  it('Dボルダリングプラス西八王子は、ビジターの受付が土日だけであることを書く', () => {
+    const note = gyms.find((g) => g.id === 'dbouldering-nishihachioji')!.memberHoursNote ?? '';
+    expect(note).toContain('月パス会員');
+    expect(note).toContain('土日12:00〜17:00');
+  });
 });

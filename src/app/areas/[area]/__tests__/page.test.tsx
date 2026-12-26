@@ -30,6 +30,13 @@ describe('/areas/[area]', () => {
     expect(section.textContent).toContain('直線距離');
   });
 
+  it('多摩: 八王子駅の表を出し、土日だけの料金に「土日」と添える', async () => {
+    render(await AreaPage({ params: Promise.resolve({ area: 'tama' }) }));
+    const section = screen.getByRole('heading', { level: 2, name: '八王子駅から近いボルダリングジム' }).closest('section')!;
+    expect(section.textContent).toContain('1,980円（土日）');
+    expect(section.textContent).toContain('2,300円');
+  });
+
   it('エリアの紹介文に根拠のない評価語を使わない', () => {
     for (const meta of Object.values(AREA_SEO_META)) {
       expect(meta.lead).not.toMatch(/名門|実力派|愛され|激戦区|遠征価値|網羅|抜群/);
