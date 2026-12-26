@@ -471,6 +471,48 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enPrefecture: 'Chiba',
     enHighlight: "Has a MoonBoard 2024 and walls from a kids/beginner wall to steep angles and roofs. Closed on Tuesdays and Thursdays; monthly-pass members can climb 24 hours a day. 10 free parking spaces.",
   },
+  'beborn-koshigaya': {
+    enName: 'Be born Climbing Gym',
+    enStation: '3 min walk from Minami-Koshigaya Sta. / 3 min from Shin-Koshigaya Sta.',
+    enPrefecture: 'Saitama',
+    enHighlight: 'A bouldering gym on two floors with 4 m walls from 85 to 155 degrees and a separate kids area. Cash only.',
+  },
+  'rockcube-minamikoshigaya': {
+    enName: 'ROCK CUBE',
+    enStation: '3 min walk from Shin-Koshigaya Sta. / 3 min from Minami-Koshigaya Sta.',
+    enPrefecture: 'Saitama',
+    enHighlight: 'A bouldering gym on the 4th floor of a building in Koshigaya, with a 30-minute trial course that needs a booking. Closed on Mondays.',
+  },
+  'maru-kawaguchi': {
+    enName: 'Climbing Gym MARU',
+    enStation: '10 min walk from Tozuka-Angyo Sta. / 17 min from Higashi-Kawaguchi Sta.',
+    enPrefecture: 'Saitama',
+    enHighlight: 'A bouldering gym in Kawaguchi with walls from 82 to 130 degrees, a separate kids area and 8 free parking spaces. First-time visitors who need the rules explained must book.',
+  },
+  'monolithe-kawagoe': {
+    enName: 'Monolithe Bouldering Gym Kawagoe',
+    enStation: 'Tobu Bus from Kawagoe Sta. or Hon-Kawagoe Sta. to the Jokokuji stop',
+    enPrefecture: 'Saitama',
+    enHighlight: 'A bouldering gym with a main wall, 120 and 130-degree training walls, a MoonBoard and a mini wall for children from age 2. Closed on Mondays.',
+  },
+  'krimp-tsurumi': {
+    enName: 'Climbing Gym Krimp',
+    enStation: '1 min walk from Keikyu Tsurumi Sta. / 3 min from Tsurumi Sta.',
+    enPrefecture: 'Kanagawa',
+    enHighlight: 'A bouldering-only gym in Tsurumi, Yokohama, with walls about 4 m high. The day fee is the same on weekdays and weekends. No parking.',
+  },
+  'pocket-musashinakahara': {
+    enName: 'Climbing Gym POCKET',
+    enStation: '10 min walk from Musashi-Nakahara Sta. / 15 min from Musashi-Kosugi Sta.',
+    enPrefecture: 'Kanagawa',
+    enHighlight: 'A bouldering gym in Kawasaki with 4.5 m walls, from slab to 120 degrees. Shoe and chalk rental is free on the first visit. Closed on Mondays.',
+  },
+  'bigrock-hiyoshi': {
+    enName: 'BIGROCK Hiyoshi',
+    enStation: '17 min walk from Hiyoshi Sta. / 3 min from Nichidai Ground-mae bus stop',
+    enPrefecture: 'Kanagawa',
+    enHighlight: 'Bouldering plus 14 kinds of top-rope and lead walls, with an auto belay and a crack climbing area. Rope climbing requires rope skills or a booked lesson. Closed on Fridays.',
+  },
   'the-factory-tokiwadai': {
     enName: 'the FACTORY Tokiwadai',
     enStation: '10 min walk from Tokiwadai Sta. North Exit (Tobu Tojo Line) / 12 min from Naka-Itabashi Sta. / 15 min from Itabashi-Honcho Sta. Exit A4',

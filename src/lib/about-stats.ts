@@ -25,6 +25,10 @@ export interface SiteChangelogEntry {
 
 /** 利用者に関係する主な更新。日付は git の記録による。新しい順に並べる */
 export const SITE_CHANGELOG: readonly SiteChangelogEntry[] = [
+  {
+    date: '2026-12-26',
+    text: 'Be born・ROCK CUBE（越谷）、MARU（川口）、モノリス（川越）、Krimp（鶴見）、POCKET（武蔵中原）、BIGROCK（日吉）を追加し、掲載を82店舗に',
+  },
   { date: '2026-12-26', text: 'the FACTORY（ときわ台）・J&S 池袋・PIGLET（戸越）・HEADROCK（菊川）・マッドロック（八王子）を追加し、掲載を75店舗に' },
   { date: '2026-12-26', text: 'D.Boulderingの海浜幕張・蘇我・八千代を追加し、掲載を70店舗に。D.Boulderingの店舗一覧を追加' },
   {

@@ -88,7 +88,7 @@ const RAW_EN_AREA_GUIDES: readonly EnAreaGuide[] = [
     shortNameEn: 'Yokohama / Suburbs',
     tagline: 'Bouldering and rope gyms in Kanagawa, Saitama and Chiba around Tokyo',
     title: 'Yokohama, Kawasaki, Saitama & Chiba Climbing Gyms — Live Hours & Fees',
-    description: 'Climbing gyms in Yokohama, Kawasaki, Sagamihara, Atsugi, Saitama (Omiya, Kawaguchi, Urawa, Kawagoe) and Chiba (Funabashi, Kashiwa, Matsudo, Tsudanuma) with live JST hours and official fees.',
+    description: 'Climbing gyms in Yokohama, Kawasaki, Sagamihara, Atsugi, Saitama (Omiya, Kawaguchi, Urawa, Koshigaya, Kawagoe) and Chiba (Funabashi, Kashiwa, Matsudo, Tsudanuma) with live JST hours and official fees.',
     lead: 'This page lists the climbing gyms we track around Tokyo in Kanagawa, Saitama and Chiba, including PUMP1 Kawaguchi, PUMP2 Kawasaki and B-PUMP Yokohama. Some of them also have lead, top-rope or auto-belay walls; the list below shows which ones say so on their official pages.',
     stationHubs: 'Yokohama, Kawasaki, Omiya, Kawagoe, Funabashi, Kashiwa',
     vibeBadge: 'Kanagawa, Saitama & Chiba',

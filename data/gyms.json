@@ -5597,6 +5597,665 @@
         "summary": "BIG BLOCK ONE コンセプトウォールのセット替え",
         "sourceUrl": "https://www.bouldering-climbinggym-madrock.com/"
       }
+    },
+    {
+      "id": "beborn-koshigaya",
+      "name": "Be born Climbing Gym（ビーボーン 越谷）",
+      "shortName": "Be born 越谷",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "埼玉県",
+      "address": "埼玉県越谷市南越谷4-16-13",
+      "nearestStation": "南越谷駅 徒歩3分 / 新越谷駅 徒歩3分",
+      "regularHours": {
+        "mon": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "13:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "22:00"
+        }
+      },
+      "notes": "定休日なし。支払いは現金のみ。駐車場6台。",
+      "links": {
+        "website": "http://beborn.boy.jp/",
+        "scheduleUrl": "http://beborn.boy.jp/blog/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=Be%20born%20%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0%20%E8%B6%8A%E8%B0%B7%E5%B8%82%E5%8D%97%E8%B6%8A%E8%B0%B74-16-13"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.873779,
+        "lng": 139.788849
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "http://beborn.boy.jp/access/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "http://beborn.boy.jp/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "http://beborn.boy.jp/about/"
+          ]
+        },
+        {
+          "item": "url",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "http://beborn.boy.jp/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "http://beborn.boy.jp/2026/12/01/2026-2027-%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e4%bc%91%e3%81%be%e3%81%9a%e5%96%b6%e6%a5%ad/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rockcube-minamikoshigaya",
+      "name": "ROCK CUBE（ロックキューブ 南越谷）",
+      "shortName": "ROCK CUBE 南越谷",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "埼玉県",
+      "address": "埼玉県越谷市南越谷1-15-1 ラクーン南越谷4階",
+      "nearestStation": "新越谷駅 徒歩3分 / 南越谷駅 徒歩3分",
+      "regularHours": {
+        "mon": null,
+        "tue": {
+          "open": "14:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "14:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "14:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "14:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "21:00"
+        }
+      },
+      "notes": "月曜定休（月曜が祝日の場合は営業し、翌火曜が振替休業）。",
+      "links": {
+        "website": "https://rockcube.net/",
+        "scheduleUrl": "https://rockcube.net/rock-cube-climbing-gym/%ef%bc%9c%e6%96%99%e9%87%91%e8%a1%a8%ef%bc%9e/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=ROCK%20CUBE%20%E8%B6%8A%E8%B0%B7%E5%B8%82%E5%8D%97%E8%B6%8A%E8%B0%B71-15-1"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.875023,
+        "lng": 139.793213
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://rockcube.net/rock-cube-climbing-gym/%ef%bc%9c%e6%96%99%e9%87%91%e8%a1%a8%ef%bc%9e/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://rockcube.net/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://rockcube.net/rock-cube-climbing-gym/%ef%bc%9c%e6%96%99%e9%87%91%e8%a1%a8%ef%bc%9e/"
+          ]
+        },
+        {
+          "item": "url",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://rockcube.net/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://rockcube.net/rock-cube-climbing-gym/%ef%bc%9c%e6%96%99%e9%87%91%e8%a1%a8%ef%bc%9e/"
+          ]
+        }
+      ],
+      "lastHoldChange": {
+        "date": "2026-12-10",
+        "type": "hold_change_partial",
+        "summary": "ホールド替えのため12/8〜10に休業",
+        "sourceUrl": "https://rockcube.net/"
+      }
+    },
+    {
+      "id": "maru-kawaguchi",
+      "name": "クライミングジム MARU（マル 川口）",
+      "shortName": "MARU 川口",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "埼玉県",
+      "address": "埼玉県川口市戸塚鋏町1-6",
+      "nearestStation": "戸塚安行駅 徒歩10分 / 東川口駅 徒歩17分",
+      "regularHours": {
+        "mon": {
+          "open": "10:00",
+          "close": "22:30"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "22:30"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "22:30"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "22:30"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "22:30"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "定休日なし（臨時休業あり）。ルール説明が必要な初めての人は予約制。18歳未満の利用は21時まで。無料駐車場8台。",
+      "links": {
+        "website": "https://climbing-maru.com/",
+        "scheduleUrl": "https://climbing-maru.com/blog/archive/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0MARU%20%E5%B7%9D%E5%8F%A3%E5%B8%82%E6%88%B8%E5%A1%9A%E9%8B%8F%E7%94%BA1-6"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.865372,
+        "lng": 139.754623
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://climbing-maru.com/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://climbing-maru.com/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://climbing-maru.com/"
+          ]
+        },
+        {
+          "item": "url",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://climbing-maru.com/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://climbing-maru.com/blog/6539/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monolithe-kawagoe",
+      "name": "モノリス ボルダリングジム 川越店",
+      "shortName": "モノリス 川越",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "埼玉県",
+      "address": "埼玉県川越市山田1430-1",
+      "nearestStation": "川越駅・本川越駅から東武バス「浄国寺」下車すぐ",
+      "regularHours": {
+        "mon": null,
+        "tue": {
+          "open": "13:30",
+          "close": "22:30"
+        },
+        "wed": {
+          "open": "13:30",
+          "close": "22:30"
+        },
+        "thu": {
+          "open": "13:30",
+          "close": "22:30"
+        },
+        "fri": {
+          "open": "13:30",
+          "close": "22:30"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "月曜定休（祝日の1/11は営業）。キッズ専用ウォールは、クラブの開催時間は一般の利用ができない。",
+      "links": {
+        "website": "https://www.boulderinggym.jp/",
+        "scheduleUrl": "https://www.boulderinggym.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%83%A2%E3%83%8E%E3%83%AA%E3%82%B9%E3%83%9C%E3%83%AB%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0%20%E5%B7%9D%E8%B6%8A%E5%B8%82%E5%B1%B1%E7%94%B01430-1"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.94593,
+        "lng": 139.477051
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://www.boulderinggym.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://www.boulderinggym.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://www.boulderinggym.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9"
+          ]
+        },
+        {
+          "item": "url",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://www.boulderinggym.jp/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://www.boulderinggym.jp/post/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%81%AE%E7%89%B9%E5%88%A5%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-1",
+            "https://www.boulderinggym.jp/post/1%E6%9C%88-%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC-2"
+          ]
+        }
+      ],
+      "lastHoldChange": {
+        "date": "2026-12-15",
+        "type": "hold_change_partial",
+        "summary": "メインウォール5面とトレーニングウォール110°のセット",
+        "sourceUrl": "https://www.boulderinggym.jp/post/2026%E5%B9%B4%E3%83%A9%E3%82%B9%E3%83%88%E3%82%BB%E3%83%83%E3%83%88-2%E6%97%A5%E9%96%93-%E5%AE%8C%E4%BA%86"
+      }
+    },
+    {
+      "id": "krimp-tsurumi",
+      "name": "Climbing Gym Krimp（クリンプ 鶴見）",
+      "shortName": "Krimp 鶴見",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "神奈川県",
+      "address": "神奈川県横浜市鶴見区鶴見中央1-29-3 ウィングキッチン京急鶴見",
+      "nearestStation": "京急鶴見駅 徒歩1分 / 鶴見駅 徒歩3分",
+      "regularHours": {
+        "mon": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "22:00"
+        }
+      },
+      "notes": "定休日なし（ルートセットなどの臨時休業あり）。駐車場なし。",
+      "links": {
+        "website": "https://krimp-climbing.jp/",
+        "scheduleUrl": "https://krimp-climbing.jp/category/info/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0Krimp%20%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA%E9%B6%B4%E8%A6%8B%E4%B8%AD%E5%A4%AE1-29-3"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.508179,
+        "lng": 139.678329
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://krimp-climbing.jp/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://krimp-climbing.jp/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://krimp-climbing.jp/"
+          ]
+        },
+        {
+          "item": "url",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://krimp-climbing.jp/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://krimp-climbing.jp/2026/12/05/12%e6%9c%88%e3%81%ae%e5%96%b6%e6%a5%ad%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc-2/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pocket-musashinakahara",
+      "name": "クライミングジム POCKET（ポケット 武蔵中原）",
+      "shortName": "POCKET 武蔵中原",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "神奈川県",
+      "address": "神奈川県川崎市中原区下小田中3-4-4",
+      "nearestStation": "武蔵中原駅 徒歩10分 / 武蔵小杉駅 徒歩15分",
+      "regularHours": {
+        "mon": null,
+        "tue": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "12:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "21:00"
+        }
+      },
+      "notes": "月曜定休（月曜が祝日の場合は営業し、翌日が休業）。ジム前の駐車スペースは1日300円。",
+      "links": {
+        "website": "https://pocket-climbing.com/",
+        "scheduleUrl": "https://pocket-climbing.com/news/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0POCKET%20%E5%B7%9D%E5%B4%8E%E5%B8%82%E4%B8%AD%E5%8E%9F%E5%8C%BA%E4%B8%8B%E5%B0%8F%E7%94%B0%E4%B8%AD3-4-4"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.574291,
+        "lng": 139.644089
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://pocket-climbing.com/hours_access/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://pocket-climbing.com/hours_access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://pocket-climbing.com/hours_access/"
+          ]
+        },
+        {
+          "item": "url",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://pocket-climbing.com/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://pocket-climbing.com/blog/2026/12/23/14308/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigrock-hiyoshi",
+      "name": "クライミングジム ビッグロック 日吉店（BIGROCK）",
+      "shortName": "BIGROCK 日吉",
+      "chain": "独立系",
+      "area": "kanagawa-saitama",
+      "prefecture": "神奈川県",
+      "address": "神奈川県横浜市港北区日吉7-18-21",
+      "nearestStation": "日吉駅 徒歩17分 / バス停「日大グランド前」下車 徒歩3分",
+      "regularHours": {
+        "mon": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "tue": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "wed": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "thu": {
+          "open": "13:00",
+          "close": "22:30"
+        },
+        "fri": null,
+        "sat": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "20:00"
+        },
+        "holiday": {
+          "open": "10:00",
+          "close": "20:00"
+        }
+      },
+      "notes": "金曜定休（祝日の場合は営業）。ロープを使う壁は、ロープワークの技術がない人は先にレッスン（予約制）が必要。",
+      "links": {
+        "website": "https://big-rock.jp/hiyoshi",
+        "scheduleUrl": "https://big-rock.jp/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0%E3%83%93%E3%83%83%E3%82%B0%E3%83%AD%E3%83%83%E3%82%AF%E6%97%A5%E5%90%89%E5%BA%97%20%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA%E6%97%A5%E5%90%897-18-21"
+      },
+      "collector": {
+        "adapter": "manual-only"
+      },
+      "coordinates": {
+        "lat": 35.542118,
+        "lng": 139.650269
+      },
+      "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://big-rock.jp/hiyoshi"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://big-rock.jp/hiyoshi"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://big-rock.jp/hiyoshi"
+          ]
+        },
+        {
+          "item": "url",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://big-rock.jp/hiyoshi"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "https://big-rock.jp/"
+          ]
+        }
+      ]
     }
   ]
 }
