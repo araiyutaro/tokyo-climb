@@ -125,7 +125,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'bpump',
-    relatedTipSlugs: ['bouldering-grades-explained', 'bouldering-finger-injury-prevention'],
+    relatedTipSlugs: ['bouldering-grades-explained', 'bouldering-finger-injury-prevention', 'bouldering-japan-cup-2027-watch-guide'],
   },
   {
     slug: 'bouldering-finger-injury-prevention',
@@ -248,7 +248,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'basecamp-dbouldering',
-    relatedTipSlugs: ['first-climbing-shoes-guide', 'bouldering-3kyu-training-plan'],
+    relatedTipSlugs: ['first-climbing-shoes-guide', 'bouldering-3kyu-training-plan', 'bouldering-japan-cup-2027-watch-guide'],
   },
   {
     slug: 'kids-and-family-bouldering-tokyo',
