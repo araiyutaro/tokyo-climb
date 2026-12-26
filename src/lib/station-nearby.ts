@@ -17,7 +17,7 @@ export interface NearbyGym {
   registrationFeeYen: number | null;
 }
 
-/** エリアページで基準にする駅。座標は国土地理院の地名検索で確認した JR 線の駅の位置（2026-12-26） */
+/** エリアページで基準にする駅。座標は国土地理院の地名検索で確認した JR 線（府中駅・調布駅は京王線）の駅の位置（2026-12-26） */
 export const AREA_HUB_STATIONS: Record<AreaId, HubStation[]> = {
   'shinjuku-shibuya': [
     { name: '新宿駅', lat: 35.6896, lng: 139.69954 },
@@ -33,6 +33,9 @@ export const AREA_HUB_STATIONS: Record<AreaId, HubStation[]> = {
   tama: [
     { name: '立川駅', lat: 35.69761, lng: 139.41424 },
     { name: '八王子駅', lat: 35.6554, lng: 139.33915 },
+    { name: '府中駅', lat: 35.67205, lng: 139.48019 },
+    { name: '調布駅', lat: 35.65161, lng: 139.54508 },
+    { name: '町田駅', lat: 35.54152, lng: 139.44606 },
   ],
   'kanagawa-saitama': [
     { name: '横浜駅', lat: 35.46565, lng: 139.62012 },
