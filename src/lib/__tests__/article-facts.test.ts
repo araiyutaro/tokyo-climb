@@ -54,8 +54,8 @@ describe('記事本文は公式サイトと掲載データに合わせる', () =
     expect(tipsText).not.toContain('13,000〜15,500円');
     expect(tipsText).not.toContain('13,000〜15,000円');
     expect(tipsText).not.toContain('350〜500円');
-    // 2026-12-18 に公式サイトで確認した 63 店舗のレンタルシューズは 220〜500 円
-    expect(tipsText).toContain('220円〜500円');
+    // 2026-12-26 に公式サイトで確認した 71 店舗のレンタルシューズは 0〜550 円（0 円は貸出無料の the FACTORY）
+    expect(tipsText).toContain('0円〜550円');
   });
   it('公式サイトで裏が取れなかった言い回しを記事に戻さない', () => {
     for (const phrase of ['国際大会規格', '関東最大級', 'どのジムにも男女別の更衣室', '置きシューズロッカー', '（16cm〜）', '6大リード施設']) {

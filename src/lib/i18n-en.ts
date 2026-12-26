@@ -471,6 +471,36 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enPrefecture: 'Chiba',
     enHighlight: "Has a MoonBoard 2024 and walls from a kids/beginner wall to steep angles and roofs. Closed on Tuesdays and Thursdays; monthly-pass members can climb 24 hours a day. 10 free parking spaces.",
   },
+  'the-factory-tokiwadai': {
+    enName: 'the FACTORY Tokiwadai',
+    enStation: '10 min walk from Tokiwadai Sta. North Exit (Tobu Tojo Line) / 12 min from Naka-Itabashi Sta. / 15 min from Itabashi-Honcho Sta. Exit A4',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'A bouldering-only gym in Itabashi with six walls from about 85 to 155 degrees and around 100 problems. Rental shoes and chalk are free. There is no parking lot.',
+  },
+  'js-ikebukuro': {
+    enName: 'J&S Ikebukuro',
+    enStation: '10 min walk from Ikebukuro Sta. / 10 min from Mejiro Sta. and Zoshigaya Sta.',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'A bouldering-only gym open since 2003 that focuses on one-on-one lessons. It has slab, vertical, 110-degree, 120-degree, three-step overhang and 3D walls. Closed on Mondays.',
+  },
+  'piglet-togoshi': {
+    enName: 'PIGLET Climbing Gym',
+    enStation: '3 min walk from Togoshi Sta. / 3 min from Togoshi-ginza Sta.',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'A bouldering gym in Shinagawa with walls from 85 to 130 degrees. First-time visitors get a lecture of about 30 minutes, and children can climb from age 5. No car or bicycle parking.',
+  },
+  'headrock-kikukawa': {
+    enName: 'HEADROCK Climbing Gym',
+    enStation: '2 min walk from Kikukawa Sta. Exit A1 / 7 min from Morishita Sta. Exit A4 / 14 min from Kiyosumi-Shirakawa Sta. Exit A1',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'A bouldering gym with a MoonBoard and seven weekly problems renewed every Tuesday. Open until 23:30 Tuesday to Friday; closed on Mondays.',
+  },
+  'madrock-hachioji': {
+    enName: 'Madrock Climbing Gym Hachioji',
+    enStation: '16 min walk from Keio-Horinouchi Sta. / 20 min from Minami-Osawa Sta.',
+    enPrefecture: 'Tokyo',
+    enHighlight: 'A bouldering gym with a climbing gear shop on the 2nd floor and a themed concept wall that changes by period. Five parking spaces in front of the gym.',
+  },
 };
 
 export function getEnGymProfile(gym: Gym): EnGymProfile {

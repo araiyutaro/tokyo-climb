@@ -1992,7 +1992,7 @@
           "plan": "day",
           "amountYen": 2200,
           "labelJa": "一般 1日",
-          "labelEn": "Adult, 1 day"
+          "labelEn": "Adult, 1-day use"
         },
         {
           "audience": "adult",
@@ -4702,6 +4702,306 @@
         "conditionJa": "キッズ（4才～小学生）のご利用には保護者様の付き添いが必要です。キッズの施設利用可能時間は21時までです"
       },
       "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "the-factory-tokiwadai",
+      "checkedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://thefactory-climbing.com/",
+        "https://thefactory-climbing.com/for-beginner/"
+      ],
+      "registrationFeeYen": 1000,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2200,
+          "labelJa": "一般 1日利用",
+          "labelEn": "Adult, 1-day use"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1800,
+          "labelJa": "学生 1日利用",
+          "labelEn": "Student, 1 day"
+        },
+        {
+          "audience": "kids",
+          "plan": "hours2",
+          "amountYen": 1500,
+          "labelJa": "小学生以下 2時間利用",
+          "labelEn": "Elementary school age and under, 2 hours"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14000,
+          "labelJa": "一般 1ヶ月PASS",
+          "labelEn": "Adult, 1-month pass"
+        }
+      ],
+      "rentalShoesYen": 0,
+      "rentalChalkYen": 0,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学生以下は、初回は親子体験パック（保護者1人と子ども1人で3,000円、1時間、初回登録料込み）のみの受付です。18:30以降は利用できず、基本的にキッズルーム限定です"
+      },
+      "lockerRoom": true,
+      "parking": false
+    },
+    {
+      "gymId": "js-ikebukuro",
+      "checkedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://js-climbing.com/ikebukuro/price/",
+        "https://js-climbing.com/ikebukuro/facility/",
+        "https://js-climbing.com/ikebukuro/info/"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2200,
+          "labelJa": "当日利用料金",
+          "labelEn": "Day use"
+        },
+        {
+          "audience": "junior",
+          "plan": "day",
+          "amountYen": 1650,
+          "labelJa": "当日利用料金（中高生、レンタルシューズ込み）",
+          "labelEn": "Junior and high school students, day use incl. rental shoes"
+        },
+        {
+          "audience": "kids",
+          "plan": "day",
+          "amountYen": 1100,
+          "labelJa": "当日利用料金（小学生、レンタルシューズ込み）",
+          "labelEn": "Elementary school students, day use incl. rental shoes"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "月間フリーパス",
+          "labelEn": "Monthly pass"
+        }
+      ],
+      "rentalShoesYen": 550,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学4〜6年生は1人でも利用できます（子どもだけの場合は入会金が必要）。小学1〜3年生は大人の同伴と初回レッスン、未就学児は大人の利用と初回レッスンが必要です"
+      },
+      "lockerRoom": true,
+      "notes": "レンタルシューズは初回登録時は無料。スターターセット（4回のレッスン、入会金・利用料・レンタルシューズ込み）は13,200円"
+    },
+    {
+      "gymId": "piglet-togoshi",
+      "checkedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://piglet-climb.com/top-2/prices/",
+        "https://piglet-climb.com/"
+      ],
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1800,
+          "labelJa": "一般 平日 終日利用（2回目以降）",
+          "labelEn": "Adult, weekday, all day (from the 2nd visit)"
+        },
+        {
+          "audience": "adult",
+          "plan": "evening",
+          "amountYen": 1500,
+          "labelJa": "一般 平日 21時以降の入店（2回目以降）",
+          "labelEn": "Adult, weekday, entry after 21:00 (from the 2nd visit)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2100,
+          "labelJa": "一般 土日祝 終日利用（2回目以降）",
+          "labelEn": "Adult, weekend/holiday, all day (from the 2nd visit)"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1400,
+          "labelJa": "高校・大学生 平日 終日利用（2回目以降）",
+          "labelEn": "High school/university student, weekday, all day (from the 2nd visit)"
+        },
+        {
+          "audience": "kids",
+          "plan": "weekdayDay",
+          "amountYen": 1300,
+          "labelJa": "小・中学生 平日 終日利用（2回目以降）",
+          "labelEn": "Elementary/junior high student, weekday, all day (from the 2nd visit)"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 12500,
+          "labelJa": "フリーパス 男性・一般（初月）",
+          "labelEn": "Monthly pass, men/general, first month"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 9500,
+          "labelJa": "フリーパス 女性・学生（初月）",
+          "labelEn": "Monthly pass, women/students, first month"
+        }
+      ],
+      "rentalShoesYen": 300,
+      "rentalChalkYen": 100,
+      "firstTimePack": {
+        "amountYen": 3100,
+        "labelJa": "初回利用料 一般 平日（土日祝は3,400円）"
+      },
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "5歳から利用できます。小学生以下は保護者同伴で18時まで（平日はキッズスクール開始前まで）、中学生は21時までです"
+      },
+      "lockerRoom": true,
+      "parking": false
+    },
+    {
+      "gymId": "headrock-kikukawa",
+      "checkedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://headrock-climbing.com/price-list",
+        "https://headrock-climbing.com/access",
+        "https://headrock-climbing.com/about"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "hours1",
+          "amountYen": 1540,
+          "labelJa": "一般 1.5時間",
+          "labelEn": "Adult, 1.5 hours"
+        },
+        {
+          "audience": "adult",
+          "plan": "hours3",
+          "amountYen": 1870,
+          "labelJa": "一般 3時間",
+          "labelEn": "Adult, 3 hours"
+        },
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2200,
+          "labelJa": "一般 1日利用",
+          "labelEn": "Adult, 1-day use"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1870,
+          "labelJa": "学生A（大学生・大学院生・専門学生）1日利用",
+          "labelEn": "University/vocational student, 1 day"
+        },
+        {
+          "audience": "junior",
+          "plan": "day",
+          "amountYen": 1650,
+          "labelJa": "学生B（高校生・中学生・小学生）1日利用",
+          "labelEn": "Elementary to high school student, 1 day"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14000,
+          "labelJa": "一般 1ヶ月パス",
+          "labelEn": "Adult, 1-month pass"
+        }
+      ],
+      "rentalShoesYen": 110,
+      "rentalChalkYen": 110,
+      "firstTimePack": {
+        "amountYen": 2970,
+        "labelJa": "初回パック",
+        "includesJa": "登録料＋1日利用"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小・中学生の平日の利用は18:30までです"
+      },
+      "lockerRoom": true,
+      "parking": false,
+      "notes": "レンタルは初回無料。木曜はレンタルシューズ無料、金曜はレディースデー"
+    },
+    {
+      "gymId": "madrock-hachioji",
+      "checkedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://www.bouldering-climbinggym-madrock.com/climbing-gym"
+      ],
+      "registrationFeeYen": 1100,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "day",
+          "amountYen": 2300,
+          "labelJa": "一般 施設利用料（平日・土日祝日一律）",
+          "labelEn": "Adult, day use (weekdays and weekends)"
+        },
+        {
+          "audience": "student",
+          "plan": "day",
+          "amountYen": 1700,
+          "labelJa": "大学・高校生 施設利用料",
+          "labelEn": "University/high school student, day use"
+        },
+        {
+          "audience": "junior",
+          "plan": "day",
+          "amountYen": 1300,
+          "labelJa": "中学生以下 施設利用料",
+          "labelEn": "Junior high school age and under, day use"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 14300,
+          "labelJa": "一般 月パスポート（31日）",
+          "labelEn": "Adult, 31-day pass"
+        }
+      ],
+      "rentalShoesYen": 440,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 1600,
+        "labelJa": "初心者体験会（1時間）",
+        "includesJa": "会員登録料・レンタルシューズ・チョーク"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "小学1年生から利用できます。小学生・中学生は保護者の同伴が必要です"
+      },
       "parking": true
     }
   ]

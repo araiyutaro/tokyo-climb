@@ -50,6 +50,7 @@ export const RAIL_LINES: RailLine[] = [
       'basecamp-shinjuku',
       'noborock-takadanobaba',
       'noborock-ikebukuro',
+      'js-ikebukuro',
       'rhino-and-bird-nishinippori',
       'bpump-akiba',
       'boulcom-tokyo',
@@ -213,8 +214,8 @@ export const RAIL_LINES: RailLine[] = [
     description:
       '京王線と都営新宿線の新宿・曙橋・西調布・中河原・八王子周辺のボルダリングジムを一覧で比較。最寄り駅からの距離と営業時間、公式サイトで確認した料金をまとめています。',
     lead:
-      '京王線と、直通運転している都営新宿線の駅の周辺にあるボルダリングジムをまとめました。曙橋のBETA Climbing GymとROCKY 新宿曙橋、調布・府中のWESTROCK、八王子のDボルダリングなどがあります。',
-    keyStations: ['曙橋', '新宿', '西調布', '分倍河原', '中河原', '京王八王子'],
+      '京王線と、直通運転している都営新宿線の駅の周辺にあるボルダリングジムをまとめました。曙橋のBETA Climbing GymとROCKY 新宿曙橋、調布・府中のWESTROCK、八王子のDボルダリングのほか、都営新宿線の菊川にHEADROCK、京王相模原線の京王堀之内にマッドロックがあります。',
+    keyStations: ['菊川', '曙橋', '新宿', '西調布', '分倍河原', '中河原', '京王堀之内', '京王八王子'],
     points: [
       'BETA Climbing Gym 曙橋は曙橋駅A1出口から徒歩20秒で、年中無休の24時間営業（初めての人はスタッフ対応時間に来店）。リードとトップロープの壁もある',
       'WESTROCK 調布（西調布駅北口から徒歩5分）と府中（中河原駅から徒歩5分）は、どちらも駐車場がある（公式サイトで確認）',
@@ -228,6 +229,8 @@ export const RAIL_LINES: RailLine[] = [
       'basecamp-shinjuku',
       'westrock-chofu',
       'westrock-fuchu',
+      'headrock-kikukawa',
+      'madrock-hachioji',
       'dbouldering-hachioji',
     ],
     faqs: [
