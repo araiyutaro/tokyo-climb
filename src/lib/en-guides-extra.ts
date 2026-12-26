@@ -176,7 +176,7 @@ export const EXTRA_EN_GUIDES: EnGuide[] = [
         body: 'Whether you can climb depends on the weather and the river on the day; if in doubt, do not climb. Do not climb right after rain while the rock is wet, keep away from the riverbank when the water is high or it has rained upstream, and remember that winter days are short. If the weather turns, gyms near stations on the JR Chuo Line make an easy backup.',
         bullets: [
           'B-PUMP Ogikubo: 1 min from Ogikubo Station; 13:00–23:00 on weekdays, 10:00–21:00 on weekends and holidays.',
-          'Mitaka Gym: 1 min from the north exit of Mitaka Station; 13:00–24:00 on weekdays and 10:00–24:00 on weekends and holidays. Some hours are unstaffed, and entry then requires prior registration.',
+          'Mitaka Gym: 1 min from the north exit of Mitaka Station; 13:00–1:00 a.m. on weekdays and 10:00–1:00 a.m. on weekends and holidays. Some hours are unstaffed, and entry then requires prior registration.',
           'D.Bouldering +Lead Tachikawa: 4 min from Tachikawa Station; 15:00–22:00 on weekdays and 10:00–19:00 on weekends and holidays. First-timers should come during staffed hours.',
           'D.Bouldering Hachioji OPA: directly connected to the south exit of Hachioji Station; 10:00–22:00 on weekdays and 11:30–21:00 on weekends and holidays. Showers are available.',
         ],

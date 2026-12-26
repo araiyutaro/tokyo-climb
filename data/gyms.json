@@ -2929,38 +2929,38 @@
       "regularHours": {
         "mon": {
           "open": "13:00",
-          "close": "24:00"
+          "close": "25:00"
         },
         "tue": {
           "open": "13:00",
-          "close": "24:00"
+          "close": "25:00"
         },
         "wed": {
           "open": "13:00",
-          "close": "24:00"
+          "close": "25:00"
         },
         "thu": {
           "open": "13:00",
-          "close": "24:00"
+          "close": "25:00"
         },
         "fri": {
           "open": "13:00",
-          "close": "24:00"
+          "close": "25:00"
         },
         "sat": {
           "open": "10:00",
-          "close": "24:00"
+          "close": "25:00"
         },
         "sun": {
           "open": "10:00",
-          "close": "24:00"
+          "close": "25:00"
         },
         "holiday": {
           "open": "10:00",
-          "close": "24:00"
+          "close": "25:00"
         }
       },
-      "memberHoursNote": "夜間無人営業あり（要登録：平日23:00〜24:00 / 土日祝20:00〜24:00）",
+      "memberHoursNote": "夜間無人営業あり（要登録：平日22:00〜翌1:00 / 土日祝19:00〜翌1:00）",
       "links": {
         "website": "http://mitakagym.com/",
         "scheduleUrl": "http://mitakagym.com/",
@@ -2979,9 +2979,17 @@
       "officialChecks": [
         {
           "item": "yearEnd",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-26",
           "sourceUrls": [
-            "http://mitakagym.com/eigyo-2612/2026/11/29/"
+            "http://mitakagym.com/nenmatsu/2026/12/23/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "http://mitakagym.com/price/",
+            "http://mitakagym.com/access/"
           ]
         }
       ]

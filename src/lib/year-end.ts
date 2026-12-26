@@ -1,3 +1,4 @@
+import { formatCloseTime } from '@/lib/gym-price-helpers';
 import type { Gym, ScheduleEvent } from '@/lib/schema';
 import { addDaysToDateStr, resolveDayHours } from '@/lib/schedule';
 
@@ -41,7 +42,7 @@ function toCell(gym: Gym, date: string, events: ScheduleEvent[]): YearEndCell {
     return {
       date,
       kind: r.isSpecialHours ? 'special' : 'regular',
-      label: `${r.effectiveHours.open}〜${r.effectiveHours.close}`,
+      label: `${r.effectiveHours.open}〜${formatCloseTime(r.effectiveHours.close)}`,
     };
   }
   return r.closedReason === 'regular_closed'
