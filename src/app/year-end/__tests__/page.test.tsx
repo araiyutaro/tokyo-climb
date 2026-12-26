@@ -34,6 +34,13 @@ describe('/year-end 年末年始の営業ページ', () => {
     expect(ogikubo.textContent).toContain('休業');
   });
 
+  it('24時を過ぎる閉店は「翌1:00」の形で書く', () => {
+    render(<YearEndPage />);
+    const table = screen.getByTestId('year-end-table').textContent ?? '';
+    expect(table).toContain('10:00〜翌1:00');
+    expect(table).not.toMatch(/〜2[4-9]:/);
+  });
+
   it('日ごとの営業ジム数と、告知未確認のジムを出す', () => {
     const schedule = buildYearEndSchedule(dataset.gyms, dataset.events, '2026-12-22');
     render(<YearEndPage />);

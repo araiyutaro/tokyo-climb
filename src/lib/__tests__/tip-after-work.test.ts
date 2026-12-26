@@ -18,7 +18,7 @@ describe('仕事帰りボルダリングの記事', () => {
     expect(text()).toContain('NOBOROCK 高田馬場は平日22:45まで');
     expect(close('basecamp-shinjuku')).toBe('23:00');
     expect(text()).toContain('Urban Base Camp 新宿');
-    expect(close('mitaka-gym')).toBe('24:00');
-    expect(text()).toContain('三鷹ジム（三鷹駅北口徒歩1分、平日24:00まで）');
+    expect(close('mitaka-gym')).toBe('25:00');
+    expect(text()).toContain('三鷹ジム（三鷹駅北口徒歩1分、平日は翌1:00まで）');
   });
 });

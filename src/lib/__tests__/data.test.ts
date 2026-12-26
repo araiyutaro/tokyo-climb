@@ -143,9 +143,11 @@ describe('data integrity', () => {
     expect(byId.get('project-yokohama')?.regularHours.fri).toEqual({ open: '15:00', close: '23:00' });
     expect(byId.get('project-yokohama')?.regularHours.sat).toEqual({ open: '12:00', close: '20:00' });
 
-    // 三鷹ジム: 平日 13:00-24:00 / 土日祝 10:00-24:00
-    expect(byId.get('mitaka-gym')?.regularHours.sat).toEqual({ open: '10:00', close: '24:00' });
-    expect(byId.get('mitaka-gym')?.regularHours.sun).toEqual({ open: '10:00', close: '24:00' });
+    // 三鷹ジム（料金・アクセスのページ）: 平日 13:00-25:00 / 土日祝 10:00-25:00
+    expect(byId.get('mitaka-gym')?.regularHours.mon).toEqual({ open: '13:00', close: '25:00' });
+    expect(byId.get('mitaka-gym')?.regularHours.sat).toEqual({ open: '10:00', close: '25:00' });
+    expect(byId.get('mitaka-gym')?.regularHours.sun).toEqual({ open: '10:00', close: '25:00' });
+    expect(byId.get('mitaka-gym')?.memberHoursNote).toContain('平日22:00〜翌1:00');
 
     // BOULCOM 川崎: 平日 10:00-23:00 / 土日祝 10:00-21:00
     expect(byId.get('boulcom-kawasaki')?.regularHours.mon).toEqual({ open: '10:00', close: '23:00' });
