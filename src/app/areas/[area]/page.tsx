@@ -16,6 +16,9 @@ import { getEnAreaById } from '@/lib/en-areas';
 import { GymGroupInsightsSection } from '@/components/GymGroupInsightsSection';
 import { getGymGroupInsights, summarizeProfileLead } from '@/lib/gym-group-insights';
 import { loadGymProfiles } from '@/lib/gym-profiles';
+import { loadGymFacts } from '@/lib/gym-facts';
+import { AREA_HUB_STATIONS, buildNearbyGyms } from '@/lib/station-nearby';
+import { StationNearbyTable } from '@/components/StationNearbyTable';
 
 export const revalidate = 86400;
 
@@ -142,6 +145,14 @@ export default async function AreaDetailPage({
             </span>
           </div>
         </section>
+
+        {AREA_HUB_STATIONS[areaId].map((hub) => (
+          <StationNearbyTable
+            key={hub.name}
+            stationName={hub.name}
+            rows={buildNearbyGyms(hub, dataset.gyms, loadGymFacts())}
+          />
+        ))}
 
         <GymGroupInsightsSection label={seo.label} insights={insights} />
 
