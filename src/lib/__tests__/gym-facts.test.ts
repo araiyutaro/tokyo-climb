@@ -140,7 +140,7 @@ describe('data/gym-facts.json（実データ）', () => {
     expect(odd).toEqual([]);
   });
 
-  it('掲載 75 店舗のうち 60 店舗以上に、料金の記録がある', () => {
+  it('掲載 82 店舗のうち 60 店舗以上に、料金の記録がある', () => {
     expect(facts.filter((f) => f.prices.length > 0).length).toBeGreaterThanOrEqual(60);
   });
 
