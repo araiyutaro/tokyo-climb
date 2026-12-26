@@ -201,7 +201,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'independent',
-    relatedTipSlugs: ['chalk-and-skincare-tips', 'bouldering-3kyu-training-plan'],
+    relatedTipSlugs: ['bouldering-injury-accident-insurance', 'chalk-and-skincare-tips', 'bouldering-3kyu-training-plan'],
   },
   {
     slug: 'tokyo-lead-climbing-gyms-guide',
@@ -300,7 +300,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'noborock',
-    relatedTipSlugs: ['bouldering-gym-registration-minor-consent', 'bouldering-first-time-guide', 'climbing-gym-etiquette'],
+    relatedTipSlugs: ['bouldering-injury-accident-insurance', 'bouldering-gym-registration-minor-consent', 'bouldering-first-time-guide', 'climbing-gym-etiquette'],
   },
   {
     slug: 'bouldering-after-work-checklist',

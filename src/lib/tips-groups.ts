@@ -106,6 +106,6 @@ export const GROUP_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'independent',
-    relatedTipSlugs: ['bouldering-gym-registration-minor-consent', 'bouldering-student-price-tokyo', 'bouldering-first-time-guide', 'climbing-lessons-for-adults-tokyo', 'climbing-gym-etiquette'],
+    relatedTipSlugs: ['bouldering-injury-accident-insurance', 'bouldering-gym-registration-minor-consent', 'bouldering-student-price-tokyo', 'bouldering-first-time-guide', 'climbing-lessons-for-adults-tokyo', 'climbing-gym-etiquette'],
   },
 ];
