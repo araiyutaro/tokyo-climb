@@ -1,6 +1,7 @@
 import { loadDataset } from './data';
 import { formatYen, loadGymFacts } from './gym-facts';
 import { GYM_LESSONS, GYM_LESSON_KIND_LABELS, GYM_LESSON_KIND_ORDER } from './gym-lessons';
+import { GROUP_KIND_LABELS, GROUP_KIND_ORDER, GYM_GROUPS, type GroupKind } from './gym-groups';
 import { ALONE_LABELS, ALONE_ORDER, GYM_REGISTRATION, type AloneFrom } from './gym-registration';
 import type { Gym, GymFacts } from './schema';
 import { listStudentPrices } from './student-prices';
@@ -286,6 +287,38 @@ function buildRegistrationSections(gyms: readonly Gym[]): TipSection[] {
   ];
 }
 
+const GROUP_NOTES: Record<GroupKind, string> = {
+  charter: '公式サイトに貸切の案内があるジムです。料金は変わることがあるので、日程と人数を伝えて見積もりを確かめてください。',
+  group: '団体の料金か、団体の受け入れの案内があるジムです。貸切ができるかは、ジムに問い合わせてください。',
+  contact: '人数が多いときは、先に連絡や予約をするよう案内しているジムです。',
+  no: '公式サイトで、貸切や団体での利用を受けていないと案内しているジムです。',
+};
+
+function buildGroupSections(gyms: readonly Gym[]): TipSection[] {
+  const rows = gyms.flatMap((gym) => (GYM_GROUPS[gym.id] ? [{ gym, item: GYM_GROUPS[gym.id] }] : []));
+  return GROUP_KIND_ORDER.flatMap((kind, index) => {
+    const list = rows.filter((r) => r.item.kind === kind);
+    if (list.length === 0) return [];
+    const lead =
+      index === 0
+        ? '2026年12月27日に各ジムの公式サイトで確認した内容です。名前が無いジムで、貸切や団体の利用ができないとは限りません。出典は、各ジムのページにまとめています。'
+        : '';
+    return [
+      {
+        id: `data-group-${kind}`,
+        heading: `${GROUP_KIND_LABELS[kind]}（${list.length}店舗）`,
+        body: `${lead}${GROUP_NOTES[kind]}`,
+        bullets: groupByText(
+          list.map(({ gym, item }) => ({
+            name: gym.name,
+            text: [item.charter, item.group, item.booking].filter(Boolean).join('／'),
+          })),
+        ),
+      },
+    ];
+  });
+}
+
 const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[]) => TipSection[]> = {
   'bouldering-pass-and-budget-guide': buildPassSection,
   'tokyo-lead-climbing-gyms-guide': buildRopeSection,
@@ -295,6 +328,7 @@ const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[])
   'bouldering-student-price-tokyo': buildStudentSection,
   'climbing-lessons-for-adults-tokyo': buildLessonSections,
   'bouldering-gym-registration-minor-consent': buildRegistrationSections,
+  'bouldering-gym-private-rental-group-discount': buildGroupSections,
 };
 
 export const TIP_DATA_SECTION_SLUGS = Object.keys(BUILDERS);

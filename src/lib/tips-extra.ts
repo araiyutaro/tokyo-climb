@@ -47,7 +47,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'noborock',
-    relatedTipSlugs: ['bouldering-student-price-tokyo', 'bouldering-first-time-guide', 'bouldering-after-work-checklist'],
+    relatedTipSlugs: ['bouldering-gym-private-rental-group-discount', 'bouldering-student-price-tokyo', 'bouldering-first-time-guide', 'bouldering-after-work-checklist'],
   },
   {
     slug: 'bouldering-3kyu-training-plan',

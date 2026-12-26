@@ -39,6 +39,7 @@ import { getGymEditorialProfile } from '@/lib/gym-profiles';
 import { buildGymFaqs } from '@/lib/gym-faqs';
 import { getGymFacts } from '@/lib/gym-facts';
 import { GymFactsSection } from '@/components/GymFactsSection';
+import { GymGroupsSection } from '@/components/GymGroupsSection';
 import { GymLessonsSection } from '@/components/GymLessonsSection';
 import { GymRegistrationSection } from '@/components/GymRegistrationSection';
 import { GYM_LESSONS } from '@/lib/gym-lessons';
@@ -378,6 +379,8 @@ export default async function GymDetailPage({
           {GYM_REGISTRATION[gym.id] && (
             <GymRegistrationSection gymName={gym.name} registration={GYM_REGISTRATION[gym.id]} />
           )}
+
+          <GymGroupsSection gymId={gym.id} gymName={gym.name} />
 
           {GYM_LESSONS[gym.id] && <GymLessonsSection gymName={gym.name} lessons={GYM_LESSONS[gym.id]} />}
 

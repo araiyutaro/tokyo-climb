@@ -130,6 +130,6 @@ export const REGISTRATION_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'near-station',
-    relatedTipSlugs: ['bouldering-first-time-guide', 'kids-and-family-bouldering-tokyo', 'bouldering-student-price-tokyo', 'solo-bouldering-tips-and-gym-picks'],
+    relatedTipSlugs: ['bouldering-gym-private-rental-group-discount', 'bouldering-first-time-guide', 'kids-and-family-bouldering-tokyo', 'bouldering-student-price-tokyo', 'solo-bouldering-tips-and-gym-picks'],
   },
 ];
