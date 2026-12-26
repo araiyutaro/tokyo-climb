@@ -47,7 +47,7 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'noborock',
-    relatedTipSlugs: ['bouldering-first-time-guide', 'bouldering-after-work-checklist'],
+    relatedTipSlugs: ['bouldering-student-price-tokyo', 'bouldering-first-time-guide', 'bouldering-after-work-checklist'],
   },
   {
     slug: 'bouldering-3kyu-training-plan',
@@ -347,6 +347,6 @@ export const EXTRA_CLIMB_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'near-station',
-    relatedTipSlugs: ['bouldering-pass-and-budget-guide', 'bouldering-finger-injury-prevention'],
+    relatedTipSlugs: ['bouldering-student-price-tokyo', 'bouldering-pass-and-budget-guide', 'bouldering-finger-injury-prevention'],
   },
 ];

@@ -1,6 +1,7 @@
 import { loadDataset } from './data';
 import { formatYen, loadGymFacts } from './gym-facts';
 import type { Gym, GymFacts } from './schema';
+import { listStudentPrices } from './student-prices';
 import type { ClimbTip } from './tips';
 import {
   ROPE_KINDS,
@@ -185,12 +186,38 @@ function buildSoloSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
   ];
 }
 
+function buildStudentSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipSection[] {
+  const rows = listStudentPrices(gyms, list);
+  if (rows.length === 0) return [];
+
+  const amounts = [...new Set(rows.map((r) => r.student))];
+  return [
+    {
+      id: 'data-student',
+      heading: `学生の1日料金が安い順の一覧（${rows.length}店舗）`,
+      body:
+        `${formatJaDate(latestCheckedAt(rows.map((r) => r.facts)))}までに各ジムの公式サイトで確認した、学生と一般の1日料金です。平日と土日祝で料金が違うジムは平日の料金で、かっこの中が一般（男女で違うジムは男性）の料金です。` +
+        '時間制の料金しか確認できなかったジムは入れていません。',
+      bullets: amounts.map(
+        (amount) =>
+          `学生${yen(amount)}: ${rows
+            .filter((r) => r.student === amount)
+            .map((r) => `${r.gym.name}（${yen(r.adult)}）`)
+            .join('、')}`,
+      ),
+      tipBox:
+        '登録料やシューズのレンタル代が別にかかるジムがあります。土日祝は学生料金も上がるジムがあるので、行く前に各ジムのページから公式サイトの料金表を確認してください。',
+    },
+  ];
+}
+
 const BUILDERS: Record<string, (gyms: readonly Gym[], list: readonly GymFacts[]) => TipSection[]> = {
   'bouldering-pass-and-budget-guide': buildPassSection,
   'tokyo-lead-climbing-gyms-guide': buildRopeSection,
   'kids-and-family-bouldering-tokyo': buildKidsSection,
   'bouldering-after-work-checklist': buildLateSection,
   'solo-bouldering-tips-and-gym-picks': buildSoloSection,
+  'bouldering-student-price-tokyo': buildStudentSection,
 };
 
 export const TIP_DATA_SECTION_SLUGS = Object.keys(BUILDERS);

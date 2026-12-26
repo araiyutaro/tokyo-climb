@@ -384,6 +384,6 @@ export const EXTRA_CLIMB_TIPS_PART2: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'near-station',
-    relatedTipSlugs: ['bouldering-first-time-guide', 'bouldering-after-work-checklist'],
+    relatedTipSlugs: ['bouldering-student-price-tokyo', 'bouldering-first-time-guide', 'bouldering-after-work-checklist'],
   },
 ];

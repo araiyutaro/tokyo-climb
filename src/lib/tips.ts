@@ -2,6 +2,7 @@ import { z } from 'zod';
 import { EXTRA_CLIMB_TIPS } from './tips-extra';
 import { EXTRA_CLIMB_TIPS_PART2 } from './tips-extra-2';
 import { COMPETITION_TIPS } from './tips-competition';
+import { STUDENT_TIPS } from './tips-student';
 
 export const ClimbTipCategorySchema = z.enum(['beginner', 'gear', 'training']);
 export type ClimbTipCategory = z.infer<typeof ClimbTipCategorySchema>;
@@ -145,7 +146,7 @@ const RAW_TIPS: ClimbTip[] = [
       },
     ],
     relatedFeatureSlug: 'noborock',
-    relatedTipSlugs: ['bouldering-grades-explained', 'climbing-gym-etiquette'],
+    relatedTipSlugs: ['bouldering-student-price-tokyo', 'bouldering-grades-explained', 'climbing-gym-etiquette'],
   },
   {
     slug: 'bouldering-grades-explained',
@@ -565,6 +566,7 @@ const VALIDATED_TIPS: readonly ClimbTip[] = [
   ...EXTRA_CLIMB_TIPS,
   ...EXTRA_CLIMB_TIPS_PART2,
   ...COMPETITION_TIPS,
+  ...STUDENT_TIPS,
 ].map((t) => ClimbTipSchema.parse(t));
 const TIP_BY_SLUG = new Map(VALIDATED_TIPS.map((t) => [t.slug, t]));
 
