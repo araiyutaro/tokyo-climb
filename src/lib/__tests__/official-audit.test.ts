@@ -308,6 +308,18 @@ describe('年末年始の営業（公式告知）', () => {
     ['pump2-kawasaki', '2027-01-02', '12:00-20:00'],
     ['pump2-kawasaki', '2027-01-03', '10:00-21:00'],
     ['pump2-kawasaki', '2027-01-04', 'closed'],
+    // Dボルダリング足立保木間「足立保木間店 年末年始及び1月営業カレンダー」（2026/12/25）
+    // 「12/31（木）、1/1（金）は店休日となります。」（2026-12-26 確認）
+    ['boulders-adachi', '2026-12-30', '13:00-22:00'],
+    ['boulders-adachi', '2026-12-31', 'closed'],
+    ['boulders-adachi', '2027-01-01', 'closed'],
+    ['boulders-adachi', '2027-01-02', '11:00-20:00'],
+    // MORIPARK 2027年1月スケジュール画像「30・31・1 年末年始休業日」「2 2027年 初回営業 営業時間 10:00〜21:00」（2026-12-26 確認）
+    ['moripark-sports-wall', '2026-12-29', '12:00-22:00'],
+    ['moripark-sports-wall', '2026-12-30', 'closed'],
+    ['moripark-sports-wall', '2026-12-31', 'closed'],
+    ['moripark-sports-wall', '2027-01-01', 'closed'],
+    ['moripark-sports-wall', '2027-01-02', '10:00-21:00'],
     // GIRI.GIRI 2026-11-07 のお知らせ「１２／３０〜１／３は休業です。」（2026-12-15 確認）
     ['girigiri-nishitokyo', '2026-12-29', '14:00-22:00'],
     ['girigiri-nishitokyo', '2026-12-30', 'closed'],
