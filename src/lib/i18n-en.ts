@@ -453,6 +453,24 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enPrefecture: 'Tokyo',
     enHighlight: "Has a kids-only area usable from age 4. Monthly-pass members can climb 24 hours a day year-round, and the problems were fully reset in November 2026. There is no dedicated parking lot.",
   },
+  'dbouldering-kaihinmakuhari': {
+    enName: 'D.Bouldering Plus Lead Kaihin-Makuhari',
+    enStation: "2 min walk from Kaihin-Makuhari Sta. South Exit",
+    enPrefecture: 'Chiba',
+    enHighlight: "Has a 12.5 m lead wall with auto belays as well as a bouldering area of about 120 tsubo with 100 or more problems. It is on the 3rd floor of Plena Makuhari and open year-round.",
+  },
+  'dbouldering-soga': {
+    enName: 'D.Bouldering Plus Soga',
+    enStation: "6 min walk from Soga Sta. West Exit",
+    enPrefecture: 'Chiba',
+    enHighlight: "Has a Kilter Board and walls from gentle to steep angles and roofs. Monthly-pass members can climb 24 hours a day. It is in the Bayfront Soga shopping complex.",
+  },
+  'dbouldering-yachiyo': {
+    enName: 'D.Bouldering Plus Yachiyo',
+    enStation: "9 min walk from Yachiyo-Chuo Sta. (Toyo Rapid Line)",
+    enPrefecture: 'Chiba',
+    enHighlight: "Has a MoonBoard 2024 and walls from a kids/beginner wall to steep angles and roofs. Closed on Tuesdays and Thursdays; monthly-pass members can climb 24 hours a day. 10 free parking spaces.",
+  },
 };
 
 export function getEnGymProfile(gym: Gym): EnGymProfile {

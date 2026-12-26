@@ -71,7 +71,7 @@ const RAW_EN_GUIDES: EnGuide[] = [
       {
         id: 'costs-and-registration',
         heading: 'Registration Fees, Day Passes and Rentals',
-        body: 'Of the 65 gyms whose fees we checked on their official sites, 52 list a one-time registration fee (登録料) for the first visit. The PUMP group’s price page says that at a store you use for the first time, the first-visit registration fee is charged separately, so budget for it at each B-PUMP gym you visit. All prices below are tax-included as listed on each gym’s official site on 2026-12-18.',
+        body: 'Of the 68 gyms whose fees we checked on their official sites, 55 list a one-time registration fee (登録料) for the first visit. The PUMP group’s price page says that at a store you use for the first time, the first-visit registration fee is charged separately, so budget for it at each B-PUMP gym you visit. All prices below are tax-included as listed on each gym’s official site between 2026-12-18 and 2026-12-26.',
         bullets: [
           'B-PUMP Ogikubo: registration ¥2,200; adult full day ¥2,530 (weekdays and weekends); weekday daytime until 18:30 or evening from 18:00 ¥2,310; shoe rental ¥220, chalk ¥110.',
           'B-PUMP TOKYO Akihabara: registration ¥2,200; adult full day ¥2,420; weekday daytime or evening ¥2,200; shoe rental ¥330. There is no rental chalk, and powder chalk must be used in a chalk bag.',

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-26",
   "facts": [
     {
       "gymId": "bpump-ogikubo",
@@ -4465,6 +4465,241 @@
       "kids": {
         "allowed": true,
         "conditionJa": "小学生以上のお子様も保護者同伴で利用できます"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-kaihinmakuhari",
+      "checkedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/kaihin-makuhari/price/",
+        "https://www.d-b-c.jp/top/kaihin-makuhari/kids/",
+        "https://www.d-b-c.jp/kaihinmakuhari-news/facility/",
+        "https://www.d-b-c.jp/kaihinmakuhari-news/parking/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2150,
+          "labelJa": "一般（男性） 終日（平日）",
+          "labelEn": "Adult (men), all day (weekdays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2250,
+          "labelJa": "一般（男性） 終日（土日祝）",
+          "labelEn": "Adult (men), all day (Sat/Sun/holidays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1900,
+          "labelJa": "一般（女性） 終日（平日）",
+          "labelEn": "Adult (women), all day (weekdays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2000,
+          "labelJa": "一般（女性） 終日（土日祝）",
+          "labelEn": "Adult (women), all day (Sat/Sun/holidays)"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1800,
+          "labelJa": "学生・キッズ（2才～小学生） 終日（平日）",
+          "labelEn": "Students & kids (age 2 to elementary school), all day (weekdays)"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1900,
+          "labelJa": "学生・キッズ（2才～小学生） 終日（土日祝）",
+          "labelEn": "Students & kids (age 2 to elementary school), all day (Sat/Sun/holidays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 12100,
+          "labelJa": "1ヶ月通い放題パス 一般（男性）",
+          "labelEn": "1-month unlimited pass, adult (men)"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 3520,
+        "labelJa": "お試し1日パック（一般（男性））"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder",
+        "lead",
+        "autobelay"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズ（2才～小学生）のご利用には保護者様の付き添いが必要です"
+      },
+      "lockerRoom": true,
+      "parking": false
+    },
+    {
+      "gymId": "dbouldering-soga",
+      "checkedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/soga/price/",
+        "https://www.d-b-c.jp/top/soga/kids/",
+        "https://www.d-b-c.jp/soga-news/facility/",
+        "https://www.d-b-c.jp/soga-news/parking/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2200,
+          "labelJa": "一般（男性） 終日（平日）",
+          "labelEn": "Adult (men), all day (weekdays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2400,
+          "labelJa": "一般（男性） 終日（土日祝）",
+          "labelEn": "Adult (men), all day (Sat/Sun/holidays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2000,
+          "labelJa": "一般（女性） 終日（平日）",
+          "labelEn": "Adult (women), all day (weekdays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "一般（女性） 終日（土日祝）",
+          "labelEn": "Adult (women), all day (Sat/Sun/holidays)"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1500,
+          "labelJa": "学生・キッズ（5才～小学生） 終日（平日）",
+          "labelEn": "Students & kids (age 5 to elementary school), all day (weekdays)"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1600,
+          "labelJa": "学生・キッズ（5才～小学生） 終日（土日祝）",
+          "labelEn": "Students & kids (age 5 to elementary school), all day (Sat/Sun/holidays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 12100,
+          "labelJa": "1ヶ月通い放題パス 一般（男性）",
+          "labelEn": "1-month unlimited pass, adult (men)"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 3500,
+        "labelJa": "お試し1日パック"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズ（5才～小学生）のご利用には保護者様の付き添いが必要です"
+      },
+      "lockerRoom": true,
+      "parking": true
+    },
+    {
+      "gymId": "dbouldering-yachiyo",
+      "checkedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://www.d-b-c.jp/top/yachiyo/price/",
+        "https://www.d-b-c.jp/top/yachiyo/kids/",
+        "https://www.d-b-c.jp/yachiyo-news/facility/"
+      ],
+      "registrationFeeYen": 1650,
+      "prices": [
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 2100,
+          "labelJa": "一般（男性） 終日（平日）",
+          "labelEn": "Adult (men), all day (weekdays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2200,
+          "labelJa": "一般（男性） 終日（土日祝）",
+          "labelEn": "Adult (men), all day (Sat/Sun/holidays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekdayDay",
+          "amountYen": 1900,
+          "labelJa": "一般（女性） 終日（平日）",
+          "labelEn": "Adult (women), all day (weekdays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "weekendDay",
+          "amountYen": 2000,
+          "labelJa": "一般（女性） 終日（土日祝）",
+          "labelEn": "Adult (women), all day (Sat/Sun/holidays)"
+        },
+        {
+          "audience": "student",
+          "plan": "weekdayDay",
+          "amountYen": 1700,
+          "labelJa": "U22（22才以下の方） 終日（平日）",
+          "labelEn": "U22 (age 22 and under), all day (weekdays)"
+        },
+        {
+          "audience": "student",
+          "plan": "weekendDay",
+          "amountYen": 1800,
+          "labelJa": "U22（22才以下の方） 終日（土日祝）",
+          "labelEn": "U22 (age 22 and under), all day (Sat/Sun/holidays)"
+        },
+        {
+          "audience": "adult",
+          "plan": "month",
+          "amountYen": 13200,
+          "labelJa": "月パス 店頭払い 一般（男性）",
+          "labelEn": "Monthly pass paid at the gym, adult (men)"
+        }
+      ],
+      "rentalShoesYen": 330,
+      "rentalChalkYen": 330,
+      "firstTimePack": {
+        "amountYen": 3500,
+        "labelJa": "ビギナーパック（お試し1日パック）一般（男性）"
+      },
+      "taxIncluded": true,
+      "disciplines": [
+        "boulder"
+      ],
+      "kids": {
+        "allowed": true,
+        "conditionJa": "キッズ（4才～小学生）のご利用には保護者様の付き添いが必要です。キッズの施設利用可能時間は21時までです"
       },
       "lockerRoom": true,
       "parking": true

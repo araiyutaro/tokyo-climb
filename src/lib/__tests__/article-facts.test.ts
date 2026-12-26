@@ -19,8 +19,8 @@ describe('記事本文は公式サイトと掲載データに合わせる', () =
     expect(featuresText).toContain('天王洲アイル駅');
   });
 
-  it('Base Camp・D.Bouldering の店舗数は掲載データの件数と一致する', () => {
-    const total = countByChain('Base Camp') + countByChain('D.Bouldering');
+  it.each(['Base Camp', 'D.Bouldering'])('%s の店舗数は掲載データの件数と一致する', (chain) => {
+    const total = countByChain(chain);
     expect(featuresText).not.toContain('首都圏18店舗');
     expect(featuresText).toContain(`掲載${total}店舗`);
   });

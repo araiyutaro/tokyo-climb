@@ -25,6 +25,7 @@ export interface SiteChangelogEntry {
 
 /** 利用者に関係する主な更新。日付は git の記録による。新しい順に並べる */
 export const SITE_CHANGELOG: readonly SiteChangelogEntry[] = [
+  { date: '2026-12-26', text: 'D.Boulderingの海浜幕張・蘇我・八千代を追加し、掲載を70店舗に。D.Boulderingの店舗一覧を追加' },
   {
     date: '2026-12-18',
     text: '64店舗の料金・設備と紹介文を、公式サイトの記載から作り直し、出典と確認日を表示。ボルダリングガイドの記事10本を書き直し、根拠を確認できない記述を削除',

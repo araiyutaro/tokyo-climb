@@ -128,7 +128,7 @@ export const RAIL_LINES: RailLine[] = [
       'JR総武線の三鷹・荻窪・新宿・秋葉原・両国・錦糸町・船橋・津田沼周辺のボルダリングジムを一覧で比較。最寄り駅からの距離と営業時間、公式サイトで確認した料金をまとめています。',
     lead:
       '総武線の駅の周辺にあるボルダリングジムをまとめました。秋葉原のB-PUMP TOKYO、両国のROCKY、錦糸町のBase Camp Tokyo、千葉の船橋・津田沼のジムなどがあります。',
-    keyStations: ['三鷹', '荻窪', '新宿', '御茶ノ水', '秋葉原', '両国', '錦糸町', '船橋', '津田沼'],
+    keyStations: ['三鷹', '荻窪', '新宿', '御茶ノ水', '秋葉原', '両国', '錦糸町', '新小岩', '船橋', '津田沼'],
     points: [
       '秋葉原（B-PUMP TOKYO 秋葉原）・両国（ROCKY 両国）・錦糸町（Base Camp Tokyo 錦糸町）と、都心の東側に3つのチェーンのジムがある',
       'Base Camp Tokyo 錦糸町には、ボルダリングに加えてリードとトップロープの壁がある（公式サイトで確認）',
@@ -139,6 +139,7 @@ export const RAIL_LINES: RailLine[] = [
       'bpump-akiba',
       'rocky-ryogoku',
       'basecamp-kinshicho',
+      'dbouldering-shinkoiwa',
       'rocky-funabashi',
       'dbouldering-tsudanuma',
       'noborock-shinjuku',

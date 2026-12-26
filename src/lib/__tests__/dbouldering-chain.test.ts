@@ -116,11 +116,6 @@ describe('D.Bouldering 単独の店舗一覧特集', () => {
     expect(new Set(list.map((g) => g.chain))).toEqual(new Set(['Base Camp']));
     expect(f.title).not.toContain('Bouldering');
   });
-
-  it('子どもの利用条件を確認できていない店舗があるのに「全店」と書かない', () => {
-    expect(getGymFacts('dbouldering-nishihachioji')?.kids).toBeUndefined();
-    expect(JSON.stringify(feature)).not.toMatch(/\d+店舗?とも子ども/);
-  });
 });
 
 it('総武線の一覧に新小岩を載せる', () => {

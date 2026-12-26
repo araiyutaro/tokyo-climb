@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:00:00Z",
+  "updatedAt": "2026-12-26T06:30:00.000Z",
   "events": [
     {
       "id": "manual-bpump-ogikubo-2026-12-29-hours-change",
@@ -1734,6 +1734,70 @@
         "label": "公式サイト",
         "confidence": "verified",
         "fetchedAt": "2026-12-26T05:00:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-kaihinmakuhari-2026-12-31-hours-change",
+      "gymId": "dbouldering-kaihinmakuhari",
+      "type": "hours_change",
+      "title": "年末年始の休日営業（10:00〜20:00）",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "specialHours": {
+        "open": "10:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/kaihinmakuhari-news/12%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-26T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-kaihinmakuhari-2027-01-04-hold-change",
+      "gymId": "dbouldering-kaihinmakuhari",
+      "type": "hold_change_partial",
+      "title": "ボルダーエリアのセット（A壁・C壁・D壁一部・キッズウォール。1/6 のセット終了後に順次開放）",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-06",
+      "source": {
+        "url": "https://www.d-b-c.jp/kaihinmakuhari-news/%f0%9f%8e%8d1%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc%f0%9f%8e%8d-2",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-26T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-kaihinmakuhari-2027-01-13-hold-change",
+      "gymId": "dbouldering-kaihinmakuhari",
+      "type": "hold_change_partial",
+      "title": "リードエリアのホールド替え開始（期間中リードエリアは利用不可・ボルダーエリアは通常営業）",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-13",
+      "source": {
+        "url": "https://www.d-b-c.jp/kaihinmakuhari-news/%f0%9f%8e%8d1%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc%f0%9f%8e%8d-2",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-26T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-soga-2026-12-29-hours-change",
+      "gymId": "dbouldering-soga",
+      "type": "hours_change",
+      "title": "年末年始の祝日営業（10:00〜18:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "10:00",
+        "close": "18:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/soga-news/12%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-26T06:30:00.000Z"
       }
     }
   ]
