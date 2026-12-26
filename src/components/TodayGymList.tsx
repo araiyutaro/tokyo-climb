@@ -596,7 +596,7 @@ export function TodayGymList({
                         href="/tips"
                         className="rounded-xl bg-white px-3 py-1.5 font-bold text-teal-800 ring-1 ring-teal-200 hover:bg-teal-50 dark:bg-zinc-800 dark:text-teal-300 dark:ring-teal-900"
                       >
-                        初心者ガイド（6記事）
+                        初心者ガイド
                       </Link>
                     </div>
                   </div>

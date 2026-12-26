@@ -9,7 +9,7 @@ import { AdSlot } from '@/components/AdSlot';
 export const metadata: Metadata = {
   title: 'ボルダリング初心者ガイド・Tips集 | Tokyo Climb',
   description:
-    'ボルダリング初心者の持ち物・服装・料金相場、グレード目安（8級〜初段）、安全マナー、ホールド替え巡回術、初めてのマイシューズ選び、チョーク・指皮ケアまで全6記事で解説。',
+    `ボルダリング初心者の持ち物・服装・料金相場、グレード目安（8級〜初段）、安全マナー、ホールド替え巡回術、初めてのマイシューズ選び、チョーク・指皮ケアまで全${getAllClimbTips().length}記事で解説。`,
   alternates: { canonical: '/tips' },
 };
 

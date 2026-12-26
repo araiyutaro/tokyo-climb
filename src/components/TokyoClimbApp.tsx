@@ -425,7 +425,7 @@ export function TokyoClimbApp({
               href="/tips"
               className="shrink-0 rounded-full bg-teal-600 px-3 py-1 text-white transition-colors hover:bg-teal-700"
             >
-              初心者＆上達ガイド（16記事）
+              初心者＆上達ガイド
             </Link>
             <Link
               href="/gear"
@@ -540,7 +540,7 @@ export function TokyoClimbApp({
                 href="/tips"
                 className="rounded-lg bg-emerald-600 px-2.5 py-1 font-bold text-white hover:bg-emerald-700"
               >
-                ボルダリング初心者ガイド（全6記事）
+                ボルダリング初心者ガイド
               </Link>
               <Link
                 href="/hold-changes"

@@ -1,3 +1,5 @@
+import { getAllClimbTips } from '@/lib/tips';
+
 export const INDEXNOW_KEY = 'e5b8a2c63f148b752a09c4f86d35b1e7';
 
 export interface IndexNowPayload {
@@ -31,7 +33,7 @@ export function buildLlmsTxt(siteUrl: string): string {
 - [チェーン・条件別ジム特集](${base}/features)
 - [深夜・24時間営業ジム一覧](${base}/late-night)
 - [年末年始の営業（休業日・特別営業時間の一覧）](${base}/year-end)
-- [ボルダリング初心者＆上達ガイド（全16記事）](${base}/tips)
+- [ボルダリング初心者＆上達ガイド（全${getAllClimbTips().length}記事）](${base}/tips)
 - [ギア・チョーク紹介](${base}/gear)
 
 ## English Inbound Guide for Travelers

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { loadDataset } from '@/lib/data';
+import { getAllClimbTips } from '@/lib/tips';
 import { TokyoClimbApp } from '@/components/TokyoClimbApp';
 
 // Enable ISR (5 min) so Vercel CDN caches edge HTML and browser bf-cache works cleanly
@@ -93,7 +94,7 @@ export default function HomePage() {
                 ボルダリングの基礎ガイド（編集部書き下ろし）
               </h3>
               <Link href="/tips" className="text-xs font-bold text-teal-700 hover:underline dark:text-teal-400">
-                全16記事を見る →
+                全{getAllClimbTips().length}記事を見る →
               </Link>
             </div>
             <div className="mt-3 grid grid-cols-1 gap-2.5 text-xs sm:grid-cols-2 lg:grid-cols-3">
