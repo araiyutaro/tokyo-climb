@@ -203,10 +203,10 @@ export const EXTRA_EN_GUIDES: EnGuide[] = [
     title: 'Where to Buy Climbing Shoes & Gear in Tokyo: Specialist Shops, Fitting Tips & Tax-Free Rules',
     shortTitle: 'Where to Buy Climbing Shoes & Gear in Tokyo',
     description:
-      'Buying climbing shoes in Tokyo? Official details for Calafate Mejiro, the B-PUMP TOKYO Akihabara shop and Kamoshika Sports in Takadanobaba, how to try on shoes, and the tax-free refund rules for visitors from November 2026.',
+      'Buying climbing shoes in Tokyo? Official details for Calafate Mejiro, the B-PUMP TOKYO Akihabara shop and Kamoshika Sports in Takadanobaba, gyms where you can try shoes on, New Year closures, and the tax-free refund rules for visitors from November 2026.',
     badge: 'Gear & Shopping',
-    readingMinutes: 5,
-    updatedAt: '2026-12-18',
+    readingMinutes: 6,
+    updatedAt: '2026-12-26',
     keywords: ['buy climbing shoes Tokyo', 'Tokyo climbing gear shop', 'Calafate Tokyo climbing'],
     keyTakeaways: [
       'Calafate Mejiro (5 min from JR Mejiro Station) says it always stocks more than 90 climbing shoe models.',
@@ -217,11 +217,29 @@ export const EXTRA_EN_GUIDES: EnGuide[] = [
       {
         id: 'top-shops',
         heading: 'Climbing Gear Shops in Tokyo (Official Information)',
-        body: 'Locations and hours below are from each shop’s official site, checked on 2026-12-18. Shops close temporarily or change hours, so check the official site or social media before you go. Whether a shop is a tax-free shop is not something we have verified, so ask in store.',
+        body: 'Locations and hours below are from each shop’s official site, checked on 2026-12-26. Shops close temporarily or change hours, so check the official site or social media before you go. Whether a shop is a tax-free shop is not something we have verified, so ask in store.',
         bullets: [
-          'Calafate Mejiro (5 min from Mejiro Station on the JR Yamanote Line): a specialist climbing shop founded in October 1989 that says it always stocks more than 90 climbing shoe models. Open 11:00–20:00 on weekdays, 10:00–19:00 on Saturdays and 10:00–18:00 on Sundays and holidays; closed every Tuesday. No parking.',
+          'Calafate Mejiro (5 min from Mejiro Station on the JR Yamanote Line): a specialist climbing shop founded in October 1989 that says it always stocks more than 90 climbing shoe models. Open 11:00–20:00 on weekdays, 10:00–19:00 on Saturdays and 10:00–18:00 on Sundays and holidays; closed every Tuesday. It also carries shoes of 30 cm and larger, though not in every model. No parking.',
           'B-PUMP TOKYO Akihabara (5 min from Akihabara and Ochanomizu stations): listed on the official site as a bouldering gym and shop. Gym hours are 12:00–23:00 on weekdays, 11:00–21:00 on Saturdays and holidays and 10:00–21:00 on Sundays.',
           'Kamoshika Sports Yama-no-Mise main store (Takadanobaba): a mountaineering shop founded in 1964 that renewed its main store in 2022 and highlights its climbing gear selection. NOBOROCK Takadanobaba is 4 minutes from the Waseda exit of Takadanobaba Station, if you want to climb the same day.',
+          'Ishii Sports Yodobashi Shinjuku West (2 min from JR Shinjuku Station) and Ishii Sports Yodobashi Yokohama (about 3 min from the west exit of Yokohama Station): large outdoor shops that list climbing among their departments. Both open 9:30–22:00.',
+        ],
+      },
+      {
+        id: 'gym-shops',
+        heading: 'Gyms Where You Can Try Shoes On',
+        body: 'These gyms outside central Tokyo say on their official sites that you can try on climbing shoes in their shops. Stock changes, so ask before you travel for a specific model.',
+        bullets: [
+          'Climb Park Base Camp Iruma (Saitama, 13 min walk from Musashi-Fujisawa Station): staff measure your feet, check your foot shape and suggest shoes. Models that are out of stock can be ordered.',
+          'D.Bouldering Plus Tsudanuma, Funabashi and Kaihin-Makuhari (Chiba): shoes can be tried on or ordered in.',
+        ],
+      },
+      {
+        id: 'new-year',
+        heading: 'New Year Closures (2026–2027)',
+        body: 'Checked on 2026-12-26. We could not find New Year dates for Calafate or Ishii Sports, so check with the shop before you go.',
+        bullets: [
+          'Kamoshika Sports main store: closes at 17:00 on 30 December and is closed from 31 December to 3 January.',
         ],
       },
       {
@@ -253,7 +271,7 @@ export const EXTRA_EN_GUIDES: EnGuide[] = [
       },
       {
         q: 'Do Tokyo climbing shops carry large shoe sizes?',
-        a: 'Stock varies by shop and changes often. Calafate Mejiro says it always stocks more than 90 models, but availability of a particular size is not published, so contact the shop before you visit if you need a large size.',
+        a: 'Stock varies by shop and changes often. Calafate Mejiro says it carries shoes of 30 cm and larger, though not in every model, so contact the shop before you visit if you need a particular one.',
       },
     ],
     featuredGymIds: ['bpump-akiba', 'noborock-takadanobaba'],
