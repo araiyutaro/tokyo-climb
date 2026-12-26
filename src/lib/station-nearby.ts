@@ -1,5 +1,5 @@
 import { haversineDistanceKm, type Coordinates } from './geo';
-import { pickAdultDayPrice } from './gym-price-helpers';
+import { pickAdultDayPrice, pickAdultWeekendPrice } from './gym-price-helpers';
 import type { AreaId, Gym, GymFacts } from './schema';
 
 export interface HubStation extends Coordinates {
@@ -11,6 +11,8 @@ export interface NearbyGym {
   distanceKm: number;
   /** 公式サイトで確認できていない料金は null */
   dayPriceYen: number | null;
+  /** 平日の料金が無く、dayPriceYen が土日の料金のとき true */
+  weekendOnlyPrice: boolean;
   rentalShoesYen: number | null;
   registrationFeeYen: number | null;
 }
@@ -28,7 +30,10 @@ export const AREA_HUB_STATIONS: Record<AreaId, HubStation[]> = {
     { name: '新橋駅', lat: 35.66626, lng: 139.75852 },
   ],
   'chuo-west': [{ name: '荻窪駅', lat: 35.70443, lng: 139.62019 }],
-  tama: [{ name: '立川駅', lat: 35.69761, lng: 139.41424 }],
+  tama: [
+    { name: '立川駅', lat: 35.69761, lng: 139.41424 },
+    { name: '八王子駅', lat: 35.6554, lng: 139.33915 },
+  ],
   'kanagawa-saitama': [
     { name: '横浜駅', lat: 35.46565, lng: 139.62012 },
     { name: '大宮駅', lat: 35.9066, lng: 139.6229 },
@@ -49,11 +54,14 @@ export function buildNearbyGyms(
     .flatMap((gym) => {
       if (!gym.coordinates) return [];
       const facts = factsById.get(gym.id);
+      const dayPrice = facts && pickAdultDayPrice(facts);
+      const weekendPrice = facts && !dayPrice ? pickAdultWeekendPrice(facts) : undefined;
       return [
         {
           gym,
           distanceKm: haversineDistanceKm(station, gym.coordinates),
-          dayPriceYen: (facts && pickAdultDayPrice(facts)?.amountYen) ?? null,
+          dayPriceYen: (dayPrice ?? weekendPrice)?.amountYen ?? null,
+          weekendOnlyPrice: Boolean(weekendPrice),
           rentalShoesYen: facts?.rentalShoesYen ?? null,
           registrationFeeYen: facts?.registrationFeeYen ?? null,
         },

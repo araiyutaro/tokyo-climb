@@ -816,7 +816,7 @@
     },
     {
       "gymId": "dbouldering-tachikawa",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-26",
       "sourceUrls": [
         "https://www.d-b-c.jp/top/tachikawa/",
         "https://www.d-b-c.jp/tachikawa-news/facility/",
@@ -826,24 +826,24 @@
       "prices": [
         {
           "audience": "adult",
-          "plan": "weekendDay",
+          "plan": "day",
           "amountYen": 2400,
-          "labelJa": "一般(男性) 土日祝（通日）",
-          "labelEn": "Adult (men), Sat/Sun/holidays (full day)"
+          "labelJa": "一般(男性) 通日",
+          "labelEn": "Adult (men), full day"
         },
         {
           "audience": "student",
-          "plan": "weekendDay",
+          "plan": "day",
           "amountYen": 1800,
-          "labelJa": "一般(女性)・学生 土日祝（通日）",
-          "labelEn": "Adult (women) / students, Sat/Sun/holidays (full day)"
+          "labelJa": "一般(女性)・学生 通日",
+          "labelEn": "Adult (women) / students, full day"
         },
         {
           "audience": "kids",
-          "plan": "weekendDay",
+          "plan": "day",
           "amountYen": 1750,
-          "labelJa": "キッズ（小学生以下） 土日祝（通日）",
-          "labelEn": "Kids (elementary school and younger), Sat/Sun/holidays (full day)"
+          "labelJa": "キッズ（小学生以下） 通日",
+          "labelEn": "Kids (elementary school and younger), full day"
         },
         {
           "audience": "adult",
@@ -3976,7 +3976,7 @@
     },
     {
       "gymId": "dbouldering-nishihachioji",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-26",
       "sourceUrls": [
         "https://www.d-b-c.jp/top/nishihachioji/"
       ],

@@ -41,7 +41,7 @@ export function StationNearbyTable({ stationName, rows }: { stationName: string;
                   <span className="mt-0.5 block text-slate-500 dark:text-slate-400">{row.gym.nearestStation}</span>
                 </th>
                 <td className="whitespace-nowrap px-3 py-2.5">{`約${formatDistanceJa(row.distanceKm)}`}</td>
-                <td className="whitespace-nowrap px-3 py-2.5">{yen(row.dayPriceYen)}</td>
+                <td className="whitespace-nowrap px-3 py-2.5">{`${yen(row.dayPriceYen)}${row.weekendOnlyPrice ? '（土日）' : ''}`}</td>
                 <td className="whitespace-nowrap px-3 py-2.5">{yen(row.rentalShoesYen)}</td>
                 <td className="whitespace-nowrap px-3 py-2.5">{yen(row.registrationFeeYen)}</td>
               </tr>
@@ -50,7 +50,7 @@ export function StationNearbyTable({ stationName, rows }: { stationName: string;
         </table>
       </div>
       <p className="text-[11px] text-slate-500 dark:text-slate-400">
-        料金は大人の通常料金です（平日料金があれば平日、男女で分かれるジムは男性の料金）。公式サイトで確認できなかった項目のほか、1日料金や登録料の設定が見当たらないジムも「—」にしています。時間制の料金や初回向けのパックは、各ジムのページで確認してください。
+        料金は大人の通常料金です（平日料金があれば平日、男女で分かれるジムは男性の料金）。「（土日）」は、公式サイトに土日の料金だけが載っているジムです。公式サイトで確認できなかった項目のほか、1日料金や登録料の設定が見当たらないジムも「—」にしています。時間制の料金や初回向けのパックは、各ジムのページで確認してください。
       </p>
     </section>
   );
