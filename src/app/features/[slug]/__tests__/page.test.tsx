@@ -31,6 +31,14 @@ describe('/features/[slug]', () => {
     expect(text).not.toMatch(UNSUPPORTED);
   });
 
+  it('全店同額のときは、店名を並べずに同額と書く', async () => {
+    const { container } = render(await FeaturePage({ params: Promise.resolve({ slug: 'noborock' }) }));
+    const text = container.textContent ?? '';
+    expect(text).toContain('8店舗とも1,890円');
+    expect(text).not.toContain('いちばん安いのは');
+    expect(screen.getByRole('heading', { level: 2, name: 'NOBOROCKの店舗別の営業時間と料金' })).toBeTruthy();
+  });
+
   it('Base Camp 入間をリード壁のある店舗として挙げない（掲載データはボルダーとトップロープ）', () => {
     const f = CLIMB_FEATURES.find((x) => x.slug === 'basecamp-dbouldering')!;
     expect(JSON.stringify(f)).not.toMatch(/入間[^。]*リード/);
