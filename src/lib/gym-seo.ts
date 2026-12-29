@@ -93,11 +93,11 @@ export function getCityLabel(address: string): string {
   return hit ? hit[0] : rest;
 }
 
-/** 一般料金のうち、全日共通のもの。無ければ平日と土日祝を 1 つずつ。表記は公式のまま */
-function pickAdultPrices(facts: GymFacts): GymFacts['prices'] {
+/** 一般料金のうち、全日共通のもの（会員とビジターで違うことがあるので 2 つまで）。無ければ平日と土日祝を 1 つずつ。表記は公式のまま */
+export function pickAdultPrices(facts: GymFacts): GymFacts['prices'] {
   const find = (plan: string) => facts.prices.find((p) => p.audience === 'adult' && p.plan === plan && p.labelJa);
-  const allDays = find('day');
-  if (allDays) return [allDays];
+  const allDays = facts.prices.filter((p) => p.audience === 'adult' && p.plan === 'day' && p.labelJa).slice(0, 2);
+  if (allDays.length > 0) return allDays;
   return [find('weekdayDay'), find('weekendDay')].filter((p) => p !== undefined);
 }
 

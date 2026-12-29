@@ -33,6 +33,7 @@ import {
 } from '@/lib/i18n-en';
 import { formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
+import { buildEnGymDescription } from '@/lib/en-gym-seo';
 import { getGymFacts } from '@/lib/gym-facts';
 import { buildEnFirstVisitItems } from '@/lib/en-gym-first-visit';
 import { buildEnClosedDayNote } from '@/lib/en-closed-days';
@@ -61,7 +62,7 @@ export async function generateMetadata({
 
   const profile = getEnGymProfile(gym);
   const title = `${profile.enName} — Hours, Access & Reset Schedule | Tokyo Climb`;
-  const description = `${profile.enName} (${profile.enStation}, ${EN_AREA_LABELS[gym.area]}). ${profile.enHighlight} Check live JST opening hours and upcoming hold-change closures.`;
+  const description = buildEnGymDescription(gym, getGymFacts(gym.id));
 
   return {
     title,

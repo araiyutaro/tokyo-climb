@@ -328,7 +328,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enHighlight: "Climbing gym inside Kuji Golf Garden in Kawasaki, which has a parking lot. Rental shoes come in sizes from 15 to 32 cm, and beginner lessons are offered.",
   },
   'moripark-sports-wall': {
-    enName: 'Play Outdoor Village (MoriPark Akishima)',
+    enName: 'MORIPARK Sports Wall & Studio (Akishima)',
     enStation: "5 min walk from Akishima Sta. North Exit",
     enPrefecture: 'Tokyo',
     enHighlight: "Climbing gym near Akishima Station in Akishima, Tokyo.",
