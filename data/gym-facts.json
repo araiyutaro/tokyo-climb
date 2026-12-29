@@ -1976,7 +1976,8 @@
         "allowed": true,
         "conditionJa": "当ジムをご利用可能な年齢は３歳からです。(2024年3月より)"
       },
-      "lockerRoom": true
+      "lockerRoom": true,
+      "parking": false
     },
     {
       "gymId": "beta-akebonobashi",
@@ -2565,7 +2566,8 @@
       "kids": {
         "allowed": true,
         "conditionJa": "品川店および新宿曙橋店・両国店は小学生以上、その他店舗は4歳以上からご利用いただけます"
-      }
+      },
+      "parking": true
     },
     {
       "gymId": "rocky-inzai",
@@ -3342,7 +3344,8 @@
       "kids": {
         "allowed": true
       },
-      "lockerRoom": true
+      "lockerRoom": true,
+      "parking": false
     },
     {
       "gymId": "boulders-adachi",

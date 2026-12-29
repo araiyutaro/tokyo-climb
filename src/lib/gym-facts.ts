@@ -1,3 +1,4 @@
+import { kidsGuidanceShort } from './gym-kids';
 import gymFactsJson from '../../data/gym-facts.json';
 import { GymFactsFileSchema, type GymFacts } from './schema';
 
@@ -61,10 +62,11 @@ export function formatYen(amount: number, locale: FactsLocale): string {
   return locale === 'ja' ? `${groupDigits(amount)}円` : `¥${groupDigits(amount)}`;
 }
 
-function kidsValue(kids: NonNullable<GymFacts['kids']>, locale: FactsLocale): string {
-  // 条件は公式の原文。「可」「不可」と並べると年齢条件と食い違って読めるので、条件があれば条件だけを出す。
+function kidsValue(facts: GymFacts, kids: NonNullable<GymFacts['kids']>, locale: FactsLocale): string {
+  // 「可」「不可」と並べると年齢条件と食い違って読めるので、条件があれば条件だけを出す。
   // 英語ページでは訳さず（意味を変えないため）、条件があることだけを伝える。
-  if (kids.conditionJa) return locale === 'ja' ? kids.conditionJa : TEXT.en.conditions;
+  const condition = locale === 'ja' ? kidsGuidanceShort(facts) : kids.conditionJa && TEXT.en.conditions;
+  if (condition) return condition;
   return kids.allowed ? TEXT[locale].allowed : TEXT[locale].notAllowed;
 }
 
@@ -96,7 +98,7 @@ export function buildGymFactRows(facts: GymFacts, locale: FactsLocale): GymFactR
       value: facts.disciplines.map((d) => DISCIPLINE_LABEL[d][locale]).join(t.separator),
     });
   }
-  if (facts.kids) rows.push({ label: t.kids, value: kidsValue(facts.kids, locale) });
+  if (facts.kids) rows.push({ label: t.kids, value: kidsValue(facts, facts.kids, locale) });
   if (facts.shower !== undefined) rows.push({ label: t.shower, value: yesNo(facts.shower) });
   if (facts.lockerRoom !== undefined) rows.push({ label: t.lockerRoom, value: yesNo(facts.lockerRoom) });
   if (facts.parking !== undefined) rows.push({ label: t.parking, value: yesNo(facts.parking) });

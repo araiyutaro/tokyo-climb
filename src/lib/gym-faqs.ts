@@ -1,4 +1,6 @@
 import { formatYen } from './gym-facts';
+import { kidsGuidance } from './gym-kids';
+import { GYM_MEMBERSHIPS } from './gym-memberships';
 import type { Gym, GymFacts, GymPrice, WeeklyHours } from './schema';
 
 export interface GymFaqItem {
@@ -73,8 +75,10 @@ function hostOf(url: string | undefined): string | null {
 }
 
 function accessFaq(gym: Gym, facts: GymFacts | null): GymFaqItem {
-  const parking =
-    facts?.parking === true
+  const guidance = GYM_MEMBERSHIPS[gym.id]?.parking;
+  const parking = guidance
+    ? `${gym.name}に車や自転車で行くときは、公式サイトで次のように案内されています。${guidance}。`
+    : facts?.parking === true
       ? '公式サイトに駐車場の案内があります（台数や料金は公式サイトでご確認ください）。'
       : facts?.parking === false
         ? '公式サイトによると専用の駐車場はありません。'
@@ -130,10 +134,11 @@ function firstVisitFaq(gym: Gym, facts: GymFacts): GymFaqItem | null {
 
 function kidsFaq(gym: Gym, facts: GymFacts): GymFaqItem | null {
   const kids = facts.kids;
-  // 「可」だけでは来店前の判断に使えないので、条件の原文があるか「不可」のときだけ答える。
-  if (!kids || (kids.allowed && !kids.conditionJa)) return null;
-  const answer = kids.conditionJa
-    ? `${gym.name}の公式サイトでは「${kids.conditionJa}」と案内されています。`
+  // 「可」だけでは来店前の判断に使えないので、条件が分かるか「不可」のときだけ答える。
+  const guidance = kidsGuidance(facts);
+  if (!kids || (kids.allowed && !guidance)) return null;
+  const answer = guidance
+    ? `${gym.name}の子どもの利用について、公式サイトの案内は次のとおりです。${guidance}。`
     : `${gym.name}の公式サイトでは、子どもは利用できないと案内されています。`;
   return { question: `${gym.name}は子どもも利用できますか？`, answer };
 }
