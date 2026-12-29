@@ -1,3 +1,4 @@
+import { buildCollectionCounts } from './home-facts';
 import type { Gym, GymFacts, GymProfile } from './schema';
 
 export interface AboutStats {
@@ -68,15 +69,15 @@ export function buildAboutStats(input: {
   const { gyms, facts, profiles, eventsUpdatedAt } = input;
   const factIds = new Set(facts.map((f) => f.gymId));
   const checkedDates = [...facts, ...profiles].map((x) => x.checkedAt).sort();
-  const manualOnlyCount = gyms.filter((g) => (g.collector?.adapter ?? 'manual-only') === 'manual-only').length;
+  const { auto, manual } = buildCollectionCounts(gyms);
 
   return {
     gymCount: gyms.length,
     factsCount: facts.length,
     profileCount: profiles.length,
     uncheckedGymNames: gyms.filter((g) => !factIds.has(g.id)).map((g) => g.name),
-    autoCollectCount: gyms.length - manualOnlyCount,
-    manualOnlyCount,
+    autoCollectCount: auto,
+    manualOnlyCount: manual,
     sourceUrlCount: new Set([...facts, ...profiles].flatMap((x) => x.sourceUrls)).size,
     latestCheckedAt: checkedDates.length > 0 ? formatJstDate(checkedDates[checkedDates.length - 1]) : '',
     eventsCollectedAt: formatJstDate(eventsUpdatedAt),

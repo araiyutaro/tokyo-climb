@@ -11,6 +11,7 @@ import {
   Mountain,
 } from 'lucide-react';
 import { loadDataset } from '@/lib/data';
+import { buildCollectionCounts } from '@/lib/home-facts';
 import { getJstDateParts } from '@/lib/schedule';
 import {
   buildBreadcrumbJsonLd,
@@ -32,12 +33,13 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: '東京ボルダリング ホールド替え速報・今後のセット予定まとめ | Tokyo Climb',
   description:
-    '東京・近郊の主要ボルダリングジム82店舗の「直近ホールド替えが終わった新課題ジム」と「今後60日以内のホールド替え・臨時休業予定」をリアルタイム横断で一覧表示します。',
+    '東京・近郊の主要ボルダリングジム82店舗の「直近ホールド替えが終わった新課題ジム」と「今後60日以内のホールド替え・臨時休業予定」を日付順に一覧にしています。',
   alternates: { canonical: '/hold-changes' },
 };
 
 export default function HoldChangesPage() {
   const dataset = loadDataset();
+  const counts = buildCollectionCounts(dataset.gyms);
   const now = new Date();
   const jst = getJstDateParts(now);
 
@@ -84,13 +86,13 @@ export default function HoldChangesPage() {
         <section className="rounded-3xl border border-slate-200/90 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-7">
           <div className="inline-flex items-center gap-1.5 rounded-full bg-teal-50 px-3 py-1 text-xs font-bold text-teal-800 dark:bg-teal-950/70 dark:text-teal-300">
             <Flame className="h-3.5 w-3.5" />
-            毎日6時間ごとに自動更新 · {formatDateJa(jst.dateStr)}
+            公式サイトから6時間ごとに自動収集（{counts.auto}店舗）、ほかは手動で登録 · {formatDateJa(jst.dateStr)}
           </div>
           <h1 className="mt-2.5 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
             東京・近郊 ボルダリング ホールド替え速報＆予定一覧
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            「ホールド替え直後のフレッシュな課題が登りたい」「行く予定のジムがセット休業じゃないか事前に知りたい」というクライマー向けの横断レーダーです。
+            「ホールド替え直後のフレッシュな課題が登りたい」「行く予定のジムがホールド替えで休みでないか知りたい」というときのための、掲載ジムをまとめた一覧です。
           </p>
         </section>
 

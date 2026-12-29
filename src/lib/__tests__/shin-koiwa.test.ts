@@ -50,14 +50,13 @@ describe('総店舗数の表記', () => {
     'src/app/hold-changes/page.tsx',
     'src/app/layout.tsx',
     'src/app/manifest.ts',
-    'src/app/page.tsx',
     'src/app/tips/[slug]/opengraph-image.tsx',
     'src/lib/features.ts',
     'src/lib/seo-geo.ts',
     'src/lib/tips.ts',
   ];
 
-  // src/app/en/page.tsx は件数をデータから計算する（en-visitor-guide.test.ts で検査）
+  // src/app/page.tsx と src/app/en/page.tsx は件数をデータから計算する（en 側は en-visitor-guide.test.ts で検査）
   it.each(files)('%s は掲載データの件数と一致する', (file) => {
     const text = readFileSync(file, 'utf8');
     const counts = [

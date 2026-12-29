@@ -20,6 +20,12 @@ describe('自動収集と手動登録の店舗数', () => {
     expect(c).toEqual({ auto: dataset.gyms.length - manual, manual });
     expect(manual).toBeGreaterThan(0);
   });
+
+  // 収集が毎回失敗する店舗: 公式サイトが自動取得を断るかエラーを返す（quail・moripark）、
+  // お知らせの更新が止まっていて全 5 店舗分が 1 ページに混ざる（zero-saitama。最新は Instagram と案内）
+  it.each(['quail-nerima', 'moripark-sports-wall', 'zero-saitama'])('%s は手動で登録する店舗にする', (id) => {
+    expect(dataset.gyms.find((g) => g.id === id)?.collector?.adapter).toBe('manual-only');
+  });
 });
 
 describe('ホールド替えの集計', () => {

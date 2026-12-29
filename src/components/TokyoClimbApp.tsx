@@ -270,6 +270,8 @@ export function TokyoClimbApp({
   );
 
   const okCount = syncStatus.filter((s) => s.status === 'ok').length;
+  // skipped は手動で登録している店舗なので、自動収集の母数に入れない
+  const autoCount = syncStatus.filter((s) => s.status !== 'skipped').length;
 
   const detailDistanceKm =
     detailDayStatus && userLocation && detailDayStatus.gym.coordinates
@@ -458,7 +460,7 @@ export function TokyoClimbApp({
                   Real-time Climbing Radar
                 </p>
                 <p className="mt-0.5 text-sm font-black tracking-tight sm:text-base">
-                  今登れる東京・近郊{gyms.length}ジム＆ホールド替え速報
+                  東京・近郊{gyms.length}ジムの営業状況とホールド替え
                 </p>
               </div>
               <div className="num-tabular flex flex-wrap items-center gap-2 text-xs font-bold">
@@ -467,7 +469,7 @@ export function TokyoClimbApp({
                   JST {formatJstClock(now)}
                 </span>
                 <span className="rounded-xl bg-amber-500/20 px-3 py-1.5 text-amber-200 ring-1 ring-amber-400/30">
-                  公式同期 {okCount}/{gyms.length}
+                  自動収集 {okCount}/{autoCount}
                 </span>
               </div>
             </div>
@@ -622,7 +624,7 @@ export function TokyoClimbApp({
               </span>
               {syncStatus.length > 0 && (
                 <span>
-                  自動収集成功: {okCount} / {syncStatus.length} 店舗
+                  自動収集成功: {okCount} / {autoCount} 店舗
                 </span>
               )}
             </div>

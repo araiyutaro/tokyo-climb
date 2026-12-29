@@ -2078,8 +2078,7 @@
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%82%A8%E3%83%BC%E3%83%AB+%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0"
       },
       "collector": {
-        "adapter": "html-news",
-        "feedUrl": "http://quail-climbing.com/"
+        "adapter": "manual-only"
       },
       "coordinates": {
         "lat": 35.7564,
@@ -4024,8 +4023,7 @@
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=MORIPARK+Sports+Wall+Studio+%E6%98%AD%E5%B3%B6"
       },
       "collector": {
-        "adapter": "html-news",
-        "feedUrl": "https://moripark-sports-wallstudio.jimdosite.com/"
+        "adapter": "manual-only"
       },
       "coordinates": {
         "lat": 35.7166,
@@ -5232,8 +5230,7 @@
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0%E3%82%B8%E3%83%A0+%E3%82%BC%E3%83%AD+%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE"
       },
       "collector": {
-        "adapter": "html-news",
-        "feedUrl": "https://climbing-zero.com/"
+        "adapter": "manual-only"
       },
       "coordinates": {
         "lat": 35.9901,
