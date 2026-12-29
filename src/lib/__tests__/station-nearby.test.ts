@@ -3,6 +3,7 @@ import { loadDataset } from '@/lib/data';
 import { AREA_OPTIONS } from '@/lib/schema';
 import { AREA_HUB_STATIONS, buildNearbyGyms } from '@/lib/station-nearby';
 import { loadGymFacts } from '@/lib/gym-facts';
+import { AREA_SEO_META } from '@/lib/seo';
 
 const gyms = loadDataset().gyms;
 const nearby = (name: string) => {
@@ -52,6 +53,23 @@ describe('駅から近い順のジム', () => {
     expect(nearby('府中駅')[0].gym.id).toBe('westrock-fuchu');
     expect(nearby('調布駅')[0].gym.id).toBe('westrock-chofu');
     expect(nearby('町田駅')[0].gym.id).toBe('noborock-machida');
+  });
+
+  it('中央線は吉祥寺駅・三鷹駅、近郊は川崎駅・船橋駅からも引ける', () => {
+    expect(AREA_HUB_STATIONS['chuo-west'].map((h) => h.name)).toEqual(['荻窪駅', '吉祥寺駅', '三鷹駅']);
+    expect(AREA_HUB_STATIONS['kanagawa-saitama'].map((h) => h.name)).toEqual(['横浜駅', '川崎駅', '大宮駅', '船橋駅']);
+    expect(nearby('三鷹駅').slice(0, 2).map((r) => r.gym.name).sort()).toEqual(['ジャムセッション 三鷹', '三鷹ジム'].sort());
+    expect(nearby('川崎駅')[0].gym.name).toBe('Dボルダリング 川崎');
+    expect(nearby('船橋駅')[0].gym.address).toContain('船橋市');
+  });
+
+  it('どのエリアも、題名と説明文で駅から近い順に比べられることと、基準の駅を伝える', () => {
+    for (const { id } of AREA_OPTIONS) {
+      const { title, description } = AREA_SEO_META[id];
+      expect(title, id).toContain('駅から近い順');
+      expect(description, id).toContain('1日料金');
+      for (const hub of AREA_HUB_STATIONS[id]) expect(description, id).toContain(hub.name);
+    }
   });
 
   it('Dボルダリング立川の1日料金は、曜日を分けない「通日」2,400円', () => {
