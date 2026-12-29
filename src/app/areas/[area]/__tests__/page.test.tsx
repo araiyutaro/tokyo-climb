@@ -37,6 +37,17 @@ describe('/areas/[area]', () => {
     expect(section.textContent).toContain('2,300円');
   });
 
+  it('駅別の表が複数あっても、料金の注記は最後の表の下に 1 回だけ出す', async () => {
+    render(await AreaPage({ params: Promise.resolve({ area: 'tama' }) }));
+    const notes = screen.getAllByText(/料金は大人の通常料金です/);
+    expect(notes).toHaveLength(1);
+    expect(notes[0].closest('section')!.textContent).toContain('町田駅から近いボルダリングジム');
+  });
+
+  it('中央線は、吉祥寺駅から最も近いジムが三鷹駅前にあることを紹介文で伝える', () => {
+    expect(AREA_SEO_META['chuo-west'].lead).toMatch(/吉祥寺駅.*三鷹駅前/);
+  });
+
   it('エリアの紹介文に根拠のない評価語を使わない', () => {
     for (const meta of Object.values(AREA_SEO_META)) {
       expect(meta.lead).not.toMatch(/名門|実力派|愛され|激戦区|遠征価値|網羅|抜群/);
