@@ -4,7 +4,6 @@ import { AREA_LABEL_MAP } from './ui-helpers';
 
 /** 公式サイトを取得できず、紹介文を書き起こせなかったジム（駅とエリアだけの短い紹介になる）。 */
 export const PROFILE_UNREADABLE_GYM_IDS: readonly string[] = [
-  'energy-kashiwa',
   'moripark-sports-wall',
   'maboo-musashimurayama',
 ];

@@ -397,7 +397,7 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
     enName: 'Energy Climbing Gym Kashiwa',
     enStation: "4 min walk from Kashiwa Sta. West Exit",
     enPrefecture: 'Chiba',
-    enHighlight: "Climbing gym near Kashiwa Station in Kashiwa, Chiba.",
+    enHighlight: "Bouldering gym with two walls that get all-new problems every month and three walls (100°, 110° and 120°) where problems stay up for 4 to 5 months. Closed on the second Friday of the month for setting.",
   },
   'energy-urawa': {
     enName: 'Energy Climbing Gym Urawa',
