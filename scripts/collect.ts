@@ -9,7 +9,7 @@ import {
 } from '../src/lib/schema';
 import { parseFeedXml, parseHtmlNewsPage } from '../src/collector/rss-parser';
 import { parseNoborockCalendarHtml } from '../src/collector/noborock-calendar';
-import { extractScheduleEventFromArticle } from '../src/collector/text-extractor';
+import { extractScheduleEventsFromArticle } from '../src/collector/text-extractor';
 import { extractWithGemini } from '../src/collector/llm-extractor';
 import type { FeedArticle } from '../src/collector/types';
 import { HoldHistoryFileSchema, mergeHoldHistory } from '../src/lib/hold-history';
@@ -117,14 +117,16 @@ async function collectForGym(
       gymId: gym.id,
       sourceLabel: cfg.adapter === 'wordpress-rss' ? '公式サイトRSS' : '公式サイトお知らせ',
       storeKeyword: cfg.storeKeyword,
+      regularHours: gym.regularHours,
     };
 
     for (const article of articles.slice(0, 15)) {
-      let ev = extractScheduleEventFromArticle(article, context, now);
-      if (!ev && process.env.GEMINI_API_KEY) {
-        ev = await extractWithGemini(article, context, now);
+      let extracted = extractScheduleEventsFromArticle(article, context, now);
+      if (extracted.length === 0 && process.env.GEMINI_API_KEY) {
+        const ev = await extractWithGemini(article, context, now);
+        extracted = ev ? [ev] : [];
       }
-      if (ev) {
+      for (const ev of extracted) {
         const key = `${ev.gymId}|${ev.type}|${ev.startDate}|${ev.endDate}`;
         if (!seenKeys.has(key)) {
           seenKeys.add(key);

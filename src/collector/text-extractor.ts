@@ -5,7 +5,8 @@ import {
   type ScheduleEventType,
   type TimeRange,
 } from '@/lib/schema';
-import type { DateRange, ExtractContext, FeedArticle } from './types';
+import { readMultiDayNotice } from './multi-day-notice';
+import type { DateRange, DateRangeSpan, ExtractContext, FeedArticle } from './types';
 
 function pad2(n: number): string {
   return String(n).padStart(2, '0');
@@ -33,12 +34,6 @@ function inferYear(month: number, refDate: Date): number {
 
 function formatYmd(year: number, month: number, day: number): string {
   return `${year}-${pad2(month)}-${pad2(day)}`;
-}
-
-interface DateRangeSpan extends DateRange {
-  /** 正規化後の文字列での位置 */
-  index: number;
-  endIndex: number;
 }
 
 function normalizeDateText(text: string): string {
@@ -281,20 +276,29 @@ export function extractScheduleEventFromArticle(
       : ranges[0];
   if (!primaryRange) return null;
 
+  return buildAutoEvent(article, context, referenceDate, { type, ...primaryRange, specialHours });
+}
+
+function buildAutoEvent(
+  article: FeedArticle,
+  context: ExtractContext,
+  referenceDate: Date,
+  { type, startDate, endDate, specialHours }: DateRange & { type: ScheduleEventType; specialHours?: TimeRange },
+): ScheduleEvent | null {
   const hash = crypto
     .createHash('sha1')
-    .update(`${context.gymId}|${article.url}|${primaryRange.startDate}|${article.title}`)
+    .update(`${context.gymId}|${article.url}|${startDate}|${article.title}`)
     .digest('hex')
     .slice(0, 10);
 
   const candidate = {
-    id: `auto-${context.gymId}-${primaryRange.startDate}-${hash}`,
+    id: `auto-${context.gymId}-${startDate}-${hash}`,
     gymId: context.gymId,
     type,
     title: article.title.trim().slice(0, 120),
     description: article.body.trim().slice(0, 220) || undefined,
-    startDate: primaryRange.startDate,
-    endDate: primaryRange.endDate,
+    startDate,
+    endDate,
     ...(type === 'hours_change' && specialHours ? { specialHours } : {}),
     source: {
       url: article.url,
@@ -306,4 +310,32 @@ export function extractScheduleEventFromArticle(
 
   const parsed = ScheduleEventSchema.safeParse(candidate);
   return parsed.success ? parsed.data : null;
+}
+
+/** 1 つの告知から予定を取り出す。ホールド替えで日ごとに時短と休業が並ぶときは、日ごとに分けて返す。 */
+export function extractScheduleEventsFromArticle(
+  article: FeedArticle,
+  context: ExtractContext,
+  referenceDate: Date = new Date(),
+): ScheduleEvent[] {
+  const single = extractScheduleEventFromArticle(article, context, referenceDate);
+  if (!single) return [];
+  if (single.type !== 'hold_change_full' && single.type !== 'hold_change_partial') return [single];
+
+  const body = normalizeDateText(stripFeedBoilerplate(article.body)).replace(/：/g, ':');
+  const days = readMultiDayNotice(
+    body,
+    collectDateRangeSpans(body, referenceDate),
+    collectDateRangeSpans(normalizeDateText(article.title), referenceDate),
+    context.regularHours,
+  );
+  const events = days
+    .map(({ kind, ...day }) =>
+      buildAutoEvent(article, context, referenceDate, {
+        ...day,
+        type: kind === 'closed' ? 'hold_change_full' : 'hours_change',
+      }),
+    )
+    .filter((e) => e !== null);
+  return events.length > 0 ? events : [single];
 }

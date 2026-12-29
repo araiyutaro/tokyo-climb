@@ -102,7 +102,7 @@ describe('data/hold-history.json', () => {
 
   it('収集を始めた 2026 年 8 月以降の記録を初期値として持つ', () => {
     expect(file.records.length).toBeGreaterThanOrEqual(50);
-    expect(file.records.some((r) => r.gymId === 'basecamp-shinbashi' && r.startDate === '2026-10-18')).toBe(true);
+    expect(file.records.some((r) => r.gymId === 'basecamp-shinbashi' && r.startDate === '2026-10-19')).toBe(true);
     expect(file.records.every((r) => r.startDate >= '2026-08-01')).toBe(true);
   });
 });
