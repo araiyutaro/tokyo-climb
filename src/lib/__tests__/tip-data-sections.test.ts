@@ -168,17 +168,30 @@ describe('buildTipDataSections: 仕事帰り', () => {
 });
 
 describe('buildTipDataSections: 1人で行く', () => {
-  it('初回向けパックとオートビレイのあるジムを並べる', () => {
-    const gyms = [gym('a', 'Aジム'), gym('b', 'Bジム'), gym('c', 'Cジム')];
-    const list = [
-      facts('a', { firstTimePack: { amountYen: 3300, labelJa: 'お試し1日パック（一般）' } }),
-      facts('b', { firstTimePack: { amountYen: 2750, labelJa: '初めてパック' }, disciplines: ['boulder', 'autobelay'] }),
-      facts('c'),
-    ];
-    const [sec] = buildTipDataSections('solo-bouldering-tips-and-gym-picks', gyms, list);
-    expect(sec.heading).toContain('2店舗');
-    expect(sec.bullets).toEqual(['Bジム: 初めてパック 2,750円', 'Aジム: お試し1日パック（一般） 3,300円']);
-    expect(sec.body).toContain('オートビレイがあるのはBジム');
+  const kanagawa = { prefecture: '神奈川県', nearestStation: '川崎駅 徒歩5分' } as const;
+  const gyms = [gym('a', 'Aジム', { nearestStation: '四ツ谷駅 徒歩4分 / 麹町駅 徒歩6分' }), gym('b', 'Bジム'), gym('c', 'Cジム', kanagawa), gym('d', 'Dジム')];
+  const pack = (amountYen: number, labelJa: string) => ({ firstTimePack: { amountYen, labelJa } });
+
+  it('初回向けパックのあるジムを、東京都とそれ以外に分けて最寄り駅つきで並べる', () => {
+    const list = [facts('a', pack(3300, 'お試し1日パック（一般）')), facts('b', pack(2750, '初めてパック')), facts('c', pack(2000, '体験コース')), facts('d')];
+    const [tokyo, others] = buildTipDataSections('solo-bouldering-tips-and-gym-picks', gyms, list);
+    expect(tokyo.heading).toMatch(/東京都内.*2店舗/);
+    expect(tokyo.bullets).toEqual(['Bジム: 初めてパック 2,750円｜荻窪駅 徒歩1分', 'Aジム: お試し1日パック（一般） 3,300円｜四ツ谷駅 徒歩4分']);
+    expect(others.heading).toMatch(/神奈川.*1店舗/);
+    expect(others.bullets).toEqual(['Cジム: 体験コース 2,000円｜川崎駅 徒歩5分']);
+  });
+
+  it('オートビレイのあるジムは、別の節で都県ごとに並べる', () => {
+    const list = [facts('a', { ...pack(3300, 'パック'), disciplines: ['boulder', 'autobelay'] }), facts('c', { disciplines: ['autobelay'] }), facts('d')];
+    const sections = buildTipDataSections('solo-bouldering-tips-and-gym-picks', gyms, list);
+    const autobelay = sections.find((x) => x.id === 'data-autobelay')!;
+    expect(autobelay.bullets).toEqual(['東京都: Aジム', '神奈川県: Cジム']);
+    expect(sections[0].body).not.toContain('オートビレイ');
+  });
+
+  it('該当するジムが無い節は出さない', () => {
+    const sections = buildTipDataSections('solo-bouldering-tips-and-gym-picks', gyms, [facts('c', pack(2000, '体験コース'))]);
+    expect(sections.map((x) => x.id)).toEqual(['data-first-time-packs-suburbs']);
   });
 });
 
