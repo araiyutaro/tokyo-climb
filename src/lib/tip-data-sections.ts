@@ -167,27 +167,50 @@ function buildLateSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
   ];
 }
 
+type FirstTimePackRow = { gym: Gym; facts: GymFacts; pack: NonNullable<GymFacts['firstTimePack']> };
+
+function buildPackSection(id: string, place: string, rows: readonly FirstTimePackRow[]): TipSection[] {
+  if (rows.length === 0) return [];
+  return [
+    {
+      id,
+      heading: `${place}で初回向けのパック・料金があるジム（${rows.length}店舗）`,
+      body:
+        `${formatJaDate(latestCheckedAt(rows.map((r) => r.facts)))}までに公式サイトで確認した、初めての人向けのパックや料金を安い順に並べました。` +
+        '含まれる内容（登録料・レンタル・講習など）と対象（平日のみ・男女別など）はジムごとに違うので、各ジムのページから公式サイトで確認してください。',
+      bullets: rows.map(
+        ({ gym, pack }) => `${gym.name}: ${pack.labelJa} ${yen(pack.amountYen)}｜${gym.nearestStation.split(' / ')[0]}`,
+      ),
+    },
+  ];
+}
+
+function buildAutobelaySection(gyms: readonly Gym[]): TipSection[] {
+  if (gyms.length === 0) return [];
+  const prefectures = [...new Set(gyms.map((g) => g.prefecture))];
+  return [
+    {
+      id: 'data-autobelay',
+      heading: `1人でもロープの壁を登れるジム（オートビレイ・${gyms.length}店舗）`,
+      body: 'オートビレイは、ロープを自動で巻き取る機械です。確保してくれる相手がいなくても、1人でロープの壁を登れます。初回の講習や利用の条件はジムごとに違うので、行く前に公式サイトで確認してください。',
+      bullets: prefectures.map(
+        (prefecture) => `${prefecture}: ${gyms.filter((g) => g.prefecture === prefecture).map((g) => g.name).join('、')}`,
+      ),
+    },
+  ];
+}
+
 function buildSoloSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipSection[] {
   const joined = withGym(gyms, list);
   const packs = joined
     .flatMap(({ gym, facts }) => (facts.firstTimePack ? [{ gym, facts, pack: facts.firstTimePack }] : []))
     .sort((a, b) => a.pack.amountYen - b.pack.amountYen);
-  if (packs.length === 0) return [];
-
-  const autobelay = joined.filter(({ facts }) => facts.disciplines?.includes('autobelay')).map(({ gym }) => gym.name);
-  const autobelayText =
-    autobelay.length > 0
-      ? `また、確保してくれる相手がいなくても1人でロープの壁を登れるオートビレイがあるのは${autobelay.join('、')}です。`
-      : '';
-  const date = formatJaDate(latestCheckedAt(packs.map((p) => p.facts)));
+  const isTokyo = ({ gym }: FirstTimePackRow) => gym.prefecture === '東京都';
+  const autobelay = joined.filter(({ facts }) => facts.disciplines?.includes('autobelay')).map(({ gym }) => gym);
   return [
-    {
-      id: 'data-first-time-packs',
-      heading: `初回向けのパック・料金があるジム（${packs.length}店舗）`,
-      body:
-        `${date}までに公式サイトで確認した、初めての人向けのパックや料金があるジムです。1人で初めて行くジムを選ぶときの目安になります。含まれる内容（登録料・レンタル・講習など）と対象（平日のみ・男女別など）はジムごとに違うので、各ジムのページから公式サイトで確認してください。${autobelayText}`,
-      bullets: packs.map(({ gym, pack }) => `${gym.name}: ${pack.labelJa} ${yen(pack.amountYen)}`),
-    },
+    ...buildPackSection('data-first-time-packs', '東京都内', packs.filter(isTokyo)),
+    ...buildPackSection('data-first-time-packs-suburbs', '神奈川・埼玉・千葉', packs.filter((p) => !isTokyo(p))),
+    ...buildAutobelaySection(autobelay),
   ];
 }
 
