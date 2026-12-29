@@ -17,7 +17,7 @@ export interface NearbyGym {
   registrationFeeYen: number | null;
 }
 
-/** エリアページで基準にする駅。座標は国土地理院の地名検索で確認した JR 線（府中駅・調布駅は京王線）の駅の位置（2026-12-26） */
+/** エリアページで基準にする駅。座標は国土地理院の地名検索で確認した JR 線（府中駅・調布駅は京王線）の駅の位置（2026-12-26。吉祥寺・三鷹・川崎・船橋は 2026-12-29） */
 export const AREA_HUB_STATIONS: Record<AreaId, HubStation[]> = {
   'shinjuku-shibuya': [
     { name: '新宿駅', lat: 35.6896, lng: 139.69954 },
@@ -29,7 +29,11 @@ export const AREA_HUB_STATIONS: Record<AreaId, HubStation[]> = {
     { name: '品川駅', lat: 35.6286, lng: 139.73923 },
     { name: '新橋駅', lat: 35.66626, lng: 139.75852 },
   ],
-  'chuo-west': [{ name: '荻窪駅', lat: 35.70443, lng: 139.62019 }],
+  'chuo-west': [
+    { name: '荻窪駅', lat: 35.70443, lng: 139.62019 },
+    { name: '吉祥寺駅', lat: 35.70304, lng: 139.57927 },
+    { name: '三鷹駅', lat: 35.70253, lng: 139.56155 },
+  ],
   tama: [
     { name: '立川駅', lat: 35.69761, lng: 139.41424 },
     { name: '八王子駅', lat: 35.6554, lng: 139.33915 },
@@ -39,7 +43,9 @@ export const AREA_HUB_STATIONS: Record<AreaId, HubStation[]> = {
   ],
   'kanagawa-saitama': [
     { name: '横浜駅', lat: 35.46565, lng: 139.62012 },
+    { name: '川崎駅', lat: 35.53101, lng: 139.69708 },
     { name: '大宮駅', lat: 35.9066, lng: 139.6229 },
+    { name: '船橋駅', lat: 35.70166, lng: 139.98452 },
   ],
 };
 

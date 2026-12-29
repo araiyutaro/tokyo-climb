@@ -6,7 +6,16 @@ import type { NearbyGym } from '@/lib/station-nearby';
 const yen = (amount: number | null) => (amount === null ? '—' : formatYen(amount, 'ja'));
 
 /** エリアページ用。中心の駅から近い順に、距離と料金を比べる */
-export function StationNearbyTable({ stationName, rows }: { stationName: string; rows: readonly NearbyGym[] }) {
+export function StationNearbyTable({
+  stationName,
+  rows,
+  showPriceNote,
+}: {
+  stationName: string;
+  rows: readonly NearbyGym[];
+  /** 表を続けて並べるときは、最後の表だけ true にする */
+  showPriceNote: boolean;
+}) {
   if (rows.length === 0) return null;
 
   return (
@@ -49,9 +58,11 @@ export function StationNearbyTable({ stationName, rows }: { stationName: string;
           </tbody>
         </table>
       </div>
-      <p className="text-[11px] text-slate-500 dark:text-slate-400">
-        料金は大人の通常料金です（平日料金があれば平日、男女で分かれるジムは男性の料金）。「（土日）」は、公式サイトに土日の料金だけが載っているジムです。公式サイトで確認できなかった項目のほか、1日料金や登録料の設定が見当たらないジムも「—」にしています。時間制の料金や初回向けのパックは、各ジムのページで確認してください。
-      </p>
+      {showPriceNote && (
+        <p className="text-[11px] text-slate-500 dark:text-slate-400">
+          料金は大人の通常料金です（平日料金があれば平日、男女で分かれるジムは男性の料金）。「（土日）」は、公式サイトに土日の料金だけが載っているジムです。公式サイトで確認できなかった項目のほか、1日料金や登録料の設定が見当たらないジムも「—」にしています。時間制の料金や初回向けのパックは、各ジムのページで確認してください。
+        </p>
+      )}
     </section>
   );
 }

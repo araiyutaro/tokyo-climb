@@ -146,11 +146,12 @@ export default async function AreaDetailPage({
           </div>
         </section>
 
-        {AREA_HUB_STATIONS[areaId].map((hub) => (
+        {AREA_HUB_STATIONS[areaId].map((hub, i, hubs) => (
           <StationNearbyTable
             key={hub.name}
             stationName={hub.name}
             rows={buildNearbyGyms(hub, dataset.gyms, loadGymFacts())}
+            showPriceNote={i === hubs.length - 1}
           />
         ))}
 
