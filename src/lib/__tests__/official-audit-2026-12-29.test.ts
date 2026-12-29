@@ -75,8 +75,11 @@ const PARTIAL: ReadonlyArray<readonly [string, readonly string[], readonly strin
   ['spider-azabujuban', ['access'], ['hours']],
 ];
 
+// 年末年始の営業は別の課題（#20）で同じ日に記録しているので除く
 const itemsOn = (id: string, date: string) =>
-  (gym(id).officialChecks ?? []).filter((c) => c.checkedAt === date).map((c) => c.item);
+  (gym(id).officialChecks ?? [])
+    .filter((c) => c.checkedAt === date && c.item !== 'yearEnd')
+    .map((c) => c.item);
 
 describe('確認記録: 2026-12-29 の照合', () => {
   it.each(CHECKED)('%s: 住所・最寄駅・営業時間がすべて照合済みになる', (id, items) => {

@@ -83,9 +83,15 @@ const SEARCH_READINGS: ReadonlyArray<readonly [RegExp, string]> = [
   [/BOULCOM/, 'ボルコム'],
 ];
 
+/** 英字のジム名に対応するカタカナの呼び名。和文の名前や、読みが入っている名前は null */
+export function getSearchReading(gymName: string): string | null {
+  const hit = SEARCH_READINGS.find(([pattern]) => pattern.test(gymName));
+  if (!hit || gymName.includes(hit[1])) return null;
+  return hit[1];
+}
+
 /** 英字のジム名の後ろに、検索で使われるカタカナの呼び名を（）で添える */
 export function withSearchReading(gymName: string): string {
-  const hit = SEARCH_READINGS.find(([pattern]) => pattern.test(gymName));
-  if (!hit || gymName.includes(hit[1])) return gymName;
-  return `${gymName}（${hit[1]}）`;
+  const reading = getSearchReading(gymName);
+  return reading ? `${gymName}（${reading}）` : gymName;
 }

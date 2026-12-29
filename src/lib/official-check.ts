@@ -25,3 +25,15 @@ export function buildOfficialCheckLabel(checks: readonly OfficialCheck[] | undef
   });
   return `公式サイトで確認した項目：${parts.join('・')}`;
 }
+
+const BASIC_ITEMS = ['address', 'access', 'hours'] as const;
+
+/**
+ * 住所・最寄駅・営業時間のうち、まだ照合していない項目を挙げる一文。
+ * すべて照合済みなら null。料金などは別の節で確認日を出しているので、ここでは触れない。
+ */
+export function buildUncheckedLabel(checks: readonly OfficialCheck[] | undefined): string | null {
+  const unchecked = BASIC_ITEMS.filter((item) => !(checks ?? []).some((c) => c.item === item));
+  if (unchecked.length === 0) return null;
+  return `${unchecked.map((item) => ITEM_LABEL[item]).join('・')}は、公式サイトとの照合がまだ済んでいません。`;
+}

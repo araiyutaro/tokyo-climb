@@ -60,6 +60,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/bpump/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/bpump/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/bpump/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
@@ -127,6 +148,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/akiba/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/akiba/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/akiba/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-15",
           "sourceUrls": [
@@ -192,8 +234,22 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/pump2/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/pump2/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://pump-climbing.com/gym/pump2/"
           ]
@@ -267,6 +323,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/shinjukuakebonobashi/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/shinjukuakebonobashi/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/shinjukuakebonobashi/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-29",
           "sourceUrls": [
@@ -334,6 +411,27 @@
         "lng": 139.7567
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/shinagawa/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/shinagawa/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/shinagawa/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-29",
@@ -403,6 +501,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/ryougoku/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/ryougoku/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/ryougoku/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-29",
           "sourceUrls": [
@@ -470,6 +589,27 @@
         "lng": 139.703
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/shibuya/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/shibuya/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/shibuya/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
@@ -539,6 +679,20 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/%e6%96%b0%e5%ae%bf%e5%ba%97/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/%e6%96%b0%e5%ae%bf%e5%ba%97/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
@@ -606,6 +760,27 @@
         "lng": 139.7042
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/ikebukuro/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/ikebukuro/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/ikebukuro/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
@@ -675,8 +850,22 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/takadanobaba/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/takadanobaba/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://noborock-climbing.com/program/takadanobaba/"
           ]
@@ -750,6 +939,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/machida/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/machida/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/machida/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
@@ -815,6 +1025,20 @@
         "lng": 139.6113
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/mizonokuchi/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/mizonokuchi/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
@@ -885,8 +1109,22 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tachikawa/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tachikawa/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://www.d-b-c.jp/top/tachikawa/"
           ]
@@ -965,6 +1203,20 @@
           "sourceUrls": [
             "https://www.d-b-c.jp/top/hachioji/"
           ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/hachioji/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/hachioji/"
+          ]
         }
       ]
     },
@@ -1027,6 +1279,20 @@
         "lng": 139.7478
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tamachi/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tamachi/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-29",
@@ -1104,6 +1370,13 @@
           ]
         },
         {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/yokohama/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-13",
           "sourceUrls": [
@@ -1172,6 +1445,27 @@
         "lng": 139.5331
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.westrock-climbing.com/intro_chofu/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.westrock-climbing.com/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.westrock-climbing.com/intro_chofu/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
@@ -1242,6 +1536,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.westrock-climbing.com/intro_fuchu/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.westrock-climbing.com/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.westrock-climbing.com/intro_fuchu/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
@@ -1309,6 +1624,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/shinjuku/access/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/shinjuku/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/shinjuku/access/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-13",
           "sourceUrls": [
@@ -1375,6 +1711,27 @@
         "lng": 139.4669
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/higashimurayama/access/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/higashimurayama/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/higashimurayama/access/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-13",
@@ -1449,6 +1806,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/edogawabashi/access/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/edogawabashi/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/edogawabashi/access/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
@@ -1517,10 +1895,24 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/shinbashi/access/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
             "https://b-camp.jp/shinbashi/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/shinbashi/access/"
           ]
         },
         {
@@ -1606,6 +1998,27 @@
         "lng": 139.8171
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/kinshicho/access/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/kinshicho/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/kinshicho/access/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-13",
@@ -1732,6 +2145,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://climbing-girigiri.com/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://climbing-girigiri.com/gym-info/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://climbing-girigiri.com/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-15",
           "sourceUrls": [
@@ -1800,10 +2234,24 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.nextgen-bouldering.com/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
             "https://www.nextgen-bouldering.com/アクセス"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.nextgen-bouldering.com/"
           ]
         }
       ]
@@ -2197,6 +2645,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rocklands.tokyo/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rocklands.tokyo/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rocklands.tokyo/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
@@ -2265,6 +2734,27 @@
       "memberHoursNote": "期間会員（年/半年/月）は平日12:00〜利用可",
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/bpump2/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/bpump2/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/bpump2/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
@@ -2330,8 +2820,22 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/pump1/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://pump-climbing.com/gym/pump1/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://pump-climbing.com/gym/pump1/"
           ]
@@ -2411,10 +2915,24 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/iruma/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
             "https://b-camp.jp/iruma/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://b-camp.jp/iruma/"
           ]
         },
         {
@@ -2486,6 +3004,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/%e6%b5%85%e8%8d%89%e5%ba%97/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/%e6%b5%85%e8%8d%89%e5%ba%97/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/%e6%b5%85%e8%8d%89%e5%ba%97/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
@@ -2554,8 +3093,22 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/omiya/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://noborock-climbing.com/program/omiya/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://noborock-climbing.com/program/omiya/"
           ]
@@ -2628,6 +3181,27 @@
         "lng": 139.9738
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/funabashi/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/funabashi/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/funabashi/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-29",
@@ -2704,6 +3278,20 @@
           ]
         },
         {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/inzai/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.rockyclimbing.com/inzai/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-29",
           "sourceUrls": [
@@ -2772,8 +3360,22 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tsunashima/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tsunashima/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://www.d-b-c.jp/top/tsunashima/"
           ]
@@ -2844,6 +3446,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tsudanuma/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tsudanuma/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tsudanuma/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-29",
           "sourceUrls": [
@@ -2910,6 +3533,20 @@
         "lng": 139.5607
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://project-climbing.com/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://project-climbing.com/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-13",
@@ -2980,10 +3617,17 @@
       },
       "officialChecks": [
         {
-          "item": "yearEnd",
-          "checkedAt": "2026-12-26",
+          "item": "address",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
-            "http://mitakagym.com/nenmatsu/2026/12/23/"
+            "http://mitakagym.com/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "http://mitakagym.com/"
           ]
         },
         {
@@ -2992,6 +3636,13 @@
           "sourceUrls": [
             "http://mitakagym.com/price/",
             "http://mitakagym.com/access/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-26",
+          "sourceUrls": [
+            "http://mitakagym.com/nenmatsu/2026/12/23/"
           ]
         }
       ]
@@ -3541,6 +4192,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://camelopardalis-tokyo.com/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://camelopardalis-tokyo.com/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://camelopardalis-tokyo.com/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-13",
           "sourceUrls": [
@@ -3685,8 +4357,22 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/honatsugi/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/honatsugi/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://www.d-b-c.jp/top/honatsugi/"
           ]
@@ -3758,6 +4444,27 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/funabashi/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/funabashi/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/funabashi/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-13",
           "sourceUrls": [
@@ -3821,6 +4528,20 @@
         "lng": 139.4804
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://rockcraft.jp/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://rockcraft.jp/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-13",
@@ -3889,10 +4610,24 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://stonemagic.jp/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
             "https://stonemagic.jp/access/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://stonemagic.jp/"
           ]
         }
       ]
@@ -3953,10 +4688,24 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://q-roche.com/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
             "https://q-roche.com/about/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://q-roche.com/"
           ]
         },
         {
@@ -4023,6 +4772,27 @@
         "lng": 139.4673
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://runout.info/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://runout.info/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://runout.info/"
+          ]
+        },
         {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
@@ -4319,6 +5089,13 @@
           ]
         },
         {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://climbing-spider.com/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-11",
           "sourceUrls": [
@@ -4386,8 +5163,22 @@
       },
       "officialChecks": [
         {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/nishihachioji/"
+          ]
+        },
+        {
           "item": "access",
           "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/nishihachioji/"
+          ]
+        },
+        {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://www.d-b-c.jp/top/nishihachioji/"
           ]
@@ -4607,6 +5398,13 @@
           ]
         },
         {
+          "item": "hours",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.noseclimbinggym.com/"
+          ]
+        },
+        {
           "item": "yearEnd",
           "checkedAt": "2026-12-13",
           "sourceUrls": [
@@ -4672,6 +5470,20 @@
         "lng": 139.7359
       },
       "officialChecks": [
+        {
+          "item": "address",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/kasukabe/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/kasukabe/"
+          ]
+        },
         {
           "item": "hours",
           "checkedAt": "2026-12-11",

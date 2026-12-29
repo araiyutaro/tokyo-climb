@@ -1,5 +1,5 @@
-import { buildGymSeoDescription, buildGymSeoTitle, withSearchReading } from '@/lib/gym-seo';
-import { buildOfficialCheckLabel } from '@/lib/official-check';
+import { buildGymSeoDescription, buildGymSeoTitle, getSearchReading, withSearchReading } from '@/lib/gym-seo';
+import { buildOfficialCheckLabel, buildUncheckedLabel } from '@/lib/official-check';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -128,6 +128,8 @@ export default async function GymDetailPage({
     notFound();
   }
   const officialCheckLabel = buildOfficialCheckLabel(gym.officialChecks);
+  const uncheckedLabel = buildUncheckedLabel(gym.officialChecks);
+  const searchReading = getSearchReading(gym.name);
 
   const jst = getJstDateParts(new Date());
   // 日付単位の情報（今日の営業時間・祝日）だけをサーバーで出す。分単位の営業状態は LiveGymStatus が計算する
@@ -267,6 +269,9 @@ export default async function GymDetailPage({
 
           <h1 className="mt-2.5 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
             {gym.name}
+            {searchReading && (
+              <span className="ml-1 text-base font-bold text-slate-500 dark:text-slate-400">（{searchReading}）</span>
+            )}
           </h1>
 
           <p className="mt-1.5 flex items-center gap-1.5 text-sm text-slate-600 dark:text-slate-300">
@@ -539,7 +544,7 @@ export default async function GymDetailPage({
             </div>
             <p className="mt-3 text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
               {officialCheckLabel
-                ? `${officialCheckLabel}。それ以外の項目は未確認です。`
+                ? `${officialCheckLabel}。${uncheckedLabel ?? ''}`
                 : 'このジムの掲載内容は、項目ごとの公式サイトとの照合がまだ済んでいません。'}
             </p>
           </section>
