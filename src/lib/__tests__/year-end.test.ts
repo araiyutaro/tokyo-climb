@@ -60,6 +60,39 @@ describe('buildYearEndSchedule', () => {
     }
   });
 
+  it('公式の予定表がまだ出ていない日は、通常の営業時間を出さずに「未確認」とする', () => {
+    for (const id of ['rocky-shinjuku', 'rocky-ryogoku', 'rocky-funabashi']) {
+      const cells = row(id)!.cells;
+      for (const date of ['2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04']) {
+        expect(cells.find((c) => c.date === date), `${id} ${date}`).toMatchObject({ kind: 'unconfirmed', label: '未確認' });
+      }
+      expect(cells.find((c) => c.date === '2026-12-31')?.kind).toBe('closed');
+    }
+    const urawa = row('energy-urawa')!.cells;
+    expect(urawa.find((c) => c.date === '2026-12-30')?.kind).toBe('unconfirmed');
+    expect(urawa.find((c) => c.date === '2027-01-01')?.kind).toBe('closed');
+  });
+
+  it('未確認の期間でも、告知を登録した日はその内容を出す', () => {
+    const base = dataset.events.find((e) => e.gymId === 'rocky-shinjuku' && e.type === 'closed')!;
+    const added = { ...base, id: 'test-closed', startDate: '2027-01-01', endDate: '2027-01-01' };
+    const next = buildYearEndSchedule(dataset.gyms, [...dataset.events, added], TODAY);
+    const cells = next.rows.find((r) => r.gym.id === 'rocky-shinjuku')!.cells;
+    expect(cells.find((c) => c.date === '2027-01-01')?.kind).toBe('closed');
+    expect(cells.find((c) => c.date === '2027-01-02')?.kind).toBe('unconfirmed');
+  });
+
+  it('1月の予定表が出たジムは、年始の休業と営業時間を出す', () => {
+    const label = (id: string, date: string) => row(id)!.cells.find((c) => c.date === date)?.label;
+    expect(['01', '02', '03', '04'].map((d) => label('rocky-shinagawa', `2027-01-${d}`))).toEqual(['休業', '10:00〜21:00', '10:00〜21:00', '10:00〜23:00']);
+    expect(label('rocky-inzai', '2027-01-01')).toBe('休業');
+    expect(['28', '29', '30', '31'].map((d) => label('dbouldering-tamachi', `2026-12-${d}`))).toEqual(['07:00〜23:00', '10:00〜20:00', '10:00〜20:00', '10:00〜19:00']);
+    expect(label('dbouldering-tamachi', '2027-01-03')).toBe('10:00〜20:00');
+    expect(['01', '02', '03'].map((d) => label('dbouldering-tsudanuma', `2027-01-${d}`))).toEqual(['休業', '休業', '10:00〜20:00']);
+    expect(['01', '02', '03', '04'].map((d) => label('energy-kashiwa', `2027-01-${d}`))).toEqual(['休業', '10:00〜18:00', '10:00〜18:00', '10:30〜21:00']);
+    expect(['01', '02', '03', '04'].map((d) => label('energy-urawa', `2027-01-${d}`))).toEqual(['休業', '10:00〜19:00', '10:00〜19:00', '定休日']);
+  });
+
   it('日ごとの営業ジム数は、表の行のうち営業する（休業・定休日でない）数', () => {
     for (const day of schedule.days) {
       const open = schedule.rows.filter((r) => ['special', 'regular'].includes(r.cells.find((c) => c.date === day)!.kind)).length;

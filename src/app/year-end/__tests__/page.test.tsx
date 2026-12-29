@@ -49,6 +49,13 @@ describe('/year-end 年末年始の営業ページ', () => {
     expect(unannounced).toContain('Dボルダリング 川崎');
   });
 
+  it('「未確認」の日の意味と、営業ジム数に含めないことを書く', () => {
+    render(<YearEndPage />);
+    const main = screen.getByRole('main').textContent ?? '';
+    expect(main).toMatch(/未確認は、[^。]*予定表[^。]*日/);
+    expect(main).toMatch(/未確認の日は[^。]*含めていません/);
+  });
+
   it('サイトマップに載る', () => {
     expect(sitemap().map((e) => e.url)).toEqual(expect.arrayContaining([expect.stringMatching(/\/year-end$/)]));
   });
