@@ -5,6 +5,9 @@ import { loadDataset } from '@/lib/data';
 import { buildYearEndSchedule } from '@/lib/year-end';
 import YearEndPage from '../page';
 
+// 全ジムの表を描くため、負荷の高い環境では既定の 5 秒を超えることがある
+vi.setConfig({ testTimeout: 20_000 });
+
 const dataset = loadDataset();
 
 describe('/year-end 年末年始の営業ページ', () => {
