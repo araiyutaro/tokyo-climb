@@ -130,13 +130,13 @@ export const EN_GYM_PROFILES: Record<string, EnGymProfile> = {
   },
   'dbouldering-tamachi': {
     enName: 'D.Bouldering Tamachi',
-    enStation: "Directly connected to Mita Sta. / 2 min walk from Tamachi Sta. Mita Exit (West Exit)",
+    enStation: "Directly connected to Mita Sta. / 2 min walk from Tamachi Sta.",
     enPrefecture: 'Tokyo',
     enHighlight: "Bouldering walls 3.8 m high across 99 tsubo, with slopes up to 145° and more than 100 problems. It also has a 140° Kilter Board, one of only a few in Japan.",
   },
   'dbouldering-yokohama': {
     enName: 'D.Bouldering Yokohama',
-    enStation: "5 min walk from Yokohama Sta. West Exit",
+    enStation: "5 min walk from Yokohama Sta.",
     enPrefecture: 'Kanagawa',
     enHighlight: "150 tsubo with slab, vertical, gentle-slope and roof walls, plus the first Kilter Board in the Yokohama area. There is also a coworking space and a training and stretching room.",
   },

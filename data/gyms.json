@@ -1228,7 +1228,7 @@
       "area": "minato-shinagawa",
       "prefecture": "東京都",
       "address": "東京都港区芝5-33-11 田町タワー3F",
-      "nearestStation": "三田駅 直結 / 田町駅 三田口（西口）徒歩2分",
+      "nearestStation": "三田駅 直結 / 田町駅 徒歩2分",
       "regularHours": {
         "mon": {
           "open": "07:00",
@@ -1287,6 +1287,13 @@
           ]
         },
         {
+          "item": "access",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/tamachi/"
+          ]
+        },
+        {
           "item": "hours",
           "checkedAt": "2026-12-29",
           "sourceUrls": [
@@ -1311,7 +1318,7 @@
       "area": "kanagawa-saitama",
       "prefecture": "神奈川県",
       "address": "神奈川県横浜市西区北幸2-2-1 ハマボールビルディング6F",
-      "nearestStation": "横浜駅 西口 徒歩5分",
+      "nearestStation": "横浜駅 徒歩5分",
       "regularHours": {
         "mon": {
           "open": "06:00",
@@ -1365,6 +1372,13 @@
         {
           "item": "address",
           "checkedAt": "2026-12-11",
+          "sourceUrls": [
+            "https://www.d-b-c.jp/top/yokohama/"
+          ]
+        },
+        {
+          "item": "access",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://www.d-b-c.jp/top/yokohama/"
           ]

@@ -58,6 +58,9 @@ const CHECKED: ReadonlyArray<readonly [string, readonly string[]]> = [
   ['stonemagic-sagamihara', PLACE_HOURS],
   ['qroche-matsudo', PLACE_HOURS],
   ['runout-nishikokubunji', ALL],
+  // 公式に無い出口名（田町駅の三田口・横浜駅の西口）を外して照合した
+  ['dbouldering-tamachi', ALL],
+  ['dbouldering-yokohama', ['access', 'hours']],
 ];
 
 /** 公式ページに書かれていない・表記が違う項目が残るジム。残った項目を確認済みにしない */
@@ -68,9 +71,6 @@ const PARTIAL: ReadonlyArray<readonly [string, readonly string[], readonly strin
   ['project-yokohama', PLACE_HOURS, ['access']],
   ['rockcraft-kawagoe', PLACE_HOURS, ['access']],
   ['nose-machida', ['hours'], ['access']],
-  // 田町駅の「三田口」、横浜駅の「西口」は公式ページに記載が無い
-  ['dbouldering-tamachi', PLACE_HOURS, ['access']],
-  ['dbouldering-yokohama', ['hours'], ['access']],
   // 公式の営業時間欄は「定休日 不定期」。月・金の休業は月ごとのカレンダーによる
   ['spider-azabujuban', ['access'], ['hours']],
 ];
