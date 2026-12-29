@@ -48,6 +48,23 @@ describe('駅から近い順のジム', () => {
     expect(rows[1]).toMatchObject({ dayPriceYen: 1980, weekendOnlyPrice: true });
   });
 
+  it('1日料金が無く、時間や時間帯で決まる平日料金があるジムは、条件つきで料金を出す', () => {
+    const find = (id: string) => {
+      const gym = gyms.find((g) => g.id === id)!;
+      return buildNearbyGyms(gym.coordinates!, [gym], loadGymFacts())[0];
+    };
+    expect(find('camelopardalis-nishitachikawa')).toMatchObject({
+      dayPriceYen: null,
+      timedPrice: { amountYen: 1800, condition: '平日4時間' },
+    });
+    expect(find('boulcom-tokyo')).toMatchObject({
+      dayPriceYen: null,
+      timedPrice: { amountYen: 1760, condition: '平日12〜17時' },
+    });
+    expect(find('bpump-akiba').timedPrice).toBeNull();
+    expect(find('dbouldering-nishihachioji').timedPrice).toBeNull();
+  });
+
   it('多摩エリアは府中駅・調布駅・町田駅からも引ける', () => {
     expect(AREA_HUB_STATIONS.tama.map((h) => h.name)).toEqual(['立川駅', '八王子駅', '府中駅', '調布駅', '町田駅']);
     expect(nearby('府中駅')[0].gym.id).toBe('westrock-fuchu');

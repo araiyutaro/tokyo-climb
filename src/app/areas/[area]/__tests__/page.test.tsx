@@ -48,6 +48,8 @@ describe('/areas/[area]', () => {
     render(await AreaPage({ params: Promise.resolve({ area: 'tama' }) }));
     const section = screen.getByRole('heading', { level: 2, name: '八王子駅から近いボルダリングジム' }).closest('section')!;
     expect(section.textContent).toContain('1,980円（土日）');
+    const tachikawa = screen.getByRole('heading', { level: 2, name: '立川駅から近いボルダリングジム' }).closest('section')!;
+    expect(tachikawa.textContent).toContain('1,800円（平日4時間）');
     expect(section.textContent).toContain('2,300円');
   });
 
