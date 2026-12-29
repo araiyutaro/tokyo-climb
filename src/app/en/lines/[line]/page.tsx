@@ -11,6 +11,7 @@ import {
   Mountain,
   TrainFront,
 } from 'lucide-react';
+import { formatDayHours } from '@/lib/day-hours-text';
 import { loadDataset } from '@/lib/data';
 import { buildEnGroupFaqs, buildEnGroupHighlights } from '@/lib/en-area-facts';
 import { loadGymFacts } from '@/lib/gym-facts';
@@ -23,7 +24,6 @@ import { filterGymsByRailLine, getRailLineBySlug } from '@/lib/lines';
 import { getEnGymProfile } from '@/lib/i18n-en';
 import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
-import { formatTimeRange } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 import { LiveGymStatus } from '@/components/LiveGymStatus';
 import { pickLiveStatusEvents } from '@/lib/live-status';
@@ -198,7 +198,7 @@ export default async function EnRailLineDetailPage({
                   <div className="mt-3 flex items-center justify-between border-t border-stone-100 pt-2.5 text-[11px] font-bold text-slate-500 dark:border-zinc-800 dark:text-slate-400">
                     <span className="inline-flex items-center gap-1">
                       <Clock className="h-3.5 w-3.5" />
-                      Today: {dayStatus.effectiveHours ? formatTimeRange(dayStatus.effectiveHours) : 'Closed'}
+                      Today: {formatDayHours(dayStatus, { locale: 'en' }) ?? 'Closed'}
                     </span>
                     <span className="text-amber-700 dark:text-amber-400">Details →</span>
                   </div>

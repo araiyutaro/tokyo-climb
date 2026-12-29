@@ -14,6 +14,7 @@ import {
   Mountain,
   Navigation,
 } from 'lucide-react';
+import { formatDayHours } from '@/lib/day-hours-text';
 import { loadDataset } from '@/lib/data';
 import type { DayKey } from '@/lib/schema';
 import {
@@ -196,7 +197,7 @@ export default async function EnglishGymDetailPage({
               </span>
               <p className="mt-1 flex items-center gap-1.5 text-lg font-black text-slate-900 dark:text-white">
                 <Clock className="h-4.5 w-4.5 text-amber-600" />
-                {dayStatus.effectiveHours ? formatTimeRange(dayStatus.effectiveHours) : dayLabel}
+                {formatDayHours(dayStatus, { locale: 'en' }) ?? dayLabel}
               </p>
               <p className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">
                 {buildEnClosedDayNote(gym)}

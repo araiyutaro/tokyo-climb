@@ -1,5 +1,6 @@
 'use client';
 
+import { formatDayHours } from '@/lib/day-hours-text';
 import { trackEvent } from '@/lib/analytics';
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
@@ -25,7 +26,6 @@ import {
   getEnGymProfile,
   getEnStatusMeta,
 } from '@/lib/i18n-en';
-import { formatTimeRange } from '@/lib/ui-helpers';
 import type { EnVisitorGuideItem } from '@/lib/en-visitor-guide';
 import { ThemeToggle } from './ThemeToggle';
 
@@ -318,9 +318,7 @@ export function EnTokyoClimbApp({ gyms, events, initialNowIso, visitorGuide }: E
                       <span className="inline-flex items-center gap-1.5">
                         <Clock className="h-3.5 w-3.5 text-amber-600" />
                         Today:{' '}
-                        {dayStatus.effectiveHours
-                          ? formatTimeRange(dayStatus.effectiveHours)
-                          : statusMeta.label}
+                        {formatDayHours(dayStatus, { locale: 'en', badgeShown: true }) ?? statusMeta.label}
                       </span>
                     </div>
                   </div>

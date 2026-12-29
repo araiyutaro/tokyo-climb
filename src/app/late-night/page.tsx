@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, Clock, MapPin, Moon, Mountain } from 'lucide-react';
+import { formatDayHours } from '@/lib/day-hours-text';
 import { loadDataset } from '@/lib/data';
 import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
 import { buildBreadcrumbJsonLd, getLatestCloseTime, isLateNightOr24hGym } from '@/lib/seo';
 import { getSiteUrl } from '@/lib/site';
-import { AREA_LABEL_MAP, formatTimeRange } from '@/lib/ui-helpers';
+import { AREA_LABEL_MAP } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 import { LiveGymStatus } from '@/components/LiveGymStatus';
 import { pickLiveStatusEvents } from '@/lib/live-status';
@@ -81,7 +82,7 @@ export default function LateNightGymsPage() {
 
           <p className="mt-2.5 flex items-center gap-1.5 text-xs font-bold text-slate-900 dark:text-white">
             <Clock className="h-3.5 w-3.5 text-slate-400" />
-            本日: {ds.effectiveHours ? formatTimeRange(ds.effectiveHours) : '休業・定休日'}
+            本日: {formatDayHours(ds) ?? '休業・定休日'}
           </p>
 
           {gym.memberHoursNote && (

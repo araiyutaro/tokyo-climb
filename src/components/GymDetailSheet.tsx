@@ -1,5 +1,6 @@
 'use client';
 
+import { formatDayHours } from '@/lib/day-hours-text';
 import { trackEvent } from '@/lib/analytics';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
@@ -296,11 +297,8 @@ export function GymDetailSheet({
             <div className="mt-2.5 flex items-center gap-2 text-xl font-extrabold text-slate-900 dark:text-white">
               <Clock className="h-5 w-5 text-slate-400" />
               <span className={isSpecialHours ? 'text-indigo-700 dark:text-indigo-300' : ''}>
-                {effectiveHours
-                  ? formatTimeRange(effectiveHours)
-                  : status === 'regular_closed'
-                    ? '定休日'
-                    : '終日休業'}
+                {formatDayHours({ status, effectiveHours }, { badgeShown: true }) ??
+                  (status === 'regular_closed' ? '定休日' : '終日休業')}
               </span>
               {isSpecialHours && (
                 <span className="rounded-md bg-indigo-100 px-2 py-0.5 text-xs font-bold text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">

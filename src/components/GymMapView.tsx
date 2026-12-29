@@ -13,10 +13,11 @@ import {
   Star,
   X,
 } from 'lucide-react';
+import { formatDayHours } from '@/lib/day-hours-text';
 import type { Gym, ScheduleEvent } from '@/lib/schema';
 import { evaluateGymDayStatus, type GymDayStatus } from '@/lib/schedule';
 import { formatDistanceJa, haversineDistanceKm, type Coordinates } from '@/lib/geo';
-import { formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
+import { getStatusMeta } from '@/lib/ui-helpers';
 
 interface GymMapViewProps {
   gyms: Gym[];
@@ -320,7 +321,7 @@ export function GymMapView({
                   </span>
                   <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-900 dark:text-white">
                     <Clock className="h-3.5 w-3.5 text-slate-400" />
-                    {formatTimeRange(selectedEntry.dayStatus.effectiveHours)}
+                    {formatDayHours(selectedEntry.dayStatus, { badgeShown: true }) ?? '定休日'}
                   </span>
                 </div>
                 <h2 className="mt-1 truncate text-sm font-extrabold text-slate-900 dark:text-white">

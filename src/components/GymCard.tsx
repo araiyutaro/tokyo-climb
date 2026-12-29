@@ -1,5 +1,6 @@
 'use client';
 
+import { formatDayHours } from '@/lib/day-hours-text';
 import { trackEvent } from '@/lib/analytics';
 import {
   AlertTriangle,
@@ -18,7 +19,6 @@ import {
   AREA_LABEL_MAP,
   formatDateJa,
   formatDateRangeJa,
-  formatTimeRange,
   getConfidenceLabel,
   getEventTypeMeta,
   getStatusMeta,
@@ -167,11 +167,8 @@ export function GymCard({
                     : ''
               }
             >
-              {effectiveHours
-                ? formatTimeRange(effectiveHours)
-                : status === 'regular_closed'
-                  ? '定休日'
-                  : '終日休業'}
+              {formatDayHours({ status, effectiveHours }, { badgeShown: true }) ??
+                (status === 'regular_closed' ? '定休日' : '終日休業')}
             </span>
             {isSpecialHours && (
               <span className="rounded bg-indigo-100 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">

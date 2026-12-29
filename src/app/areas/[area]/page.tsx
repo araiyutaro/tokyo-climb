@@ -2,12 +2,13 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, Clock, Flame, History, MapPin, Mountain } from 'lucide-react';
+import { formatDayHours } from '@/lib/day-hours-text';
 import { loadDataset } from '@/lib/data';
 import { AREA_OPTIONS, type AreaId } from '@/lib/schema';
 import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
 import { AREA_SEO_META, buildBreadcrumbJsonLd, getAreaOptionById } from '@/lib/seo';
 import { getSiteUrl } from '@/lib/site';
-import { formatDateJa, formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
+import { formatDateJa, getStatusMeta } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 import { LiveGymStatus } from '@/components/LiveGymStatus';
 import { pickLiveStatusEvents } from '@/lib/live-status';
@@ -211,7 +212,7 @@ export default async function AreaDetailPage({
                   <div className="mt-3 flex flex-wrap items-center gap-3 text-xs">
                     <span className="inline-flex items-center gap-1 font-bold text-slate-900 dark:text-white">
                       <Clock className="h-3.5 w-3.5 text-slate-400" />
-                      {ds.effectiveHours ? formatTimeRange(ds.effectiveHours) : '休業・定休日'}
+                      {formatDayHours(ds) ?? '休業・定休日'}
                     </span>
                     {ds.lastHoldChange && (
                       <span className="inline-flex items-center gap-1 text-teal-700 dark:text-teal-300">

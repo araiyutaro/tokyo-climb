@@ -11,6 +11,7 @@ import {
   MapPin,
   Mountain,
 } from 'lucide-react';
+import { formatDayHours } from '@/lib/day-hours-text';
 import { loadDataset } from '@/lib/data';
 import { buildEnAreaFaqs, buildEnAreaHighlights } from '@/lib/en-area-facts';
 import { loadGymFacts } from '@/lib/gym-facts';
@@ -18,7 +19,7 @@ import { EN_AREA_GUIDES, buildEnAreaFaqJsonLd, getEnAreaById } from '@/lib/en-ar
 import { getEnGymProfile } from '@/lib/i18n-en';
 import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
-import { formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
+import { getStatusMeta } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
 import { LiveGymStatus } from '@/components/LiveGymStatus';
 import { pickLiveStatusEvents } from '@/lib/live-status';
@@ -192,7 +193,7 @@ export default async function EnAreaDetailPage({
                     <div className="mt-2.5 flex flex-wrap items-center gap-3 text-xs">
                       <span className="inline-flex items-center gap-1 font-bold text-zinc-900 dark:text-white">
                         <Clock className="h-3.5 w-3.5 text-slate-400" />
-                        {ds.effectiveHours ? formatTimeRange(ds.effectiveHours) : 'Closed Today'}
+                        {formatDayHours(ds, { locale: 'en' }) ?? 'Closed Today'}
                       </span>
                       {ds.lastHoldChange && (
                         <span className="inline-flex items-center gap-1 text-teal-700 dark:text-teal-300">

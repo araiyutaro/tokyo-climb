@@ -5,7 +5,8 @@ import {
   parseTimeToMinutes,
   type GymDayStatus,
 } from './schedule';
-import { formatTimeRange, getStatusMeta } from './ui-helpers';
+import { formatDayHours } from './day-hours-text';
+import { getStatusMeta } from './ui-helpers';
 
 export interface AreaSeoMeta {
   id: AreaId;
@@ -155,9 +156,10 @@ export function getUpcomingHoldChangeEvents(
 }
 
 export function buildGymShareText(dayStatus: GymDayStatus): string {
-  const { gym, status, effectiveHours, lastHoldChange } = dayStatus;
+  const { gym, status, lastHoldChange } = dayStatus;
   const statusLabel = getStatusMeta(status).label;
-  const hoursPart = effectiveHours ? `本日 ${formatTimeRange(effectiveHours)}` : statusLabel;
+  const hours = formatDayHours(dayStatus, { badgeShown: true });
+  const hoursPart = hours ? (status === 'unconfirmed' ? hours : `本日 ${hours}`) : statusLabel;
   const setPart = lastHoldChange
     ? `｜最終ホールド替え ${
         lastHoldChange.daysAgo === 0

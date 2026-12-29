@@ -1,3 +1,4 @@
+import { formatDayHours } from '@/lib/day-hours-text';
 import { buildGymBaseDescription, buildGymSeoDescription, buildGymSeoTitle, getGymKindLabel, getSearchReading, withSearchReading } from '@/lib/gym-seo';
 import { buildOfficialCheckLabel, buildUncheckedLabel } from '@/lib/official-check';
 import type { Metadata } from 'next';
@@ -360,11 +361,8 @@ export default async function GymDetailPage({
             <div className="mt-2.5 flex flex-wrap items-center gap-2 text-xl font-extrabold text-slate-900 dark:text-white">
               <Clock className="h-5 w-5 text-slate-400" />
               <span className={dayStatus.isSpecialHours ? 'text-indigo-700 dark:text-indigo-300' : ''}>
-                {dayStatus.effectiveHours
-                  ? formatTimeRange(dayStatus.effectiveHours)
-                  : dayStatus.status === 'regular_closed'
-                    ? '定休日'
-                    : '終日休業'}
+                {formatDayHours(dayStatus, { badgeShown: true }) ??
+                  (dayStatus.status === 'regular_closed' ? '定休日' : '終日休業')}
               </span>
               {dayStatus.isSpecialHours && (
                 <span className="rounded-md bg-indigo-100 px-2 py-0.5 text-xs font-bold text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">
@@ -373,6 +371,11 @@ export default async function GymDetailPage({
               )}
             </div>
 
+            {dayStatus.status === 'unconfirmed' && (
+              <p className="mt-2 text-xs font-bold leading-relaxed text-amber-800 dark:text-amber-300">
+                年末年始の営業は、公式サイトで確認できていません。行く前に、公式サイトやSNSの告知を確かめてください。
+              </p>
+            )}
             {gym.memberHoursNote && (
               <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                 ※ {gym.memberHoursNote}
