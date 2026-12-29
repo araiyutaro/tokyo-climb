@@ -5,6 +5,7 @@ import { loadDataset } from '@/lib/data';
 import { RAIL_LINES, filterGymsByRailLine } from '@/lib/lines';
 import { buildBreadcrumbJsonLd, getSiteUrl } from '@/lib/site';
 import { AdSlot } from '@/components/AdSlot';
+import { StackTable } from '@/components/StackTable';
 import { buildLanguageAlternates } from '@/lib/hreflang';
 import { getGymGroupInsights } from '@/lib/gym-group-insights';
 import { formatYen } from '@/lib/gym-facts';
@@ -15,6 +16,8 @@ export const metadata: Metadata = {
     '通勤・通学で使う路線から東京・首都圏のボルダリングジムを探せます。JR山手線・中央線・総武線・東急東横線・京王線・東急田園都市線の6路線ごとに、ジムの数・大人1日料金・夜遅くまで開くジムの数を比べられます。',
   alternates: { canonical: '/lines', languages: buildLanguageAlternates('/lines', '/en/lines') },
 };
+
+const LINE_COLUMNS = ['路線', '掲載ジム', '大人1日料金（中央値／最安）', '平日23時以降まで営業', 'ロープの壁'];
 
 export default function RailLinesIndexPage() {
   const { gyms } = loadDataset();
@@ -109,38 +112,29 @@ export default function RailLinesIndexPage() {
           <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300">
             大人1日料金は、公式サイトで料金を確認できたジムの平日の1日料金（時間制・昼割を除く）の中央値と最安値です。性別で料金が分かれるジムは男性（一般）料金で数えています。複数の路線に入るジムは、それぞれの路線で数えています。
           </p>
-          <div className="overflow-x-auto">
-            <table className="w-full min-w-[520px] text-left text-xs">
-              <thead className="text-[11px] text-slate-500 dark:text-slate-400">
-                <tr>
-                  <th scope="col" className="py-2 pr-3 font-bold">路線</th>
-                  <th scope="col" className="py-2 pr-3 font-bold">掲載ジム</th>
-                  <th scope="col" className="py-2 pr-3 font-bold">大人1日料金（中央値／最安）</th>
-                  <th scope="col" className="py-2 pr-3 font-bold">平日23時以降まで営業</th>
-                  <th scope="col" className="py-2 font-bold">ロープの壁</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
-                {rows.map(({ line, count, insights }) => (
-                  <tr key={line.slug}>
-                    <th scope="row" className="py-2 pr-3 font-extrabold text-slate-900 dark:text-white">
-                      <Link href={`/lines/${line.slug}`} className="hover:text-amber-700 dark:hover:text-amber-400">
-                        {line.shortName}
-                      </Link>
-                    </th>
-                    <td className="py-2 pr-3">{count}店舗</td>
-                    <td className="py-2 pr-3">
-                      {insights.dayPrice
-                        ? `${formatYen(insights.dayPrice.median, 'ja')}／${formatYen(insights.dayPrice.min, 'ja')}（${insights.dayPrice.count}店舗で確認）`
-                        : '確認中'}
-                    </td>
-                    <td className="py-2 pr-3">{insights.lateGyms.length}店舗</td>
-                    <td className="py-2">{insights.ropeGyms.length}店舗</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <StackTable
+            columns={LINE_COLUMNS}
+            wideClass="sm:min-w-[520px]"
+            rows={rows.map(({ line, count, insights }) => ({
+              key: line.slug,
+              head: (
+                <Link
+                  href={`/lines/${line.slug}`}
+                  className="font-extrabold text-slate-900 hover:text-amber-700 dark:text-white dark:hover:text-amber-400"
+                >
+                  {line.shortName}
+                </Link>
+              ),
+              cells: [
+                `${count}店舗`,
+                insights.dayPrice
+                  ? `${formatYen(insights.dayPrice.median, 'ja')}／${formatYen(insights.dayPrice.min, 'ja')}（${insights.dayPrice.count}店舗で確認）`
+                  : '確認中',
+                `${insights.lateGyms.length}店舗`,
+                `${insights.ropeGyms.length}店舗`,
+              ],
+            }))}
+          />
         </section>
 
         <section className="space-y-2 rounded-3xl border border-slate-200/90 bg-white p-5 text-xs leading-relaxed text-slate-600 shadow-xs dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 sm:p-6">

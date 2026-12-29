@@ -1,7 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
+import { Fragment, useMemo, useState } from 'react';
+import { StackTable } from '@/components/StackTable';
 import { filterPriceRows, sortPriceRows, type PriceFilter, type PriceRow, type PriceSortKey } from '@/lib/price-list';
 import { AREA_LABEL_MAP } from '@/lib/ui-helpers';
 
@@ -16,6 +17,8 @@ const SORTS: Array<{ key: PriceSortKey; label: string }> = [
   { key: 'registration', label: '登録料が安い順' },
   { key: 'month', label: '月パスが安い順' },
 ];
+
+const COLUMNS = ['ジム', '大人1日料金', '登録料', 'シューズ', '月パス', 'キッズ', '駐車場', 'シャワー'];
 
 function yen(amount: number | undefined): string {
   if (amount === undefined) return '―';
@@ -61,46 +64,35 @@ export function PriceTable({ rows }: { rows: readonly PriceRow[] }) {
         </label>
         <span className="text-xs text-slate-500">{visible.length}件</span>
       </div>
-      <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
-        <table className="w-full min-w-[720px] text-left text-xs">
-          <thead className="bg-slate-50 text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-            <tr>
-              <th className="px-3 py-2">ジム</th>
-              <th className="px-3 py-2">大人1日料金</th>
-              <th className="px-3 py-2">登録料</th>
-              <th className="px-3 py-2">シューズ</th>
-              <th className="px-3 py-2">月パス</th>
-              <th className="px-3 py-2">キッズ</th>
-              <th className="px-3 py-2">駐車場</th>
-              <th className="px-3 py-2">シャワー</th>
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
-            {visible.map((r) => (
-              <tr key={r.gymId}>
-                <td className="px-3 py-2">
-                  <Link href={`/gyms/${r.gymId}`} className="font-bold text-slate-900 hover:underline dark:text-white">
-                    {r.name}
-                  </Link>
-                  <div className="text-[10px] text-slate-500">
-                    {AREA_LABEL_MAP[r.area]}・{r.nearestStation}
-                  </div>
-                </td>
-                <td className="px-3 py-2">
-                  <span className="font-bold">{yen(r.dayPrice.amountYen)}</span>
-                  <div className="text-[10px] text-slate-500">{r.dayPrice.labelJa}</div>
-                </td>
-                <td className="px-3 py-2">{yen(r.registrationFeeYen)}</td>
-                <td className="px-3 py-2">{yen(r.rentalShoesYen)}</td>
-                <td className="px-3 py-2">{yen(r.monthPass?.amountYen)}</td>
-                <td className="px-3 py-2">{mark(r.kidsAllowed)}</td>
-                <td className="px-3 py-2">{mark(r.parking)}</td>
-                <td className="px-3 py-2">{mark(r.shower)}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <StackTable
+        columns={COLUMNS}
+        wideClass="sm:min-w-[720px]"
+        rows={visible.map((r) => ({
+          key: r.gymId,
+          head: (
+            <>
+              <Link href={`/gyms/${r.gymId}`} className="font-bold text-slate-900 hover:underline dark:text-white">
+                {r.name}
+              </Link>
+              <span className="block text-[10px] text-slate-500">
+                {AREA_LABEL_MAP[r.area]}・{r.nearestStation}
+              </span>
+            </>
+          ),
+          cells: [
+            <Fragment key="day">
+              <span className="font-bold">{yen(r.dayPrice.amountYen)}</span>
+              <span className="ml-1 text-[10px] text-slate-500 sm:ml-0 sm:block">{r.dayPrice.labelJa}</span>
+            </Fragment>,
+            yen(r.registrationFeeYen),
+            yen(r.rentalShoesYen),
+            yen(r.monthPass?.amountYen),
+            mark(r.kidsAllowed),
+            mark(r.parking),
+            mark(r.shower),
+          ],
+        }))}
+      />
     </div>
   );
 }
