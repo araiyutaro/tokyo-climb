@@ -1,7 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { loadDataset } from '../data';
 import { getGymFacts } from '../gym-facts';
-import { buildGymSeoDescription, buildGymSeoTitle, getGymKindLabel } from '../gym-seo';
+import {
+  buildGymBaseDescription,
+  buildGymSeoDescription,
+  buildGymSeoTitle,
+  getCityLabel,
+  getGymKindLabel,
+} from '../gym-seo';
 import type { ScheduleEvent } from '../schema';
 
 const TODAY = '2026-12-14';
@@ -119,5 +125,58 @@ describe('buildGymSeoDescription', () => {
   it('一部のホールド替えは「一部」と書き、複数日は期間で示す', () => {
     const events = [event({ type: 'hold_change_partial', startDate: '2026-12-18', endDate: '2026-12-19' })];
     expect(buildGymSeoDescription(base, events, TODAY)).toBe(`【ホールド替え】12月18日〜12月19日（一部）。${base}`);
+  });
+});
+
+describe('getCityLabel', () => {
+  it.each([
+    ['埼玉県さいたま市大宮区仲町1-54-3', 'さいたま市大宮区'],
+    ['東京都新宿区西新宿7-3-1', '新宿区'],
+    ['東京都町田市原町田1-1', '町田市'],
+    ['東京都東村山市栄町1-1', '東村山市'],
+    ['東京都武蔵村山市榎1-1', '武蔵村山市'],
+    ['千葉県市川市市川1-1', '市川市'],
+  ])('%s → %s', (address, city) => {
+    expect(getCityLabel(address)).toBe(city);
+  });
+
+  it('全ジムの住所から市区町村を取り出せる', () => {
+    for (const gym of loadDataset().gyms) {
+      expect(getCityLabel(gym.address), gym.id).toMatch(/^[^0-9 ]{1,10}[市区町村]$/);
+    }
+  });
+});
+
+describe('buildGymBaseDescription', () => {
+  const { gyms } = loadDataset();
+  const describeGym = (id: string) =>
+    buildGymBaseDescription(gyms.find((g) => g.id === id)!, getGymFacts(id), ['見どころ']);
+
+  it('市区町村・公式の表記の料金・営業時間を入れる', () => {
+    const text = describeGym('noborock-omiya');
+    expect(text).toContain('さいたま市大宮区');
+    expect(text).toContain('男性 1日利用料 平日 1,890円');
+    expect(text).toContain('男性 1日利用料 土日祝日 2,190円');
+    expect(text).toContain('月〜金 10:00〜23:00');
+    expect(text).not.toContain('神奈川・埼玉・千葉（近郊）');
+    expect(text).toContain('見どころ。');
+  });
+
+  it('全日共通の料金があれば、それだけを出す', () => {
+    const text = describeGym('bpump-akiba');
+    expect(text).toContain('一般 通日 2,420円');
+    expect(text).not.toContain('昼間');
+  });
+
+  it('料金の記録が無いジムでは、料金の文を出さない', () => {
+    const text = describeGym('moripark-sports-wall');
+    expect(text).not.toMatch(/円|料金は/);
+    expect(text).toContain('営業時間は');
+  });
+
+  it('どのジムも、同じ決まり文句だけの説明文にしない', () => {
+    const texts = gyms.map((g) => buildGymBaseDescription(g, getGymFacts(g.id), []));
+    expect(new Set(texts).size).toBe(gyms.length);
+    for (const text of texts) expect(text).not.toMatch(/undefined|null|。。/);
   });
 });
