@@ -457,7 +457,7 @@ export function TokyoClimbApp({
             <div className="relative flex flex-wrap items-center justify-between gap-3">
               <div>
                 <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-amber-400">
-                  Real-time Climbing Radar
+                  Tokyo Bouldering Gyms
                 </p>
                 <p className="mt-0.5 text-sm font-black tracking-tight sm:text-base">
                   東京・近郊{gyms.length}ジムの営業状況とホールド替え
