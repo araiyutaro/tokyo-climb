@@ -1,5 +1,7 @@
+import { summarizeWeeklyHours } from './gym-faqs';
+import { formatYen } from './gym-facts';
 import { addDaysToDateStr } from './schedule';
-import type { GymFacts, ScheduleEvent } from './schema';
+import type { Gym, GymFacts, ScheduleEvent } from './schema';
 
 const TITLE_SUFFIX = ' | Tokyo Climb';
 /** この日数以内に始まる予定を、タイトルと説明文で知らせる */
@@ -82,6 +84,37 @@ export function buildGymSeoDescription(
     closed ? `【休業】${formatRange(closed)}` : null,
   ].filter((n): n is string => n !== null);
   return notices.length > 0 ? `${notices.join('')}。${baseDescription}` : baseDescription;
+}
+
+/** 住所から市区町村を取り出す（政令指定都市は区まで）。例: さいたま市大宮区、新宿区、町田市 */
+export function getCityLabel(address: string): string {
+  const rest = address.replace(/^(?:東京都|北海道|(?:京都|大阪)府|.{2,3}県)/, '');
+  const hit = rest.match(/^[^0-9]{1,4}?市[^0-9市]{1,3}区/) ?? rest.match(/^.[^0-9]*?[市区]/) ?? rest.match(/^.[^0-9]*?[町村]/);
+  return hit ? hit[0] : rest;
+}
+
+/** 一般料金のうち、全日共通のもの。無ければ平日と土日祝を 1 つずつ。表記は公式のまま */
+function pickAdultPrices(facts: GymFacts): GymFacts['prices'] {
+  const find = (plan: string) => facts.prices.find((p) => p.audience === 'adult' && p.plan === plan && p.labelJa);
+  const allDays = find('day');
+  if (allDays) return [allDays];
+  return [find('weekdayDay'), find('weekendDay')].filter((p) => p !== undefined);
+}
+
+/** 検索結果に出る説明文の本体。記録のある料金と通常の営業時間を、実際の値で入れる。 */
+export function buildGymBaseDescription(
+  gym: Gym,
+  facts: GymFacts | null,
+  highlights: readonly string[],
+): string {
+  const prices = facts ? pickAdultPrices(facts) : [];
+  const sentences = [
+    `${gym.name}（${getCityLabel(gym.address)}・${gym.nearestStation}）の営業時間・ホールド替え・臨時休業の予定`,
+    prices.length > 0 ? `料金は${prices.map((p) => `${p.labelJa} ${formatYen(p.amountYen, 'ja')}`).join('、')}` : null,
+    `営業時間は${summarizeWeeklyHours(gym.regularHours)}`,
+    highlights.length > 0 ? highlights.join('／') : null,
+  ].filter((t): t is string => t !== null);
+  return `${sentences.join('。')}。`;
 }
 
 /**

@@ -1,4 +1,4 @@
-import { buildGymSeoDescription, buildGymSeoTitle, getGymKindLabel, getSearchReading, withSearchReading } from '@/lib/gym-seo';
+import { buildGymBaseDescription, buildGymSeoDescription, buildGymSeoTitle, getGymKindLabel, getSearchReading, withSearchReading } from '@/lib/gym-seo';
 import { buildOfficialCheckLabel, buildUncheckedLabel } from '@/lib/official-check';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -86,14 +86,12 @@ export async function generateMetadata({
     };
   }
 
-  const areaLabel = AREA_LABEL_MAP[gym.area];
   const profile = getGymEditorialProfile(gym);
   const todayStr = getJstDateParts(new Date()).dateStr;
   const gymEvents = events.filter((ev) => ev.gymId === gym.id);
   const kindLabel = getGymKindLabel(getGymFacts(gym.id)?.disciplines, gym.id);
   const title = buildGymSeoTitle(withSearchReading(gym.name), gymEvents, todayStr, kindLabel);
-  const highlights = profile.wallHighlights.length > 0 ? `${profile.wallHighlights.join('／')}。` : '';
-  const baseDescription = `${gym.name}（${gym.nearestStation}・${areaLabel}）の料金と設備、今日の営業時間、今後のホールド替え・臨時休業予定を、公式サイトの案内をもとにまとめています。${highlights}`;
+  const baseDescription = buildGymBaseDescription(gym, getGymFacts(gym.id), profile.wallHighlights);
   const description = buildGymSeoDescription(baseDescription, gymEvents, todayStr);
 
   return {
