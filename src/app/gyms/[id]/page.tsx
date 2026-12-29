@@ -270,7 +270,7 @@ export default async function GymDetailPage({
           <h1 className="mt-2.5 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
             {gym.name}
             {searchReading && (
-              <span className="ml-1 text-base font-bold text-slate-500 dark:text-slate-400">（{searchReading}）</span>
+              <span className="inline-block whitespace-nowrap text-base font-bold text-slate-500 dark:text-slate-400">（{searchReading}）</span>
             )}
           </h1>
 
