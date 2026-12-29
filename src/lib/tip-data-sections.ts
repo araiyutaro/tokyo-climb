@@ -99,19 +99,47 @@ function buildRopeSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
   ];
 }
 
+const isInTokyo = (gym: Gym) => gym.prefecture === '東京都';
+
+/** 「A駅 徒歩1分 / B駅 徒歩3分」の先頭の駅 */
+const firstStation = (gym: Gym) => gym.nearestStation.split(' / ')[0];
+
+function buildChildPriceSections(rows: readonly { gym: Gym; facts: GymFacts }[]): TipSection[] {
+  const priced = rows
+    .flatMap(({ gym, facts }) => {
+      const childPrices = facts.prices.filter((p) => p.audience === 'kids' || p.audience === 'junior');
+      if (childPrices.length === 0) return [];
+      return [{ gym, cheapest: childPrices.reduce((min, p) => (p.amountYen < min.amountYen ? p : min)) }];
+    })
+    .sort((a, b) => a.cheapest.amountYen - b.cheapest.amountYen);
+
+  const section = (id: string, place: string, list: typeof priced): TipSection[] =>
+    list.length === 0
+      ? []
+      : [
+          {
+            id,
+            heading: `${place}で子ども料金を確認できたジム（${list.length}店舗）`,
+            body: '公式サイトに子ども向けの料金を載せているジムと、その中で一番安い料金を、安い順に並べました。',
+            bullets: list.map(
+              ({ gym, cheapest }) => `${gym.name}: ${cheapest.labelJa} ${yen(cheapest.amountYen)}｜${firstStation(gym)}`,
+            ),
+            tipBox: '子ども料金の対象年齢や、利用できる時間帯はジムごとに違います。料金の名前に書かれた条件もあわせて確認してください。',
+          },
+        ];
+
+  return [
+    ...section('data-kids-price-tokyo', '東京都内', priced.filter(({ gym }) => isInTokyo(gym))),
+    ...section('data-kids-price-suburbs', '神奈川・埼玉・千葉', priced.filter(({ gym }) => !isInTokyo(gym))),
+  ];
+}
+
 function buildKidsSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipSection[] {
   const rows = withGym(gyms, list).filter(({ facts }) => facts.kids);
   if (rows.length === 0) return [];
 
   const notAllowed = rows.filter(({ facts }) => facts.kids?.allowed === false);
   const allowed = rows.filter(({ facts }) => facts.kids?.allowed);
-  const bullets = rows.flatMap(({ gym, facts }) => {
-    const childPrices = facts.prices.filter((p) => p.audience === 'kids' || p.audience === 'junior');
-    if (childPrices.length === 0) return [];
-    const cheapest = childPrices.reduce((min, p) => (p.amountYen < min.amountYen ? p : min));
-    return [`${gym.name}: ${cheapest.labelJa} ${yen(cheapest.amountYen)}`];
-  });
-
   const notAllowedText = notAllowed
     .map(({ gym, facts }) =>
       facts.kids?.conditionJa
@@ -127,10 +155,9 @@ function buildKidsSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
       body:
         `${date}までに${rows.length}店舗の公式サイトで子どもの利用について確認しました。` +
         `子どもも利用できると案内しているのは${allowed.length}店舗で、対象年齢や保護者の同伴などの条件はジムごとに違います。${notAllowedText}` +
-        '各ジムの条件は、ジムのページの「年齢・保護者の同伴」にまとめています。下は、子ども向けの料金を公式サイトに載せているジムと、その中で一番安い料金です。',
-      bullets,
-      tipBox: '子ども料金の対象年齢や、利用できる時間帯はジムごとに違います。料金の名前に書かれた条件もあわせて確認してください。',
+        '各ジムの条件は、ジムのページの「年齢・保護者の同伴」にまとめています。',
     },
+    ...buildChildPriceSections(rows),
   ];
 }
 
@@ -179,7 +206,7 @@ function buildPackSection(id: string, place: string, rows: readonly FirstTimePac
         `${formatJaDate(latestCheckedAt(rows.map((r) => r.facts)))}までに公式サイトで確認した、初めての人向けのパックや料金を安い順に並べました。` +
         '含まれる内容（登録料・レンタル・講習など）と対象（平日のみ・男女別など）はジムごとに違うので、各ジムのページから公式サイトで確認してください。',
       bullets: rows.map(
-        ({ gym, pack }) => `${gym.name}: ${pack.labelJa} ${yen(pack.amountYen)}｜${gym.nearestStation.split(' / ')[0]}`,
+        ({ gym, pack }) => `${gym.name}: ${pack.labelJa} ${yen(pack.amountYen)}｜${firstStation(gym)}`,
       ),
     },
   ];
@@ -205,11 +232,10 @@ function buildSoloSection(gyms: readonly Gym[], list: readonly GymFacts[]): TipS
   const packs = joined
     .flatMap(({ gym, facts }) => (facts.firstTimePack ? [{ gym, facts, pack: facts.firstTimePack }] : []))
     .sort((a, b) => a.pack.amountYen - b.pack.amountYen);
-  const isTokyo = ({ gym }: FirstTimePackRow) => gym.prefecture === '東京都';
   const autobelay = joined.filter(({ facts }) => facts.disciplines?.includes('autobelay')).map(({ gym }) => gym);
   return [
-    ...buildPackSection('data-first-time-packs', '東京都内', packs.filter(isTokyo)),
-    ...buildPackSection('data-first-time-packs-suburbs', '神奈川・埼玉・千葉', packs.filter((p) => !isTokyo(p))),
+    ...buildPackSection('data-first-time-packs', '東京都内', packs.filter(({ gym }) => isInTokyo(gym))),
+    ...buildPackSection('data-first-time-packs-suburbs', '神奈川・埼玉・千葉', packs.filter(({ gym }) => !isInTokyo(gym))),
     ...buildAutobelaySection(autobelay),
   ];
 }

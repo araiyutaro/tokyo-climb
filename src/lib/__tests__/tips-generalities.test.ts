@@ -40,8 +40,9 @@ describe('記事に書いた件数が gym-facts.json と合っている', () => 
   const text = content.map(([, t]) => t).join('');
 
   it('子どもも利用できるジム', () => {
-    const n = facts.filter((f) => f.kids?.allowed === true).length;
-    expect(text).toContain(`確認した${facts.length}店のうち${n}店は子どもも利用できる`);
+    const checked = facts.filter((f) => f.kids);
+    const n = checked.filter((f) => f.kids?.allowed === true).length;
+    expect(text).toContain(`確認できた${checked.length}店のうち${n}店は子どもも利用できる`);
   });
 
   it('更衣室を確認できたジム', () => {
@@ -139,7 +140,7 @@ describe('残っていた「多い」の言い切り', () => {
   });
 
   it('子ども料金を載せているジムの件数がデータと一致する', () => {
-    const facts = loadGymFacts();
+    const facts = loadGymFacts().filter((f) => f.kids);
     const n = facts.filter((f) => f.prices.some((p) => p.audience === 'kids' || p.audience === 'junior')).length;
     expect(all).toContain(`${facts.length}店のうち${n}店は、公式サイトに子ども（小学生など）の料金を載せている`);
   });
