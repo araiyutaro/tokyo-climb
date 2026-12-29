@@ -4,7 +4,7 @@ import AreaPage from '../page';
 import { AREA_OPTIONS } from '@/lib/schema';
 import { AREA_SEO_META } from '@/lib/seo';
 import { loadGymProfiles } from '@/lib/gym-profiles';
-import { summarizeProfileLead } from '@/lib/gym-group-insights';
+import { getGymGroupInsights, summarizeProfileLead } from '@/lib/gym-group-insights';
 import { loadDataset } from '@/lib/data';
 
 afterEach(cleanup);
@@ -28,6 +28,20 @@ describe('/areas/[area]', () => {
     expect(links[0]).toBe('/gyms/bpump-akiba');
     expect(section.textContent).toContain('2,420円');
     expect(section.textContent).toContain('直線距離');
+  });
+
+  it('夜の営業は、比較と同じ数え方の「平日23時以降」と、会員限定の24時間利用を分けて出す', async () => {
+    for (const area of ['akiba-east', 'kanagawa-saitama', 'tama', 'chuo-west']) {
+      const { container } = render(await AreaPage({ params: Promise.resolve({ area }) }));
+      const text = container.textContent ?? '';
+      const gyms = loadDataset().gyms.filter((g) => g.area === area);
+      const memberCount = gyms.filter((g) => g.is24HoursForMembers).length;
+      expect(text).toContain(`平日23時以降まで営業: ${getGymGroupInsights(gyms).lateGyms.length}店舗`);
+      expect(text).not.toContain('24h対応: ');
+      if (memberCount > 0) expect(text).toContain(`会員は24時間利用可: ${memberCount}店舗`);
+      else expect(text).not.toContain('会員は24時間利用可');
+      cleanup();
+    }
   });
 
   it('多摩: 八王子駅の表を出し、土日だけの料金に「土日」と添える', async () => {
