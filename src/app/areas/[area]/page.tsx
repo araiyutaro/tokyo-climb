@@ -5,7 +5,7 @@ import { ArrowLeft, Clock, Flame, History, MapPin, Mountain } from 'lucide-react
 import { loadDataset } from '@/lib/data';
 import { AREA_OPTIONS, type AreaId } from '@/lib/schema';
 import { evaluateGymDayStatus, getJstDateParts } from '@/lib/schedule';
-import { AREA_SEO_META, buildBreadcrumbJsonLd, getAreaOptionById, isLateNightOr24hGym } from '@/lib/seo';
+import { AREA_SEO_META, buildBreadcrumbJsonLd, getAreaOptionById } from '@/lib/seo';
 import { getSiteUrl } from '@/lib/site';
 import { formatDateJa, formatTimeRange, getStatusMeta } from '@/lib/ui-helpers';
 import { AdSlot } from '@/components/AdSlot';
@@ -86,7 +86,7 @@ export default async function AreaDetailPage({
   const freshSetCount = statuses.filter(
     (s) => s.lastHoldChange && s.lastHoldChange.daysAgo <= 14,
   ).length;
-  const lateNightCount = areaGyms.filter(isLateNightOr24hGym).length;
+  const member24hCount = areaGyms.filter((g) => g.is24HoursForMembers).length;
   const insights = getGymGroupInsights(areaGyms);
   const profileLeads = new Map(loadGymProfiles().map((p) => [p.gymId, summarizeProfileLead(p.summary)]));
 
@@ -141,8 +141,13 @@ export default async function AreaDetailPage({
               直近2週間の新セット: {freshSetCount}店舗
             </span>
             <span className="rounded-xl bg-indigo-50 px-3 py-1.5 text-indigo-800 dark:bg-indigo-950/60 dark:text-indigo-300">
-              23時以降/24h対応: {lateNightCount}店舗
+              平日23時以降まで営業: {insights.lateGyms.length}店舗
             </span>
+            {member24hCount > 0 && (
+              <span className="rounded-xl bg-indigo-50 px-3 py-1.5 text-indigo-800 dark:bg-indigo-950/60 dark:text-indigo-300">
+                会員は24時間利用可: {member24hCount}店舗
+              </span>
+            )}
           </div>
         </section>
 
