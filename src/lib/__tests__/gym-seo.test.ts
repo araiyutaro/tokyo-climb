@@ -168,6 +168,12 @@ describe('buildGymBaseDescription', () => {
     expect(text).not.toContain('昼間');
   });
 
+  it('会員とビジターで1日料金が違うジムでは、両方を出す', () => {
+    const text = describeGym('bum-yokohama');
+    expect(text).toContain('2,200円');
+    expect(text).toContain('3,500円');
+  });
+
   it('料金の記録が無いジムでは、料金の文を出さない', () => {
     const text = describeGym('moripark-sports-wall');
     expect(text).not.toMatch(/円|料金は/);

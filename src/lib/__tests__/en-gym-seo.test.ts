@@ -46,6 +46,16 @@ describe('buildEnGymDescription', () => {
     expect(text).toContain('Mon–Fri 10:00–23:00');
   });
 
+  it('会員とビジターで1日料金が違うジムでは、両方を出す', () => {
+    const text = describeGym('bum-yokohama');
+    expect(text).toContain('¥2,200');
+    expect(text).toContain('¥3,500');
+  });
+
+  it('昭島のジムの英語名を、今の名前に合わせる', () => {
+    expect(describeGym('moripark-sports-wall')).toContain('MORIPARK Sports Wall & Studio');
+  });
+
   it('料金の記録が無いジムでは、料金を出さない', () => {
     expect(describeGym('moripark-sports-wall')).not.toContain('¥');
   });
