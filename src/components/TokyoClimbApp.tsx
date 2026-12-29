@@ -421,7 +421,7 @@ export function TokyoClimbApp({
               href="/features"
               className="shrink-0 rounded-full bg-white px-3 py-1 text-amber-900 shadow-2xs ring-1 ring-amber-200/80 transition-colors hover:bg-amber-600 hover:text-white dark:bg-zinc-800 dark:text-amber-300 dark:ring-amber-900/70"
             >
-              チェーン別特集（全6選）
+              チェーン別特集
             </Link>
             <Link
               href="/tips"
@@ -536,7 +536,7 @@ export function TokyoClimbApp({
                 href="/features"
                 className="rounded-lg bg-teal-600 px-2.5 py-1 font-bold text-white hover:bg-teal-700"
               >
-                チェーン・条件別ジム特集（全6選）
+                チェーン・条件別ジム特集
               </Link>
               <Link
                 href="/tips"

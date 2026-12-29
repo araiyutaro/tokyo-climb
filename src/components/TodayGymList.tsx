@@ -579,7 +579,7 @@ export function TodayGymList({
                   <div className="flex flex-col justify-between gap-3 rounded-3xl border border-teal-200/80 bg-gradient-to-r from-teal-50 via-emerald-50/70 to-white p-4 shadow-2xs dark:border-teal-900/60 dark:from-teal-950/40 dark:via-emerald-950/30 dark:to-zinc-900 sm:flex-row sm:items-center md:col-span-2 lg:col-span-3">
                     <div>
                       <span className="text-[10px] font-extrabold text-teal-700 dark:text-teal-300">
-                        人気特集＆初心者ガイド
+                        特集＆初心者ガイド
                       </span>
                       <p className="mt-0.5 text-sm font-black text-slate-900 dark:text-white">
                         チェーン別（B-PUMP/NOBOROCK/ロッキー）・駅徒歩3分・初心者向け攻略ガイド
@@ -590,7 +590,7 @@ export function TodayGymList({
                         href="/features"
                         className="rounded-xl bg-teal-600 px-3 py-1.5 font-bold text-white hover:bg-teal-700"
                       >
-                        ジム特集（全6選）
+                        ジム特集
                       </Link>
                       <Link
                         href="/tips"
