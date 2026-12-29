@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:30:00.000Z",
+  "updatedAt": "2026-12-29T06:30:00.000Z",
   "events": [
     {
       "id": "manual-bpump-ogikubo-2026-12-29-hours-change",
@@ -2754,6 +2754,504 @@
         "label": "公式サイト",
         "confidence": "verified",
         "fetchedAt": "2026-12-26T10:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-shinagawa-2027-01-01-closed",
+      "gymId": "rocky-shinagawa",
+      "type": "closed",
+      "title": "年末年始の休業",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-shinagawa-2027-01-11-hold-change",
+      "gymId": "rocky-shinagawa",
+      "type": "hold_change_partial",
+      "title": "ホールド替え（Esperanza・Believe・UrbanCorner・Robin。1/11 は 17 時以降、1/12 は 19 時まで該当エリア利用不可）",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-12",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-shinagawa-2027-01-24-hold-change",
+      "gymId": "rocky-shinagawa",
+      "type": "hold_change_partial",
+      "title": "ホールド替え（Step up・Box・Fly。1/24 は 17 時以降、1/25 は 19 時まで該当エリア利用不可）",
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-25",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-inzai-2027-01-01-closed",
+      "gymId": "rocky-inzai",
+      "type": "closed",
+      "title": "年末年始の休業",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-inzai-2027-01-07-hold-change",
+      "gymId": "rocky-inzai",
+      "type": "hold_change_partial",
+      "title": "ホールド替え（Planet・UFO。1/7 は 17 時以降、1/8 は 19 時まで該当エリア利用不可）",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-08",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-inzai-2027-01-07-hours-change",
+      "gymId": "rocky-inzai",
+      "type": "hours_change",
+      "title": "ホールド外しのため営業時間変更（10:00〜21:00）",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-07",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-inzai-2027-01-12-hold-change",
+      "gymId": "rocky-inzai",
+      "type": "hold_change_partial",
+      "title": "ホールド替え（STAR。1/12 は 17 時以降、1/13 は 19 時まで該当エリア利用不可）",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-13",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-inzai-2027-01-12-hours-change",
+      "gymId": "rocky-inzai",
+      "type": "hours_change",
+      "title": "ホールド外しのため営業時間変更（10:00〜21:00）",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-12",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-inzai-2027-01-21-hold-change",
+      "gymId": "rocky-inzai",
+      "type": "hold_change_partial",
+      "title": "ホールド替え（MilkyWay。1/21 は 17 時以降、1/22 は 19 時まで該当エリア利用不可）",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-22",
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-rocky-inzai-2027-01-21-hours-change",
+      "gymId": "rocky-inzai",
+      "type": "hours_change",
+      "title": "ホールド外しのため営業時間変更（10:00〜21:00）",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-21",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.rockyclimbing.com/set/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2026-12-29-hours-change",
+      "gymId": "dbouldering-tamachi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜20:00）",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-30",
+      "specialHours": {
+        "open": "10:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/2026-2027%ef%bc%9a%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2026-12-31-hours-change",
+      "gymId": "dbouldering-tamachi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜19:00）",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
+      "specialHours": {
+        "open": "10:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/2026-2027%ef%bc%9a%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2027-01-02-hours-change",
+      "gymId": "dbouldering-tamachi",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜20:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "10:00",
+        "close": "20:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/2026-2027%ef%bc%9a%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2027-01-09-hours-change",
+      "gymId": "dbouldering-tamachi",
+      "type": "hours_change",
+      "title": "18時開店（18:00〜21:00）",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "specialHours": {
+        "open": "18:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/2027%e5%b9%b41%e6%9c%88%e3%81%ae%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2027-01-11-hours-change",
+      "gymId": "dbouldering-tamachi",
+      "type": "hours_change",
+      "title": "祝日の営業時間（10:00〜21:00）",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-11",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/2027%e5%b9%b41%e6%9c%88%e3%81%ae%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2027-01-16-hours-change",
+      "gymId": "dbouldering-tamachi",
+      "type": "hours_change",
+      "title": "18時閉店（11:00〜18:00）",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "specialHours": {
+        "open": "11:00",
+        "close": "18:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/2027%e5%b9%b41%e6%9c%88%e3%81%ae%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2027-01-17-hours-change",
+      "gymId": "dbouldering-tamachi",
+      "type": "hours_change",
+      "title": "17時閉店（11:00〜17:00）",
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "specialHours": {
+        "open": "11:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/2027%e5%b9%b41%e6%9c%88%e3%81%ae%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2027-01-18-closed",
+      "gymId": "dbouldering-tamachi",
+      "type": "closed",
+      "title": "終日休業",
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-18",
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/2027%e5%b9%b41%e6%9c%88%e3%81%ae%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2027-01-19-hours-change",
+      "gymId": "dbouldering-tamachi",
+      "type": "hours_change",
+      "title": "18時開店（18:00〜23:00）",
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-19",
+      "specialHours": {
+        "open": "18:00",
+        "close": "23:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/2027%e5%b9%b41%e6%9c%88%e3%81%ae%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tamachi-2027-01-30-hours-change",
+      "gymId": "dbouldering-tamachi",
+      "type": "hours_change",
+      "title": "営業時間変更（10:00〜21:00）",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "specialHours": {
+        "open": "10:00",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://www.d-b-c.jp/tamachi-news/2027%e5%b9%b41%e6%9c%88%e3%81%ae%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tsudanuma-2027-01-01-closed",
+      "gymId": "dbouldering-tsudanuma",
+      "type": "closed",
+      "title": "年始休業（月パス会員は利用可）",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-02",
+      "source": {
+        "url": "https://www.d-b-c.jp/tsudanuma-news/1%e6%9c%88%e5%ba%97%e8%88%97%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-dbouldering-tsudanuma-2027-01-20-hold-change",
+      "gymId": "dbouldering-tsudanuma",
+      "type": "hold_change_partial",
+      "title": "AB.wall のホールド替え（1/20 外し、1/21・22 セット）",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-22",
+      "source": {
+        "url": "https://www.d-b-c.jp/tsudanuma-news/1%e6%9c%88%e5%ba%97%e8%88%97%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-energy-kashiwa-2027-01-01-closed",
+      "gymId": "energy-kashiwa",
+      "type": "closed",
+      "title": "元旦休業",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://nrg-climbing.jp/kashiwa/wp-content/uploads/2025/01/イベントスケジュール_2027年1月_page-0001.jpg",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-energy-kashiwa-2027-01-02-hours-change",
+      "gymId": "energy-kashiwa",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜18:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "10:00",
+        "close": "18:00"
+      },
+      "source": {
+        "url": "https://nrg-climbing.jp/kashiwa/wp-content/uploads/2025/01/イベントスケジュール_2027年1月_page-0001.jpg",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-energy-kashiwa-2027-01-04-hours-change",
+      "gymId": "energy-kashiwa",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:30〜21:00）",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "specialHours": {
+        "open": "10:30",
+        "close": "21:00"
+      },
+      "source": {
+        "url": "https://nrg-climbing.jp/kashiwa/wp-content/uploads/2025/01/イベントスケジュール_2027年1月_page-0001.jpg",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-energy-kashiwa-2027-01-08-closed",
+      "gymId": "energy-kashiwa",
+      "type": "closed",
+      "title": "セットのため臨時休業",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-08",
+      "source": {
+        "url": "https://nrg-climbing.jp/kashiwa/wp-content/uploads/2025/01/イベントスケジュール_2027年1月_page-0001.jpg",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-energy-kashiwa-2027-01-25-hours-change",
+      "gymId": "energy-kashiwa",
+      "type": "hours_change",
+      "title": "ムラサキテープの追加セット作業のため14時開店（14:00〜23:00）",
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-25",
+      "specialHours": {
+        "open": "14:00",
+        "close": "23:00"
+      },
+      "source": {
+        "url": "https://nrg-climbing.jp/kashiwa/wp-content/uploads/2025/01/イベントスケジュール_2027年1月_page-0001.jpg",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-energy-urawa-2027-01-01-closed",
+      "gymId": "energy-urawa",
+      "type": "closed",
+      "title": "お正月休み",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "source": {
+        "url": "https://energy-climbing.co.jp/urawa/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-energy-urawa-2027-01-02-hours-change",
+      "gymId": "energy-urawa",
+      "type": "hours_change",
+      "title": "年末年始の特別営業時間（10:00〜19:00）",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "specialHours": {
+        "open": "10:00",
+        "close": "19:00"
+      },
+      "source": {
+        "url": "https://energy-climbing.co.jp/urawa/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-energy-urawa-2027-01-11-closed",
+      "gymId": "energy-urawa",
+      "type": "closed",
+      "title": "定休日（祝日の月曜）",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-11",
+      "source": {
+        "url": "https://energy-climbing.co.jp/urawa/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
+      }
+    },
+    {
+      "id": "manual-energy-urawa-2027-01-13-hold-change",
+      "gymId": "energy-urawa",
+      "type": "hold_change_partial",
+      "title": "リード130度壁のセット（該当の壁のみ終日閉鎖）",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-13",
+      "source": {
+        "url": "https://energy-climbing.co.jp/urawa/",
+        "label": "公式サイト",
+        "confidence": "verified",
+        "fetchedAt": "2026-12-29T06:30:00.000Z"
       }
     }
   ]

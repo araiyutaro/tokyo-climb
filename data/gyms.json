@@ -268,7 +268,7 @@
       "officialChecks": [
         {
           "item": "yearEnd",
-          "checkedAt": "2026-12-13",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://www.rockyclimbing.com/set/"
           ]
@@ -336,7 +336,7 @@
       "officialChecks": [
         {
           "item": "yearEnd",
-          "checkedAt": "2026-12-13",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://www.rockyclimbing.com/set/"
           ]
@@ -404,7 +404,7 @@
       "officialChecks": [
         {
           "item": "yearEnd",
-          "checkedAt": "2026-12-13",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://www.rockyclimbing.com/set/"
           ]
@@ -1029,9 +1029,10 @@
       "officialChecks": [
         {
           "item": "yearEnd",
-          "checkedAt": "2026-12-13",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
-            "https://www.d-b-c.jp/tamachi-news/"
+            "https://www.d-b-c.jp/tamachi-news/2026-2027%ef%bc%9a%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+            "https://www.d-b-c.jp/tamachi-news/2027%e5%b9%b41%e6%9c%88%e3%81%ae%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/"
           ]
         }
       ]
@@ -2629,7 +2630,7 @@
       "officialChecks": [
         {
           "item": "yearEnd",
-          "checkedAt": "2026-12-13",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://www.rockyclimbing.com/set/"
           ]
@@ -2704,7 +2705,7 @@
         },
         {
           "item": "yearEnd",
-          "checkedAt": "2026-12-13",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://www.rockyclimbing.com/set/"
           ]
@@ -2844,9 +2845,10 @@
       "officialChecks": [
         {
           "item": "yearEnd",
-          "checkedAt": "2026-12-11",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
-            "https://www.d-b-c.jp/tsudanuma-news/12%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/"
+            "https://www.d-b-c.jp/tsudanuma-news/12%e6%9c%88%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc/",
+            "https://www.d-b-c.jp/tsudanuma-news/1%e6%9c%88%e5%ba%97%e8%88%97%e3%82%ab%e3%83%ac%e3%83%b3%e3%83%80%e3%83%bc"
           ]
         }
       ]
@@ -4162,6 +4164,14 @@
           "sourceUrls": [
             "https://nrg-climbing.jp/kashiwa/"
           ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-29",
+          "sourceUrls": [
+            "https://nrg-climbing.jp/kashiwa/wp-content/uploads/2025/01/イベントスケジュール_2026年12月_page-0001.jpg",
+            "https://nrg-climbing.jp/kashiwa/wp-content/uploads/2025/01/イベントスケジュール_2027年1月_page-0001.jpg"
+          ]
         }
       ]
     },
@@ -4237,6 +4247,13 @@
         {
           "item": "hours",
           "checkedAt": "2026-12-25",
+          "sourceUrls": [
+            "https://energy-climbing.co.jp/urawa/"
+          ]
+        },
+        {
+          "item": "yearEnd",
+          "checkedAt": "2026-12-29",
           "sourceUrls": [
             "https://energy-climbing.co.jp/urawa/"
           ]

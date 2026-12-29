@@ -32,6 +32,7 @@ const CELL_CLASS: Record<YearEndCellKind, string> = {
   closed: 'font-bold text-rose-700 dark:text-rose-300',
   regular: 'text-slate-700 dark:text-slate-300',
   regular_closed: 'text-slate-400 dark:text-slate-500',
+  unconfirmed: 'text-slate-500 italic dark:text-slate-400',
 };
 
 export default function YearEndPage() {
@@ -74,13 +75,14 @@ export default function YearEndPage() {
           <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
             掲載{dataset.gyms.length}ジムのうち、年末年始（{formatDateJa(schedule.days[0])}〜{formatDateJa(schedule.days[schedule.days.length - 1])}）の休業や営業時間の変更を公式サイトの告知で確認できた{schedule.rows.length}ジムの営業表です。
             <span className="font-bold text-amber-800 dark:text-amber-300">太字の時間</span>は告知による特別営業時間、
-            <span className="font-bold text-rose-700 dark:text-rose-300">休業</span>は告知による休業日です。それ以外の日は、通常の営業時間（祝日は祝日の営業時間）を載せています。
+            <span className="font-bold text-rose-700 dark:text-rose-300">休業</span>は告知による休業日です。未確認は、公式の予定表がまだ出ていない日です。それ以外の日は、通常の営業時間（祝日は祝日の営業時間）を載せています。
             告知は変わることがあるので、出かける前に各ジムの公式サイトやSNSで確かめてください。
           </p>
         </section>
 
         <section className="space-y-2">
           <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">日ごとの営業ジム数（表の{schedule.rows.length}ジムのうち）</h2>
+          <p className="text-xs text-slate-500 dark:text-slate-400">未確認の日は、営業ジム数に含めていません。</p>
           <ul data-testid="year-end-counts" className="grid grid-cols-4 gap-2 sm:grid-cols-8">
             {schedule.days.map((d) => (
               <li key={d} className="rounded-xl border border-slate-200/90 bg-white px-2 py-2 text-center dark:border-slate-800 dark:bg-slate-900">
