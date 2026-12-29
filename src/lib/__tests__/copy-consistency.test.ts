@@ -31,9 +31,9 @@ describe('特集ページの件数表記と実データの整合', () => {
     expect(f.description).toContain('両国');
   });
 
-  it('llms.txt の姉妹サイト Tokyo Pool の施設数は 55', () => {
+  it('llms.txt の姉妹サイト Tokyo Pool の説明に施設数を書かない', () => {
     const txt = buildLlmsTxt('https://example.com');
     expect(txt).not.toContain('60施設');
-    expect(txt).toContain('首都圏公営プール55施設');
+    expect(txt).toContain('Tokyo Pool（東京と近郊の公営プール）');
   });
 });
