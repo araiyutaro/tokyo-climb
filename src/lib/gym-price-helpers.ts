@@ -54,6 +54,24 @@ export function pickAdultWeekendPrice(facts: GymFacts): Price | undefined {
   );
 }
 
+export interface TimedPrice {
+  amountYen: number;
+  /** 「平日4時間」「平日12〜17時」 */
+  condition: string;
+}
+
+/** 時間や時間帯で決まる大人の平日料金。1 日料金が無いジムの目安に使う */
+export function pickAdultTimedWeekdayPrice(facts: GymFacts): TimedPrice | null {
+  const price = findAdult(facts.prices, ['weekdayDay']);
+  const range = price?.labelJa.match(/(\d{1,2})\s*[~～〜∼]\s*(\d{1,2})時/);
+  const duration = price?.labelJa.match(/\d+\s*時間/);
+  if (!price || !(range || duration)) return null;
+  return {
+    amountYen: price.amountYen,
+    condition: range ? `平日${range[1]}〜${range[2]}時` : `平日${duration![0]}`,
+  };
+}
+
 /** 大人の通い放題の月パス（回数制のパスは除く） */
 export function pickUnlimitedMonthPass(facts: GymFacts): Price | undefined {
   return facts.prices.find((p) => p.audience === 'adult' && p.plan === 'month' && !COUNT_LIMITED_PASS.test(p.labelJa));

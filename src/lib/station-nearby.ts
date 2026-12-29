@@ -1,5 +1,5 @@
 import { haversineDistanceKm, type Coordinates } from './geo';
-import { pickAdultDayPrice, pickAdultWeekendPrice } from './gym-price-helpers';
+import { pickAdultDayPrice, pickAdultTimedWeekdayPrice, pickAdultWeekendPrice, type TimedPrice } from './gym-price-helpers';
 import type { AreaId, Gym, GymFacts } from './schema';
 
 export interface HubStation extends Coordinates {
@@ -13,6 +13,8 @@ export interface NearbyGym {
   dayPriceYen: number | null;
   /** 平日の料金が無く、dayPriceYen が土日の料金のとき true */
   weekendOnlyPrice: boolean;
+  /** 1 日料金が無く、時間や時間帯で決まる平日料金だけがあるときの料金 */
+  timedPrice: TimedPrice | null;
   rentalShoesYen: number | null;
   registrationFeeYen: number | null;
 }
@@ -71,6 +73,7 @@ export function buildNearbyGyms(
           distanceKm: haversineDistanceKm(station, gym.coordinates),
           dayPriceYen: (dayPrice ?? weekendPrice)?.amountYen ?? null,
           weekendOnlyPrice: Boolean(weekendPrice),
+          timedPrice: facts && !dayPrice && !weekendPrice ? pickAdultTimedWeekdayPrice(facts) : null,
           rentalShoesYen: facts?.rentalShoesYen ?? null,
           registrationFeeYen: facts?.registrationFeeYen ?? null,
         },

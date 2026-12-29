@@ -5,6 +5,11 @@ import type { NearbyGym } from '@/lib/station-nearby';
 
 const yen = (amount: number | null) => (amount === null ? '—' : formatYen(amount, 'ja'));
 
+function dayPriceText({ dayPriceYen, weekendOnlyPrice, timedPrice }: NearbyGym): string {
+  if (timedPrice) return `${yen(timedPrice.amountYen)}（${timedPrice.condition}）`;
+  return `${yen(dayPriceYen)}${weekendOnlyPrice ? '（土日）' : ''}`;
+}
+
 /** エリアページ用。中心の駅から近い順に、距離と料金を比べる */
 export function StationNearbyTable({
   stationName,
@@ -50,7 +55,7 @@ export function StationNearbyTable({
                   <span className="mt-0.5 block text-slate-500 dark:text-slate-400">{row.gym.nearestStation}</span>
                 </th>
                 <td className="whitespace-nowrap px-3 py-2.5">{`約${formatDistanceJa(row.distanceKm)}`}</td>
-                <td className="whitespace-nowrap px-3 py-2.5">{`${yen(row.dayPriceYen)}${row.weekendOnlyPrice ? '（土日）' : ''}`}</td>
+                <td className="whitespace-nowrap px-3 py-2.5">{dayPriceText(row)}</td>
                 <td className="whitespace-nowrap px-3 py-2.5">{yen(row.rentalShoesYen)}</td>
                 <td className="whitespace-nowrap px-3 py-2.5">{yen(row.registrationFeeYen)}</td>
               </tr>
@@ -60,7 +65,7 @@ export function StationNearbyTable({
       </div>
       {showPriceNote && (
         <p className="text-[11px] text-slate-500 dark:text-slate-400">
-          料金は大人の通常料金です（平日料金があれば平日、男女で分かれるジムは男性の料金）。「（土日）」は、公式サイトに土日の料金だけが載っているジムです。公式サイトで確認できなかった項目のほか、1日料金や登録料の設定が見当たらないジムも「—」にしています。時間制の料金や初回向けのパックは、各ジムのページで確認してください。
+          料金は大人の通常料金です（平日料金があれば平日、男女で分かれるジムは男性の料金）。「（土日）」は、公式サイトに土日の料金だけが載っているジムです。「（平日4時間）」「（平日12〜17時）」のような条件つきの料金は、1日料金が見当たらず、時間や時間帯で料金が決まるジムのものです。公式サイトで確認できなかった項目のほか、1日料金や登録料の設定が見当たらないジムも「—」にしています。ほかの時間帯の料金や初回向けのパックは、各ジムのページで確認してください。
         </p>
       )}
     </section>
