@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { loadDataset } from '@/lib/data';
 import { loadGymFacts } from '@/lib/gym-facts';
 import type { Gym, GymFacts } from '@/lib/schema';
+import { getClimbTipBySlug } from '@/lib/tips';
 import {
   TIP_DATA_SECTION_SLUGS,
   buildTipDataSections,
@@ -139,7 +140,30 @@ describe('buildTipDataSections: 子どもの利用', () => {
     expect(sec.body).toContain('Bジムは「小学生以下は利用できません。中学生から利用できます」と案内しています');
     expect(sec.body).toContain('子どもも利用できると案内しているのは2店舗');
     expect(sec.body).not.toContain('子どもは利用できない');
-    expect(sec.bullets).toEqual(['Aジム: 小学生 平日 1,300円']);
+    expect(sec.bullets).toBeUndefined();
+  });
+
+  it('子ども料金は、東京都とそれ以外に分けて安い順に最寄り駅つきで並べる', () => {
+    const kids = { allowed: true };
+    const gyms = [gym('a', 'Aジム'), gym('b', 'Bジム'), gym('c', 'Cジム', { prefecture: '千葉県', nearestStation: '柏駅 徒歩4分 / 豊四季駅 徒歩9分' })];
+    const list = [
+      facts('a', { kids, prices: [price('junior', 'weekdayDay', 1300, '小学生 平日'), price('junior', 'weekendDay', 1500, '小学生 休日')] }),
+      facts('b', { kids, prices: [price('kids', 'day', 1000, 'キッズ')] }),
+      facts('c', { kids, prices: [price('kids', 'day', 900, '小学生')] }),
+    ];
+    const [, tokyo, others] = buildTipDataSections('kids-and-family-bouldering-tokyo', gyms, list);
+    expect(tokyo.heading).toMatch(/東京都内.*2店舗/);
+    expect(tokyo.bullets).toEqual(['Bジム: キッズ 1,000円｜荻窪駅 徒歩1分', 'Aジム: 小学生 平日 1,300円｜荻窪駅 徒歩1分']);
+    expect(others.heading).toMatch(/神奈川.*1店舗/);
+    expect(others.bullets).toEqual(['Cジム: 小学生 900円｜柏駅 徒歩4分']);
+  });
+
+  it('記事の要点に書いた店の数は、実データと合う', () => {
+    const checked = loadGymFacts().filter((f) => f.kids);
+    const priced = checked.filter((f) => f.prices.some((p) => p.audience === 'kids' || p.audience === 'junior'));
+    const points = getClimbTipBySlug('kids-and-family-bouldering-tokyo')!.summaryPoints.join('');
+    expect(points).toContain(`${checked.length}店のうち${checked.filter((f) => f.kids?.allowed).length}店は子どもも利用できる`);
+    expect(points).toContain(`${checked.length}店のうち${priced.length}店は、公式サイトに子ども`);
   });
 });
 
