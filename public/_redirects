@@ -1,0 +1,14 @@
+# Cloudflare Workers Static Assets 用（Vercel では使われない）
+# 掲載をやめた施設の URL を、近い施設を探せるページへ送る。施設を消すときはここにも足す
+/gyms/greenarrow-myoden /areas/kanagawa-saitama 301
+/en/gyms/greenarrow-myoden /en/areas/kanagawa-saitama 301
+/gyms/greenarrow-shinkoiwa /areas/akiba-east 301
+/en/gyms/greenarrow-shinkoiwa /en/areas/akiba-east 301
+/gyms/js-ebisu /areas/shinjuku-shibuya 301
+/en/gyms/js-ebisu /en/areas/shinjuku-shibuya 301
+/gyms/apex-yotsuya /areas/shinjuku-shibuya 301
+/en/gyms/apex-yotsuya /en/areas/shinjuku-shibuya 301
+/gyms/dogwood-chofu /areas/tama 301
+/en/gyms/dogwood-chofu /en/areas/tama 301
+/gyms/boulcom-shinjuku /gyms/boulcom-tokyo 301
+/en/gyms/boulcom-shinjuku /en/gyms/boulcom-tokyo 301
