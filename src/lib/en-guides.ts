@@ -337,7 +337,7 @@ const RAW_EN_GUIDES: EnGuide[] = [
     faqs: [
       {
         q: 'Which Shinjuku/Shibuya gym is open the latest?',
-        a: 'BETA Climbing Gym is open 24 hours, but first-timers must arrive during staffed hours. Urban Base Camp Shinjuku, NOBOROCK Shinjuku, NOBOROCK Shibuya and ROCKY Shinjuku Akebonobashi all close at 23:00 on weekdays. On weekends and holidays, Base Camp Shinjuku and NOBOROCK Shibuya close at 22:00, and NOBOROCK Shinjuku and ROCKY at 21:00.',
+        a: 'BETA Climbing Gym is open 24 hours, but first-timers must arrive during staffed hours. Urban Base Camp Shinjuku, NOBOROCK Shinjuku, NOBOROCK Shibuya and ROCKY Shinjuku Akebonobashi all close at 23:00 on weekdays. On weekends and holidays, Urban Base Camp Shinjuku and NOBOROCK Shibuya close at 22:00, and NOBOROCK Shinjuku and ROCKY at 21:00.',
       },
       {
         q: 'Which of these gyms is cheapest for a weekday session?',

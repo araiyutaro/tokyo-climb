@@ -91,7 +91,7 @@ const RAW_EN_LINES: EnRailLine[] = [
     title: 'Bouldering Gyms along the Tokyu Den-en-toshi & Hanzomon Lines — Shibuya, Mizonokuchi & Kinshicho',
     description:
       'Bouldering gyms near Tokyu Den-en-toshi Line and Tokyo Metro Hanzomon Line stations: Shibuya, Mizonokuchi, Takatsu and Sumiyoshi/Kinshicho, with live JST hours and official fees.',
-    lead: 'This page lists the gyms we track near Tokyu Den-en-toshi Line and Hanzomon Line stations: Shibuya, Mizonokuchi and Takatsu in Kawasaki, and Base Camp Kinshicho near Sumiyoshi Station.',
+    lead: 'This page lists the gyms we track near Tokyu Den-en-toshi Line and Hanzomon Line stations: Shibuya, Mizonokuchi and Takatsu in Kawasaki, and Base Camp Tokyo Kinshicho near Sumiyoshi Station.',
     keyStations: ['Shibuya', 'Takatsu', 'Mizonokuchi', 'Sumiyoshi', 'Kinshicho'],
     keywords: ['Den-en-toshi Line bouldering', 'Mizonokuchi climbing gym', 'Hanzomon Line bouldering'],
   },

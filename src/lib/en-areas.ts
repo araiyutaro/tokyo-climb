@@ -67,7 +67,7 @@ const RAW_EN_AREA_GUIDES: readonly EnAreaGuide[] = [
     tagline: 'Bouldering gyms around Yotsuya, Ogikubo, Mitaka and Tanashi',
     title: 'Ogikubo, Mitaka & West Tokyo Bouldering Gyms — Live Hours, Fees & Hold Changes',
     description: 'Bouldering gyms around Yotsuya, Ogikubo, Mitaka and Tanashi (Nishitokyo) with live JST opening hours, hold-change closures and fees confirmed on each official site.',
-    lead: 'This page lists the bouldering gyms we track west of central Tokyo: Everfree in Yotsuya, B-PUMP Ogikubo, two gyms at Mitaka Station, and Girigiri in Nishitokyo near Tanashi on the Seibu Shinjuku Line.',
+    lead: 'This page lists the bouldering gyms we track west of central Tokyo: Everfree in Yotsuya, B-PUMP Ogikubo, two gyms at Mitaka Station, and GIRI.GIRI in Nishitokyo near Tanashi on the Seibu Shinjuku Line.',
     stationHubs: 'Yotsuya, Ogikubo, Mitaka, Tanashi',
     vibeBadge: 'JR Chuo Line',
   },
