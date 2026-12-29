@@ -1,21 +1,11 @@
 import { formatCloseTime } from '@/lib/gym-price-helpers';
 import type { Gym, ScheduleEvent } from '@/lib/schema';
 import { addDaysToDateStr, resolveDayHours } from '@/lib/schedule';
+import { isYearEndUnconfirmed } from '@/lib/year-end-unconfirmed';
 
 /** 表に並べる年末年始の日数（12/28〜1/4）。 */
 const YEAR_END_DAY_COUNT = 8;
 const NOTICE_TYPES: ReadonlySet<ScheduleEvent['type']> = new Set(['closed', 'hours_change', 'hold_change_full']);
-
-/**
- * 公式の予定表がまだ出ていない期間。告知が片方の月しか無いジムで、残りの日を通常営業と見せないために使う。
- * この期間でも、告知（休業・営業時間変更）を登録した日は登録内容を優先する。
- */
-const UNCONFIRMED_PERIODS: Readonly<Record<string, { start: string; end: string }>> = {
-  'rocky-shinjuku': { start: '2027-01-01', end: '2027-01-04' },
-  'rocky-ryogoku': { start: '2027-01-01', end: '2027-01-04' },
-  'rocky-funabashi': { start: '2027-01-01', end: '2027-01-04' },
-  'energy-urawa': { start: '2026-12-28', end: '2026-12-31' },
-};
 
 export type YearEndCellKind = 'special' | 'closed' | 'regular' | 'regular_closed' | 'unconfirmed';
 
@@ -47,14 +37,8 @@ export function getYearEndDays(todayStr: string): string[] {
 
 const isOpenKind = (kind: YearEndCellKind | undefined): boolean => kind === 'special' || kind === 'regular';
 
-function isUnconfirmed(gymId: string, date: string, notices: ScheduleEvent[]): boolean {
-  const period = UNCONFIRMED_PERIODS[gymId];
-  if (!period || date < period.start || date > period.end) return false;
-  return !notices.some((e) => e.startDate <= date && date <= e.endDate);
-}
-
-function toCell(gym: Gym, date: string, events: ScheduleEvent[], notices: ScheduleEvent[]): YearEndCell {
-  if (isUnconfirmed(gym.id, date, notices)) return { date, kind: 'unconfirmed', label: '未確認' };
+function toCell(gym: Gym, date: string, events: ScheduleEvent[]): YearEndCell {
+  if (isYearEndUnconfirmed(gym.id, date, events)) return { date, kind: 'unconfirmed', label: '未確認' };
   const r = resolveDayHours(gym, date, events);
   if (r.effectiveHours) {
     return {
@@ -84,7 +68,7 @@ export function buildYearEndSchedule(gyms: Gym[], events: ScheduleEvent[], today
     return [
       {
         gym,
-        cells: days.map((d) => toCell(gym, d, events, notices)),
+        cells: days.map((d) => toCell(gym, d, events)),
         sourceUrls: [...new Set(notices.map((e) => e.source.url))],
       },
     ];

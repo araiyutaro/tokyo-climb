@@ -604,6 +604,12 @@ export function getEnStatusMeta(status: LiveGymStatus): {
         badgeClass: 'bg-emerald-50 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300',
         dotClass: 'bg-emerald-500',
       };
+    case 'unconfirmed':
+      return {
+        label: 'Holiday hours unconfirmed',
+        badgeClass: 'bg-amber-50 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300',
+        dotClass: 'bg-amber-400',
+      };
     case 'closed_now':
     default:
       return {

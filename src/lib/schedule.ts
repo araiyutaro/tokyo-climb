@@ -1,5 +1,6 @@
 import holidayJp from '@holiday-jp/holiday_jp';
 import type { DayKey, Gym, ScheduleEvent, TimeRange } from './schema';
+import { isYearEndUnconfirmed } from '@/lib/year-end-unconfirmed';
 
 const JST_OFFSET_MS = 9 * 60 * 60 * 1000;
 const DAY_KEYS: Exclude<DayKey, 'holiday'>[] = [
@@ -217,7 +218,9 @@ export type LiveGymStatus =
   | 'hold_change_closed'
   | 'temp_closed'
   | 'regular_closed'
-  | 'scheduled_open';
+  | 'scheduled_open'
+  /** 年末年始の営業を公式の告知で確認できていない */
+  | 'unconfirmed';
 
 export interface LastHoldChangeInfo {
   date: string;
@@ -324,6 +327,8 @@ export function evaluateGymDayStatus(
     lastHoldChange,
   };
 
+  const isUnconfirmed = !resolution.closedReason && isYearEndUnconfirmed(gym.id, dateStr, events);
+
   if (now) {
     const jstNow = getJstDateParts(now);
 
@@ -355,6 +360,8 @@ export function evaluateGymDayStatus(
           status: resolution.closedReason,
         };
       }
+
+      if (isUnconfirmed) return { ...base, status: 'unconfirmed' };
 
       const openMin = parseTimeToMinutes(resolution.effectiveHours!.open);
       const closeMin = parseTimeToMinutes(resolution.effectiveHours!.close);
@@ -395,6 +402,6 @@ export function evaluateGymDayStatus(
 
   return {
     ...base,
-    status: 'scheduled_open',
+    status: isUnconfirmed ? 'unconfirmed' : 'scheduled_open',
   };
 }

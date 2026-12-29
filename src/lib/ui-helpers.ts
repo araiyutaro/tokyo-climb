@@ -72,6 +72,14 @@ export function getStatusMeta(status: LiveGymStatus): {
         dotClass: 'bg-emerald-500',
         sortWeight: 1,
       };
+    case 'unconfirmed':
+      return {
+        label: '年末年始の営業は未確認',
+        badgeClass:
+          'bg-amber-50 text-amber-800 ring-1 ring-amber-600/25 dark:bg-amber-950/60 dark:text-amber-300 dark:ring-amber-500/30',
+        dotClass: 'bg-amber-400',
+        sortWeight: 4,
+      };
     case 'closed_now':
       return {
         label: '営業時間外',
