@@ -1,5 +1,5 @@
 import { addDaysToDateStr } from './schedule';
-import type { ScheduleEvent } from './schema';
+import type { GymFacts, ScheduleEvent } from './schema';
 
 const TITLE_SUFFIX = ' | Tokyo Climb';
 /** この日数以内に始まる予定を、タイトルと説明文で知らせる */
@@ -34,17 +34,35 @@ function findNext(
 }
 
 /**
+ * 登れる壁の一覧は確認できていないが、公式サイトがボルダリングのジムと書いているジム（2026-12-29 確認）。
+ * - https://noborock-climbing.com/program/machida/ 「東京のボルダリングジムなら【NOBOROCK】」
+ * - https://www.rockyclimbing.com/ 「ボルダリングジム - ROCKY Climbing & Fitness Gym」
+ * - https://www.westrock-climbing.com/ 「府中店は1～2階がボルダリングエリア」
+ */
+const OFFICIAL_BOULDERING_GYM_ID = /^(noborock|rocky)-|^westrock-fuchu$/;
+
+/** 施設の種類。ボルダーの壁を公式サイトで確認できていないジムは null */
+export function getGymKindLabel(disciplines: GymFacts['disciplines'], gymId = ''): string | null {
+  if (!disciplines) return OFFICIAL_BOULDERING_GYM_ID.test(gymId) ? 'ボルダリングジム' : null;
+  if (!disciplines.includes('boulder')) return null;
+  return disciplines.length > 1 ? 'ボルダリング・クライミングジム' : 'ボルダリングジム';
+}
+
+/**
  * ジム名で検索した人に、公式サイトには無い「次のホールド替え」を検索結果の時点で伝える。
  * 予定が無いときは、検索されやすい項目を並べた標準のタイトルにする。
+ * 「秋葉原 ボルダリング」のような検索が多いため、名前に「ボルダリング」が無いジムには種類を添える。
  */
 export function buildGymSeoTitle(
   gymName: string,
   events: readonly ScheduleEvent[],
   todayStr: string,
+  kindLabel: string | null = null,
 ): string {
-  const rest = '営業時間・休業日・アクセス';
+  const kind = kindLabel && !gymName.includes('ボルダリング') ? `${kindLabel}の` : '';
+  const rest = `${kind}営業時間・休業日・アクセス`;
   const next = findNext(events, todayStr, isHoldChange);
-  if (!next) return `${gymName}の営業時間・ホールド替え・休業日・アクセス${TITLE_SUFFIX}`;
+  if (!next) return `${gymName}${kind ? `｜${kind}` : 'の'}営業時間・ホールド替え・休業日・アクセス${TITLE_SUFFIX}`;
   if (next.startDate <= todayStr) return `${gymName}は本日ホールド替え｜${rest}${TITLE_SUFFIX}`;
   return `${gymName}のホールド替えは${formatDate(next.startDate)}｜${rest}${TITLE_SUFFIX}`;
 }
