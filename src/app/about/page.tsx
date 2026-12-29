@@ -86,7 +86,7 @@ export default function AboutPage() {
               運営者情報とサイト立ち上げの背景
             </h2>
             <p>
-              当サイトは、東京都内を中心に首都圏のボルダリングジムへ通う個人開発者・クライマー（Tokyo Climb 編集部）によって企画・開発・運営されています。「仕事帰りや休日にジムへ向かったらホールド替えで臨時休業だった」「祝日営業のルールが店舗ごとに違って毎回調べ直すのが大変」という自身の経験から、クライマーが本当に欲しい情報を一画面で比較できる実用ツールを目指して立ち上げました。
+              当サイトは、東京都内を中心に首都圏のボルダリングジムへ通う個人開発者・クライマーの JLo が、個人で企画・開発・運営しています。「仕事帰りや休日にジムへ向かったらホールド替えで臨時休業だった」「祝日営業のルールが店舗ごとに違って毎回調べ直すのが大変」という自身の経験から、クライマーが本当に欲しい情報を一画面で比較できる実用ツールを目指して立ち上げました。
             </p>
             <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-50/70 text-xs dark:border-slate-800 dark:bg-slate-800/50">
               <dl className="divide-y divide-slate-200/70 dark:divide-slate-800">
@@ -96,7 +96,7 @@ export default function AboutPage() {
                 </div>
                 <div className="grid grid-cols-3 gap-2 px-4 py-2.5">
                   <dt className="font-bold text-slate-500 dark:text-slate-400">運営・編集</dt>
-                  <dd className="col-span-2 font-semibold text-slate-900 dark:text-white">Tokyo Climb 編集部（個人運営）</dd>
+                  <dd className="col-span-2 font-semibold text-slate-900 dark:text-white">JLo（個人）</dd>
                 </div>
                 <div className="grid grid-cols-3 gap-2 px-4 py-2.5">
                   <dt className="font-bold text-slate-500 dark:text-slate-400">主な対象エリア</dt>
