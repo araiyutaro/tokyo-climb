@@ -58,11 +58,11 @@ const RAW_CLIMB_FEATURES: readonly ClimbFeature[] = [
     title: '駅チカ（徒歩5分以内）の東京ボルダリングジム一覧｜仕事帰り・雨の日に',
     shortTitle: '駅チカ（徒歩5分以内）ジム一覧',
     description:
-      '最寄駅から徒歩1〜5分と案内されている東京・首都圏のボルダリングジムの一覧です。1日料金・月額料金・平日の閉店時刻・初回パックの有無を比べられます。',
-    lead: 'Tokyo Climb 掲載の全82店舗のうち、最寄駅の案内に「徒歩1〜5分」とある店舗を抽出しました。徒歩分数は各ジム公式サイトの表記をもとにしており、使う出口や改札によって変わります。',
+      '最寄駅から徒歩5分以内か駅直結と案内されている東京・首都圏のボルダリングジムの一覧です。1日料金・月額料金・平日の閉店時刻・初回パックの有無を比べられます。',
+    lead: 'Tokyo Climb 掲載の全82店舗のうち、最寄駅の案内が徒歩5分以内か「駅直結」の店舗を抽出しました。徒歩分数は各ジム公式サイトの表記をもとにしており、使う出口や改札によって変わります。',
     keywords: ['東京 ボルダリング 駅近', '仕事帰り ボルダリング 東京', 'クライミングジム 徒歩5分以内'],
     points: [
-      '判定は最寄駅欄の「徒歩N分」の表記によります。複数の駅を案内している店舗は、どれか1つが5分以内なら含めています。',
+      '判定は最寄駅欄の「徒歩N分」「徒歩N秒」「駅直結」の表記によります。バス停からの分数は数えません。複数の駅を案内している店舗は、どれか1つが5分以内なら含めています。',
       '平日の閉店時刻は店舗ごとに違います。仕事帰りに寄るなら、下の比較で23時以降まで営業している店舗を先に確かめてください。',
       '出発前にトップページで、その日のホールド替え・臨時休業が入っていないかを確認できます。',
     ],
@@ -357,11 +357,11 @@ export function getClimbFeatureBySlug(slug: string): ClimbFeature | undefined {
   return FEATURE_BY_SLUG.get(slug as ClimbFeatureSlug);
 }
 
-/** 「駅 徒歩N分」の区間が1つでも5分以内なら真。バス下車後の徒歩分数は数えない。 */
+/** 「駅 徒歩N分」の区間が1つでも5分以内（秒の表記・駅直結を含む）なら真。バス下車後の徒歩分数は数えない。 */
 function isWithinFiveMinutesOnFoot(nearestStation: string): boolean {
   return nearestStation
     .split('/')
-    .some((segment) => !segment.includes('バス') && /徒歩[1-5]分/.test(segment));
+    .some((segment) => !segment.includes('バス') && /徒歩([1-5]分|\d+秒)|駅.*直結/.test(segment));
 }
 
 export function filterGymsByFeature(feature: ClimbFeature, gyms: readonly Gym[]): Gym[] {
