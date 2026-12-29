@@ -24,6 +24,7 @@ import {
   getConfidenceLabel,
   getEventTypeMeta,
 } from '@/lib/ui-helpers';
+import { SpecialHoursLine } from '@/components/SpecialHoursLine';
 
 interface MonthlyCalendarProps {
   gyms: Gym[];
@@ -373,6 +374,7 @@ export function MonthlyCalendar({
                       </span>
                     </div>
                     <p className="mt-1 font-semibold">{event.title}</p>
+                    <SpecialHoursLine event={event} />
                     <p className="mt-0.5 text-[11px] opacity-80">
                       期間: {formatDateRangeJa(event.startDate, event.endDate)}
                     </p>

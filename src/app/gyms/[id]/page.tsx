@@ -61,6 +61,7 @@ import {
 import { AdSlot } from '@/components/AdSlot';
 import { NativePromoCard } from '@/components/NativePromoCard';
 import { ShareButton } from '@/components/ShareButton';
+import { SpecialHoursLine } from '@/components/SpecialHoursLine';
 
 export const revalidate = 86400;
 
@@ -434,6 +435,7 @@ export default async function GymDetailPage({
                         </span>
                       </div>
                       <p className="mt-1.5 text-sm font-bold">{ev.title}</p>
+                      <SpecialHoursLine event={ev} />
                       {ev.description && (
                         <p className="mt-1 leading-relaxed opacity-90">{ev.description}</p>
                       )}

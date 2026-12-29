@@ -40,6 +40,7 @@ import { buildEnClosedDayNote } from '@/lib/en-closed-days';
 import { GymFactsSection } from '@/components/GymFactsSection';
 import { LiveGymStatus } from '@/components/LiveGymStatus';
 import { pickLiveStatusEvents } from '@/lib/live-status';
+import { SpecialHoursLine } from '@/components/SpecialHoursLine';
 
 export const revalidate = 86400;
 
@@ -333,6 +334,7 @@ export default async function EnglishGymDetailPage({
                   <p className="mt-1 font-semibold text-slate-800 dark:text-slate-200">
                     {ev.title}
                   </p>
+                  <SpecialHoursLine event={ev} lang="en" />
                 </div>
               ))}
             </div>

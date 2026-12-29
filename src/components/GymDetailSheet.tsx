@@ -40,6 +40,7 @@ import {
   getEventTypeMeta,
   getStatusMeta,
 } from '@/lib/ui-helpers';
+import { SpecialHoursLine } from '@/components/SpecialHoursLine';
 
 interface GymDetailSheetProps {
   dayStatus: GymDayStatus | null;
@@ -467,6 +468,7 @@ export function GymDetailSheet({
                         </span>
                       </div>
                       <p className="mt-1 font-semibold">{ev.title}</p>
+                      <SpecialHoursLine event={ev} />
                       {ev.description && (
                         <p className="mt-1 text-[11px] leading-relaxed opacity-90">
                           {ev.description}
