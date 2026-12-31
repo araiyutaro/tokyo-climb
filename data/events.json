@@ -1,21 +1,6 @@
 {
-  "updatedAt": "2026-12-31T07:11:33.044Z",
+  "updatedAt": "2026-12-31T20:09:22.256Z",
   "events": [
-    {
-      "id": "auto-underground-jujo-2026-05-01-0c407b2cde",
-      "gymId": "underground-jujo",
-      "type": "event",
-      "title": "ALCATRAZ2026　申し込みフォーム",
-      "description": "ALCATRAZ 2026 開催要項 開催日：2026年6月20日 会場：UNDERGROUND 参加費：6000円 ノベルティ：アングラオリジナルＴシャツ セッター：坂本裕樹・UNDERGROUNDスタッフ ◆カテゴリー (すべてのカテゴリーが男女混合になります) ビギナークラス … コンスタントに登れるグレードが5級までの方 ミドルクラス … コンスタントに登れるグレードが4級までの方 マスタークラス … コンスタントに登れるグレー",
-      "startDate": "2026-05-01",
-      "endDate": "2026-06-19",
-      "source": {
-        "url": "https://underground-climb.com/2026/04/30/12195/",
-        "label": "公式サイトRSS",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
     {
       "id": "auto-basecamp-shinjuku-2026-08-08-0be78cc514",
       "gymId": "basecamp-shinjuku",
@@ -28,7 +13,7 @@
         "url": "https://b-camp.jp/shinjuku/pickup/1458/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -47,7 +32,7 @@
         "url": "https://boulcom.jp/post-1064/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -62,7 +47,7 @@
         "url": "https://boulcom.jp/post-1064/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -77,7 +62,7 @@
         "url": "https://b-camp.jp/higashimurayama/pickup/1118/?utm_source=rss&utm_medium=rss&utm_campaign=%25e8%2587%25a8%25e6%2599%2582%25e4%25bc%2591%25e6%25a5%25ad%25e3%2581%25a8%25e5%2596%25b6%25e6%25a5%25ad%25e6%2599%2582%25e9%2596%2593%25e3%2581%25ae%25e5%25a4%2589%25e6%259b%25b4%25e3%2581%25ae%25e3%2581%258a%25e7%259f%25a5%25e3%2582%2589%25e3%2581%259b",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -92,7 +77,7 @@
         "url": "https://pump-climbing.com/gym/bpump2/halloween-cup-%e5%a4%a7%e7%9b%9b%e6%b3%81%ef%bc%81/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -107,7 +92,7 @@
         "url": "https://boulcom.jp/post-1072/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -126,7 +111,7 @@
         "url": "https://boulcom.jp/post-1065/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -141,7 +126,7 @@
         "url": "https://boulcom.jp/post-1065/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -160,7 +145,7 @@
         "url": "https://b-camp.jp/shinbashi/route/852/?utm_source=rss&utm_medium=rss&utm_campaign=11%25e6%259c%2588%25e5%2585%25a8%25e9%259d%25a2%25e3%2583%259b%25e3%2583%25bc%25e3%2583%25ab%25e3%2583%2589%25e6%259b%25bf%25e3%2581%2588%25e3%2581%25ae%25e3%2581%258a%25e7%259f%25a5%25e3%2582%2589%25e3%2581%259b-4",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -175,7 +160,7 @@
         "url": "https://b-camp.jp/shinbashi/pickup/856/?utm_source=rss&utm_medium=rss&utm_campaign=11%25e6%259c%258816%25e6%2597%25a5%25ef%25bc%2588%25e6%259c%2588%25ef%25bc%2589%25e3%2580%2580%25e3%2583%25ab%25e3%2583%25bc%25e3%2583%2588%25e3%2582%25bb%25e3%2583%2583%25e3%2583%2588%25e3%2581%25ab%25e4%25bc%25b4%25e3%2581%2586%25e8%2587%25a8%25e6%2599%2582%25e4%25bc%2591%25e6%25a5%25ad%25e3%2581%25ae%25e3%2581%258a",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -212,7 +197,7 @@
         "url": "https://b-camp.jp/shinbashi/route/852/?utm_source=rss&utm_medium=rss&utm_campaign=11%25e6%259c%2588%25e5%2585%25a8%25e9%259d%25a2%25e3%2583%259b%25e3%2583%25bc%25e3%2583%25ab%25e3%2583%2589%25e6%259b%25bf%25e3%2581%2588%25e3%2581%25ae%25e3%2581%258a%25e7%259f%25a5%25e3%2582%2589%25e3%2581%259b-4",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -227,7 +212,7 @@
         "url": "https://climbing-girigiri.com/2026/11/20/11-22%e6%97%a5%e3%82%b3%e3%83%b3%e3%83%9a%e3%81%ae%e7%82%ba%e3%80%812%e9%9a%8e%e3%83%9c%e3%83%ab%e3%83%80%e3%83%bc10%ef%bc%9a00%ef%bd%9e16%ef%bc%9a00%e8%b2%b8%e5%88%87%e3%81%a7%e3%81%99/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -299,7 +284,7 @@
         "url": "https://b-camp.jp/kinshicho/pickup/1023/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -314,7 +299,7 @@
         "url": "https://pump-climbing.com/gym/bpump2/climbing-shoes-summit/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -348,42 +333,6 @@
       }
     },
     {
-      "id": "auto-noborock-takadanobaba-2026-12-01-3a7344b92c",
-      "gymId": "noborock-takadanobaba",
-      "type": "hours_change",
-      "title": "高田馬場18:30 open!",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "specialHours": {
-        "open": "18:30",
-        "close": "22:45"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e9%ab%98%e7%94%b0%e9%a6%ac%e5%a0%b41830open/?instance_id=2008",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-omiya-2026-12-01-2cd68fbf99",
-      "gymId": "noborock-omiya",
-      "type": "hours_change",
-      "title": "大宮18:30 open!",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-01",
-      "specialHours": {
-        "open": "18:30",
-        "close": "23:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e5%a4%a7%e5%ae%ae1830-open/?instance_id=1972",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
       "id": "auto-pump1-kawaguchi-2026-12-03-a95d079755",
       "gymId": "pump1-kawaguchi",
       "type": "event",
@@ -395,107 +344,7 @@
         "url": "https://pump-climbing.com/gym/pump1/12%e6%9c%883%e5%9b%9e%e7%9b%ae%e3%81%ae%e4%b8%ad%e7%b4%9a%e9%81%93%e5%a0%b4%e2%80%bc/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-ikebukuro-2026-12-06-65b1bda430",
-      "gymId": "noborock-ikebukuro",
-      "type": "hours_change",
-      "title": "池袋17:00 close",
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-06",
-      "specialHours": {
-        "open": "10:00",
-        "close": "17:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b1700close/?instance_id=2033",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-asakusa-2026-12-06-a978d1c8a2",
-      "gymId": "noborock-asakusa",
-      "type": "hours_change",
-      "title": "浅草17:00 close",
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-06",
-      "specialHours": {
-        "open": "10:00",
-        "close": "17:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b5%85%e8%8d%891700-close/?instance_id=2057",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-ikebukuro-2026-12-07-16cf7c75e3",
-      "gymId": "noborock-ikebukuro",
-      "type": "hold_change_full",
-      "title": "池袋休業【ルートセット】",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2021",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-asakusa-2026-12-07-901eb65c23",
-      "gymId": "noborock-asakusa",
-      "type": "hold_change_full",
-      "title": "浅草休業【ルートセット】",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b5%85%e8%8d%89%e4%bc%91%e6%a5%ad%e3%80%90%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88%e3%80%91/?instance_id=2081",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-ikebukuro-2026-12-08-add9adf88b",
-      "gymId": "noborock-ikebukuro",
-      "type": "hours_change",
-      "title": "池袋18:30 open!",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "specialHours": {
-        "open": "18:30",
-        "close": "23:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b1830open/?instance_id=2045",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-asakusa-2026-12-08-f827ef0fc9",
-      "gymId": "noborock-asakusa",
-      "type": "hours_change",
-      "title": "浅草18:30 open!",
-      "startDate": "2026-12-08",
-      "endDate": "2026-12-08",
-      "specialHours": {
-        "open": "18:30",
-        "close": "23:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b1830-open/?instance_id=2069",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -510,25 +359,7 @@
         "url": "https://climbing-girigiri.com/2026/11/08/12-12%ef%bc%88%e5%9c%9f%ef%bc%89%e3%82%ad%e3%83%83%e3%82%ba%e3%83%9c%e3%83%ab%e3%83%80%e3%83%aa%e3%83%b3%e3%82%b0%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e9%96%8b%e5%82%ac%f0%9f%8e%84/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-machida-2026-12-13-b31e7142c3",
-      "gymId": "noborock-machida",
-      "type": "hours_change",
-      "title": "町田17:00 close",
-      "startDate": "2026-12-13",
-      "endDate": "2026-12-13",
-      "specialHours": {
-        "open": "10:00",
-        "close": "17:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%94%ba%e7%94%b01700close/?instance_id=2117",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -547,21 +378,7 @@
         "url": "https://b-camp.jp/shinbashi/route/869/?utm_source=rss&utm_medium=rss&utm_campaign=12%25e6%259c%2588%25e5%2585%25a8%25e9%259d%25a2%25e3%2583%259b%25e3%2583%25bc%25e3%2583%25ab%25e3%2583%2589%25e6%259b%25bf%25e3%2581%2588%25e3%2581%25ae%25e3%2581%258a%25e7%259f%25a5%25e3%2582%2589%25e3%2581%259b-2",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-machida-2026-12-14-4c20942e5c",
-      "gymId": "noborock-machida",
-      "type": "hold_change_full",
-      "title": "町田休業【ルートセット】",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%94%ba%e7%94%b0%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2095",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -576,7 +393,7 @@
         "url": "https://b-camp.jp/shinbashi/pickup/873/?utm_source=rss&utm_medium=rss&utm_campaign=12%25e6%259c%258814%25e6%2597%25a5%25ef%25bc%2588%25e6%259c%2588%25ef%25bc%2589%25e3%2580%2580%25e3%2583%25ab%25e3%2583%25bc%25e3%2583%2588%25e3%2582%25bb%25e3%2583%2583%25e3%2583%2588%25e3%2581%25ab%25e4%25bc%25b4%25e3%2581%2586%25e8%2587%25a8%25e6%2599%2582%25e4%25bc%2591%25e6%25a5%25ad%25e3%2581%25ae%25e3%2581%258a",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -591,25 +408,7 @@
         "url": "https://pump-climbing.com/gym/bpump2/2f-center-%e3%83%ab%e3%83%bc%e3%83%88%e3%83%81%e3%82%a7%e3%83%b3%e3%82%b8%ef%bc%81/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-machida-2026-12-15-d870b164a1",
-      "gymId": "noborock-machida",
-      "type": "hours_change",
-      "title": "町田18:30 open!",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "specialHours": {
-        "open": "18:30",
-        "close": "23:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%94%ba%e7%94%b01830open/?instance_id=2106",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -628,43 +427,7 @@
         "url": "https://b-camp.jp/shinbashi/route/869/?utm_source=rss&utm_medium=rss&utm_campaign=12%25e6%259c%2588%25e5%2585%25a8%25e9%259d%25a2%25e3%2583%259b%25e3%2583%25bc%25e3%2583%25ab%25e3%2583%2589%25e6%259b%25bf%25e3%2581%2588%25e3%2581%25ae%25e3%2581%258a%25e7%259f%25a5%25e3%2582%2589%25e3%2581%259b-2",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-shibuya-2026-12-20-ebf0b3edd2",
-      "gymId": "noborock-shibuya",
-      "type": "hours_change",
-      "title": "渋谷17:00 close",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "specialHours": {
-        "open": "10:00",
-        "close": "17:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b8%8b%e8%b0%b71700%e9%96%89%e5%ba%97/?instance_id=2154",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-shinjuku-2026-12-20-6b75c7f609",
-      "gymId": "noborock-shinjuku",
-      "type": "hours_change",
-      "title": "新宿17:00 close",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "specialHours": {
-        "open": "10:00",
-        "close": "17:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%96%b0%e5%ae%bf1700-close/?instance_id=2190",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -683,35 +446,7 @@
         "url": "https://boulcom.jp/post-1085/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-shibuya-2026-12-21-54f2dbcce9",
-      "gymId": "noborock-shibuya",
-      "type": "hold_change_full",
-      "title": "渋谷休業【ルートセット】",
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-21",
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b8%8b%e8%b0%b7%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2130",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-shinjuku-2026-12-21-a827da6c6b",
-      "gymId": "noborock-shinjuku",
-      "type": "hold_change_full",
-      "title": "新宿休業【ルートセット】",
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-21",
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%96%b0%e5%ae%bf%e4%bc%91%e6%a5%ad%e3%80%90%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88%e3%80%91/?instance_id=2178",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -726,7 +461,7 @@
         "url": "https://pump-climbing.com/gym/bpump2/2f-right-%e3%82%bb%e3%83%83%e3%83%88-2/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -741,7 +476,7 @@
         "url": "https://pump-climbing.com/gym/pump1/%f0%9f%94%a8set-information%f0%9f%94%a8-18/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -756,43 +491,7 @@
         "url": "https://boulcom.jp/post-1085/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-shibuya-2026-12-22-5d0af106ce",
-      "gymId": "noborock-shibuya",
-      "type": "hours_change",
-      "title": "渋谷18:30 open!",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-22",
-      "specialHours": {
-        "open": "18:30",
-        "close": "23:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b8%8b%e8%b0%b71830open/?instance_id=2142",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-shinjuku-2026-12-22-810b0dc453",
-      "gymId": "noborock-shinjuku",
-      "type": "hours_change",
-      "title": "新宿18:30 open!",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-22",
-      "specialHours": {
-        "open": "18:30",
-        "close": "23:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%96%b0%e5%ae%bf1830-open/?instance_id=2166",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -807,7 +506,7 @@
         "url": "https://pump-climbing.com/gym/akiba/%e6%ac%a1%e9%80%b1%e3%82%bb%e3%83%83%e3%83%88%e6%83%85%e5%a0%b1-%e2%96%b7%e3%80%982f-a-wall-%e3%80%99-3/blog-news/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -822,39 +521,7 @@
         "url": "https://pump-climbing.com/gym/pump1/%f0%9f%8c%b8hana-special-session%f0%9f%8c%b8/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-takadanobaba-2026-12-28-f3e39acb4e",
-      "gymId": "noborock-takadanobaba",
-      "type": "hours_change",
-      "title": "高田馬場18:00 close",
-      "startDate": "2026-12-28",
-      "endDate": "2026-12-28",
-      "specialHours": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e9%ab%98%e7%94%b0%e9%a6%ac%e5%a0%b41800%e9%96%89%e5%ba%97/?instance_id=2238",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
-      }
-    },
-    {
-      "id": "auto-noborock-mizonokuchi-2026-12-31-6168da435a",
-      "gymId": "noborock-mizonokuchi",
-      "type": "hold_change_full",
-      "title": "溝ノ口休業【ルートセット】",
-      "startDate": "2026-12-31",
-      "endDate": "2026-12-31",
-      "source": {
-        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%ba%9d%e3%83%8e%e5%8f%a3%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2352",
-        "label": "NOBOROCK公式カレンダー",
-        "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -869,7 +536,7 @@
         "url": "https://b-camp.jp/edogawabashi/pickup/1368/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -883,7 +550,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%ba%9d%e3%83%8e%e5%8f%a3%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2353",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -898,7 +565,7 @@
         "url": "https://pump-climbing.com/gym/pump2/friction-labs-x-%e6%a8%8b%e5%8f%a3%e7%b4%94%e8%a3%95-%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e9%96%8b%e5%82%ac%ef%bc%81%ef%bc%81/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -912,7 +579,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%ba%9d%e3%83%8e%e5%8f%a3%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2354",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -930,7 +597,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e9%ab%98%e7%94%b0%e9%a6%ac%e5%a0%b41700close/?instance_id=2496",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -948,7 +615,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e5%a4%a7%e5%ae%ae1700close/?instance_id=2460",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -962,7 +629,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e9%ab%98%e7%94%b0%e9%a6%ac%e5%a0%b4%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2520",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -976,7 +643,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e5%a4%a7%e5%ae%ae%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2472",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -994,7 +661,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e9%ab%98%e7%94%b0%e9%a6%ac%e5%a0%b41830open/?instance_id=2508",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1009,7 +676,7 @@
         "url": "https://b-camp.jp/edogawabashi/pickup/1372/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1027,7 +694,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e5%a4%a7%e5%ae%ae1830-open/?instance_id=2484",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1045,7 +712,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b1700close/?instance_id=2388",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1063,7 +730,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b5%85%e8%8d%891700-close/?instance_id=2424",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1077,7 +744,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2400",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1091,7 +758,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b5%85%e8%8d%89%e4%bc%91%e6%a5%ad%e3%80%90%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88%e3%80%91/?instance_id=2436",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1109,7 +776,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b1830open/?instance_id=2412",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1127,7 +794,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b1830-open/?instance_id=2448",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1145,7 +812,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%94%ba%e7%94%b01700close/?instance_id=2316",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1164,7 +831,7 @@
         "url": "https://b-camp.jp/shinbashi/route/888/?utm_source=rss&utm_medium=rss&utm_campaign=1%25e6%259c%2588%25e5%2585%25a8%25e9%259d%25a2%25e3%2583%259b%25e3%2583%25bc%25e3%2583%25ab%25e3%2583%2589%25e6%259b%25bf%25e3%2581%2588%25e3%2581%25ae%25e3%2581%258a%25e7%259f%25a5%25e3%2582%2589%25e3%2581%259b-3",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1183,7 +850,7 @@
         "url": "https://boulcom.jp/post-1086/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1197,7 +864,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%94%ba%e7%94%b0%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2327",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1212,7 +879,7 @@
         "url": "https://b-camp.jp/shinbashi/route/888/?utm_source=rss&utm_medium=rss&utm_campaign=1%25e6%259c%2588%25e5%2585%25a8%25e9%259d%25a2%25e3%2583%259b%25e3%2583%25bc%25e3%2583%25ab%25e3%2583%2589%25e6%259b%25bf%25e3%2581%2588%25e3%2581%25ae%25e3%2581%258a%25e7%259f%25a5%25e3%2582%2589%25e3%2581%259b-3",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1227,7 +894,7 @@
         "url": "https://boulcom.jp/post-1086/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1245,7 +912,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%94%ba%e7%94%b01830open/?instance_id=2341",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1264,7 +931,7 @@
         "url": "https://b-camp.jp/shinbashi/route/888/?utm_source=rss&utm_medium=rss&utm_campaign=1%25e6%259c%2588%25e5%2585%25a8%25e9%259d%25a2%25e3%2583%259b%25e3%2583%25bc%25e3%2583%25ab%25e3%2583%2589%25e6%259b%25bf%25e3%2581%2588%25e3%2581%25ae%25e3%2581%258a%25e7%259f%25a5%25e3%2582%2589%25e3%2581%259b-3",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1282,7 +949,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b8%8b%e8%b0%b71700%e9%96%89%e5%ba%97/?instance_id=2280",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1300,7 +967,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%96%b0%e5%ae%bf1700-close/?instance_id=2244",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1315,7 +982,7 @@
         "url": "https://climbing-girigiri.com/2026/12/19/1-24%e6%97%a5%e5%a4%a7%e8%a5%bf%e3%81%95%e3%82%93%e3%81%ae%e8%ac%9b%e7%bf%92%e4%bc%9a%e9%96%8b%e5%82%ac%ef%bc%81%ef%bc%81/",
         "label": "公式サイトRSS",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1329,7 +996,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b8%8b%e8%b0%b7%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2292",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1343,7 +1010,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%96%b0%e5%ae%bf%e4%bc%91%e6%a5%ad%e3%80%90%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88%e3%80%91/?instance_id=2256",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1361,7 +1028,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b8%8b%e8%b0%b71830open/?instance_id=2304",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1379,7 +1046,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%96%b0%e5%ae%bf1830-open/?instance_id=2268",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1397,7 +1064,7 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e9%ab%98%e7%94%b0%e9%a6%ac%e5%a0%b41700close/?instance_id=2497",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     },
     {
@@ -1415,7 +1082,407 @@
         "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e5%a4%a7%e5%ae%ae1700close/?instance_id=2461",
         "label": "NOBOROCK公式カレンダー",
         "confidence": "auto",
-        "fetchedAt": "2026-12-31T07:11:33.044Z"
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-takadanobaba-2027-02-01-d23860dd93",
+      "gymId": "noborock-takadanobaba",
+      "type": "hold_change_full",
+      "title": "高田馬場休業【ルートセット】",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-01",
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e9%ab%98%e7%94%b0%e9%a6%ac%e5%a0%b4%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2521",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-omiya-2027-02-01-01b01390dd",
+      "gymId": "noborock-omiya",
+      "type": "hold_change_full",
+      "title": "大宮休業【ルートセット】",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-01",
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e5%a4%a7%e5%ae%ae%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2473",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-takadanobaba-2027-02-02-8b71c832bb",
+      "gymId": "noborock-takadanobaba",
+      "type": "hours_change",
+      "title": "高田馬場18:30 open!",
+      "startDate": "2027-02-02",
+      "endDate": "2027-02-02",
+      "specialHours": {
+        "open": "18:30",
+        "close": "22:45"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e9%ab%98%e7%94%b0%e9%a6%ac%e5%a0%b41830open/?instance_id=2509",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-omiya-2027-02-02-f1d005da69",
+      "gymId": "noborock-omiya",
+      "type": "hours_change",
+      "title": "大宮18:30 open!",
+      "startDate": "2027-02-02",
+      "endDate": "2027-02-02",
+      "specialHours": {
+        "open": "18:30",
+        "close": "23:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e5%a4%a7%e5%ae%ae1830-open/?instance_id=2485",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-ikebukuro-2027-02-07-e531d76a9f",
+      "gymId": "noborock-ikebukuro",
+      "type": "hours_change",
+      "title": "池袋17:00 close",
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b1700close/?instance_id=2389",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-asakusa-2027-02-07-3e19b34883",
+      "gymId": "noborock-asakusa",
+      "type": "hours_change",
+      "title": "浅草17:00 close",
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b5%85%e8%8d%891700-close/?instance_id=2425",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-ikebukuro-2027-02-08-9b151c8560",
+      "gymId": "noborock-ikebukuro",
+      "type": "hold_change_full",
+      "title": "池袋休業【ルートセット】",
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-08",
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2401",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-asakusa-2027-02-08-bfb0f5517b",
+      "gymId": "noborock-asakusa",
+      "type": "hold_change_full",
+      "title": "浅草休業【ルートセット】",
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-08",
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b5%85%e8%8d%89%e4%bc%91%e6%a5%ad%e3%80%90%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88%e3%80%91/?instance_id=2437",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-ikebukuro-2027-02-09-763dc97654",
+      "gymId": "noborock-ikebukuro",
+      "type": "hours_change",
+      "title": "池袋18:30 open!",
+      "startDate": "2027-02-09",
+      "endDate": "2027-02-09",
+      "specialHours": {
+        "open": "18:30",
+        "close": "23:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b1830open/?instance_id=2413",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-asakusa-2027-02-09-8f5bbf4336",
+      "gymId": "noborock-asakusa",
+      "type": "hours_change",
+      "title": "浅草18:30 open!",
+      "startDate": "2027-02-09",
+      "endDate": "2027-02-09",
+      "specialHours": {
+        "open": "18:30",
+        "close": "23:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b1%a0%e8%a2%8b1830-open/?instance_id=2449",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-machida-2027-02-14-e75a0f92b7",
+      "gymId": "noborock-machida",
+      "type": "hours_change",
+      "title": "町田17:00 close",
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%94%ba%e7%94%b01700close/?instance_id=2317",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-mizonokuchi-2027-02-14-51ad9cec4b",
+      "gymId": "noborock-mizonokuchi",
+      "type": "hours_change",
+      "title": "溝ノ口18:45 close",
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "specialHours": {
+        "open": "10:00",
+        "close": "18:45"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%ba%9d%e3%83%8e%e5%8f%a31845-close/?instance_id=2368",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-machida-2027-02-15-5d3ee62edf",
+      "gymId": "noborock-machida",
+      "type": "hold_change_full",
+      "title": "町田休業【ルートセット】",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-15",
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%94%ba%e7%94%b0%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2328",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-mizonokuchi-2027-02-15-cbd5c1aa79",
+      "gymId": "noborock-mizonokuchi",
+      "type": "hold_change_full",
+      "title": "溝ノ口休業【ルートセット】",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-15",
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%ba%9d%e3%83%8e%e5%8f%a3%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2355",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-machida-2027-02-16-17d373d808",
+      "gymId": "noborock-machida",
+      "type": "hours_change",
+      "title": "町田18:30 open!",
+      "startDate": "2027-02-16",
+      "endDate": "2027-02-16",
+      "specialHours": {
+        "open": "18:30",
+        "close": "23:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e7%94%ba%e7%94%b01830open/?instance_id=2342",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-mizonokuchi-2027-02-16-ae00542f5f",
+      "gymId": "noborock-mizonokuchi",
+      "type": "hours_change",
+      "title": "溝ノ口18:30 open!",
+      "startDate": "2027-02-16",
+      "endDate": "2027-02-16",
+      "specialHours": {
+        "open": "18:30",
+        "close": "23:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%ba%9d%e3%83%8e%e5%8f%a31830open/?instance_id=2378",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-shibuya-2027-02-23-6b89911308",
+      "gymId": "noborock-shibuya",
+      "type": "hours_change",
+      "title": "渋谷17:00 close",
+      "startDate": "2027-02-23",
+      "endDate": "2027-02-23",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b8%8b%e8%b0%b71700%e9%96%89%e5%ba%97/?instance_id=2281",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-shinjuku-2027-02-23-a1c3e60742",
+      "gymId": "noborock-shinjuku",
+      "type": "hours_change",
+      "title": "新宿17:00 close",
+      "startDate": "2027-02-23",
+      "endDate": "2027-02-23",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%96%b0%e5%ae%bf1700-close/?instance_id=2245",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-shibuya-2027-02-24-93671520d1",
+      "gymId": "noborock-shibuya",
+      "type": "hold_change_full",
+      "title": "渋谷休業【ルートセット】",
+      "startDate": "2027-02-24",
+      "endDate": "2027-02-24",
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b8%8b%e8%b0%b7%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88/?instance_id=2293",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-shinjuku-2027-02-24-cc09331c2c",
+      "gymId": "noborock-shinjuku",
+      "type": "hold_change_full",
+      "title": "新宿休業【ルートセット】",
+      "startDate": "2027-02-24",
+      "endDate": "2027-02-24",
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%96%b0%e5%ae%bf%e4%bc%91%e6%a5%ad%e3%80%90%e3%83%ab%e3%83%bc%e3%83%88%e3%82%bb%e3%83%83%e3%83%88%e3%80%91/?instance_id=2257",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-shibuya-2027-02-25-5b3ba2492e",
+      "gymId": "noborock-shibuya",
+      "type": "hours_change",
+      "title": "渋谷18:30 open!",
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-25",
+      "specialHours": {
+        "open": "18:30",
+        "close": "23:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%b8%8b%e8%b0%b71830open/?instance_id=2305",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-shinjuku-2027-02-25-766e0caa42",
+      "gymId": "noborock-shinjuku",
+      "type": "hours_change",
+      "title": "新宿18:30 open!",
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-25",
+      "specialHours": {
+        "open": "18:30",
+        "close": "23:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e6%96%b0%e5%ae%bf1830-open/?instance_id=2269",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-takadanobaba-2027-02-28-8ee83a87a2",
+      "gymId": "noborock-takadanobaba",
+      "type": "hours_change",
+      "title": "高田馬場17:00 close",
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e9%ab%98%e7%94%b0%e9%a6%ac%e5%a0%b41700close/?instance_id=2498",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
+      }
+    },
+    {
+      "id": "auto-noborock-omiya-2027-02-28-2b95b1cc85",
+      "gymId": "noborock-omiya",
+      "type": "hours_change",
+      "title": "大宮17:00 close",
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "specialHours": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "source": {
+        "url": "https://noborock-climbing.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%e5%a4%a7%e5%ae%ae1700close/?instance_id=2462",
+        "label": "NOBOROCK公式カレンダー",
+        "confidence": "auto",
+        "fetchedAt": "2026-12-31T20:09:22.256Z"
       }
     }
   ],
@@ -1424,520 +1491,521 @@
       "gymId": "bpump-ogikubo",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "bpump-akiba",
       "status": "ok",
       "eventsFound": 1,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "pump2-kawasaki",
       "status": "ok",
       "eventsFound": 1,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "rocky-shinjuku",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "rocky-shinagawa",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "rocky-ryogoku",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "noborock-shibuya",
       "status": "ok",
       "eventsFound": 12,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "noborock-shinjuku",
       "status": "ok",
       "eventsFound": 12,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "noborock-ikebukuro",
       "status": "ok",
       "eventsFound": 12,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "noborock-takadanobaba",
       "status": "ok",
-      "eventsFound": 12,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "eventsFound": 14,
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "noborock-machida",
       "status": "ok",
       "eventsFound": 12,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "noborock-mizonokuchi",
       "status": "ok",
-      "eventsFound": 6,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "eventsFound": 10,
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "dbouldering-tachikawa",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "dbouldering-hachioji",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "dbouldering-tamachi",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "dbouldering-yokohama",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "westrock-chofu",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "westrock-fuchu",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "basecamp-shinjuku",
       "status": "ok",
       "eventsFound": 1,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "basecamp-higashimurayama",
       "status": "ok",
       "eventsFound": 1,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "basecamp-edogawabashi",
       "status": "ok",
       "eventsFound": 2,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "basecamp-shinbashi",
       "status": "ok",
       "eventsFound": 9,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "basecamp-kinshicho",
       "status": "ok",
       "eventsFound": 1,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "quail-nerima",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "girigiri-nishitokyo",
       "status": "ok",
       "eventsFound": 3,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "nextgen-niiza",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "fish-and-bird-toyocho",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "rhino-and-bird-nishinippori",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "underground-jujo",
-      "status": "ok",
-      "eventsFound": 1,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "status": "error",
+      "eventsFound": 0,
+      "checkedAt": "2026-12-31T20:09:22.256Z",
+      "message": "fetch failed"
     },
     {
       "gymId": "beta-akebonobashi",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "rocklands-kasai",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "bpump-yokohama",
       "status": "ok",
       "eventsFound": 4,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "pump1-kawaguchi",
       "status": "ok",
       "eventsFound": 3,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "basecamp-iruma",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "noborock-asakusa",
       "status": "ok",
       "eventsFound": 12,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "noborock-omiya",
       "status": "ok",
-      "eventsFound": 10,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "eventsFound": 14,
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "rocky-funabashi",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "rocky-inzai",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "dbouldering-tsunashima",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "dbouldering-tsudanuma",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "project-yokohama",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "mitaka-gym",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "jam-session-mitaka",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "boulcom-tokyo",
       "status": "ok",
       "eventsFound": 5,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "boulcom-kawasaki",
       "status": "ok",
       "eventsFound": 4,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "dogwood-takatsu",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "moripark-sports-wall",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "everfree-higashinakano",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "camelopardalis-nishitachikawa",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "boulders-adachi",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "dbouldering-honatsugi",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "dbouldering-funabashi",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "rockcraft-kawagoe",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "stonemagic-sagamihara",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "qroche-matsudo",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "runout-nishikokubunji",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "maboo-musashimurayama",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "energy-kashiwa",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "energy-urawa",
       "status": "ok",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z"
+      "checkedAt": "2026-12-31T20:09:22.256Z"
     },
     {
       "gymId": "spider-azabujuban",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "dbouldering-nishihachioji",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "zero-saitama",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "bum-yokohama",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "nose-machida",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "dbouldering-kasukabe",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "dbouldering-kawasaki",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "dbouldering-shinkoiwa",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "dbouldering-kaihinmakuhari",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "dbouldering-soga",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "dbouldering-yachiyo",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "the-factory-tokiwadai",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "js-ikebukuro",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "piglet-togoshi",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "headrock-kikukawa",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "madrock-hachioji",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "beborn-koshigaya",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "rockcube-minamikoshigaya",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "maru-kawaguchi",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "monolithe-kawagoe",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "krimp-tsurumi",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "pocket-musashinakahara",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     },
     {
       "gymId": "bigrock-hiyoshi",
       "status": "skipped",
       "eventsFound": 0,
-      "checkedAt": "2026-12-31T07:11:33.044Z",
+      "checkedAt": "2026-12-31T20:09:22.256Z",
       "message": "Manual-only or no feed URL configured"
     }
   ]

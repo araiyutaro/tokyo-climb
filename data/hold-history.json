@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:31:10.885Z",
+  "updatedAt": "2026-12-31T20:09:22.256Z",
   "records": [
     {
       "gymId": "basecamp-higashimurayama",
@@ -146,6 +146,12 @@
       "type": "hold_change_full"
     },
     {
+      "gymId": "noborock-asakusa",
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-08",
+      "type": "hold_change_full"
+    },
+    {
       "gymId": "noborock-ikebukuro",
       "startDate": "2026-11-09",
       "endDate": "2026-11-09",
@@ -164,6 +170,12 @@
       "type": "hold_change_full"
     },
     {
+      "gymId": "noborock-ikebukuro",
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-08",
+      "type": "hold_change_full"
+    },
+    {
       "gymId": "noborock-machida",
       "startDate": "2026-11-16",
       "endDate": "2026-11-16",
@@ -179,6 +191,12 @@
       "gymId": "noborock-machida",
       "startDate": "2027-01-18",
       "endDate": "2027-01-18",
+      "type": "hold_change_full"
+    },
+    {
+      "gymId": "noborock-machida",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-15",
       "type": "hold_change_full"
     },
     {
@@ -212,6 +230,12 @@
       "type": "hold_change_full"
     },
     {
+      "gymId": "noborock-mizonokuchi",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-15",
+      "type": "hold_change_full"
+    },
+    {
       "gymId": "noborock-omiya",
       "startDate": "2026-11-04",
       "endDate": "2026-11-04",
@@ -227,6 +251,12 @@
       "gymId": "noborock-omiya",
       "startDate": "2027-01-04",
       "endDate": "2027-01-04",
+      "type": "hold_change_full"
+    },
+    {
+      "gymId": "noborock-omiya",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-01",
       "type": "hold_change_full"
     },
     {
@@ -248,6 +278,12 @@
       "type": "hold_change_full"
     },
     {
+      "gymId": "noborock-shibuya",
+      "startDate": "2027-02-24",
+      "endDate": "2027-02-24",
+      "type": "hold_change_full"
+    },
+    {
       "gymId": "noborock-shinjuku",
       "startDate": "2026-11-24",
       "endDate": "2026-11-24",
@@ -266,6 +302,12 @@
       "type": "hold_change_full"
     },
     {
+      "gymId": "noborock-shinjuku",
+      "startDate": "2027-02-24",
+      "endDate": "2027-02-24",
+      "type": "hold_change_full"
+    },
+    {
       "gymId": "noborock-takadanobaba",
       "startDate": "2026-11-04",
       "endDate": "2026-11-04",
@@ -281,6 +323,12 @@
       "gymId": "noborock-takadanobaba",
       "startDate": "2027-01-04",
       "endDate": "2027-01-04",
+      "type": "hold_change_full"
+    },
+    {
+      "gymId": "noborock-takadanobaba",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-01",
       "type": "hold_change_full"
     },
     {
