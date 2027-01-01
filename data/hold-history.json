@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:09:22.256Z",
+  "updatedAt": "2027-01-01T07:32:36.897Z",
   "records": [
     {
       "gymId": "basecamp-higashimurayama",
@@ -50,6 +50,12 @@
       "type": "hold_change_partial"
     },
     {
+      "gymId": "basecamp-shinjuku",
+      "startDate": "2027-08-08",
+      "endDate": "2027-08-16",
+      "type": "hold_change_partial"
+    },
+    {
       "gymId": "boulcom-kawasaki",
       "startDate": "2026-10-26",
       "endDate": "2026-10-27",
@@ -59,6 +65,12 @@
       "gymId": "boulcom-kawasaki",
       "startDate": "2026-12-21",
       "endDate": "2026-12-22",
+      "type": "hold_change_full"
+    },
+    {
+      "gymId": "boulcom-kawasaki",
+      "startDate": "2027-10-26",
+      "endDate": "2027-10-27",
       "type": "hold_change_full"
     },
     {
